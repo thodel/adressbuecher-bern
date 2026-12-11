@@ -1,0 +1,107 @@
+"""site_haeuser.py — Texte für den Reiter «Häuser» und die Verortung auf das Haus (Deutsch, Französisch, Englisch).
+
+Die Seiten von Bern sind bisher nur deutsch (`lang="de"` in 89_suche.py, 90_seite.py, 92_karte.py). Die neuen Texte
+stehen trotzdem in allen drei Sprachen hier, damit eine Sprachwahl sie nicht nachträglich braucht; gebraucht wird
+`T[LANG]`. Daten: scripts/05_haeuser.py (data/csv/05_haeuser_<Band>.csv), scripts/11_haeuser_geo.py (web/geo/haeuser.csv).
+"""
+from __future__ import annotations
+
+LANG = "de"
+FRUEH_URL = "https://thodel.github.io/adressbuecher-bern-frueh/korrektur/"  # Suche mit #v=search&f=entry_id~eq~<ID>
+
+T = {
+    "de": {
+        "tab": "Häuser",
+        "labels": {"street_side": "Strassenseite", "quarter": "Quartier", "building_nos": "Nummern", "house_name": "Hausname",
+                   "owner_text": "Eigentümer", "haus": "Haus 1882", "haus_1882": "Haus (Strasse Nr. 1882)",
+                   "nos": "Nummern einzeln", "nos_paren": "Nummern in Klammern", "paren_street": "Strasse der Klammernummern",
+                   "owner_same_as_prev": "Eigentümer wie oben"},
+        "qa": {"strasse_vorseite": "Strasse von der Vorseite übernommen",
+               "eigentuemer_wie_oben": "Eigentümer «\"» wie in der Zeile davor",
+               "ohne_nummer": "Zeile ohne Hausnummer",
+               "ohne_eigentuemer": "Zeile ohne Eigentümer",
+               "klammer_ohne_strasse": "Nummer in Klammern, zweite Strasse nicht genannt",
+               "wie_oben_ergaenzt": "nur Gebäudeart gelesen, Eigentümer von der Zeile davor ergänzt (das \" fehlt in der Lesung)"},
+        "match": {"haus": "Haus", "ohne_buchstabe": "Haus ohne Buchstabe", "haus_ohne_punkt": "Haus, Lage: Strassenmitte",
+                  "strasse": "nur Strasse"},
+        "old": "alte Nr.", "early": "frühe Bände", "early_tip": "derselbe Eintrag am selben Haus in den Adressbüchern 1795–1848 (über die alte Quartiernummer)",
+        "house_tip": "Lage nach der Hausnummerierung 1882",
+        "zeit_house": "Haus",
+        "band_houses": "Häuser im Häuser- und Eigentümerverzeichnis",
+        "not_included": "Behörden, Vereine, Stadtplan, Tarife, Inserate.",
+        "about_houses": "<b>Häuser:</b> das Häuser- und Eigentümerverzeichnis (1883–84 PDF-S. 247–277, 1900 PDF-S. 492–544), ein Haus oder eine Gruppe von Nummern mit demselben Eigentümer je Zeile; Strasse aus dem Titel, Quartier 1900 aus der Lagebeschreibung, Hausname in Klammern. Wie die übrigen Teile maschinell gelesen und nicht korrigiert.",
+        "about_haus1882": "<b>Haus 1882:</b> Einträge 1883–84 und 1900 mit Strasse und Nummer, über die Tabelle «Die Häuser-Nummerirung in Bern» (1882, gelesen und verortet in <a href=\"https://thodel.github.io/adressbuecher-bern-frueh/\">Bern 1795–1848</a>) auf das Haus verortet; abgekürzte Strassen werden vorher ausgeschrieben. Dazu die alte Quartiernummer und, wo vorhanden, Einträge der frühen Bände am selben Haus. __HAUSSTAT__",
+        "legend": "<b>Haus 1882</b>: Haus nach der Hausnummerierung 1882, alte Quartiernummer, Link auf dieselbe Adresse in den frühen Bänden",
+        "map_mode": "Lage", "map_streets": "Strassen", "map_houses": "Häuser (1883–84, 1900)",
+        "map_tab_h": "Häuserverzeichnis (Eigentümer)",
+        "map_sub_houses": "Häuser: Punkt je Haus nach der Hausnummerierung 1882 (nur 1883–84 und 1900), Kreisfläche = Zahl der Einträge am Haus.",
+        "map_entries": "Einträge", "map_show": "Einträge zeigen", "map_sum_houses": "Einträge an verorteten Häusern",
+        "part": "Häuser",
+        "sub": "Einwohnerverzeichnisse und Berufsregister, 1883–84 und 1900 dazu die Häuser- und Eigentümerverzeichnisse.",
+        "stat": "Auf ein Haus verortet: {}.", "stat_item": "{vol} {h} von {n} Einträgen ({p}&nbsp;%)", "and": "und",
+    },
+    "fr": {
+        "tab": "Maisons",
+        "labels": {"street_side": "côté de la rue", "quarter": "quartier", "building_nos": "numéros", "house_name": "nom de la maison",
+                   "owner_text": "propriétaire", "haus": "maison 1882", "haus_1882": "maison (rue n° 1882)",
+                   "nos": "numéros un par un", "nos_paren": "numéros entre parenthèses", "paren_street": "rue des numéros entre parenthèses",
+                   "owner_same_as_prev": "propriétaire comme ci-dessus"},
+        "qa": {"strasse_vorseite": "rue reprise de la page précédente",
+               "eigentuemer_wie_oben": "propriétaire « \" » comme à la ligne précédente",
+               "ohne_nummer": "ligne sans numéro de maison",
+               "ohne_eigentuemer": "ligne sans propriétaire",
+               "klammer_ohne_strasse": "numéro entre parenthèses, seconde rue non nommée",
+               "wie_oben_ergaenzt": "seul le type de bâtiment lu, propriétaire repris de la ligne précédente (le \" manque dans la lecture)"},
+        "match": {"haus": "maison", "ohne_buchstabe": "maison sans lettre", "haus_ohne_punkt": "maison, position : milieu de la rue",
+                  "strasse": "rue seulement"},
+        "old": "ancien n°", "early": "volumes anciens", "early_tip": "même maison dans les annuaires 1795–1848 (par l’ancien numéro de quartier)",
+        "house_tip": "position selon la numérotation des maisons de 1882",
+        "zeit_house": "maison",
+        "band_houses": "maisons dans le répertoire des maisons et propriétaires",
+        "not_included": "Autorités, sociétés, plan de la ville, tarifs, annonces.",
+        "about_houses": "<b>Maisons :</b> le répertoire des maisons et propriétaires (1883–84 p. PDF 247–277, 1900 p. PDF 492–544), une maison ou un groupe de numéros du même propriétaire par ligne ; rue tirée du titre, quartier 1900 tiré de la description, nom de la maison entre parenthèses. Lu par machine et non corrigé, comme le reste.",
+        "about_haus1882": "<b>Maison 1882 :</b> entrées de 1883–84 et 1900 avec rue et numéro, situées sur la maison au moyen du tableau « Die Häuser-Nummerirung in Bern » (1882, lu et géoréférencé dans <a href=\"https://thodel.github.io/adressbuecher-bern-frueh/\">Berne 1795–1848</a>) ; les rues abrégées sont d’abord développées. S’y ajoutent l’ancien numéro de quartier et, s’il y en a, les entrées des volumes anciens à la même maison. __HAUSSTAT__",
+        "legend": "<b>Maison 1882</b> : maison selon la numérotation de 1882, ancien numéro de quartier, lien vers la même adresse dans les volumes anciens",
+        "map_mode": "Position", "map_streets": "rues", "map_houses": "maisons (1883–84, 1900)",
+        "map_tab_h": "répertoire des maisons (propriétaires)",
+        "map_sub_houses": "Maisons : un point par maison selon la numérotation de 1882 (seulement 1883–84 et 1900), surface = nombre d’entrées à la maison.",
+        "map_entries": "entrées", "map_show": "voir les entrées", "map_sum_houses": "entrées dans des maisons situées",
+        "part": "Maisons",
+        "sub": "Listes des habitants et registres des professions, pour 1883–84 et 1900 en plus les répertoires des maisons et propriétaires.",
+        "stat": "Situées sur une maison : {}.", "stat_item": "{vol} {h} entrées sur {n} ({p}&nbsp;%)", "and": "et",
+    },
+    "en": {
+        "tab": "Houses",
+        "labels": {"street_side": "side of the street", "quarter": "quarter", "building_nos": "numbers", "house_name": "house name",
+                   "owner_text": "owner", "haus": "house 1882", "haus_1882": "house (street no. 1882)",
+                   "nos": "single numbers", "nos_paren": "numbers in brackets", "paren_street": "street of the bracketed numbers",
+                   "owner_same_as_prev": "owner as above"},
+        "qa": {"strasse_vorseite": "street carried over from the previous page",
+               "eigentuemer_wie_oben": "owner \" as in the line above",
+               "ohne_nummer": "line without house number",
+               "ohne_eigentuemer": "line without owner",
+               "klammer_ohne_strasse": "number in brackets, second street not named",
+               "wie_oben_ergaenzt": "only the building type was read, owner taken from the line above (the \" is missing in the reading)"},
+        "match": {"haus": "house", "ohne_buchstabe": "house without letter", "haus_ohne_punkt": "house, position: middle of the street",
+                  "strasse": "street only"},
+        "old": "old no.", "early": "early volumes", "early_tip": "same house in the directories 1795–1848 (via the old quarter number)",
+        "house_tip": "position according to the house numbering of 1882",
+        "zeit_house": "house",
+        "band_houses": "houses in the register of houses and owners",
+        "not_included": "Authorities, societies, town plan, tariffs, advertisements.",
+        "about_houses": "<b>Houses:</b> the register of houses and owners (1883–84 PDF pp. 247–277, 1900 PDF pp. 492–544), one house or group of numbers with the same owner per line; street from the heading, quarter (1900) from the description, house name in brackets. Machine-read and not corrected, like the other parts.",
+        "about_haus1882": "<b>House 1882:</b> entries of 1883–84 and 1900 with street and number, placed on the house via the table «Die Häuser-Nummerirung in Bern» (1882, read and georeferenced in <a href=\"https://thodel.github.io/adressbuecher-bern-frueh/\">Bern 1795–1848</a>); abbreviated streets are expanded first. With the old quarter number and, where available, entries of the early volumes at the same house. __HAUSSTAT__",
+        "legend": "<b>House 1882</b>: house according to the numbering of 1882, old quarter number, link to the same address in the early volumes",
+        "map_mode": "Position", "map_streets": "streets", "map_houses": "houses (1883–84, 1900)",
+        "map_tab_h": "register of houses (owners)",
+        "map_sub_houses": "Houses: one point per house according to the numbering of 1882 (1883–84 and 1900 only), area = number of entries at the house.",
+        "map_entries": "entries", "map_show": "show entries", "map_sum_houses": "entries at located houses",
+        "part": "Houses",
+        "sub": "Lists of residents and registers of trades, for 1883–84 and 1900 also the registers of houses and owners.",
+        "stat": "Placed on a house: {}.", "stat_item": "{vol} {h} of {n} entries ({p}&nbsp;%)", "and": "and",
+    },
+}
+
+
+def t(key: str, lang: str = LANG):
+    return T[lang][key]

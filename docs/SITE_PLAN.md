@@ -37,9 +37,14 @@ Bandwechsel nachgeladen.
      bern-frueh zu einem festen Commit holen.
    - Die qwen-Lesung des Hefts (`_qwen_test/full/bern1882hn`) nur heranziehen, um sie mit der Fassung aus
      bern-frueh zu vergleichen.
+   - **Umgesetzt (11.12.2026, #2):** `scripts/11_haeuser_geo.py` kopiert 07/08 aus bern-frueh nach `web/geo/`
+     (Commit in `web/geo/hausnummern_1882_source.txt`) und schreibt `web/geo/haeuser.csv`. Spalte «Haus 1882»
+     in allen Reitern, Karte mit Ansicht «Häuser».
 4. **Häuser- und Eigentümerverzeichnisse** (1883–84 S. 247–277, 1900 S. 492–544) sind gelesen, aber
    nicht konvertiert. Sie würden ein Reiter «Häuser» (Strasse, Nr., Eigentümer) wie «Gebäude» bei Aarau.
    Das ist eine Datenänderung (`05_buildings.csv`) und braucht darum einen neuen Pin in Vernetzte Schweiz.
+   - **Umgesetzt (11.12.2026, #3):** `scripts/05_haeuser.py` → `data/csv/05_haeuser_<Band>.csv`, Reiter «Häuser».
+     Für Vernetzte Schweiz fehlen noch der neue Pin und der Eintrag in `config/sources.toml`.
 5. **Hinweisbox:** Die Lesung ist maschinell (qwen3.8) und nicht nachkorrigiert. In der Stichprobe waren
    84 % (1883–84) bzw. 83 % (1900) der Einträge voll korrekt, deutlich weniger als bei Baden, weil die
    e-rara-PDFs nur 700–1000 px breit sind. Das offen sagen. Der Band 1860 (Fraktur) ist nicht gelesen.

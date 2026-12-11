@@ -32,6 +32,7 @@ norm_street = importlib.import_module("10_geo").norm_street
 import site_nav  # noqa: E402  gemeinsame Navigation und Feldsuche aller Adressbuch-Seiten
 import site_fonts  # noqa: E402  Schriften lokal (fonts/)
 import baende  # noqa: E402  Bände und Dateien je Band
+import site_haeuser as SH  # noqa: E402  Texte für Häuser und Haus 1882 (de/fr/en)
 
 CSV_DIR = Path("data/csv")
 REVIEW = Path("data/review/flags.csv")
@@ -107,6 +108,8 @@ def band_items(n: dict, readers: dict[str, list[str]], probe: dict[str, int]) ->
         text += f" ({pre} {ew[0]}–{ew[1]})" if ew else ""
         text += f', {fmt(n["berufe"][v])} Einträge im Berufsregister{BERUFE_ZUSATZ.get(v, "")}'
         text += f" ({'S.' if v in PDF_VOLUMES else pre} {be[0]}–{be[1]})" if be else ""
+        if n.get("haeuser", {}).get(v):
+            text += f', {fmt(n["haeuser"][v])} {SH.t("band_houses")}'
         rs = [READERS.get(m, (m, m))[0] for m in readers.get(v, [])]
         if rs:
             text += f". Gelesen mit {liste(rs)}"
@@ -120,12 +123,17 @@ def band_items(n: dict, readers: dict[str, list[str]], probe: dict[str, int]) ->
 TABS = [
     ("einwohner", "Einwohner", "04_entries_<Band>.csv",
      ["entry_id", "volume", "page", "surname", "alliance_name", "forename", "title", "civil_status",
-      "occupation_raw", "street_raw", "building_no", "phone_flag", "telefon", "other_volume", "authority", "zeitreise", "entry_type",
-      "parse_confidence", "qa_flags", "text", "street_key"]),
+      "occupation_raw", "street_raw", "building_no", "phone_flag", "telefon", "other_volume", "authority", "haus", "zeitreise", "entry_type",
+      "parse_confidence", "qa_flags", "text", "street_key", "haus_1882"]),
     ("berufe", "Berufsregister", "04_berufe_<Band>.csv",
      ["entry_id", "volume", "page", "heading", "surname", "alliance_name", "forename", "title", "civil_status",
-      "occupation_raw", "origin_raw", "street_raw", "building_no", "phone_flag", "telefon", "other_volume", "authority", "zeitreise", "entry_type",
-      "parse_confidence", "qa_flags", "text", "street_key"]),
+      "occupation_raw", "origin_raw", "street_raw", "building_no", "phone_flag", "telefon", "other_volume", "authority", "haus", "zeitreise", "entry_type",
+      "parse_confidence", "qa_flags", "text", "street_key", "haus_1882"]),
+    # Häuser- und Eigentümerverzeichnis, nur 1883 und 1900 (scripts/05_haeuser.py); phone_flag nur für die Zählung
+    ("haeuser", SH.t("tab"), "05_haeuser_<Band>.csv",
+     ["entry_id", "volume", "page", "street_raw", "street_side", "quarter", "building_nos", "house_name", "surname",
+      "alliance_name", "forename", "title", "civil_status", "occupation_raw", "haus", "zeitreise", "entry_type",
+      "parse_confidence", "qa_flags", "text", "street_key", "haus_1882", "phone_flag"]),
 ]
 
 LABELS = {"entry_id": "ID", "volume": "Band", "page": "Seite", "surname": "Name", "alliance_name": "Allianz",
@@ -133,7 +141,8 @@ LABELS = {"entry_id": "ID", "volume": "Band", "page": "Seite", "surname": "Name"
           "origin_raw": "Zusatz", "street_raw": "Strasse", "building_no": "Nr.", "phone_flag": "Tel.",
           "entry_type": "Typ", "parse_confidence": "Konfidenz", "qa_flags": "Hinweise", "heading": "Rubrik",
           "text": "Gelesene Zeile", "telefon": "Telefonbuch",
-          "other_volume": "Anderer Band", "authority": "Normdaten (ungeprüft)", "zeitreise": "Karte damals"}
+          "other_volume": "Anderer Band", "authority": "Normdaten (ungeprüft)", "zeitreise": "Karte damals",
+          **SH.t("labels")}
 
 QA = {"street_rare": "Strasse nur einmal im Band",
       "dehyphen": "Zeilenend-Trennung zusammengezogen",
@@ -145,7 +154,8 @@ QA = {"street_rare": "Strasse nur einmal im Band",
       "unreadable": "unleserliche Stelle [?]",
       "fliesstext": "aus einem Absatz geteilt (Fliesstext)",
       "ohne_text": "Modell gab nur die Felder, nicht die Zeile",
-      "rubrik_vorseite": "Rubrik von der Vorseite fortgesetzt"}
+      "rubrik_vorseite": "Rubrik von der Vorseite fortgesetzt",
+      **SH.t("qa")}
 
 REASONS = ["Lesefehler", "Feld falsch", "Eintrag falsch getrennt", "Rubrik falsch", "Quelle: Druckfehler",
            "Dublette", "Anderes"]
@@ -221,6 +231,23 @@ OTHER = load_other()  # 81_baende.py
 AUTH = load_simple("web/normdaten.csv", ("tier", "label", "life", "hls_id", "qid", "gnd", "field", "note"))  # 82_normdaten.py
 
 
+def load_haus() -> dict[str, list[str]]:
+    """entry_id → [«Treffer|Strasse Nr.|alte Nr.|E|N|Lage|frühe Einträge|IDs», «Strasse Nr.»] aus web/geo/haeuser.csv
+    (scripts/11_haeuser_geo.py); E/N in LV95 für die Zeitreise."""
+    p = Path("web/geo/haeuser.csv")
+    if not p.exists():
+        return {}
+    out = {}
+    with p.open(encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            e, n = lv95(float(r["lat"]), float(r["lon"])) if r["lat"] else ("", "")
+            addr = f'{r["street_1882"]} {r["no"]}'.strip()
+            out[r["entry_id"]] = ["|".join(str(x).replace("|", "/") for x in (r["match"], addr, r["old"], e, n, r["precision"],
+                                                                                r["frueh"], r["frueh_ids"])),
+                                  addr if r["no"] else ""]
+    return out
+
+
 def lv95(lat: float, lon: float) -> tuple[int, int]:
     """WGS84 → LV95 (Näherung von swisstopo, auf ~1 m genau)."""
     p, l = (lat * 3600 - 169028.66) / 10000, (lon * 3600 - 26782.5) / 10000
@@ -244,6 +271,7 @@ def load_geo() -> dict[str, list[int]]:
 
 
 GEO = load_geo()
+HAUS = load_haus()  # 11_haeuser_geo.py
 
 
 def load_rows() -> dict[str, dict[str, list[list[str]]]]:
@@ -263,7 +291,8 @@ def load_rows() -> dict[str, dict[str, list[list[str]]]]:
             r["street_key"] = norm_street(r["street_raw"]) if r.get("street_raw") else ""
             r["other_volume"] = OTHER.get(r["entry_id"], "")
             r["authority"] = AUTH.get(r["entry_id"], "")
-            r["zeitreise"] = ""  # im Browser aus GEO
+            r["zeitreise"] = ""  # im Browser aus GEO bzw. haus
+            r["haus"], r["haus_1882"] = HAUS.get(r["entry_id"], ["", ""])
             out[r["volume"]][key].append([r.get(c, "") for c in cols])
     return out
 
@@ -315,6 +344,20 @@ def page_ids() -> str:
     if not pdf:
         return t + "die Bildnummer bei e-rara."
     return t + f"die Seite im PDF ({liste([VOL_LABEL[v] for v in pdf])}) bzw. die Bildnummer bei e-rara (übrige Bände)."
+
+
+def haus_stat(rows) -> str:
+    """Wie viele Einträge 1883–84 und 1900 auf ein Haus verortet sind (Satz für «Über die Daten»)."""
+    if not HAUS:
+        return ""
+    parts = []
+    for v in sorted(PDF_VOLUMES & set(VOLUMES), key=baende.ordnung):
+        idx = {k: cols.index("haus") for k, _l, _f, cols in TABS}
+        n = sum(len(rows[v][k]) for k in ("einwohner", "berufe"))
+        h = sum(1 for k in ("einwohner", "berufe") for r in rows[v][k] if r[idx[k]].split("|")[0] in ("haus", "ohne_buchstabe"))
+        fmt = lambda x: f"{x:,}".replace(",", "\u202f")
+        parts.append(SH.t("stat_item").format(vol=VOL_LABEL[v], h=fmt(h), n=fmt(n), p=round(100 * h / n) if n else 0))
+    return SH.t("stat").format(f" {SH.t('and')} ".join(parts))
 
 
 def load_flags() -> list[dict]:
@@ -417,7 +460,7 @@ __CITYBAR__
 <header>
   __CITYNAV__
   <h1>Adressbücher der Stadt Bern __VOLLIST__</h1>
-  <p class="sub">Stand __DATE__ · Einwohnerverzeichnisse und Berufsregister. Die früheren Bände 1795–1848 stehen auf einer <a href="https://thodel.github.io/adressbuecher-bern-frueh/">eigenen Seite</a>.</p>
+  <p class="sub">Stand __DATE__ · __SUBPARTS__ Die früheren Bände 1795–1848 stehen auf einer <a href="https://thodel.github.io/adressbuecher-bern-frueh/">eigenen Seite</a>.</p>
 </header>
 <section class="note" aria-label="Hinweis zu den Daten">
   <p><b>Maschinell gelesen, nicht von Hand korrigiert.</b> __NOTE_READERS__ In einer Stichprobe waren __NOTE_SAMPLE__ der Einträge zeichengenau und richtig in Felder getrennt; die Fehler sind meist einzelne Buchstaben in Namen und Strassen. <b>Im Zweifel die Seite auf e-rara ansehen</b> (Link in der Spalte «Seite»).</p>
@@ -439,7 +482,7 @@ __CITYBAR__
       <div>
         <h2>Nicht enthalten</h2>
         <ul>
-          <li>Behörden, Vereine, Häuser- und Eigentümerverzeichnisse (1883–84 S. 247–277, 1900 S. 492–544), Stadtplan, Tarife, Inserate.</li>
+          <li>__NOTINCL__</li>
           <li>Der Band 1860 (Fraktur): in der Probe waren nur 40–60&nbsp;% der Einträge korrekt.</li>
         </ul>
         <h2>Telefonbuch</h2>
@@ -448,6 +491,8 @@ __CITYBAR__
         <ul>
           <li><b>Anderer Band:</b> __NOTHER__ Einträge sind automatisch mit derselben Person im anderen Band verbunden (gleicher Familienname, passender Vorname, dazu Beruf, Strasse, Allianzname); mehrdeutige Fälle bleiben offen.</li>
           <li><b>Normdaten:</b> __NAUTH__ Einträge haben einen <b>ungeprüften</b> Kandidaten aus dem HLS bzw. Wikidata (Person mit Bezug zur Gemeinde, lebte im Jahr des Bandes, Name und Vorname passen, Beruf passt zum Feld oder der Name ist selten).</li>
+          <li>__ABOUTHOUSES__</li>
+          <li>__ABOUTHAUS1882__</li>
           <li><b>Karte damals:</b> Link auf die Siegfriedkarte des Jahres (swisstopo Zeitreise) an der Strasse (Lage nach der Hausnummerierung 1882 bzw. OpenStreetMap), sonst an der Stadtmitte. Dazu die <a href="karte.html">Karte</a> aller Einträge.</li>
         </ul>
         <h2>Seitenbilder</h2>
@@ -479,7 +524,7 @@ __FSPANEL__
   <button class="btn" id="clear">Flags löschen</button>
   <span class="sub">Danach: <code>python scripts/91_merge_flags.py &lt;datei.csv&gt;</code> und committen.</span>
 </div>
-<p class="legend"><b>Seite</b> = gedruckte Seitenzahl, Link öffnet die Seite auf e-rara · <b>Strasse</b> anklicken filtert · <b>Konfidenz</b>: high = keine Auffälligkeit, medium = ein Hinweis spricht für Prüfung · <b>Hinweise</b>: Maus darüber für Erklärung · <b>☏</b> = Telefon genannt · <b>Telefonbuch</b>: passender Eintrag im PTT-Telefonbuch, Link auf die Person bei Vernetzte Schweiz und aufs Seitenbild; «nummer» = gleiche Nummer und Name, «name» = einzige Person mit Name und Vorname, sonst die Stufe der Verknüpfung von Vernetzte Schweiz · <b>Anderer Band</b>: dieselbe Person im anderen Band (automatisch, Stufe) · <b>Normdaten</b>: ungeprüfte Kandidaten aus HLS und Wikidata · <b>Karte damals</b>: Siegfriedkarte des Jahres bei swisstopo · <b>✓</b> = Flag schon im Repo</p>
+<p class="legend"><b>Seite</b> = gedruckte Seitenzahl, Link öffnet die Seite auf e-rara · <b>Strasse</b> anklicken filtert · <b>Konfidenz</b>: high = keine Auffälligkeit, medium = ein Hinweis spricht für Prüfung · <b>Hinweise</b>: Maus darüber für Erklärung · <b>☏</b> = Telefon genannt · <b>Telefonbuch</b>: passender Eintrag im PTT-Telefonbuch, Link auf die Person bei Vernetzte Schweiz und aufs Seitenbild; «nummer» = gleiche Nummer und Name, «name» = einzige Person mit Name und Vorname, sonst die Stufe der Verknüpfung von Vernetzte Schweiz · <b>Anderer Band</b>: dieselbe Person im anderen Band (automatisch, Stufe) · <b>Normdaten</b>: ungeprüfte Kandidaten aus HLS und Wikidata · __LEGENDHAUS__ · <b>Karte damals</b>: Siegfriedkarte des Jahres bei swisstopo · <b>✓</b> = Flag schon im Repo</p>
 <div class="wrap"><table id="t"><thead></thead><tbody></tbody></table><div class="loading" id="loading" hidden>Band wird geladen …</div><button class="more" id="more" hidden>weitere Zeilen zeigen</button></div>
 <footer>Daten CC0 1.0 · Code MIT · Seitenbilder: e-rara · Quelle für <a href="https://thodel.github.io/vernetzte-schweiz/">Vernetzte Schweiz 1860–1914</a></footer>
 <div id="toast" hidden></div>
@@ -490,6 +535,7 @@ const META = __META__;
 const LABELS = __LABELS__;
 const QA = __QA__;
 const GEO = __GEO__;
+const HX = __HX__;  // scripts/site_haeuser.py
 const HOW = {nummer: 'gleiche Telefonnummer und Familienname', sicher: 'Vernetzte Schweiz: sicher', wahrscheinlich: 'Vernetzte Schweiz: wahrscheinlich', möglich: 'Vernetzte Schweiz: möglich (nur Name)', name: 'einzige Person dieses Namens und Vornamens im Telefonbuch der Gemeinde'};
 const REASONS = __REASONS__;
 const REPORTED = __REPORTED__;
@@ -542,7 +588,16 @@ function cell(col, v, r) {
       gnd ? `<a href="https://d-nb.info/gnd/${esc(gnd)}" target="_blank" rel="noopener">GND</a>` : ''].filter(Boolean).join(' · ');
     return `<td class="wide" title="${esc(field + (note ? ' · ' + note : ''))}">${esc(label)} <small>${esc(life)}</small> · ${links} <span class="pill ${tier === 'wahrscheinlich' ? 'high' : 'medium'}" title="ungeprüfter Kandidat">${esc(tier)}</span></td>`;
   }
+  if (col === 'haus') {
+    if (!v) return '<td></td>';
+    const [m, addr, old, , , prec, nf, ids] = v.split('|');
+    const byYear = {}; for (const id of (ids ? ids.split(';') : [])) byYear[id.slice(0, 4)] = byYear[id.slice(0, 4)] || id;  // je Band der erste Eintrag
+    const early = ids ? Object.entries(byYear).map(([y, id]) => `<a href="${HX.frueh}#v=search&f=${encodeURIComponent('entry_id~eq~' + id)}" target="_blank" rel="noopener" title="${esc(HX.early_tip)}">${esc(y)} ↗</a>`).join(' ') + (+nf > 1 ? ` (${+nf})` : '') : '';
+    return `<td class="wide"><span title="${esc(HX.house_tip + ': ' + (HX.match[m] || m) + (prec ? ' · ' + prec : ''))}">${esc(addr)}</span>${m !== 'haus' ? ` <span class="pill medium">${esc(HX.match[m] || m)}</span>` : ''}${old ? ` · ${esc(HX.old)} ${esc(old)}` : ''}${early ? ` · ${esc(HX.early)}: ${early}` : ''}</td>`;
+  }
   if (col === 'zeitreise') {
+    const hv = (r[META.tabs[tab].cols.indexOf('haus')] || '').split('|');
+    if (hv[3] && ['haus', 'ohne_buchstabe'].includes(hv[0])) return `<td><a href="https://map.geo.admin.ch/#/map?lang=de&center=${hv[3]},${hv[4]}&z=12&crosshair=marker&bgLayer=void&layers=ch.swisstopo.zeitreihen@year=${esc(r[1])}" target="_blank" rel="noopener" title="${esc(HX.house_tip)} (${esc(hv[5])}), Siegfriedkarte ${esc(r[1])} (swisstopo Zeitreise)">${esc(HX.zeit_house)} ${esc(r[1])} ↗</a></td>`;
     const g = GEO['Bern' + '|' + r[META.tabs[tab].cols.indexOf('street_key')]] || GEO['Bern' + '|'];
     if (!g) return '<td></td>';
     const exact = !!r[META.tabs[tab].cols.indexOf('street_key')] && !!GEO['Bern' + '|' + r[META.tabs[tab].cols.indexOf('street_key')]];
@@ -698,6 +753,8 @@ def main() -> None:
             .replace("__LABELS__", json.dumps(LABELS, ensure_ascii=False))
             .replace("__QA__", json.dumps(QA, ensure_ascii=False))
             .replace("__GEO__", json.dumps(GEO, ensure_ascii=False, separators=(",", ":")))
+            .replace("__HX__", json.dumps({k: SH.t(k) for k in ("match", "old", "early", "early_tip", "house_tip", "zeit_house")}
+                                          | {"frueh": SH.FRUEH_URL}, ensure_ascii=False))
             .replace("__NOTHER__", f"{len(OTHER):,}".replace(",", "\u202f"))
             .replace("__NAUTH__", f"{len(AUTH):,}".replace(",", "\u202f"))
             .replace("__REASONS__", json.dumps(REASONS, ensure_ascii=False))
@@ -715,6 +772,11 @@ def main() -> None:
                                                      for m, vs in by_reader(readers).items()))
             .replace("__PAGEIDS__", page_ids())
             .replace("__TELSTAT__", f"{len(PHONE):,} von {n_tel:,} Einträgen mit Telefon haben einen Treffer.".replace(",", "\u202f"))
+            .replace("__NOTINCL__", SH.t("not_included"))
+            .replace("__SUBPARTS__", SH.t("sub"))
+            .replace("__ABOUTHOUSES__", SH.t("about_houses"))
+            .replace("__ABOUTHAUS1882__", SH.t("about_haus1882").replace("__HAUSSTAT__", haus_stat(rows)))
+            .replace("__LEGENDHAUS__", SH.t("legend"))
             .replace("__REPO__", REPO_URL)
             .replace("__DATE__", date.today().strftime("%d.%m.%Y")))
     (args.out / "index.html").write_text(html, encoding="utf-8")

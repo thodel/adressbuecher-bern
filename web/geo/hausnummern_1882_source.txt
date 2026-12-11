@@ -1,0 +1,3 @@
+thodel/adressbuecher-bern-frueh a371def1715e4b0cd7c3d2f1c53d63b978404a2e
+data/csv/07_hausnummern_1882.csv → web/geo/hausnummern_1882.csv
+data/csv/08_entry_houses.csv → web/geo/frueh_haeuser.csv

@@ -26,6 +26,7 @@ import site_nav  # noqa: E402  gemeinsame Navigation
 import site_fonts  # noqa: E402  Schriften lokal (fonts/)
 import baende  # noqa: E402  Bände und Dateien je Band
 norm_street = importlib.import_module("10_geo").norm_street
+import site_haeuser as SH  # noqa: E402  Texte für die Häuser (de/fr/en)
 
 CSV_DIR = Path("data/csv")
 GEO = Path("web/geo")
@@ -40,7 +41,7 @@ def counts():
     linked = set()
     if TELEFON.exists():
         linked = {r["entry_id"] for r in csv.DictReader(TELEFON.open(encoding="utf-8"))}
-    for teil, tab in (("einwohner", "e"), ("berufe", "b")):
+    for teil, tab in (("einwohner", "e"), ("berufe", "b"), ("haeuser", "h")):
         for r in baende.lies(teil, CSV_DIR):
             if not r["municipality"]:
                 continue
@@ -53,6 +54,32 @@ def counts():
                     street[sk][k] += 1
                 variants[sk][r["street_raw"]] += 1
     return muni, street, variants, len(linked)
+
+
+def house_counts() -> list:
+    """Häuser 1883–84 und 1900 (web/geo/haeuser.csv, 11_haeuser_geo.py) → [lat, lon, «Strasse Nr.», alte Nr., {Zähler}].
+    Nur Treffer auf das Haus (auch ohne Buchstaben), nicht die Strassenmitte."""
+    p = GEO / "haeuser.csv"
+    if not p.exists():
+        return []
+    phone = {}
+    for teil in ("einwohner", "berufe"):
+        for v in ("1883", "1900"):
+            f = baende.datei(teil, v, CSV_DIR)
+            if f.exists():
+                phone.update({r["entry_id"]: r["phone_flag"] == "1" for r in csv.DictReader(f.open(encoding="utf-8"))})
+    out: dict[tuple, list] = {}
+    for r in csv.DictReader(p.open(encoding="utf-8")):
+        if r["match"] not in ("haus", "ohne_buchstabe") or not r["lat"]:
+            continue
+        addr = f'{r["street_1882"]} {r["no"]}'.strip()
+        h = out.setdefault(addr, [round(float(r["lat"]), 6), round(float(r["lon"]), 6), addr, r["old"], Counter()])
+        vol, part = r["entry_id"].split("-")[:2]
+        k = vol + {"einwohner": "e", "berufe": "b", "haeuser": "h"}[part]
+        h[4][k] += 1
+        if phone.get(r["entry_id"]):
+            h[4][k + "t"] += 1
+    return [[*h[:4], dict(h[4])] for h in out.values()]
 
 
 def load_points(name: str, key) -> dict:
@@ -105,10 +132,12 @@ __CITYBAR__
   __CITYNAV__
   <h1>Karte: Adressbücher der Stadt Bern __VOLLIST__</h1>
   <p class="sub">Stand __DATE__ · Kreisfläche = Zahl der Einträge je Strasse. Lage: Mittelpunkt der Häuser nach der Hausnummerierung 1882, sonst OpenStreetMap (heutige Strassenmitte). __UNPLACED__</p>
+  <p class="sub" id="subh" hidden>__HX_SUB__</p>
 </header>
 <div class="toolbar">
   <select id="vol" aria-label="Band">__VOLOPTIONS__</select>
-  <select id="tab" aria-label="Verzeichnis"><option value="">Einwohner und Berufsregister</option><option value="e">Einwohner</option><option value="b">Berufsregister</option></select>
+  <select id="mode" aria-label="__HX_MODE__"><option value="s">__HX_STREETS__</option><option value="h">__HX_HOUSES__</option></select>
+  <select id="tab" aria-label="Verzeichnis"><option value="">Einwohner und Berufsregister</option><option value="e">Einwohner</option><option value="b">Berufsregister</option><option value="h">__HX_TAB_H__</option></select>
   <label><input type="checkbox" id="tel"> nur mit Telefon ☏</label>
   <input type="checkbox" id="showMuni" hidden>
   <input type="checkbox" id="showStreet" checked hidden>
@@ -120,18 +149,20 @@ __CITYBAR__
 const VOLS = __VOLS__;
 const MUNI = __MUNI__;      // [Name, lat, lon, {Zähler}]
 const STREETS = __STREETS__; // [Gemeinde, Strasse, lat, lon, {Zähler}, [Schreibweisen]]
+const HOUSES = __HOUSES__;   // [lat, lon, «Strasse Nr.» 1882, alte Nr., {Zähler}] (nur 1883–84, 1900)
+const HX = __HX__;           // scripts/site_haeuser.py
 const $ = id => document.getElementById(id);
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 function esc(s) { return String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 const map = L.map('map', { scrollWheelZoom: true }).setView([46.948, 7.445], 14);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(map);
-const muniLayer = L.layerGroup().addTo(map), streetLayer = L.layerGroup().addTo(map);
+const muniLayer = L.layerGroup().addTo(map), streetLayer = L.layerGroup().addTo(map), houseLayer = L.layerGroup().addTo(map);
 function n(c) {
   const vols = $('vol').value ? [$('vol').value] : VOLS, tabs = $('tab').value ? [$('tab').value] : ['e', 'b'], t = $('tel').checked ? 't' : '';
   let s = 0; for (const v of vols) for (const k of tabs) s += c[v + k + t] || 0; return s;
 }
 function link(params) {
-  const p = new URLSearchParams({ tab: $('tab').value === 'b' ? 'berufe' : 'einwohner', ...params });
+  const p = new URLSearchParams({ tab: { b: 'berufe', h: 'haeuser' }[$('tab').value] || 'einwohner', ...params });
   if ($('vol').value) p.set('vol', $('vol').value);
   if ($('tel').checked) p.set('tel', '1');
   return 'korrektur/?' + p.toString();
@@ -154,8 +185,22 @@ function draw() {
       .bindTooltip(`${st}: ${k}`).addTo(streetLayer);
   }
   $('sum').textContent = `${ts.toLocaleString('de-CH')} Einträge an verorteten Strassen`;
+  houseLayer.clearLayers();
+  if ($('mode').value === 'h') {
+    streetLayer.clearLayers();
+    const maxH = Math.max(1, ...HOUSES.map(x => n(x[4])));
+    let th = 0;
+    for (const [lat, lon, addr, old, c] of HOUSES) {
+      const k = n(c); th += k; if (!k) continue;
+      L.circleMarker([lat, lon], { radius: 2 + 10 * Math.sqrt(k / maxH), color: sc, weight: 1, fillColor: sc, fillOpacity: 0.55 })
+        .bindPopup(`<b>${esc(addr)}</b>${old ? ` · ${esc(HX.old)} ${esc(old)}` : ''}<br>${k.toLocaleString('de-CH')} ${esc(HX.map_entries)}<br><a href="${link({ f: 'haus_1882~eq~' + addr })}">${esc(HX.map_show)}</a>`)
+        .bindTooltip(`${addr}: ${k}`).addTo(houseLayer);
+    }
+    $('sum').textContent = `${th.toLocaleString('de-CH')} ${HX.map_sum_houses}`;
+  }
+  $('subh').hidden = $('mode').value !== 'h';
 }
-for (const id of ['vol', 'tab', 'tel', 'showMuni', 'showStreet']) $(id).addEventListener('change', draw);
+for (const id of ['vol', 'tab', 'tel', 'showMuni', 'showStreet', 'mode']) $(id).addEventListener('change', draw);
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
 draw();
 </script>
@@ -195,6 +240,11 @@ def main() -> None:
             .replace("__VOLOPTIONS__", baende.menu(vols, max(vols, key=baende.ordnung), labels, "alle Bände"))
             .replace("__SPAN__", span).replace("__VOLLIST__", vollist)
             .replace("__STREETS__", json.dumps(S, ensure_ascii=False, separators=(",", ":")))
+            .replace("__HOUSES__", json.dumps(house_counts(), ensure_ascii=False, separators=(",", ":")))
+            .replace("__HX__", json.dumps({k: SH.t(k) for k in ("old", "map_entries", "map_show", "map_sum_houses")}, ensure_ascii=False))
+            .replace("__HX_MODE__", SH.t("map_mode")).replace("__HX_STREETS__", SH.t("map_streets"))
+            .replace("__HX_HOUSES__", SH.t("map_houses")).replace("__HX_TAB_H__", SH.t("map_tab_h"))
+            .replace("__HX_SUB__", SH.t("map_sub_houses"))
             .replace("__UNPLACED__", unplaced).replace("__REPO__", REPO_URL)
             .replace("__DATE__", date.today().strftime("%d.%m.%Y")))
     args.out.parent.mkdir(parents=True, exist_ok=True)

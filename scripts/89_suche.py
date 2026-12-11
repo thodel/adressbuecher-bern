@@ -18,6 +18,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import site_nav  # noqa: E402
 import site_search  # noqa: E402
+import site_haeuser as SH  # noqa: E402  Haus 1882 (11_haeuser_geo.py)
 
 K = importlib.import_module("90_seite")
 ERARA_PAGE = "https://www.e-rara.ch/bes_1/periodical/pageview/"
@@ -40,7 +41,28 @@ CITY = {
 }
 CORE = {"entry_id", "volume", "page", "surname", "forename", "alliance_name", "maiden_name", "occupation_raw",
         "street_raw", "building_no", "origin_raw", "title", "heading", "text", "telefon", "other_volume", "authority",
-        "zeitreise", "street_key", "municipality"}
+        "zeitreise", "street_key", "municipality", "haus", "haus_1882"}
+
+
+def houses() -> dict[str, dict]:
+    """entry_id → Zeile aus web/geo/haeuser.csv (11_haeuser_geo.py): Haus nach der Nummerierung 1882."""
+    p = Path("web/geo/haeuser.csv")
+    return {r["entry_id"]: r for r in csv.DictReader(p.open(encoding="utf-8"))} if p.exists() else {}
+
+
+def haus_links(h: dict | None) -> list:
+    """Haus 1882 und dieselbe Adresse in den frühen Bänden (bern-frueh) als Links der Eintragsseite."""
+    if not h or h["match"] == "strasse":
+        return []
+    addr = f'{h["street_1882"]} {h["no"]}'.strip()
+    out = [["ext", f'{SH.t("labels")["haus"]}: {addr}' + (f' ({SH.t("old")} {h["old"]})' if h["old"] else ""), "",
+            f'{SH.t("house_tip")} · {SH.t("match")[h["match"]]} · {h["precision"]}']]
+    first = {}
+    for i in (x for x in h["frueh_ids"].split(";") if x):
+        first.setdefault(i[:4], i)  # je Band der erste Eintrag
+    for eid in first.values():
+        out.append(["ext", f'{SH.t("early")}: {eid[:4]}', f'{SH.FRUEH_URL}#v=search&f=entry_id~eq~{eid}', SH.t("early_tip")])
+    return out
 
 
 def streets() -> dict[tuple[str, str], tuple[float, float]]:
@@ -81,6 +103,7 @@ def main() -> None:
     ap.add_argument("--out", type=Path, required=True)
     args = ap.parse_args()
     geo = streets()
+    haus = houses()
     pages = K.load_pages()
     rows = K.load_rows()  # hängt die Zusatzspalten an die cols in K.TABS an
     labels = {**site_nav.LABELS["de"], **K.LABELS, "page_raw": "Seite im PDF bzw. Bild bei e-rara"}
@@ -93,6 +116,9 @@ def main() -> None:
                 sk, muni = r.get("street_key", ""), r.get("municipality") or "Bern"
                 g = (geo.get((muni, sk)) or geo.get(("Bern", sk))) if sk else None
                 links, related = links_for(r)
+                h = haus.get(r["entry_id"])
+                links += haus_links(h)
+                point = [float(h["lat"]), float(h["lon"])] if h and h["lat"] and h["match"] in ("haus", "ohne_buchstabe") else None
                 fields = [(c, r.get(c, "")) for c in cols if c not in CORE]
                 if p:
                     fields.insert(0, ("page_raw", r.get("page", "")))
@@ -105,7 +131,7 @@ def main() -> None:
                     "origin": r.get("origin_raw", ""), "title": r.get("title", ""), "heading": r.get("heading", ""),
                     "text": r.get("text", ""), "page": p[1] if p else r.get("page", ""),
                     "page_url": ERARA_PAGE + p[0] if p else "",
-                    "lat": g[0] if g else None, "lon": g[1] if g else None,
+                    "lat": g[0] if g else None, "lon": g[1] if g else None, "point": point,
                     "fields": fields, "links": links, "related": related,
                 })
     site_search.build(args.out, city=CITY, records=recs, labels=labels)
