@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CSV_DIR = ROOT / "data" / "csv"
-TEIL = {"einwohner": "04_entries", "berufe": "04_berufe"}
+TEIL = {"einwohner": "04_entries", "berufe": "04_berufe", "haeuser": "05_haeuser"}  # Häuser nur 1883, 1900 (05_haeuser.py)
 
 
 def jahr(volume: str) -> int:
