@@ -11,8 +11,8 @@ queue.csv, einen nach dem anderen. Strom B (Fraktur) liest Gemini, nicht dieser 
 Er beginnt erst, wenn sonst nichts liest: kein run_qwen.py und kein zh_weekly.py (das Zürcher Fenster
 1900–1920 hat Vorrang). Ein Sperrfile verhindert zwei Läufe gleichzeitig. Je Band:
 1. Manifest bei e-rara holen, Seitentabelle schreiben (<Band>/iiif_pages.csv).
-2. Jede Seite zuordnen (Bild 600 px breit, qwen3.8 nennt den Teil). Der grösste zusammenhängende Block
-   ergibt die Seitenbereiche Einwohner und Berufe.
+2. Jede Seite zuordnen (Bild 600 px breit, qwen3.8 nennt den Teil). Daraus die Seitenbereiche Einwohner und
+   Berufe (sections), Inseratenblöcke darin werden nicht gelesen (skipped).
 3. Die Seiten beider Teile über IIIF holen (halbe Breite des Scans, 1100–1200 px), mit run_qwen.py lesen
    (2× vergrössert, zwei Durchgänge), mit collect.py sammeln.
 4. Ergebnis auf den Forschungsspeicher (/mnt/wbkolleg_dh_1/tei/adressbuch_qwen/full/bern<Band>/),
@@ -107,26 +107,61 @@ def pages_table(q: dict, d: Path) -> list[dict]:
     return rows
 
 
+def blocks(rows: list[dict]) -> list[list[int]]:
+    """Zusammenhängende Stücke aus Einwohner- und Berufsseiten. Lücken bis 8 Bilder gehören dazu, bis 20 Bilder
+    (ab 1902 Inseratenblöcke von 8 bis 16 Bildern in beiden Registern), wenn danach wieder mindestens fünf
+    Registerseiten in zehn Bildern folgen. Mehr als zwei Seiten Häuserverzeichnis trennen immer."""
+    part = {int(r["page"]): r["part"] for r in rows}
+    marks = [p for p in sorted(part) if part[p] in ("einwohner", "berufe")]
+    out: list[list[int]] = []
+    for p in marks:
+        if out:
+            last = out[-1][-1]
+            gap = p - last
+            houses = sum(part.get(x) == "haeuser" for x in range(last + 1, p))
+            dense = sum(part.get(x) in ("einwohner", "berufe") for x in range(p, p + 10)) >= 5
+            if houses <= 2 and (gap <= 8 or (gap <= 20 and dense)):
+                out[-1].append(p)
+                continue
+        out.append([p])
+    return out
+
+
 def sections(rows: list[dict]) -> dict:
-    """Seitenbereiche aus der Zuordnung: der grösste Block je Teil (Lücken bis 8 Seiten, etwa eingestreute
-    Inserate, gehören dazu), mindestens 5 Seiten. Berufe beginnen nie vor dem Ende der Einwohner."""
+    """Seitenbereiche aus der Zuordnung: im grössten Stück (blocks) der Schnitt, der am meisten Seiten richtig
+    teilt (davor Einwohner, danach Berufe). Einzelne falsch zugeordnete Seiten verschieben ihn nicht. Bis
+    15.12.2026 galt je Teil der längste Block; 1902–1914 fehlte dadurch bis zu drei Viertel eines Registers."""
+    part = {int(r["page"]): r["part"] for r in rows}
+    best = max(blocks(rows), key=len, default=[])
+    if not best:
+        return {}
+    n_b = sum(part[p] == "berufe" for p in best)
+    cut, top, score = 0, n_b, n_b            # cut: so viele Seiten gehören zu den Einwohnern
+    for i, p in enumerate(best, 1):
+        score += 1 if part[p] == "einwohner" else -1
+        if score > top:
+            cut, top = i, score
     out = {}
-    for part in ("einwohner", "berufe"):
-        ps = sorted(int(r["page"]) for r in rows if r["part"] == part)
-        blocks, cur = [], []
-        for p in ps:
-            if cur and p - cur[-1] > 8:
-                blocks.append(cur); cur = []
-            cur.append(p)
-        if cur:
-            blocks.append(cur)
-        best = max(blocks, key=len, default=[])
-        if len(best) >= 5:
-            out[part] = [best[0], best[-1]]
-    if "einwohner" in out and "berufe" in out and out["berufe"][0] <= out["einwohner"][1]:
-        out["berufe"][0] = out["einwohner"][1] + 1
-        if out["berufe"][0] > out["berufe"][1]:
-            del out["berufe"]
+    for name, ps in (("einwohner", best[:cut]), ("berufe", best[cut:])):
+        if len(ps) >= 5:
+            out[name] = [ps[0], ps[-1]]
+    return out
+
+
+def skipped(rows: list[dict], secs: dict) -> set[int]:
+    """Bilder in den Bereichen, die nicht gelesen werden: Inseratenblöcke ab drei Bildern. Kürzere werden gelesen,
+    weil die Zuordnung eine Registerseite mit grosser Anzeige auch als «inserate» führt."""
+    part = {int(r["page"]): r["part"] for r in rows}
+    out: set[int] = set()
+    for lo, hi in secs.values():
+        run: list[int] = []
+        for p in range(lo, hi + 2):
+            if p <= hi and part.get(p) == "inserate":
+                run.append(p)
+                continue
+            if len(run) >= 3:
+                out.update(run)
+            run = []
     return out
 
 
@@ -193,13 +228,15 @@ def classify(rows: list[dict], out: Path) -> list[dict]:
     return res
 
 
-def fetch(rows: list[dict], ranges: list[list[int]], width: int, vol: str, dest: Path) -> None:
+def fetch(rows: list[dict], ranges: list[list[int]], width: int, vol: str, dest: Path, skip: set[int] = frozenset()) -> None:
     """Seitenbilder über IIIF holen, nacheinander mit kurzer Pause; vorhandene bleiben."""
     dest.mkdir(parents=True, exist_ok=True)
     svc = {int(r["page"]): r["iiif_image"] for r in rows}
     for lo, hi in ranges:
         for p in range(lo, hi + 1):
             f = dest / f"{vol}_p{p:03d}.jpeg"
+            if p in skip:
+                continue
             if f.exists() and f.stat().st_size > 10000:
                 continue
             tmp = f.with_suffix(".part")
@@ -223,7 +260,8 @@ def process(q: dict, st: dict) -> None:
     save_state(st)
     rows = pages_table(q, d)
     log(f"{v}: Manifest {len(rows)} Seiten; ordne Seiten zu")
-    secs = sections(classify(rows, d / "classify.csv"))
+    parts = classify(rows, d / "classify.csv")
+    secs = sections(parts)
     s.update(sections=secs, pages=len(rows))
     if "einwohner" not in secs:
         s["status"] = "fehler: kein Einwohnerteil erkannt"; save_state(st); log(f"{v}: {s['status']}"); return
@@ -231,7 +269,7 @@ def process(q: dict, st: dict) -> None:
     out = WORK / "full" / vol
     (out / "results").mkdir(parents=True, exist_ok=True)
     log(f"{v}: Teile {secs}, hole Bilder ({width} px)")
-    fetch(rows, list(secs.values()), width, vol, out / "pages")
+    fetch(rows, list(secs.values()), width, vol, out / "pages", skipped(parts, secs))
     for p in (1, 2):
         todo = [str(f) for f in sorted((out / "pages").glob("*.jpeg"))
                 if '"ended": true' not in ((out / "results" / f"{f.stem}_x2.json").read_text()
