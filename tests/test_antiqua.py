@@ -23,6 +23,14 @@ class Fix(unittest.TestCase):
     def fix(self, text, **kw):
         return antiqua.fix(row(text, **kw), VOC)
 
+    def test_angaben_im_richtigen_feld(self):
+        for job, civil, want in (("Sohn, Buchbinder", "", ("Buchbinder", "Sohn")), ("Amtsnotar, Sohn", "", ("Amtsnotar", "Sohn")),
+                                 ("", "Privatière", ("Privatière", "")), ("", "Witwe, Privatière", ("Privatière", "Witwe")),
+                                 ("Seifenfabrikant", "gew.", ("gew. Seifenfabrikant", "")), ("Schreiner, Wyler", "", ("Schreiner", "")),
+                                 ("Schneider", "Frau", ("Schneider", "Frau")), ("Lehrer in Wyler bei Bern", "Wwe.", ("Lehrer in Wyler bei Bern", "Wwe."))):
+            r = self.fix("Koch, Karl, Kramgasse 1", occupation=job, civil_status=civil)
+            self.assertEqual((r["occupation"], r["civil_status"]), want)
+
     def test_aarbergergasse(self):
         """Die Lesung liess in «Aarbergergasse» oft das «er» aus; der Ort Aarberg bleibt."""
         for text, want in (("Koch, Aarberggasse 43", "Koch, Aarbergergasse 43"), ("Koch, Aarbergg. 42", "Koch, Aarbergerg. 42"),

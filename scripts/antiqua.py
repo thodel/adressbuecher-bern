@@ -51,7 +51,7 @@ STREETS = [(re.compile(p), good) for p, good in (
     (r"\bMarz(?:i|li|oli|illi|iliu|ilii|ilie)str(?=\.|asse)", "Marzilistr"),
     (r"\bWylering(?=str)", "Wylerring"), (r"\bGerechtigkeitgasse", "Gerechtigkeitsgasse"),
     (r"\bAarberg(?:g|q|sg|egerg)(?=\.|asse|$|\s)", "Aarbergerg"),  # am Bild 4 von 4: gedruckt ist immer «Aarbergerg.»
-    (r"\bNeubrükstr", "Neubrückstr"), (r"\bBuhlstr", "Bühlstr"), (r"\bFalkenhö(?:hen|ne)weg", "Falkenhöheweg"),
+    (r"\bCäcilen(?=str)", "Cäcilien"), (r"\bNeubrükstr", "Neubrückstr"), (r"\bBuhlstr", "Bühlstr"), (r"\bFalkenhö(?:hen|ne)weg", "Falkenhöheweg"),
     (r"\bHöhenweg", "Höheweg"), (r"\bFinkenhübelweg", "Finkenhubelweg"), (r"\bWyderain", "Wyderrain"),
     (r"\bWag(?:häus|hhaus|hans|hause|hauseg|hau)(?=g\.|gasse)", "Waghaus"),
     (r"\bAmtshausg", "Amthausg"), (r"\bAmtbg\.", "Amthg."), (r"\bLänggasstr", "Länggassstr"),  # collect.py kürzte sss
@@ -64,7 +64,7 @@ JOBS = [(re.compile(p), good) for p, good in (
     (r"\bRentiére", "Rentière"), (r"\bDepescenträger", "Depeschenträger"), (r"\bBah(?:an|n)gest", "Bahnangest"),
     (r"\bDiensmann", "Dienstmann"), (r"\bOberichter", "Oberrichter"), (r"\bGyser\b", "Gypser"),
     (r"\bBureauist", "Bureaulist"), (r"dienner\b", "diener"), (r"\bMilcht?räger", "Milchträger"),
-    (r"\bSchumacher(?=$|[ ,.])", "Schuhmacher"), (r"\bSpezerieih", "Spezereih"),
+    (r"\bSchumacher(?=$|[ ,.])", "Schuhmacher"), (r"\bSpezerieih", "Spezereih"), (r"\bSpezerie(?=[a-zäöü])", "Spezerei"),
     (r"\b(Schreiner|Bäcker|Schuhmacher|Schlosser|Schneider|Wagner|Spengler|Metzger|Schmied|Hafner|Sattler|Zimmer|"
      r"Dachdecker|Gypser|Gipser|Kaminfeger|Buchbinder|Küfer)str\.", r"\1mstr."))]
 # Schreibweise der Zeit, vom Modell modernisiert: bis zu diesem Jahr steht im Druck immer die Form rechts
@@ -161,6 +161,27 @@ def rare_to_common(n: Counter, rare: int, common: int, ratio: int, length: int) 
 TITLE = re.compile(r"^(Frau|Frl\.?|Fräulein|Jgfr\.?|Jungfer|Wwe\.?|Ww\.?|Witt?we)(?=$|[ ,.])[ ,.]*")
 
 
+# Angaben im falschen Feld (Stichproben vom 15.12.2026): «Sohn»/«Vater» ist Namenszusatz, nicht Beruf; «Privatier» und
+# «gew.» gehören zum Beruf, nicht zum Zivilstand; das Quartier steht im Text, nicht im Beruf
+KIN = re.compile(r"^(Sohn|Vater)(?:$|,\s*)|,\s*(Sohn|Vater)$")
+CIVIL_JOB = re.compile(r"(?:^|,\s*)(Priv\.|Privat\.|Privatiers?|Privatières?|Rentière|Rentier|Negt\.|Dienstm\.|Wirtin|gew\.)$")
+QUARTER = re.compile(r"(?:^|,\s*)(?:Wyler|Lorr\.|Lorraine|Matte|Mattenhof|Breitenrain|Länggasse|Sandrain|Kirchenf(?:\.|eld))$")
+
+
+def right_fields(r: dict) -> None:
+    job, civil = r["occupation"].strip(), r["civil_status"].strip()
+    job = QUARTER.sub("", job)
+    m = KIN.search(job)
+    if m and not civil:
+        job, civil = KIN.sub("", job, count=1).strip(" ,"), m.group(1) or m.group(2)
+    m = CIVIL_JOB.search(civil)
+    if m and (not job or m.group(1) == "gew."):
+        job, civil = f"{m.group(1)} {job}".strip(), civil[:m.start()].strip(" ,")
+    if (job, civil) != (r["occupation"].strip(), r["civil_status"].strip()):
+        r["occupation"], r["civil_status"] = job, civil
+        flag(r, "korr_feld")
+
+
 def flag(r: dict, name: str) -> None:
     flags = [f for f in re.split(r"[; ]+", r["qa_flags"]) if f]
     if name not in flags:
@@ -215,6 +236,9 @@ def fix(r: dict, voc: Vocabulary) -> dict:
         r["forename"] = r["forename"][m.end():]
         r["civil_status"] = r["civil_status"] or m.group(1)
         flag(r, "korr_zivilstand")
+    right_fields(r)
+    for k in ("surname", "alliance_name", "text"):  # die Berner Familie heisst im Druck immer «v. Wurstemberger»
+        r[k] = r[k].replace("Wurstenberger", "Wurstemberger")
     al = r["alliance_name"]
     if al and r["dash_prefix"] == "1" and r["text"].strip() and re.split(r"[-\s]+", al.strip())[-1] not in r["text"]:
         m = OWN_ALLIANCE.match(r["text"])        # «— Mathys, Karl»: Bindestrich vor dem Allianznamen nicht gelesen
