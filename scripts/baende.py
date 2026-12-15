@@ -16,7 +16,8 @@ TEIL = {"einwohner": "04_entries", "berufe": "04_berufe", "haeuser": "05_haeuser
 
 
 def jahr(volume: str) -> int:
-    return int(volume[:4])
+    """Jahr des Standes: das Supplement 1893s ist auf den 15. Juni 1894 abgeschlossen, zählt also 1894."""
+    return int(SUPPLEMENTE.get(volume, volume)[:4])
 
 
 def ordnung(volume: str) -> tuple[int, str]:
