@@ -1,4 +1,4 @@
-# Adressbücher der Stadt Bern 1861–1900
+# Adressbücher der Stadt Bern 1861–1901
 
 Einträge der Berner Adressbücher, maschinell gelesen. Quelle für
 [Vernetzte Schweiz 1860–1914](https://thodel.github.io/vernetzte-schweiz/), wo sie mit den
@@ -25,8 +25,18 @@ die Seite im PDF, bei den übrigen Bänden die Bildnummer bei e-rara.
 | Adressbuch der Stadt Bern 1875 | 448 | 6 122 (Bild 145–278) | 3 483 (Bild 279–342) | Gemini | 18/20 |
 | Adressbuch der Stadt Bern 1877 | 494 | 6 445 (Bild 138–283) | 3 727 (Bild 284–354) | Gemini | 19/20 |
 | Adressbuch der Stadt Bern 1879 | 514 | 6 232 (Bild 138–277) | 3 898 (Bild 278–355) | Gemini | 18/20 |
-| Adressbuch der Stadt Bern 1883–84 | 335 | 8 241 (S. 83–192) | 4 226 (S. 193–246) | qwen3.8 | 61/73 |
-| Adressbuch der Stadt Bern 1900 | 677 | 15 182 (S. 142–385) | 7 094 (S. 386–491) | qwen3.8 | 121/146 |
+| Adressbuch der Stadt Bern 1881 | 351 | 9 110 (Bild 80–193) | 4 390 (Bild 194–249) | qwen3.8 | 74/80 |
+| Adressbuch der Stadt Bern 1883–84 | 335 | 8 223 (S. 83–192) | 4 226 (S. 193–246) | qwen3.8 | 61/73 |
+| Adressbuch der Stadt Bern 1886–1887 | 424 | 8 566 (Bild 87–202) | 4 646 (Bild 203–261) | qwen3.8 | 71/80 |
+| Adressbuch der Stadt Bern 1888–1889 | 502 | 10 455 (Bild 104–254) | 5 258 (Bild 255–324) | qwen3.8 | 73/80 |
+| Adressbuch der Stadt Bern 1891–1892 | 508 | 11 924 (Bild 121–294) | 5 861 (Bild 295–371) | qwen3.8 | 68/80 |
+| Adressbuch der Stadt Bern 1893–1894 | 573 | 12 140 (Bild 125–303) | 5 756 (Bild 304–380) | qwen3.8 | 64/80 |
+| Adressbuch der Stadt Bern 1893–1894, Supplement | 296 | 12 540 (Bild 11–196) | – | qwen3.8 | 67/80 |
+| Adressbuch der Stadt Bern 1895–1896 | 600 | 12 283 (Bild 134–317) | 5 247 (Bild 318–390) | qwen3.8 | 65/80 |
+| Adressbuch der Stadt Bern 1896–1897, Supplement | 288 | 13 393 (Bild 11–209) | – | qwen3.8 | 67/80 |
+| Adressbuch der Stadt Bern 1897–1898 | 637 | 14 225 (Bild 133–352) | 5 964 (Bild 353–434) | qwen3.8 | 64/80 |
+| Adressbuch der Stadt Bern 1900 | 677 | 14 910 (S. 142–385) | 7 094 (S. 386–491) | qwen3.8 | 121/146 |
+| Adressbuch der Stadt Bern 1901–1902 | 721 | 15 573 (Bild 155–409) | 7 265 (Bild 413–523) | qwen3.8 | 64/80 |
 
 ## Seite
 
@@ -65,10 +75,10 @@ Wie viel von der Stadt steht im Buch? `docs/abdeckung.md` misst die beiden Bänd
 
 | | 1883–84 | 1900 |
 |---|---:|---:|
-| Personen im Einwohnerverzeichnis | 7 969 | 14 184 |
+| Personen im Einwohnerverzeichnis | 7 969 | 14 186 |
 | je 100 Einwohner | 18,0 | 22,1 |
 | je 100 Haushalte (Haushalte geschätzt) | 83 | 102 |
-| erkannte Frauen, Anteil an den Frauen der Stadt | 6,6 % | 9,0 % |
+| erkannte Frauen, Anteil an den Frauen der Stadt | 6,6 % | 9,1 % |
 | Dienstboten im Buch | 16 | 24 |
 
 - `python scripts/85_abdeckung.py` rechnet alles neu (`data/abdeckung/*.csv`, Tabellen in `docs/abdeckung.md`).
@@ -118,6 +128,20 @@ Schema wie [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau),
   convert.py schneidet dort ab (`cut_wirthschaften`). Auf vier Seiten liess das Modell `"type": "entry"` weg,
   und collect.py auf tei übernahm sie nicht (1866 Bild 208, 1867 Bild 219 und 228, 1879 Bild 354); für diese
   Bände ist `entries.csv` mit einer Kopie von collect.py gesammelt, die auch solche Zeilen nimmt.
+- **Antiqua-Bände, was `scripts/antiqua.py` berichtigt** (seit 15.12.2026, auch 1883–84 und 1900): Leerzeichen und
+  Trennstriche mitten im Wort («Aar berggasse»), verlesene Strassen («Neunggasse», «Aarberggasse» für das gedruckte
+  «Aarbergergasse») und Berufe («Milchkändler»), das Hörerzeichen vor dem Namen, Angaben im falschen Feld («Frau», «Sohn»,
+  «Privatier», Quartiere), zwei Adressen im Strassenfeld (die erste bleibt im Feld, beide stehen in `text`), falsch geerbte
+  Allianznamen und Inserate als Rubrik. Wörter werden nur ersetzt, wenn die gelesene Form in allen Antiqua-Bänden selten und die
+  ähnliche Form häufig ist. Jede Änderung steht in `qa_flags` («korr_…»). Verweise («Rüdt, s. auch Rüd») fallen weg.
+- **Stichproben 1881–1901** (15.12.2026, je 80 Einträge, Regeln vorher festgelegt, `data/review/weekly_<Band>.csv`): 1881 74,
+  1886 71, 1888 73, 1891 68, 1893 64, 1893 Supplement 67, 1895 65, 1897 64, 1901 64. 1896 Supplement zuerst 63, mit frischen 80
+  Einträgen nach weiteren Regeln 67. **1899 zurückgestellt:** 61 und 62 von 80 (77 %). Nicht als Fehler gezählt, aber in `getrennt`
+  vermerkt: ein gedrucktes Hörerzeichen fehlt in `phone_flag` (48 von 800), oder die zweite Adresse steht nur in `text` (35 von 800).
+  Häufigste Fehler sonst: einzelne Buchstaben in Namen («Schneider» für «Schneiter»), eine falsche Rubrik am Spaltenanfang,
+  angeglichene Schreibweise («Aushilfe» für «Aushülfe»).
+- **Supplemente:** «1893–1894, Supplement» und «1896–1897, Supplement» sind vollständige Einwohnerverzeichnisse ohne Berufsregister,
+  abgeschlossen auf den 15. Juni 1894 und den 15. November 1896 (Titelblatt); Vernetzte Schweiz führt sie als 1894 und 1896.
 - **Stichprobe, von Hand am Seitenbild:** 1883–84 61 von 73 Einträgen voll korrekt (84 %), 1900 121 von
   146 (83 %). Die Fehler sind meist einzelne Buchstaben in Namen und Strassen. 1861 und 1862 je 16 von 20
   (80 %, `data/review/weekly_<Band>.csv`): Buchstaben in Strassenkürzeln («Mtzg.» für «Metzg.»), einmal F
@@ -154,6 +178,6 @@ Der Band 1860 (Fraktur) ist nicht ganz gelesen: in der Probe waren nur 40–60 %
 
 Die Bücher sind vor 1914 erschienen; ihr Inhalt ist gemeinfrei (URG Art. 2 Abs. 1, Art. 29 Abs. 2).
 Die Daten in `data/` stehen unter [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), der Code
-unter MIT. Gelesen haben qwen3.8 (1883–84, 1900) und Gemini (1861–1863, 1865–1868, 1870, 1871, 1873, 1875, 1877, 1879); der Leser steht je Eintrag in
+unter MIT. Gelesen haben qwen3.8 (1881–1901) und Gemini (1861–1863, 1865–1868, 1870, 1871, 1873, 1875, 1877, 1879); der Leser steht je Eintrag in
 `parse_method`. Die Scans liegen nicht in diesem Repo. `ref/bernhist/` enthält Einzelwerte aus BERNHIST und
 steht wie BERNHIST unter der MIT-Lizenz (© 2019 Universität Bern, Universitätsbibliothek; `ref/bernhist/LICENSE`).

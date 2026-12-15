@@ -168,6 +168,18 @@ CIVIL_JOB = re.compile(r"(?:^|,\s*)(Priv\.|Privat\.|Privatiers?|Privatières?|Re
 QUARTER = re.compile(r"(?:^|,\s*)(?:Wyler|Lorr\.|Lorraine|Matte|Mattenhof|Breitenrain|Länggasse|Sandrain|Kirchenf(?:\.|eld))$")
 
 
+# «Kramgasse 58 u. Metzgergasse» | 53: die erste Adresse gehört in die Felder, die zweite steht im Text
+TWO_STREETS = re.compile(r"^([^()]*?[a-zäöü.]) (?:Nr\. ?)?(\d+(?: ?[a-z])?)(?: ?[,;]| u\.| und) .*[A-ZÄÖÜ]")
+
+
+def first_address(r: dict) -> None:
+    """Zwei Adressen im Strassenfeld: die erste behalten. Steht sie im Druck in Klammern (Geschäft), bleibt der Eintrag."""
+    m = TWO_STREETS.match(r["street"])
+    if m and f"({m.group(1)}" not in r["text"]:
+        r["street"], r["building_no"] = m.group(1), m.group(2)
+        flag(r, "korr_zwei_adressen")
+
+
 def right_fields(r: dict) -> None:
     job, civil = r["occupation"].strip(), r["civil_status"].strip()
     job = QUARTER.sub("", job)
@@ -237,6 +249,7 @@ def fix(r: dict, voc: Vocabulary) -> dict:
         r["civil_status"] = r["civil_status"] or m.group(1)
         flag(r, "korr_zivilstand")
     right_fields(r)
+    first_address(r)
     for k in ("surname", "alliance_name", "text"):  # die Berner Familie heisst im Druck immer «v. Wurstemberger»
         r[k] = r[k].replace("Wurstenberger", "Wurstemberger")
     al = r["alliance_name"]

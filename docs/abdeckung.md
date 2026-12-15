@@ -1,6 +1,6 @@
 # Abdeckung der Adressbücher 1883–84 und 1900, gemessen an BERNHIST
 
-Stand 23.11.2026. Die Frage: Welchen Teil der Stadt Bern bilden die beiden maschinell gelesenen Adressbücher ab,
+Stand 15.12.2026 (neu gerechnet nach den Korrekturen in `scripts/antiqua.py`; Verweise stehen nicht mehr in den Daten). Die Frage: Welchen Teil der Stadt Bern bilden die beiden maschinell gelesenen Adressbücher ab,
 und welche Gruppen stehen fast vollständig darin, welche kaum? Die Nenner kommen aus BERNHIST (Stadt Bern,
 Ort 457), die Zähler aus `data/csv/04_entries_<Band>.csv` und `04_berufe_<Band>.csv`.
 
@@ -13,7 +13,7 @@ Skript sie neu aus dem Dump. Tests: `python -m unittest discover -s tests`.
 
 - **Rund ein Fünftel der Bevölkerung, aber fast jeder Haushalt.** 1883–84 stehen 7 969 Personen im
   Einwohnerverzeichnis, das sind 18,0 % der Wohnbevölkerung und 83 Personen je 100 Haushalte. 1900 sind es
-  14 184 Personen, 22,1 % der Bevölkerung und 102 je 100 Haushalte. Das Buch nennt Erwachsene mit eigener
+  14 186 Personen, 22,1 % der Bevölkerung und 102 je 100 Haushalte. Das Buch nennt Erwachsene mit eigener
   Adresse, keine Köpfe; der Anteil an den Haushalten ist die aussagekräftigere Zahl.
 - **Das Buch wächst schneller als die Stadt.** Von 1883 bis 1900 wächst die Bevölkerung um 2,2 % im Jahr, die
   Zahl der Personen im Einwohnerverzeichnis um 3,5 %. Der Band 1900 erfasst also einen grösseren Teil der
@@ -24,13 +24,13 @@ Skript sie neu aus dem Dump. Tests: `python -m unittest discover -s tests`.
   liegt überall tiefer (Spezereihandlungen 119 bei rund 167).
 - **Kaum vorhanden** sind Dienstboten (16 und 24 Einträge bei mehreren Tausend) und Taglöhner (44 und 14).
   Wer im Haushalt des Arbeitgebers wohnt oder keinen festen Erwerb hat, steht nicht im Buch.
-- **Frauen** sind stark untervertreten: 1 611 (1883–84) und 3 189 (1900) erkannte Frauen sind 6,6 % und 9,0 %
+- **Frauen** sind stark untervertreten: 1 617 (1883–84) und 3 211 (1900) erkannte Frauen sind 6,6 % und 9,1 %
   der Frauen in der Stadt. Aufgenommen sind sie vor allem als Witwen (425 und 1 217, rund 20 % und 45 % der
   geschätzten Witwen) und mit eigenem Erwerb (Schneiderin, Lehrerin, Wäscherin, Privatière).
 - **Nach Sektoren** ist der 3. Sektor (Handel, Verwaltung, Verkehr) übervertreten und der 2. (Gewerbe,
   Industrie) untervertreten: Im Buch von 1900 gehören 55 % der Personen mit Sektor zum 3. und 43 % zum 2.,
   in der Volkszählung 1910 sind es je 49 %. Gemessen an den geschätzten Erwerbstätigen erfasst der
-  Band 1900 rund die Hälfte des 3. Sektors, 39 % des 2. und 42 % des 1.
+  Band 1900 rund die Hälfte des 3. Sektors, 39 % des 2. und 43 % des 1.
 
 ## Wen die Verzeichnisse nennen
 
@@ -47,9 +47,9 @@ Befund aus den Daten:
   «des Schusters Wwe.»), ledig mit eigenem Erwerb oder Vermögen («Frl.», «Jgfr.», «Privatière») oder ein
   Gewerbe führen («Frau», Kostgeberei, Spezereihandlung). Ehefrauen erscheinen nur im Allianznamen des Mannes
   («Krebs-Gugelmann»).
-- Firmen stehen im selben Alphabet (151 und 262 Personenfirmen mit «&», «Cie.», «Gebr.», «Söhne», «Erben»),
-  ebenso Ämter, Vereine und Betriebe ohne Personenname (96 und 453). Der Band 1900 enthält dazu 283 Verweise
-  («Rüdt, s. auch Rüd»), die keine Einträge sind.
+- Firmen stehen im selben Alphabet (151 und 263 Personenfirmen mit «&», «Cie.», «Gebr.», «Söhne», «Erben»),
+  ebenso Ämter, Vereine und Betriebe ohne Personenname (96 und 451). Verweise («Rüdt, s. auch Rüd») sind keine
+  Einträge; `convert.py` lässt sie seit dem 15.12.2026 weg (bis auf 7 und 10).
 - Die Spalte `entry_type` der CSV taugt für diese Trennung nicht: Ihr Muster trifft auch Personen, in deren
   Adresse «Gesellschaftsstrasse» oder in deren Beruf «Waffenfabrik» steht. Die Messung bestimmt die Art deshalb
   neu und nur aus den Namensfeldern (`art()` im Skript). Die CSV bleibt unverändert, weil «Vernetzte Schweiz»
@@ -58,10 +58,10 @@ Befund aus den Daten:
 
 **Berufsregister.** Nach Rubriken geordnet (392 Rubriken 1883–84, 538 im Jahr 1900), je Zeile ein Name mit
 Adresse, meist ohne Beruf, weil die Rubrik ihn nennt. Es ist ein Auszug der Gewerbetreibenden aus dem
-Einwohnerverzeichnis und keine zweite Erhebung: 84 % (1883–84) und 88 % (1900) der Zeilen finden sich mit
-gleichem Namen im Einwohnerverzeichnis wieder; mit derselben Adresse sind es nur 39 % und 37 %, weil das
+Einwohnerverzeichnis und keine zweite Erhebung: 85 % (1883–84) und 88 % (1900) der Zeilen finden sich mit
+gleichem Namen im Einwohnerverzeichnis wieder; mit derselben Adresse sind es nur 43 % und 40 %, weil das
 Register die Geschäftsadresse nennt und die Abkürzungen der Strassen abweichen. Wer mehrere Gewerbe führt, steht
-in mehreren Rubriken; 4 226 und 7 094 Zeilen sind 3 880 und 6 240 verschiedene Namen mit Adresse. Unselbständige
+in mehreren Rubriken; 4 226 und 7 094 Zeilen sind 3 855 und 6 184 verschiedene Namen mit Adresse. Unselbständige
 fehlen im Register ganz. Der Band 1900 enthält dazu die patentierten Berufe (Ärzte, Zahnärzte, Hebammen),
 Gasthöfe und Wirtschaften; 1883–84 gibt es keine Rubrik «Aerzte».
 
@@ -123,34 +123,34 @@ wäre die Bevölkerung um rund 350 Personen grösser und die Quote um 0,1 Prozen
 <!-- TABELLEN:START -->
 | Gruppe | 1883–84: Buch | Nenner | Quote | 1900: Buch | Nenner | Quote |
 |---|---:|---:|---:|---:|---:|---:|
-| Einträge im Einwohnerverzeichnis | 8 241 | 44 252 | 18,6 % | 15 182 | 64 227 | 23,6 % |
-| Personen je Einwohner | 7 969 | 44 252 | 18,0 % | 14 184 | 64 227 | 22,1 % |
-| Personen je Haushalt | 7 969 | 9 552 | 83,4 % | 14 184 | 13 863 | 102,3 % |
-| Firmen | 151 | – | – | 262 | – | – |
-| Ämter, Vereine, Betriebe | 96 | – | – | 453 | – | – |
-| Verweise | 25 | – | – | 283 | – | – |
-| Verschiedene Namen | 7 420 | 44 252 | 16,8 % | 13 200 | 64 227 | 20,6 % |
-| Frauen | 1 611 | 24 331 | 6,6 % | 3 189 | 35 316 | 9,0 % |
+| Einträge im Einwohnerverzeichnis | 8 223 | 44 252 | 18,6 % | 14 910 | 64 227 | 23,2 % |
+| Personen je Einwohner | 7 969 | 44 252 | 18,0 % | 14 186 | 64 227 | 22,1 % |
+| Personen je Haushalt | 7 969 | 9 552 | 83,4 % | 14 186 | 13 863 | 102,3 % |
+| Firmen | 151 | – | – | 263 | – | – |
+| Ämter, Vereine, Betriebe | 96 | – | – | 451 | – | – |
+| Verweise | 7 | – | – | 10 | – | – |
+| Verschiedene Namen | 7 412 | 44 252 | 16,7 % | 13 198 | 64 227 | 20,5 % |
+| Frauen | 1 617 | 24 331 | 6,6 % | 3 211 | 35 316 | 9,1 % |
 | Witwen | 425 | 2 090 | 20,3 % | 1 217 | 2 721 | 44,7 % |
 | Fräulein | 166 | – | – | 399 | – | – |
-| Personen mit Erwerb | 6 776 | 18 924 | 35,8 % | 12 303 | 26 816 | 45,9 % |
-| Frauen mit Erwerb | 969 | 5 750 | 16,9 % | 1 909 | 8 147 | 23,4 % |
-| 1. Sektor | 118 | 363 | 32,5 % | 218 | 514 | 42,4 % |
-| 2. Sektor | 2 954 | 9 275 | 31,8 % | 5 132 | 13 143 | 39,0 % |
-| 3. Sektor | 3 493 | 9 286 | 37,6 % | 6 651 | 13 158 | 50,5 % |
-| Berufsregister: Einheiten | 3 880 | 6 151 | 63,1 % | 6 240 | 8 068 | 77,3 % |
-| Berufsregister: im Einwohnerverzeichnis wiedergefunden | 3 535 | 4 222 | 83,7 % | 6 219 | 7 086 | 87,8 % |
-| Berufsregister: mit gleicher Adresse wiedergefunden | 1 667 | 4 222 | 39,5 % | 2 625 | 7 086 | 37,0 % |
+| Personen mit Erwerb | 6 794 | 18 924 | 35,9 % | 12 336 | 26 816 | 46,0 % |
+| Frauen mit Erwerb | 968 | 5 750 | 16,8 % | 1 905 | 8 147 | 23,4 % |
+| 1. Sektor | 118 | 363 | 32,5 % | 221 | 514 | 43,0 % |
+| 2. Sektor | 2 966 | 9 275 | 32,0 % | 5 156 | 13 143 | 39,2 % |
+| 3. Sektor | 3 502 | 9 286 | 37,7 % | 6 675 | 13 158 | 50,7 % |
+| Berufsregister: Einheiten | 3 855 | 6 151 | 62,7 % | 6 184 | 8 068 | 76,6 % |
+| Berufsregister: im Einwohnerverzeichnis wiedergefunden | 3 575 | 4 222 | 84,7 % | 6 260 | 7 087 | 88,3 % |
+| Berufsregister: mit gleicher Adresse wiedergefunden | 1 830 | 4 222 | 43,3 % | 2 859 | 7 087 | 40,3 % |
 | Ärzte (Beruf nennt «Arzt») | 21 | 82 | 25,8 % | 83 | 103 | 80,4 % |
 | Ärzte (dazu Titel «Dr. med.») | 51 | 82 | 62,6 % | 121 | 103 | 117,2 % |
 | Ärzte (dazu Titel «Dr. med.», gegen Ärztedichte) | 51 | 69 | 73,5 % | 121 | 92 | 131,4 % |
-| Ärzte (Rubrik im Berufsregister) | – | – | – | 58 | 103 | 56,2 % |
-| Lehrer und Lehrerinnen (öffentliche Schule genannt) | 70 | 102 | 68,4 % | 226 | 149 | 152,1 % |
+| Ärzte (Rubrik im Berufsregister) | – | – | – | 92 | 103 | 89,1 % |
+| Lehrer und Lehrerinnen (öffentliche Schule genannt) | 70 | 102 | 68,4 % | 225 | 149 | 151,5 % |
 | Lehrer und Lehrerinnen (Primarschule genannt) | 33 | 102 | 32,2 % | 143 | 149 | 96,3 % |
-| Lehrer und Lehrerinnen (ohne Fach- und höhere Schulen) | 152 | 102 | 148,5 % | 221 | 149 | 148,8 % |
+| Lehrer und Lehrerinnen (ohne Fach- und höhere Schulen) | 152 | 102 | 148,5 % | 219 | 149 | 147,4 % |
 | Lehrer und Lehrerinnen (alle) | 316 | – | – | 462 | – | – |
 | Spezereihandlungen (Rubrik im Berufsregister) | 119 | 167 | 71,1 % | 215 | 243 | 88,5 % |
-| Spezereihandlungen (Einwohnerverzeichnis) | 61 | 167 | 36,4 % | 150 | 243 | 61,8 % |
+| Spezereihandlungen (Einwohnerverzeichnis) | 61 | 167 | 36,4 % | 155 | 243 | 63,8 % |
 | Dienstboten | 16 | 5 061 | 0,3 % | 24 | 7 346 | 0,3 % |
 | Taglöhner und Handlanger | 44 | 2 794 | 1,6 % | 14 | 4 055 | 0,3 % |
 
@@ -158,12 +158,12 @@ Verteilung der Personen nach erster Berufsangabe (Anteile in Prozent der Persone
 
 | | 1883–84: Personen | Anteil | 1900: Personen | Anteil | BERNHIST 1856 | BERNHIST 1910 |
 |---|---:|---:|---:|---:|---:|---:|
-| 1. Sektor | 118 | 1,8 | 218 | 1,8 | 45,3 | 1,9 |
-| 2. Sektor | 2 954 | 45,0 | 5 132 | 42,8 | 31,7 | 49,0 |
-| 3. Sektor | 3 493 | 53,2 | 6 651 | 55,4 | 23,0 | 49,1 |
-| Beruf ohne Sektor (Taglöhner, Arbeiter …) | 211 |  | 302 |  |  |  |
-| ohne Erwerb (Privatier, «gew.», Witwe des …) | 371 |  | 802 |  |  |  |
-| keine Angabe | 822 |  | 1 079 |  |  |  |
+| 1. Sektor | 118 | 1,8 | 221 | 1,8 | 45,3 | 1,9 |
+| 2. Sektor | 2 966 | 45,0 | 5 156 | 42,8 | 31,7 | 49,0 |
+| 3. Sektor | 3 502 | 53,2 | 6 675 | 55,4 | 23,0 | 49,1 |
+| Beruf ohne Sektor (Taglöhner, Arbeiter …) | 208 |  | 284 |  |  |  |
+| ohne Erwerb (Privatier, «gew.», Witwe des …) | 370 |  | 870 |  |  |  |
+| keine Angabe | 805 |  | 980 |  |  |  |
 
 Stichprobe zur Sektorzuordnung: 78 von 80 Berufsangaben richtig zugeordnet (97,5 %).
 
@@ -172,12 +172,12 @@ Wachstum 1883 bis 1900:
 | Grösse | 1883 | 1900 | Faktor | pro Jahr |
 |---|---:|---:|---:|---:|
 | Wohnbevölkerung (BERNHIST) | 44 252 | 64 227 | 1,45 | 2,22 % |
-| Einträge im Einwohnerverzeichnis | 8 241 | 15 182 | 1,84 | 3,66 % |
-| Personen im Einwohnerverzeichnis | 7 969 | 14 184 | 1,78 | 3,45 % |
-| erkannte Frauen | 1 611 | 3 189 | 1,98 | 4,1 % |
-| Firmen | 151 | 262 | 1,74 | 3,29 % |
+| Einträge im Einwohnerverzeichnis | 8 223 | 14 910 | 1,81 | 3,56 % |
+| Personen im Einwohnerverzeichnis | 7 969 | 14 186 | 1,78 | 3,45 % |
+| erkannte Frauen | 1 617 | 3 211 | 1,99 | 4,12 % |
+| Firmen | 151 | 263 | 1,74 | 3,32 % |
 | Einträge im Berufsregister | 4 226 | 7 094 | 1,68 | 3,09 % |
-| Einheiten im Berufsregister | 3 880 | 6 240 | 1,61 | 2,83 % |
+| Einheiten im Berufsregister | 3 855 | 6 184 | 1,6 | 2,82 % |
 <!-- TABELLEN:ENDE -->
 
 Lesehilfe: «Buch» ist die Zahl der Einträge im Band, «Nenner» der Wert aus BERNHIST für das Bandjahr (siehe

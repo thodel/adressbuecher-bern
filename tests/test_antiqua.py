@@ -31,6 +31,17 @@ class Fix(unittest.TestCase):
             r = self.fix("Koch, Karl, Kramgasse 1", occupation=job, civil_status=civil)
             self.assertEqual((r["occupation"], r["civil_status"]), want)
 
+    def test_zwei_adressen(self):
+        for text, street, no, want in (
+                ("Hitz, E., Kramgasse 58 u. Metzgergasse 53", "Kramgasse 58 u. Metzgergasse", "53", ("Kramgasse", "58")),
+                ("Frey, A., Laden, Bubenbergplatz Nr. 10; Atelier Holligenstr. 21", "Bubenbergplatz Nr. 10; Atelier Holligenstr", "10",
+                 ("Bubenbergplatz", "10")),
+                ("Rupf, H., Posamentier (Theaterplatz 2), Waisenhauspl. 21", "Theaterplatz 2, Waisenhauspl", "21",
+                 ("Theaterplatz 2, Waisenhauspl", "21")),
+                ("Koch, A., Kramgasse 5", "Kramgasse", "5", ("Kramgasse", "5"))):
+            r = self.fix(text, street=street, building_no=no)
+            self.assertEqual((r["street"], r["building_no"]), want)
+
     def test_aarbergergasse(self):
         """Die Lesung liess in «Aarbergergasse» oft das «er» aus; der Ort Aarberg bleibt."""
         for text, want in (("Koch, Aarberggasse 43", "Koch, Aarbergergasse 43"), ("Koch, Aarbergg. 42", "Koch, Aarbergerg. 42"),

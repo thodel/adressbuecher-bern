@@ -10,7 +10,7 @@ diese Daten per Commit pinnt. Neue Konvertierungen (Punkt 4) brauchen einen neue
 
 ## Umfang
 
-34 753 Zeilen: 1883–84 hat 8 241 Einwohner und 4 226 Einträge im Berufsregister, 1900 hat 15 182 und
+Stand November 2026: 34 753 Zeilen. 1883–84 hat 8 241 Einwohner und 4 226 Einträge im Berufsregister, 1900 hat 15 182 und
 7 094. Alles in die Seite eingebettet wären es rund 6–7 MB, ähnlich wie bei Aarau. Besser ist JSON je
 Band als eigene Datei (`_site/data/1883.json`, `1900.json`): 1900 wird zuerst geladen, 1883–84 beim
 Bandwechsel nachgeladen.

@@ -164,8 +164,8 @@ class Ergebnis(unittest.TestCase):
         cls.z = {band: m.zaehle(e, b, band) for band in ("1883", "1900")}
 
     def test_bandgroessen(self):
-        self.assertEqual((self.z["1883"]["eintraege"], self.z["1883"]["register"]), (8241, 4226))
-        self.assertEqual((self.z["1900"]["eintraege"], self.z["1900"]["register"]), (15182, 7094))
+        self.assertEqual((self.z["1883"]["eintraege"], self.z["1883"]["register"]), (8223, 4226))
+        self.assertEqual((self.z["1900"]["eintraege"], self.z["1900"]["register"]), (14910, 7094))
         for band in self.z:
             self.assertEqual(sum(self.z[band]["art"].values()), self.z[band]["eintraege"])
             self.assertEqual(sum(self.z[band]["sektor"].values()), self.z[band]["personen"])

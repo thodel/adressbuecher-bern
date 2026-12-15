@@ -1,0 +1,81 @@
+nr,entry_id,page,text,voll_korrekt,fehler,getrennt,bemerkung
+1,1888-einwohner-133-019,133,"Eyring, Joh., Schreinermeister, Matte, Schifflaube 16",ja,,,
+2,1888-einwohner-230-073,230,"— -Tüscher, Bertha, Damenschneiderin, Gerechtigkeitsgasse 14",ja,,,
+3,1888-einwohner-200-061,200,"— Reg., Kostgeberin, Kramgasse 55",ja,,,
+4,1888-einwohner-161-037,161,"— Alois, Kanzlist d. Handelsstatistik, Länggasse, Mittelstrasse 23",ja,,,
+5,1888-einwohner-252-046,252,"— A. M., Hebamme in d. Entbindungsanstalt, Schanzenstrasse 23",ja,,,"Druck am Zeilenende Entbindungs-/Anstalt, zusammengesetzt gelesen"
+6,1888-einwohner-136-040,136,"— Walker, Arn., Oberstl., Ingenieur, Adj. d. eidgen. Ober-Bauinspektors, Altenbergstrasse 112 (Ermitage)",ja,,,
+7,1888-berufe-306-048,306,"Hofer, Alb., Gerechtigkeitsg. 15",ja,,,
+8,1888-berufe-323-032,323,"Hofmann, J., z. Laufeneggbad, Slalden, Läuferplatz 6",ja,,,Hausname «z. Laufeneggbad» im Feld Beruf; «Slalden» so gedruckt
+9,1888-berufe-315-024,315,"Wanzenried, Chr., Lorr., Jurastrasse 32",ja,,,
+10,1888-einwohner-105-032,105,"Alchenberger, Fr. Johann, Schneider, Metzgergasse 26",ja,,,
+11,1888-einwohner-177-061,177,"— -Hofmann, Jak., Lederhdlg. en gros (Rabbenthalstr. 79), Zeughausg. 7",ja,,zweite_adresse,Rabbenthalstr. 79 nur in text
+12,1888-berufe-317-072,317,"Roth-Rosat, Fritz, Aeuss. Bollwerk 21",ja,,,
+13,1888-berufe-303-027,303,"Schürch, E., Marktgasse 18",ja,,,
+14,1888-einwohner-161-009,161,"— Henr., Lehrerin, Stalden 36",ja,,,
+15,1888-einwohner-216-011,216,"— Joh., Schuhmacher, Papiermühlestrasse 17",ja,,,
+16,1888-einwohner-246-044,246,"Wiedemar, Jul., Kassenfabrikt. (Murtenstrasse 40), Aarbergg. 42",nein,"strasse: gelesen Aarbergg., Druck Aarbergerg.",zweite_adresse,Murtenstrasse 40 nur in text
+17,1888-einwohner-187-065,187,"— -Fasnacht, F., Banquier (Fa. ☎ Gruner-Haller & Comp.), Neubrückstr. 3",ja,,,"Hörerzeichen steht vor der Firma Gruner-Haller, nicht vor dem Eintrag"
+18,1888-einwohner-165-007,165,"Indinger, R., Buchbinder, Stalden 18",ja,,,
+19,1888-einwohner-118-054,118,"Borocco, Karl, Zinn giesser (Münzgr. 11), Marktgasse 47",ja,,zweite_adresse,Münzgr. 11 nur in text; Leerzeichen in «Zinn giesser»
+20,1888-berufe-286-068,286,"Schneider, Johanna, Spitalg. 40 (von Sulzer in Winterthur)",ja,,,
+21,1888-einwohner-210-054,210,"— -Rychner, E., Wwe., Sulgenbach, Scheuerrain 14",ja,,,
+22,1888-einwohner-137-005,137,"Franz, J. L. E., Schneider, Sulgenrain 20",ja,,,
+23,1888-einwohner-242-041,242,"Waridel, P. Ls., Angest. d. Telegr.-Dir., Aeuss. Bollwerk 23",ja,,,
+24,1888-einwohner-150-071,150,"Hänsler, H., Agent, Marzilistr. 32",ja,,,
+25,1888-berufe-264-022,264,"Anselmier, G., Neueng. 43",ja,,telefon,"Hörerzeichen gedruckt, phone_flag leer"
+26,1888-einwohner-106-066,106,"— -Steck, G., Lehrer, Vorsänger der franz. Kirche, Stadtbachstr. 36",ja,,,
+27,1888-berufe-300-045,300,"Riesen, Chr., Brunngasse 48",ja,,,
+28,1888-einwohner-163-057,163,"— Fr., Schneidermeister, Breitenrain, Turnweg 15",ja,,,
+29,1888-einwohner-224-002,224,"Schweiz. Volksbank, Christoffelg. 6 a",ja,,telefon,"Hörerzeichen gedruckt, phone_flag leer"
+30,1888-einwohner-150-011,150,"— Wittwe d. Pfarrers, Gurteng. 3",ja,,,
+31,1888-einwohner-139-017,139,"Galli, A., Frau, Krämerin, Murtenstr. 60",ja,,,
+32,1888-berufe-266-064,266,"Bay & Comp., Waaghausgasse 7",ja,,,"«& Comp.» nur in text, nicht in den Namensfeldern"
+33,1888-einwohner-217-024,217,"Scheuermeister, Alb., Coiffeur, Längg., Gesellschaftsstrasse 46",ja,,,
+34,1888-einwohner-149-057,149,"— -Merz, Frau, Klavierspielerin, Mattenhof, Belpstr. 51 (Auftr. auch an Telephon-Stat. Mattenhof)",ja,,,
+35,1888-einwohner-149-054,149,"Halbedl, Jos., Zuschneider, Mattenhof, Brunnmattstrasse 21",ja,,,
+36,1888-einwohner-220-013,220,"— Frau, Weissnäherin, Herrengasse 28",ja,,,
+37,1888-einwohner-231-003,231,"— G. F., Büchsenmacher u. Wirth in der Kaffeehalle, Bärenpl. 35",ja,,,«Kaffeehalle» (Wirth in der Kaffeehalle) steht im Strassenfeld
+38,1888-einwohner-236-009,236,"Thieler, G., Sattler (Kramg. 29), Zeughausgasse 7",ja,,zweite_adresse,Kramg. 29 nur in text
+39,1888-einwohner-111-035,111,"Bechtel, J., Milch-, Anken- und Käsehandlung, Matte, Badgasse 3",ja,,,
+40,1888-berufe-298-021,298,"Riesen, R., Stalden, Läuferpl. 5",ja,,,
+41,1888-berufe-276-073,276,"Witschi, Joh., Postgasse 60",ja,,,
+42,1888-berufe-266-065,266,"Biefer, J. U., Waisenhauspl. 27",ja,,,
+43,1888-einwohner-181-021,181,"Lichtensteiger, W., Wollen- und Baumwollengarnhandlg. (Kramgasse 28), Bärenplatz 8 (Museum)",ja,,zweite_adresse,Kramgasse 28 nur in text
+44,1888-einwohner-228-012,228,"Stammier, Jak., röm.-kath. Pfarrer, Gerechtigkeitsg. 64",nein,"name: gelesen Stammier, Druck Stammler",,
+45,1888-berufe-323-024,323,"Haussener, L., z. Lokomotive, Stadtbachstrasse 8",ja,,,Hausname «z. Lokomotive» im Feld Beruf
+46,1888-einwohner-206-034,206,"— Rud., Bahnmeister, Stadtbachstr. 21",ja,,,
+47,1888-berufe-312-027,312,"Stucker & Bieri (gros & détail), Waisenhausplatz 29",ja,,,
+48,1888-einwohner-104-008,104,"Aberer, J., Gypsermeister und Maler, Metzgerg. 66",ja,,,
+49,1888-berufe-297-071,297,"Blaser, Chr., Neuengasse 37",ja,,,
+50,1888-einwohner-108-027,108,"Bachofner, Chr., Steinhauer, Weissenbühl, Seftigenstrasse 65",ja,,,
+51,1888-einwohner-135-050,135,"— -Körber, Rud., Inh. d. Fa. J. Fischer & Sohn, Marktgasse 8",ja,,,
+52,1888-einwohner-105-023,105,"— Joh., Schuhmacher, Lorr., Haldenweg 18",ja,,,
+53,1888-berufe-324-044,324,"Walther, Bend., Spitalgasse 27",ja,,,
+54,1888-berufe-284-011,284,"Link, Anna, Amthausgasse 24, I",ja,,,
+55,1888-einwohner-115-070,115,"— S., Steinhauer, Länggasse, Gewerbestrasse 11",ja,,,
+56,1888-berufe-262-054,262,"Habegger, El., Wwe., Waaghausg. 8",ja,,,
+57,1888-einwohner-111-011,111,"— Louis, Architect (in Firma Baur & Blaser), Bärenplatz 4",nein,"beruf: gelesen Architect, Druck Architekt",,
+58,1888-einwohner-242-021,242,"— -Aeberli, Arm., Angestellter d. Amtsschreiberei, Kramg. 10 (Gall. Rebold)",nein,"beruf: gelesen Amtsschreiberei, Druck Amtschreiberei",,
+59,1888-einwohner-142-042,142,"— Joh., Gehülfe der Waffenfabrik, Breitenrain, Turnweg 29",ja,,,
+60,1888-berufe-293-060,293,"Hirt-Fotsch, A. M., Frau, Metzgerg. 24",ja,,,
+61,1888-einwohner-237-033,237,"Tritschler, Jos., Eisennegt. (i. Fa. Meyer & Tritschler), Kramg. 60",ja,,,
+62,1888-berufe-322-028,322,"Andres-Mäder, Wwe., Spitalgasse 37",nein,"name: gelesen Andres, Druck Anderes",,
+63,1888-einwohner-141-019,141,"— Joh., Müller, Sulgenrain 30",ja,,,
+64,1888-einwohner-200-062,200,"— Bigler, R., Küfer, Storchengässch. 4",ja,,,
+65,1888-einwohner-136-028,136,"— Weber, Jb., Privatier, Sandrain, Schönauweg 7",ja,,,
+66,1888-einwohner-190-045,190,"— Joh., Zuschneider b. Hrn. Grether, Längg., Falkenweg 5",ja,,,
+67,1888-berufe-279-035,279,"Anderfuhren, M., Matte, Gerberg. 34",ja,,,"Rubrik richtig, aber verschrieben: Druck Kammmacher"
+68,1888-einwohner-220-035,220,"— Schwestern, Chemisières, Gerechtigkeitsgasse 63",ja,,,
+69,1888-einwohner-191-016,191,"- Aug., Journalist, Rabbenthal, Sonnenbergstrasse 11",ja,,,
+70,1888-einwohner-226-022,226,"— Gottl., Steinhauer, Stalden 8",ja,,,
+71,1888-einwohner-151-002,151,"-Blank, Frau, Hebamme u. Schröpferin, Käfichgässchen 24",ja,,,
+72,1888-einwohner-247-034,247,"— E., Drechsler, Matte, Gerberg. 26",ja,,,
+73,1888-einwohner-212-046,212,"Rupp, Alfr., Sattler, Beundenweg 26",ja,,,
+74,1888-einwohner-250-020,250,"— Elise, Priv., Münzgraben 13",nein,"falsches Feld: «Priv.» (Beruf/Stand Privatière) steht in civil_status, Beruf leer",,
+75,1888-einwohner-143-045,143,"— Jak., Dachdecker, Matte, Badg. 25",ja,,,
+76,1888-berufe-262-039,262,"Fankhauser & Comp., Spitalg. 34",nein,"rubrik: gelesen Buchbinder (Kolumnentitel), Druck Broderie-Handlungen (Fortsetzung oben in der rechten Spalte)",,"«& Comp.» nur in text, nicht in den Namensfeldern"
+77,1888-einwohner-224-062,224,"- Moos, V., Privatière, Christoffelg. 4",ja,,,
+78,1888-einwohner-239-075,239,"— -Misteli, Anna, Privatière, Längg., Hallerstrasse 6",ja,,,
+79,1888-berufe-277-049,277,"Zbinden, Fr., Matte, Gerbergasse 8",ja,,,
+80,1888-einwohner-248-007,248,"— Gottl., Steindrucker, Murtenstr. 21a",ja,,,
