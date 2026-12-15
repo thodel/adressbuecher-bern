@@ -1,0 +1,109 @@
+"""Regeln für die Antiqua-Bände (qwen3.8): was sie berichtigen und was sie stehen lassen müssen."""
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parents[1] / "scripts"))
+import antiqua  # noqa: E402
+
+
+def row(text, volume="bern1897", **kw):
+    return {"volume": volume, "text": text, "surname": "", "alliance_name": "", "forename": "", "occupation": "", "civil_status": "",
+            "street": "", "building_no": "", "heading": "", "phone": "", "qa_flags": "", "dash_prefix": "", **kw}
+
+
+VOC = antiqua.Vocabulary([
+    [row("Müller, Joh., Schneider, Aarbergergasse 3", surname="Müller", forename="Joh.", occupation="Schneider",
+         street="Aarbergergasse")] * 400
+    + [row("— Karl, Schreiber, Wyler, Kammerschreiber 1", surname="Meier", forename="Karl", street="Wyler")] * 400
+    + [row("Wyder, A., Kramgasse 1", surname="Wyder", street="Wyder")] * 3])
+
+
+class Fix(unittest.TestCase):
+    def fix(self, text, **kw):
+        return antiqua.fix(row(text, **kw), VOC)
+
+    def test_aarbergergasse(self):
+        """Die Lesung liess in «Aarbergergasse» oft das «er» aus; der Ort Aarberg bleibt."""
+        for text, want in (("Koch, Aarberggasse 43", "Koch, Aarbergergasse 43"), ("Koch, Aarbergg. 42", "Koch, Aarbergerg. 42"),
+                           ("Koch, Aarbergergasse 1", "Koch, Aarbergergasse 1"), ("Koch, in Aarberg", "Koch, in Aarberg")):
+            r = self.fix(text, street=text.split(", ")[1])
+            self.assertEqual((r["text"], r["street"]), (want, want.split(", ")[1]))
+
+    def test_leerzeichen(self):
+        r = self.fix("— Joh., Schneider, Aarberg ergasse 3", street="Aarberg ergasse")
+        self.assertEqual(r["street"], "Aarbergergasse")
+        self.assertIn("korr_leerzeichen", r["qa_flags"])
+
+    def test_trennstrich(self):
+        self.assertEqual(self.fix("X, Lorraine-strasse 4", street="Lorraine-strasse")["street"], "Lorrainestrasse")
+        # echte Bindestriche: Doppelnamen und Wendungen
+        self.assertEqual(self.fix("Müller-Meier, Vice-präsident")["text"], "Müller-Meier, Vice-präsident")
+
+    def test_feste_liste(self):
+        for got, want in (("Neuangasse", "Neuengasse"), ("Neung.", "Neueng."), ("Neugasse", "Neuengasse"), ("Brungg.", "Brunng."),
+                          ("Brunnengasse", "Brunngasse"), ("Brunggasshalde", "Brunngasshalde"), ("Junkereng.", "Junkerng."),
+                          ("Marzillistrasse", "Marzilistrasse"), ("Waghäusgasse", "Waghausgasse"), ("Wyderain", "Wyderrain")):
+            with self.subTest(got):
+                r = self.fix(f"X, Joh., {got} 4", street=got)
+                self.assertEqual(r["street"], want)
+                self.assertEqual(r["text"], f"X, Joh., {want} 4")
+
+    def test_gedruckte_formen_bleiben(self):
+        for s in ("Neuengasse", "Neueng.", "Brunngasse", "Brunnmattstrasse", "Brunnhofweg", "Marzilistr.", "Waghausg.", "Waaghausgasse",
+                  "Gerechtigg.", "Hotelgasse", "Bubenbergrain", "Junkerngasse", "Wylerstrasse", "Neufeldstrasse"):
+            with self.subTest(s):
+                r = self.fix(f"X, Joh., {s} 4", street=s)
+                self.assertEqual((r["street"], r["qa_flags"]), (s, ""))
+
+    def test_schreibweise_je_jahr(self):
+        self.assertEqual(self.fix("X, Käfiggässchen 4", volume="bern1891", street="Käfiggässchen")["street"], "Käfichgässchen")
+        self.assertEqual(self.fix("X, Käfigg. 4", volume="bern1881", street="Käfigg.")["street"], "Käfichg.")
+        self.assertEqual(self.fix("X, Käfiggässchen 4", volume="bern1893", street="Käfiggässchen")["street"], "Käfiggässchen")
+        self.assertEqual(self.fix("X, Gehilfe", volume="bern1901", occupation="Gehilfe")["occupation"], "Gehülfe")
+        self.assertEqual(self.fix("X, Gehilfe", volume="bern1912", occupation="Gehilfe")["occupation"], "Gehilfe")
+
+    def test_familienname_ist_keine_strasse(self):
+        self.assertEqual(self.fix("Wyder, A., Schneider", surname="Wyder")["text"], "Wyder, A., Schneider")
+
+    def test_beruf(self):
+        r = self.fix("— Chr., Schreinerstr., Postgasse 6", occupation="Schreinerstr.", street="Postgasse")
+        self.assertEqual((r["occupation"], r["text"]), ("Schreinermstr.", "— Chr., Schreinermstr., Postgasse 6"))
+
+    def test_allianz(self):
+        r = self.fix("— Gust., Schlosser", dash_prefix="1", alliance_name="Küpfer")      # vom vorigen Eintrag
+        self.assertEqual(r["alliance_name"], "")
+        r = self.fix("— Steiner, E., Schlosser", dash_prefix="1", alliance_name="Küpfer")  # Bindestrich nicht gelesen
+        self.assertEqual(r["alliance_name"], "Steiner")
+        r = self.fix("— -Wyss, E.", dash_prefix="1", alliance_name="Wyss")
+        self.assertEqual((r["alliance_name"], r["qa_flags"]), ("Wyss", ""))
+
+    def test_zivilstand(self):
+        r = self.fix("— Frau, Färberin", forename="Frau")
+        self.assertEqual((r["forename"], r["civil_status"]), ("", "Frau"))
+        r = self.fix("— Frau Louise, Schneiderin", forename="Frau Louise")
+        self.assertEqual((r["forename"], r["civil_status"]), ("Louise", "Frau"))
+        self.assertEqual(self.fix("X, Wwe., Marie", forename="Marie", civil_status="Wwe.")["forename"], "Marie")
+
+    def test_telefonzeichen(self):
+        self.assertEqual(self.fix("† Meyer, Th., Marktg. 34")["phone"], "1")
+        self.assertEqual(self.fix("Meyer, Prok. d. † Kantonalbank")["phone"], "")   # Anschluss der Bank, nicht der Person
+        self.assertEqual(self.fix("† Meyer, Th., Marktg. 34", phone="77")["phone"], "77")
+
+
+class Rubriken(unittest.TestCase):
+    def test_inserat_und_verweis(self):
+        rows = [row("A", heading="Schneider."), row("B", heading="(siehe Inseratenteil, pag. 3)"),
+                row("C", heading="Gebr. Gysi 6 Theaterplatz — Telephon 3261"), row("D", heading="7. Lebensversicherung.")]
+        self.assertEqual([r["heading"] for r in antiqua.rubrics(rows)], ["Schneider.", "Schneider.", "Schneider.", "7. Lebensversicherung."])
+
+    def test_siehe_auch_bleibt(self):
+        self.assertTrue(antiqua.is_rubric("Möbelhandlungen. (Siehe auch Trödler.)"))
+
+    def test_querverweis(self):
+        self.assertTrue(antiqua.reference(row("Reinle, s. auch Reindli")))
+        self.assertFalse(antiqua.reference(row("Kuhn, Joh., s. auch Inserat, Kramg. 4", building_no="4")))
+
+
+if __name__ == "__main__":
+    unittest.main()

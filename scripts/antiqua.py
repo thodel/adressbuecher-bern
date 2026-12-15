@@ -1,0 +1,259 @@
+"""Berichtigung der Antiqua-Bände (Strom A, 1881–1914, dazu 1883 und 1900), gelesen mit qwen3.8.
+
+Das Modell liest die Antiqua sicher, macht aber immer wieder dieselben Fehler (Stichproben 27.11.–5.12.2026, je 20
+Einträge aus zehn Bänden). Behoben wird nur, was sich ohne Bild entscheiden lässt; jede Änderung steht in qa_flags:
+
+  korr_leerzeichen   «Brunn g.», «Aarberg ergasse», «Kammer schreiber»: Leerzeichen im Wort
+  korr_trennstrich   «Lorraine-strasse», «Untersuchungs-richter»: Trennstrich des Zeilenendes
+  korr_strasse       «Neuangasse», «Brung.», «Marzistr.»: verlesene Strasse (feste Liste, sonst seltene Form neben
+                     einer sehr häufigen mit einem Buchstaben Unterschied)
+  korr_wort          «Milchkändler»: dasselbe bei Berufen
+  korr_allianz       Allianzname des vorigen Eintrags, der in der eigenen Zeile nicht steht
+  korr_zivilstand    «Frau», «Wittwe» als Vorname gelesen
+  korr_rubrik        Inserat oder Verweis («(siehe Inseratenteil, pag. 3)») als Rubrik: es gilt die vorige Rubrik
+  telefonzeichen     das Hörerzeichen als †, ‡, § gelesen. Die Bände erklären nur zwei Zeichen: den Hörer («Bezeichnung
+                     für Telephon-Abonnenten», 1886) und * («im Handelsregister eingetragen», 1910).
+
+Der Wortschatz (Vocabulary) kommt aus allen Antiqua-Bänden zusammen: ein Wort, das zusammengeschrieben oft vorkommt,
+ist auch dort eines, wo ein Leerzeichen darin steht.
+"""
+from __future__ import annotations
+
+import re
+from collections import Counter, defaultdict
+
+FIELDS = ("text", "surname", "alliance_name", "forename", "occupation", "civil_status", "street", "heading")
+W = "A-Za-zÄÖÜäöüéèàâêôûç"
+L = "a-zäöüéèàâêôûç"
+WORD = re.compile(rf"[{W}]+")
+PHONE = re.compile(r"[†‡§⁑☎½]\s*(?=[—–A-ZÄÖÜ„«\"'-]|v\.|von |de |d')")
+LEAD_PHONE = re.compile(r"^\W*[†‡§⁑☎½](?!\d)|\([†‡§⁑☎]")   # vor dem Namen oder vor einer zweiten Adresse in Klammern
+OWN_ALLIANCE = re.compile(rf"^\W*[—–-]\s*(-?)\s*([A-ZÄÖÜ][{L}]{{2,}}),")
+STREET_END = r"(?:g|gasse|gässchen|gässli|str|strasse|weg|platz|pl|halde|hof|rain|graben|laube|quai|gassh|gasshalde)"
+SPACE_STREET = re.compile(rf"\b([A-ZÄÖÜ][{L}]{{2,}}) ({STREET_END})(?![{L}])")
+SPACE = re.compile(rf"(?<![{W}])([A-ZÄÖÜ]?[{L}]{{1,}}) ([{L}]{{2,}})(?![{W}])")
+HYPHEN = re.compile(rf"(?<![{W}-])([{W}]*[{L}])-([{L}]+)(?![{W}-])")
+# zweites Wort, das nach einem ganzen Wort stehen kann
+FREE = set("in en an am im ab zu zum zur von vom vor der die das des dem den ein eine und oder ob bei beim mit für auf aus "
+           "als bis et de du des la le les en au aux sur chez par pour sen jun gew geb alt kt kl gr st sel dep "
+           "mstr gest geselle".split())
+# Trennstrich gehört dazu
+KEEP_FIRST = {"alt", "ex", "sage", "sous", "vice", "porte", "peut", "garde", "chef", "après", "arc", "mi", "non", "contre", "auteurs", "römisch"}
+KEEP_SECOND = {"u", "v", "und", "von", "de", "du", "des", "et", "oder", "en", "la", "le"}
+# Feste Liste. Am Bild geprüft am 15.12.2026, je Muster 6–12 Stellen quer durch die Bände 1881–1901: so steht es nie im
+# Druck. Wirklich gedruckt sind dagegen «Gerechtigg.», «Waghausg.», «Hotelg.», «Bubenbergrain», «Privatiere»,
+# «Wäscherin»/«Wascherin», «Gypser»/«Gipser» – diese Formen bleiben.
+STREETS = [(re.compile(p), good) for p, good in (
+    (r"\bNeu(?:ang|ong|ing|ng|eug)(?=\.|asse|$|\s)|\bNeeng(?=\.|asse|\s)", "Neueng"),
+    (r"\bNeu(?:g|eg|eneg|enng|eneng)asse", "Neuengasse"),
+    (r"\bBru(?:ng|ngg|nneg|nneng|nnig)(?=\.|ass|$|\s)", "Brunng"),
+    (r"\bJunk(?:erg|ereng|rng)(?=\.|asse|$|\s)", "Junkerng"),
+    (r"\bMarz(?:i|li|oli|illi|iliu|ilii|ilie)str(?=\.|asse)", "Marzilistr"),
+    (r"\bWylering(?=str)", "Wylerring"), (r"\bGerechtigkeitgasse", "Gerechtigkeitsgasse"),
+    (r"\bAarberg(?:g|q|sg|egerg)(?=\.|asse|$|\s)", "Aarbergerg"),  # am Bild 4 von 4: gedruckt ist immer «Aarbergerg.»
+    (r"\bNeubrükstr", "Neubrückstr"), (r"\bBuhlstr", "Bühlstr"), (r"\bFalkenhö(?:hen|ne)weg", "Falkenhöheweg"),
+    (r"\bHöhenweg", "Höheweg"), (r"\bFinkenhübelweg", "Finkenhubelweg"), (r"\bWyderain", "Wyderrain"),
+    (r"\bWag(?:häus|hhaus|hans|hause|hauseg|hau)(?=g\.|gasse)", "Waghaus"),
+    (r"\bAmtshausg", "Amthausg"), (r"\bAmtbg\.", "Amthg."), (r"\bLänggasstr", "Länggassstr"),  # collect.py kürzte sss
+    (r"\bSchönau(?:a|al|g|b|l)weg", "Schönauweg"), (r"\bSchanzlistr", "Schänzlistr"), (r"\bRabbenhal", "Rabbenthal"),
+    (r"\bLäu(?:fner|per|ffer)pl", "Läuferpl"), (r"\b(Alpen|Schanzen)neck", r"\1eck"),
+    (r"\bLängmauerweg", "Langmauerweg"), (r"\bMatt(?:henh|eh)of", "Mattenhof"), (r"\bMatthenh\.", "Mattenh."))]
+JOBS = [(re.compile(p), good) for p, good in (
+    (r"\bPferdehy(?=[aäd])", "Pferdeh"), (r"\bPferdedwärter", "Pferdewärter"), (r"\bMilch[wk]ändler", "Milchhändler"),
+    (r"\bMehländler", "Mehlhändler"), (r"\bDroschenhalter", "Droschkenhalter"), (r"\bPrivat(?:ère|iére)\b", "Privatière"),
+    (r"\bRentiére", "Rentière"), (r"\bDepescenträger", "Depeschenträger"), (r"\bBah(?:an|n)gest", "Bahnangest"),
+    (r"\bDiensmann", "Dienstmann"), (r"\bOberichter", "Oberrichter"), (r"\bGyser\b", "Gypser"),
+    (r"\bBureauist", "Bureaulist"), (r"dienner\b", "diener"), (r"\bMilcht?räger", "Milchträger"),
+    (r"\bSchumacher(?=$|[ ,.])", "Schuhmacher"), (r"\bSpezerieih", "Spezereih"),
+    (r"\b(Schreiner|Bäcker|Schuhmacher|Schlosser|Schneider|Wagner|Spengler|Metzger|Schmied|Hafner|Sattler|Zimmer|"
+     r"Dachdecker|Gypser|Gipser|Kaminfeger|Buchbinder|Küfer)str\.", r"\1mstr."))]
+# Schreibweise der Zeit, vom Modell modernisiert: bis zu diesem Jahr steht im Druck immer die Form rechts
+UNTIL = [(1891, re.compile(r"\bKäfig(?=g)"), "Käfich"), (1901, re.compile(r"(?i)(geh)ilf(?=e|in)"), r"\1ülf")]
+
+
+class Vocabulary:
+    """Häufigkeiten der Wörter über alle Bände: im Text, in Strassen, in Berufen."""
+
+    def __init__(self, volumes: list[list[dict]]):
+        self.text, street, job, self.forename, names = Counter(), Counter(), Counter(), Counter(), Counter()
+        for rows in volumes:
+            for r in rows:
+                self.forename.update(WORD.findall(r["forename"])[:1])
+                names.update(WORD.findall(r["surname"] + " " + r["alliance_name"]))
+                self.text.update(WORD.findall(r["text"]))
+        for rows in volumes:
+            for r in rows:
+                street.update(WORD.findall(self.join(r["street"])))
+                job.update(WORD.findall(self.join(r["occupation"])))
+        self.street = rare_to_common(street, rare=5, common=50, ratio=50, length=5)
+        # im ganzen Text (zweite Adresse) nur, was kein Familienname ist: Wyder/Wyler, Gruner/Grüner
+        self.street_text = {w: good for w, good in self.street.items() if names[w] < 2}
+        self.job = rare_to_common(job, rare=3, common=40, ratio=40, length=8)
+
+    def join(self, s: str) -> str:
+        """Leerzeichen und Trennstriche im Wort entfernen."""
+        return self.join_hyphen(self.join_space(s))
+
+    def join_space(self, s: str) -> str:
+        s = SPACE_STREET.sub(r"\1\2", s)
+
+        def one(m: re.Match) -> str:
+            a, b = m.groups()
+            whole = self.text[a + b]
+            if b in FREE or a in FREE or whole < 10:
+                return m.group()
+            # «Spengler gasse»: beide Teile sind Wörter, das Ganze auch; «Wirt z. …» bleibt durch FREE und {2,}
+            return a + b if whole >= 10 and (self.text[a] < 20 * whole or self.text[b] < whole) else m.group()
+        for _ in range(2):                       # «Zeug haus gasse»
+            s = SPACE.sub(one, s)
+        return s
+
+    def join_hyphen(self, s: str) -> str:
+        def one(m: re.Match) -> str:
+            a, b = m.groups()
+            return m.group() if a.lower() in KEEP_FIRST or b in KEEP_SECOND else a + b
+        for _ in range(2):
+            s = HYPHEN.sub(one, s)
+        return s
+
+
+def near(a: str, b: str) -> bool:
+    """Genau ein Buchstabe anders, zu viel oder zu wenig."""
+    if a == b or abs(len(a) - len(b)) > 1:
+        return False
+    i = 0
+    while i < min(len(a), len(b)) and a[i] == b[i]:
+        i += 1
+    if len(a) == len(b):
+        return a[i + 1:] == b[i + 1:]
+    return a[i + 1:] == b[i:] if len(a) > len(b) else a[i:] == b[i + 1:]
+
+
+SPELLING = str.maketrans("ckzäéèê", "cccaeee")   # Secretär/Sekretär, Specialarzt/Spezialarzt: Schreibweise, keine Verlesung
+
+UMLAUT = str.maketrans("äöü", "aou")
+
+
+def rare_to_common(n: Counter, rare: int, common: int, ratio: int, length: int) -> dict[str, str]:
+    """Seltene Form → häufige mit einem Buchstaben Unterschied. Nicht am Wortanfang (Thun-/Brunn-) und nicht an den
+    letzten zwei Buchstaben (Beugung); nur wenn genau eine häufige Form in Frage kommt."""
+    buckets = defaultdict(list)
+    for w, k in n.items():
+        if k >= common and len(w) >= length:
+            buckets[w[:2]].append(w)
+            buckets[w[:1]].append(w)
+    out = {}
+    for w, k in n.items():
+        if len(w) < length:
+            continue
+        if k > rare:                             # fehlender Umlaut wiederholt sich: «Buhlstrasse» neben «Bühlstrasse»
+            full = [c for c in buckets[w[:1]] if c != w and n[c] >= 30 * k and c.translate(UMLAUT) == w]
+            if len(full) == 1:
+                out[w] = full[0]
+            continue
+        hit = [c for c in buckets[w[:2]] if near(w, c) and w[-2:] == c[-2:] and n[c] >= ratio * k
+               and w.lower().translate(SPELLING) != c.lower().translate(SPELLING)]
+        if len(hit) == 1:
+            out[w] = hit[0]
+    return out
+
+
+TITLE = re.compile(r"^(Frau|Frl\.?|Fräulein|Jgfr\.?|Jungfer|Wwe\.?|Ww\.?|Witt?we)(?=$|[ ,.])[ ,.]*")
+
+
+def flag(r: dict, name: str) -> None:
+    flags = [f for f in re.split(r"[; ]+", r["qa_flags"]) if f]
+    if name not in flags:
+        r["qa_flags"] = ";".join([*flags, name])
+
+
+def year(r: dict) -> int:
+    return int(re.search(r"\d{4}", r["volume"]).group())
+
+
+def words(s: str, table: dict[str, str]) -> str:
+    return WORD.sub(lambda m: table.get(m.group(), m.group()), s)
+
+
+def fix(r: dict, voc: Vocabulary) -> dict:
+    r = dict(r)
+    r["qa_flags"] = ";".join(f for f in re.split(r"[; ]+", r["qa_flags"]) if f)
+    for name, func in (("korr_leerzeichen", voc.join_space), ("korr_trennstrich", voc.join_hyphen)):
+        new = {k: func(r[k]) for k in FIELDS}
+        if new["text"] != r["text"] or new["street"] != r["street"]:
+            flag(r, name)
+        r.update(new)
+    street, text = r["street"], r["text"]
+    for pat, good in [*STREETS, *((p, g) for until, p, g in UNTIL if year(r) <= until)]:
+        street, text = pat.sub(good, street), pat.sub(good, text)
+    new, text = words(street, voc.street), words(text, voc.street_text)
+    head, comma, rest = text.partition(",")
+    for old, good in zip(WORD.findall(street), WORD.findall(new)):
+        if old != good:
+            rest = re.sub(rf"\b{re.escape(old)}\b", good, rest)
+    street, text = new, head + comma + rest
+    if street != r["street"] or text != r["text"]:   # im Text auch die zweite Adresse
+        r["street"], r["text"] = street, text
+        flag(r, "korr_strasse")
+    job = r["occupation"]
+    for pat, good in [*JOBS, *((p, g) for until, p, g in UNTIL if year(r) <= until)]:
+        job = pat.sub(good, job)
+    job = words(job, voc.job)
+    if job != r["occupation"]:
+        for old, good in zip(WORD.findall(r["occupation"]), WORD.findall(job)):
+            if old != good:
+                r["text"] = re.sub(rf"\b{re.escape(old)}\b(?!gasse)", good, r["text"])
+        r["occupation"] = job
+        flag(r, "korr_wort")
+    if LEAD_PHONE.match(r["text"]) and not r["phone"].strip():
+        r["phone"] = "1"
+        flag(r, "telefonzeichen")
+    for k in FIELDS:
+        r[k] = PHONE.sub("☎ ", r[k])
+    m = TITLE.match(r["forename"])               # «Frau» ist Zivilstand, nicht Vorname
+    if m:
+        r["forename"] = r["forename"][m.end():]
+        r["civil_status"] = r["civil_status"] or m.group(1)
+        flag(r, "korr_zivilstand")
+    al = r["alliance_name"]
+    if al and r["dash_prefix"] == "1" and r["text"].strip() and re.split(r"[-\s]+", al.strip())[-1] not in r["text"]:
+        m = OWN_ALLIANCE.match(r["text"])        # «— Mathys, Karl»: Bindestrich vor dem Allianznamen nicht gelesen
+        r["alliance_name"] = m.group(2) if m and (m.group(1) or voc.forename[m.group(2)] < 3) else ""
+        flag(r, "korr_allianz")
+    return r
+
+
+# Anzeigen zwischen den Einträgen und Verweise stehen in der Lesung als Zwischentitel
+NO_RUBRIC = re.compile(r"^\(.*\)\W*$|Tele(?:ph|f)on |Teleph\.|empfiehlt|BERN\b| — |\bFr\. \d|::|\b\d+\s*$|"
+                       r"(?:gasse|strasse|platz|str\.|g\.)\s+\d|\b\d+[a-z]? [A-ZÄÖÜ]\w+(?:gasse|strasse|platz)", re.S)
+
+
+def is_rubric(h: str) -> bool:
+    return bool(h.strip()) and not NO_RUBRIC.search(h)
+
+
+def rubrics(rows: list[dict]) -> list[dict]:
+    """Berufsregister: Inserate und Verweise als Rubrik durch die vorige Rubrik ersetzen. Hat das Modell den Beruf aus
+    der Rubrik genommen (steht nicht in der Zeile) und ist die Rubrik berichtigt, gilt auch dort die richtige."""
+    out, last = [], ""
+    for r in rows:
+        r = dict(r)
+        h = r["heading"]
+        carried = "heading_carried" in r["qa_flags"]
+        if is_rubric(h):
+            last = h
+        elif last:
+            r["heading"] = last
+            flag(r, "korr_rubrik")
+            carried = True
+        job = r["occupation"].strip(" .")
+        if carried and job and job not in r["text"]:
+            r["occupation"] = re.sub(r"\s*\(.*", "", r["heading"]).strip(" .")
+        out.append(r)
+    return out
+
+
+def reference(r: dict) -> bool:
+    """Querverweis «Reinle, s. auch Reindli» (keine Adresse)."""
+    return not r["building_no"].strip() and bool(re.search(r"\bs\. ?(?:auch|a\.|d\.)\s+\W*[A-ZÄÖÜv]", r["text"])) \
+        and len(r["text"]) < 90

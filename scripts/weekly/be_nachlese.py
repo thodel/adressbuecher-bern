@@ -111,7 +111,8 @@ def volume(v: str, st: dict) -> None:
         accept(f, res / name, fin)
         if not fin:
             stat["no_end"].append(p)
-    cmd = [sys.executable, "collect.py", str(res), "--volume", vol, "--out", str(out / "entries.csv")]
+    cmd = [sys.executable, "collect.py", str(res), "--volume", vol, "--out", str(out / "entries.csv"),
+           "--keep-sss"]
     if "berufe" in secs:
         cmd += ["--carry-heading", "{}-{}".format(*secs["berufe"])]
     if bw.run(cmd, d / "run.log"):

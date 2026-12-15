@@ -18,6 +18,7 @@ import re
 from collections import Counter
 from pathlib import Path
 
+import antiqua
 import baende
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -74,6 +75,18 @@ SECTIONS = {
     "1875": [("einwohner", 145, 278), ("berufe", 279, 342)],
     "1877": [("einwohner", 138, 283), ("berufe", 284, 354)],
     "1879": [("einwohner", 138, 277), ("berufe", 278, 355)],
+    # Strom A (qwen3.8, Bildnummern): Bereiche aus be_weekly.sections, an den Rändern am Bild geprüft (15.12.2026).
+    "1881": [("einwohner", 80, 193), ("berufe", 194, 249)],
+    "1886": [("einwohner", 87, 202), ("berufe", 203, 261)],
+    "1888": [("einwohner", 104, 254), ("berufe", 255, 324)],
+    "1891": [("einwohner", 121, 294), ("berufe", 295, 371)],
+    "1893": [("einwohner", 125, 303), ("berufe", 304, 380)],  # 381–384 auswärtige Geschäftsfirmen
+    "1893s": [("einwohner", 11, 196)],  # Supplement ohne Berufsregister; 197–202 Inserate und Inserentenverzeichnis
+    "1895": [("einwohner", 134, 317), ("berufe", 318, 390)],  # 391–392 auswärtige Geschäftsfirmen
+    "1896s": [("einwohner", 11, 209)],  # Supplement
+    "1897": [("einwohner", 133, 352), ("berufe", 353, 434)],
+    "1899": [("einwohner", 146, 359), ("berufe", 360, 446)],
+    "1901": [("einwohner", 155, 409), ("berufe", 413, 523)],
     "1883": [("einwohner", 83, 192), ("berufe", 193, 246)],
     "1900": [("einwohner", 142, 385), ("berufe", 386, 491)],
 }
@@ -222,13 +235,23 @@ def clean_street(street: str, number: str) -> tuple[str, str]:
     return street, number
 
 
-def convert(volume: str) -> tuple[list[dict], Counter]:
+def read_rows(volume: str) -> list[dict]:
     src = GEMINI if reader(volume) == "gemini" else QWEN
-    rows = list(csv.DictReader(open(src / volume / "entries.csv", encoding="utf-8")))
+    with open(src / volume / "entries.csv", encoding="utf-8") as fh:
+        return list(csv.DictReader(fh))
+
+
+def convert(volume: str, voc: antiqua.Vocabulary | None = None) -> tuple[list[dict], Counter]:
+    """`voc`: Wortschatz aller Antiqua-Bände; ohne ihn bleiben deren Lesungen unberichtigt."""
+    rows = read_rows(volume)
     if reader(volume) == "gemini":
         rows = [fix_tz(r) for r in rows]
         rows = [x for r in rows for x in (split_run_in(r) if section_of(volume, int(r["page"])) == "berufe" else [r])]
         berufe = carry_heading(fix_rubrics(cut_wirthschaften([r for r in rows if section_of(volume, int(r["page"])) == "berufe"])))
+        rows = [r for r in rows if section_of(volume, int(r["page"])) != "berufe"] + berufe
+    elif voc:
+        rows = [antiqua.fix(r, voc) for r in rows]
+        berufe = antiqua.rubrics([r for r in rows if section_of(volume, int(r["page"])) == "berufe"])
         rows = [r for r in rows if section_of(volume, int(r["page"])) != "berufe"] + berufe
     pages = Counter(int(r["page"]) for r in rows)
     # Strom B liest nur die Seiten der Verzeichnisse (be_gemini.py klassiert vorher); die letzte Seite eines
@@ -247,7 +270,7 @@ def convert(volume: str) -> tuple[list[dict], Counter]:
         if pages[page] < min_entries:
             stats["Inserat- oder Zwischenseite"] += 1
             continue
-        if NOT_ENTRY.search(r["text"]):
+        if NOT_ENTRY.search(r["text"]) or (reader(volume) == "qwen" and antiqua.reference(r)):
             stats["Querverweis oder Vorbemerkung"] += 1
             continue
         surname, alliance = own_surname(r), r["alliance_name"]
@@ -277,7 +300,7 @@ def convert(volume: str) -> tuple[list[dict], Counter]:
             "title": r["title"], "civil_status": r["civil_status"], "relation": "",
             "occupation_raw": r["occupation"], "origin_raw": r["origin"], "origin_canton": "",
             "address_seq": "1", "address_role": "", "street_raw": street, "building_no": number,
-            "phone_flag": "1" if r["phone"].strip() or "☎" in r["text"] else "", "heading": r["heading"],
+            "phone_flag": "1" if r["phone"].strip() or "☎" in r["text"] and reader(volume) == "gemini" else "", "heading": r["heading"],
             "parse_method": METHOD[reader(volume)],
             "parse_confidence": "medium" if {"street_rare", "hyphen", "unreadable", "surname_split", "fliesstext",
                                               "ohne_text"} & set(flags)
@@ -300,8 +323,9 @@ def main() -> None:
     CSV.mkdir(parents=True, exist_ok=True)
     for old in ("04_entries.csv", "04_berufe.csv"):  # bis 26.11.2026 alle Bände in einer Datei
         (CSV / old).unlink(missing_ok=True)
+    voc = antiqua.Vocabulary([read_rows(v) for v in SECTIONS if reader(v) == "qwen"])
     for volume in SECTIONS:
-        rows, stats = convert(volume)
+        rows, stats = convert(volume, voc)
         for teil in ("einwohner", "berufe"):
             write(baende.datei(teil, volume, CSV), [r for r in rows if r["section"] == teil], FIELDS)
         sections += [{"volume": volume, "section": n, "page_from": a, "page_to": b} for n, a, b in SECTIONS[volume]]
