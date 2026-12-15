@@ -30,8 +30,14 @@ def volumes() -> dict[str, dict]:
     return {v: rows[v] for v in sorted(rows, key=ordnung)}
 
 
+# Vollständige Einwohnerverzeichnisse, abgeschlossen auf den 15. Juni 1894 und den 15. November 1896 (Titelblatt)
+SUPPLEMENTE = {"1893s": "1894 (Suppl.)", "1896s": "1896 (Suppl.)"}
+
+
 def label(volume: str, title: str = "") -> str:
     """«1883–84» für einen Doppeljahrgang im Titel («… 1883-1884»), sonst die Kennung."""
+    if volume in SUPPLEMENTE:
+        return SUPPLEMENTE[volume]
     m = re.search(r"(\d{4})\s*[-–]\s*(\d{4})\s*$", title)
     if m and m.group(1) == volume[:4]:
         return f"{m.group(1)}–{m.group(2)[2:]}"
