@@ -57,7 +57,10 @@ STREETS = [(re.compile(p), good) for p, good in (
     (r"\bAmtshausg", "Amthausg"), (r"\bAmtbg\.", "Amthg."), (r"\bLänggasstr", "Länggassstr"),  # collect.py kürzte sss
     (r"\bSchönau(?:a|al|g|b|l)weg", "Schönauweg"), (r"\bSchanzlistr", "Schänzlistr"), (r"\bRabbenhal", "Rabbenthal"),
     (r"\bLäu(?:fner|per|ffer)pl", "Läuferpl"), (r"\b(Alpen|Schanzen)neck", r"\1eck"),
-    (r"\bLängmauerweg", "Langmauerweg"), (r"\bMatt(?:henh|eh)of", "Mattenhof"), (r"\bMatthenh\.", "Mattenh."))]
+    (r"\bLängmauerweg", "Langmauerweg"), (r"\bMatt(?:henh|eh)of", "Mattenhof"), (r"\bMatthenh\.", "Mattenh."),
+    # bis 15.12.2026 über die Häufigkeit berichtigt; mit 1899 kommen zwei häufige Formen in Frage (Weissenbühlw./-weg)
+    (r"\bWeissenbühllw", "Weissenbühlw"), (r"\bSchönaweg", "Schönauweg"), (r"\bFalkenhöherw", "Falkenhöhew"),
+    (r"\bInseispital", "Inselspital"), (r"\bPostgashalde", "Postgasshalde"), (r"\bAmtsausg", "Amthausg"))]
 JOBS = [(re.compile(p), good) for p, good in (
     (r"\bPferdehy(?=[aäd])", "Pferdeh"), (r"\bPferdedwärter", "Pferdewärter"), (r"\bMilch[wk]ändler", "Milchhändler"),
     (r"\bMehländler", "Mehlhändler"), (r"\bDroschenhalter", "Droschkenhalter"), (r"\bPrivat(?:ère|iére)\b", "Privatière"),
@@ -66,7 +69,9 @@ JOBS = [(re.compile(p), good) for p, good in (
     (r"\bBureauist", "Bureaulist"), (r"dienner\b", "diener"), (r"\bMilcht?räger", "Milchträger"),
     (r"\bSchumacher(?=$|[ ,.])", "Schuhmacher"), (r"\bSpezerieih", "Spezereih"), (r"\bSpezerie(?=[a-zäöü])", "Spezerei"),
     (r"\b(Schreiner|Bäcker|Schuhmacher|Schlosser|Schneider|Wagner|Spengler|Metzger|Schmied|Hafner|Sattler|Zimmer|"
-     r"Dachdecker|Gypser|Gipser|Kaminfeger|Buchbinder|Küfer)str\.", r"\1mstr."))]
+     r"Dachdecker|Gypser|Gipser|Kaminfeger|Buchbinder|Küfer)str\.", r"\1mstr."),
+    (r"\bZimmermrstr", "Zimmermstr"), (r"\bWasherin", "Wascherin"), (r"\bWirtshaft", "Wirtschaft"),
+    (r"\bBandirektion", "Baudirektion"))]
 # Schreibweise der Zeit, vom Modell modernisiert: bis zu diesem Jahr steht im Druck immer die Form rechts
 UNTIL = [(1891, re.compile(r"\bKäfig(?=g)"), "Käfich"), (1901, re.compile(r"(?i)(geh)ilf(?=e|in)"), r"\1ülf")]
 
@@ -75,6 +80,7 @@ class Vocabulary:
     """Häufigkeiten der Wörter über alle Bände: im Text, in Strassen, in Berufen."""
 
     def __init__(self, volumes: list[list[dict]]):
+        self.few = scaled(3, len(volumes))       # so selten als Vorname: nach «— -» ein Allianzname (Platel-Rosat)
         self.text, street, job, self.forename, names = Counter(), Counter(), Counter(), Counter(), Counter()
         for rows in volumes:
             for r in rows:
@@ -85,17 +91,19 @@ class Vocabulary:
             for r in rows:
                 street.update(WORD.findall(self.join(r["street"])))
                 job.update(WORD.findall(self.join(r["occupation"])))
-        self.street = rare_to_common(street, rare=5, common=50, ratio=50, length=5)
+        # «Selten» ist an 12 Bänden bestimmt (5 bzw. 3 Stellen) und wächst mit: sonst fällt eine Verlesung, die in jedem
+        # zweiten Band vorkommt («Bepstr.»), mit jedem neuen Band eher aus der Berichtigung, auch in den alten Bänden
+        self.street = rare_to_common(street, rare=scaled(5, len(volumes)), common=50, ratio=50, length=5)
         # im ganzen Text (zweite Adresse) nur, was kein Familienname ist: Wyder/Wyler, Gruner/Grüner
         self.street_text = {w: good for w, good in self.street.items() if names[w] < 2}
-        self.job = rare_to_common(job, rare=3, common=40, ratio=40, length=8)
+        self.job = rare_to_common(job, rare=scaled(3, len(volumes)), common=40, ratio=40, length=8)
 
     def join(self, s: str) -> str:
         """Leerzeichen und Trennstriche im Wort entfernen."""
         return self.join_hyphen(self.join_space(s))
 
     def join_space(self, s: str) -> str:
-        s = SPACE_STREET.sub(r"\1\2", s)
+        s = SPACE_STREET.sub(r"\1\2", s).replace("Zeughaus verwaltung", "Zeughausverwaltung")
 
         def one(m: re.Match) -> str:
             a, b = m.groups()
@@ -132,6 +140,11 @@ def near(a: str, b: str) -> bool:
 SPELLING = str.maketrans("ckzäéèê", "cccaeee")   # Secretär/Sekretär, Specialarzt/Spezialarzt: Schreibweise, keine Verlesung
 
 UMLAUT = str.maketrans("äöü", "aou")
+
+
+def scaled(rare: int, volumes: int) -> int:
+    """Grenze für «selten», bei mehr als 12 Bänden im gleichen Verhältnis grösser (aufgerundet)."""
+    return max(rare, -(-rare * volumes // 12))
 
 
 def rare_to_common(n: Counter, rare: int, common: int, ratio: int, length: int) -> dict[str, str]:
@@ -255,7 +268,7 @@ def fix(r: dict, voc: Vocabulary) -> dict:
     al = r["alliance_name"]
     if al and r["dash_prefix"] == "1" and r["text"].strip() and re.split(r"[-\s]+", al.strip())[-1] not in r["text"]:
         m = OWN_ALLIANCE.match(r["text"])        # «— Mathys, Karl»: Bindestrich vor dem Allianznamen nicht gelesen
-        r["alliance_name"] = m.group(2) if m and (m.group(1) or voc.forename[m.group(2)] < 3) else ""
+        r["alliance_name"] = m.group(2) if m and (m.group(1) or voc.forename[m.group(2)] < voc.few) else ""
         flag(r, "korr_allianz")
     return r
 

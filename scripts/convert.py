@@ -85,7 +85,7 @@ SECTIONS = {
     "1895": [("einwohner", 134, 317), ("berufe", 318, 390)],  # 391–392 auswärtige Geschäftsfirmen
     "1896s": [("einwohner", 11, 209)],  # Supplement
     "1897": [("einwohner", 133, 352), ("berufe", 353, 434)],
-    # "1899": [("einwohner", 146, 359), ("berufe", 360, 446)],  zurückgestellt 15.12.2026: zwei Stichproben 61 und 62 von 80 (77 %)
+    "1899": [("einwohner", 146, 359), ("berufe", 360, 446)],  # 62 von 80 (77 %), unter der Schwelle; übernommen auf Entscheid von Tobias (16.12.2026)
     "1901": [("einwohner", 155, 409), ("berufe", 413, 523)],
     "1883": [("einwohner", 83, 192), ("berufe", 193, 246)],
     "1900": [("einwohner", 142, 385), ("berufe", 386, 491)],

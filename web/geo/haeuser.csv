@@ -7094,7 +7094,7 @@ entry_id,street_1882,no,match,how,lat,lon,precision,old,frueh,frueh_ids
 1883-einwohner-188-091,Marktgasse,54,haus,genau,46.948632,7.444282,nach alten Nachbarnummern im Quartier,gelb 33 a/b,14,1810-p098-L005;1810-p119-L013;1822-p018-L010;1822-p040-L015;1822-p057-L024
 1883-einwohner-188-092,Brunngasse,48,haus,genau,46.949221,7.448956,nach alten Nachbarnummern im Quartier,grün 27,4,1836-p064-L010;1836-p115-L032;1839-p473-L007;1839-p493-L041
 1883-einwohner-189-001,Jurastrasse,55,haus_ohne_punkt,genau,46.958018,7.444108,Mittelpunkt der Strasse,Lorraine-Quartier 76 a,,
-1883-einwohner-189-002,Schwanengasse,4,haus,aehnlich,46.946892,7.438698,genau,rot 190 d,5,1836-p101-L021;1836-p114-L044;1836-p122-L053;1848-p071-L008;1848-p120-L005
+1883-einwohner-189-002,Schwanengasse,4,haus,genau,46.946892,7.438698,genau,rot 190 d,5,1836-p101-L021;1836-p114-L044;1836-p122-L053;1848-p071-L008;1848-p120-L005
 1883-einwohner-189-003,Marktgasse,19,haus,genau,46.947448,7.446189,nach alten Nachbarnummern im Quartier,gelb 71,10,1810-p105-L020;1810-p119-L014;1822-p010-L005;1822-p018-L026;1822-p022-L027
 1883-einwohner-189-004,Engestrasse,57,haus,genau,46.961394,7.439265,genau,Länggass-Drittel 236 c,1,1836-p053-L048
 1883-einwohner-189-005,Speichergasse,4,haus,genau,46.950259,7.44301,genau,rot 4 a,5,1836-p058-L002;1836-p085-L041;1836-p091-L027;1836-p121-L041;1848-p118-L016
@@ -11047,7 +11047,7 @@ entry_id,street_1882,no,match,how,lat,lon,precision,old,frueh,frueh_ids
 1900-einwohner-218-033,Elfenauweg,,strasse,genau,46.937373,7.467072,Mittelpunkt der Strasse,,,
 1900-einwohner-218-034,Murtenstrasse,26,haus,genau,46.948888,7.413735,zwischen Nachbarnummern,Länggass-Drittel 184 f,,
 1900-einwohner-218-035,Murtenstrasse,26,haus,genau,46.948888,7.413735,zwischen Nachbarnummern,Länggass-Drittel 184 f,,
-1900-einwohner-218-036,Erlachstrasse,,strasse,abkuerzung,46.951403,7.434235,Mittelpunkt der Strasse,,,
+1900-einwohner-218-036,Erlachstrasse,,strasse,genau,46.951403,7.434235,Mittelpunkt der Strasse,,,
 1900-einwohner-218-039,Läuferplatz,8,haus,genau,46.949747,7.457451,genau,weiss 227 b,,
 1900-einwohner-218-041,Gesellschaftsstrasse,33,haus,genau,46.953365,7.435012,genau,Länggass-Drittel 215 c,,
 1900-einwohner-218-042,Gerechtigkeitsgasse,20,haus,genau,46.948723,7.455342,zwischen Nachbarnummern,weiss 73,5,1822-p067-L011;1836-p089-L032;1839-p498-L011;1848-p036-L009;1848-p115-L010
@@ -28343,7 +28343,7 @@ entry_id,street_1882,no,match,how,lat,lon,precision,old,frueh,frueh_ids
 1900-berufe-479-040,Gerbergasse,31,haus,genau,46.947292,7.456683,genau,schwarz 110 b,2,1836-p057-L014;1839-p502-L042
 1900-berufe-479-041,Sulgeneckstrasse,,strasse,genau,46.943024,7.438406,Mittelpunkt der Strasse,,,
 1900-berufe-479-042,Holligenstrasse,,strasse,genau,46.942679,7.418547,Mittelpunkt der Strasse,,,
-1900-berufe-479-043,Burgerenzielweg,27,haus,abkuerzung,46.942564,7.469245,nächste Nummer derselben Seite,Schosshalden-Drittel 68,2,1836-p105-L042;1839-p489-L037
+1900-berufe-479-043,Burgerenzielweg,27,haus,genau,46.942564,7.469245,nächste Nummer derselben Seite,Schosshalden-Drittel 68,2,1836-p105-L042;1839-p489-L037
 1900-berufe-479-044,Brunngasse,17,haus,genau,46.948872,7.4502,nach alten Nachbarnummern im Quartier,grün 1 c,14,1822-p031-L013;1822-p056-L013;1836-p049-L042;1836-p066-L022;1836-p091-L052
 1900-berufe-479-045,Freiburgerstrasse,,strasse,abkuerzung,46.940719,7.406838,Mittelpunkt der Strasse,,,
 1900-berufe-479-046,Quartiergasse,17,haus,genau,46.958052,7.445692,genau,Lorraine-Quartier 157,,

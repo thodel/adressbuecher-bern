@@ -1,0 +1,81 @@
+nr,entry_id,page,text,voll_korrekt,fehler,getrennt,bemerkung
+1,1899-berufe-401-007,401,"Meyer-Hofer, B., Metzgergasse 55",ja,,,
+2,1899-einwohner-342-018,342,"— Jak., Commis, Längg., Bühlstr. 22",ja,,,
+3,1899-einwohner-164-060,164,"Blunier, Joh., Korbacher, Altenbergstrasse 104",nein,"beruf: gelesen Korbacher, Druck Korbmacher",,
+4,1899-berufe-381-036,381,"Jaussi, S., Holligenstrasse 35",ja,,,
+5,1899-einwohner-330-005,330,"Stutz, J., Zwirnerei, Hanf- u. Drahtseiler., Ostermundigenstr. 64 u. Spitalackerstrasse 49",nein,"strasse/hausnummer: gelesen «Ostermundigenstr. 64 u. Spitalackerstrasse» / 49, Druck Ostermundigenstr. 64 (und Spitalackerstrasse 49); Hausnummer der ersten Adresse im Strassenfeld",,Text richtig gelesen
+6,1899-einwohner-282-049,282,"— Jos. Aug., Vater, Zimmermeister, Aeuss. Enge, Reichenbachstrasse 4",ja,,,«Vater» steht im Feld civil_status
+7,1899-einwohner-159-035,159,"Bernische Maschinen-Strickschule, Matte, Wasserwerksgasse 14",nein,"familienname/allianzname: gelesen Bernische Maschinen / Strickschule, Druck Bernische Maschinen-Strickschule (Institution); strasse: gelesen Wasserwerksgasse, Druck Wasserwerkgasse",,
+8,1899-berufe-446-064,446,"Kummer, R. u. E., Oberwangen",ja,,,Ort Oberwangen nur in text
+9,1899-einwohner-358-036,358,"☎ — Peter, Käshändler, Lorr., Ulmenw. 5",ja,,,
+10,1899-berufe-435-020,435,"Pfästerer, Georg, Speichergasse 13",nein,"familienname: gelesen Pfästerer, Druck Pflästerer",,
+11,1899-einwohner-349-068,349,"— Fried. R., Magazinier, Könizstr. 6, (Insel scheuer)",ja,,,
+12,1899-einwohner-150-044,150,"— -Steck, G., Lehrer a. d. Friedbühlschule, Organist a. d. franz. Kirche, Stadtbachstr. 36",ja,,,
+13,1899-berufe-419-098,419,"Häfeli-Hauri, Johanna, Länggassstr. 44",ja,,,
+14,1899-berufe-444-006,444,"Dasen-Linsmayer, Fr., zum Café „Berna“, Schauplatzgasse 33",ja,,,
+15,1899-einwohner-264-035,264,"— M., Bauunternehmer, Sulgeneckstrasse 58 b",ja,,,
+16,1899-einwohner-227-034,227,"— Ferd., Lehrer der Mädchensekund.-Schule, Längg., Falkenhöheweg 16",ja,,,
+17,1899-einwohner-327-024,327,"— Joh. Konr., Sekret. d. Betriebskontrolle d. J. S., Längg., Bühlstr. 38",ja,,,
+18,1899-berufe-432-059,432,"Dubler, Frau (Möbel), Brunngasse 48",ja,,,
+19,1899-berufe-366-037,366,"Sommer, Fr., Wyler, Breitfeldstrasse 48",ja,,,
+20,1899-berufe-409-012,409,"Nissen-Schneiter, Marktgasse 19",ja,,,
+21,1899-einwohner-323-038,323,"— & Gfeller, Kohlenhandlung en gros, Bureau: Lorrainestr. 4, Lagerhaus: Lorrainestrasse 71a",ja,,zweite_adresse,Lagerhaus Lorrainestrasse 71a nur in text; Firma & Gfeller nur in text
+22,1899-einwohner-314-024,314,"— -Wahlen, M., Wwe., Bundesrain 16",ja,,,
+23,1899-berufe-404-078,404,"Barfuss, F., Spitalgasse 14 I",ja,,telefon,"Hörerzeichen gedruckt, phone_flag leer; Stockwerk I nur in text"
+24,1899-einwohner-211-054,211,"— Paul, jun., Buchhalter, Neubrückstrasse 3",ja,,,
+25,1899-berufe-435-058,435,"Mandowsky, A., Marktgasse 6",ja,,telefon,"Hörerzeichen gedruckt, phone_flag leer"
+26,1899-einwohner-346-009,346,"— Fr., Schneider, Lorr., Ulmenweg 13",ja,,,
+27,1899-einwohner-299-026,299,"— Sam., Holzhauer, Aarbergerg. 15",ja,,,
+28,1899-einwohner-287-067,287,"Rebold-Galerie, Kramgasse 10 u. Metzgergasse 7",nein,"familienname/allianzname: gelesen Rebold / Galerie, Druck Rebold-Galerie (Gebäude)",,
+29,1899-einwohner-200-044,200,"— Brasilianische, Bundesgasse 34",ja,,,
+30,1899-einwohner-214-055,214,"— -Stauffer, Anna, Privatiere, Papiermühlestrasse 67 a",ja,,,
+31,1899-einwohner-215-023,215,"— Marie, Frau, Damenschneiderin, Marzili, Brückenstrasse 6",ja,,,
+32,1899-berufe-367-032,367,"Schweizer, Sam., Hôtelg. 4 u. 8",ja,,telefon,"Hörerzeichen gedruckt, phone_flag leer"
+33,1899-einwohner-340-007,340,"— Friedr., Redaktor der Schweiz. Depeschenagentur, Stadtb., Finkenrain 5",ja,,,
+34,1899-einwohner-350-058,350,"— Wyler & Wilhelm, Bau- u. Möbelschreinerei, Glaser ei, Länggasse, Neubrückstrasse 21",ja,,,"Firma Wyler & Wilhelm nur in text; Leerzeichen «Glaser ei», Druck Glaserei"
+35,1899-einwohner-288-034,288,"Reinhard, Ernst, Mercerie- u. Quincailleriehdlg. (en gros), Ryffigssch. 8",nein,"strasse: gelesen Ryffigssch, Druck Ryffligssch.",,
+36,1899-berufe-439-028,439,"Schneider, B., Wwe., Matte, Badgasse 57",nein,"familienname: gelesen Schneider, Druck Schneiter",,
+37,1899-einwohner-167-008,167,"— F., Sekretär d. Oberpostdirektion, Länggasse, Frohbergweg 16",ja,,,
+38,1899-einwohner-151-011,151,"— Anna Lse., Amme, Beundenfeld, Militärstrasse 42",ja,,,
+39,1899-einwohner-272-037,272,"— Chr., Schreinermstr., Kirchgasse 22",ja,,,
+40,1899-einwohner-357-015,357,"— Emil, Kondukt., Längg., Sodw. 11",ja,,,
+41,1899-einwohner-315-023,315,"Schweizerhof, Hôtel mit Café (Ed. Wagner-Wenger), Aeuss. Bollw. 11",nein,"vorname: gelesen Ed. Wagner-Wenger, Druck nennt ihn als Inhaber des Hôtels Schweizerhof; kein Vorname",telefon,"Hörerzeichen gedruckt, phone_flag leer"
+42,1899-einwohner-295-038,295,"Roy, Jul., Bereiter, Wyler, Rodtmattweg 52 a",ja,,,
+43,1899-einwohner-284-012,284,"— -Benteli, M., Wwe., Privat., Mattenhof, Schwarzhornstrasse 53a",nein,"strasse: gelesen Schwarzhornstrasse, Druck Schwarzthorstrasse",,
+44,1899-einwohner-252-039,252,"— -Jeker, B., Theater-Garderobe- u. Festdekorationen-Händler u. -Vermieter, Zeughausg. 11 u. Predigergasse 3, I. (alte Kaserne)",ja,,zweite_adresse,"Predigergasse 3, I. nur in text"
+45,1899-einwohner-149-060,149,"Andergon, Ant., Oberlokomotivführer, Länggasse, Zähringerstrasse 20.",ja,,,
+46,1899-einwohner-209-014,209,"— -Gygax, Ros., Privat., Lorrainestr. 34",ja,,,
+47,1899-einwohner-264-037,264,"— Rud., Schuhmacher, Längg., Gesellschaftsstrasse 35",ja,,,
+48,1899-einwohner-224-007,224,"— & Cie., Buchhandl. (☎ Hans Körber), Kramgasse 78",nein,"vorname: gelesen & Cie, Druck Firmenzusatz; kein Vorname",,"Auslegungsfall: & Cie. steht im falschen Feld, nicht nur in text. Hörerzeichen im Druck vor Hans Körber, nicht vor dem «—»"
+49,1899-einwohner-148-046,148,"— Joh., Magazinier, Mattenh., Brunnhofweg 11",ja,,,
+50,1899-einwohner-257-047,257,"— Hofer, Emil (in Fa. ☎ Gebr. Lüscher), Kirchenfeld, Feldeckweg 6",nein,"allianzname/vorname: gelesen leer / Hofer, Emil, Druck -Hofer / Emil",telefon,"Hörerzeichen gedruckt, phone_flag leer"
+51,1899-berufe-399-027,399,"Kuhn, J., Aeuss. Bollwerk 5 a",ja,,telefon,"Hörerzeichen gedruckt, phone_flag leer"
+52,1899-berufe-395-028,395,"Bühlmann, Marie, Brunngasse 42",ja,,,
+53,1899-einwohner-281-053,281,"Paul, E., Maler, Matte, Schifflaube 2",ja,,,
+54,1899-einwohner-344-036,344,"— K., Schuhm., Matte, Schifflaube 24",unklar,,,"Familienname im Druck am ehesten «Wegmülier» (i oder beschädigtes l), gelesen Wegmüller; übrige Felder stimmen"
+55,1899-einwohner-218-045,218,"Hiller-Treier, Frau, Kaffee- und Küchliwirtschaft, Länggasse, Frohbergweg 8",ja,,,
+56,1899-einwohner-150-041,150,"— K., Buchbinder, Kesslerg. 2",ja,,,
+57,1899-einwohner-312-065,312,"— Fr., Dachdecker, Lorr., Jurastr. 51",ja,,,
+58,1899-einwohner-308-049,308,"— Albrecht, Metzgermeister, Mattenhof, Könizstrasse 44",ja,,,
+59,1899-einwohner-263-016,263,"— Gottfr., Fuhrmann, Matte, Wasserwerkstrasse 8",ja,,,
+60,1899-einwohner-225-027,225,"— -Zurbrügg, Bertha, Seidengeschäft, Spitalgasse 22 I",ja,,,Stockwerk I nur in text
+61,1899-einwohner-356-059,356,"- J. J., Ingenieur, Mattenhof, Seilerstrasse 10",ja,,,
+62,1899-einwohner-193-036,193,"Frauenarbeitsschule Bern, Postgasse 14",ja,,,
+63,1899-einwohner-160-012,160,"☎ — Martha, Frl., Lehrerin f. Piano- u. Mandolinen-Unterricht (Unt. Beaumontweg 8a), Bundesgasse 36",ja,,zweite_adresse,(Unt. Beaumontweg 8a) nur in text
+64,1899-berufe-393-056,393,"Moos, G., Kirchgasse 22",nein,"rubrik: gelesen Colonial- und Spezerewarenhandlungen, Druck Kolonial- und Spezereiwarenhandlungen",,"Auslegungsfall: richtige Rubrik, aber verlesen; alle anderen Felder stimmen"
+65,1899-einwohner-190-051,190,"— Frau, Wascherei, Marzili, Weiherg. 6",ja,,,
+66,1899-einwohner-236-028,236,"Kern, Joh., Sekretär d. Waffenchefs der Kavallerie, Mattenhof, Schwarzenburgstrasse 22",ja,,,
+67,1899-berufe-369-015,369,"Hirt, Ad., Holligen, Freiburgstrasse 68",ja,,telefon,"Hörerzeichen gedruckt, phone_flag leer"
+68,1899-berufe-410-039,410,"Pension Villa Frey (P. Schönenberger), Mattenh., Schwarzthorstrasse 71",ja,,telefon,"Hörerzeichen gedruckt, phone_flag leer; Inhaber P. Schönenberger nur in text"
+69,1899-einwohner-181-045,181,"— -Bürki, M., Witwe, Glätterin, Aarbergergasse 26",ja,,,
+70,1899-berufe-376-050,376,"Hirs, Hch., Aarbergerg. 20 u. Speichergasse 17 (siehe Textseite, pag. 129)",ja,,zweite_adresse,Speichergasse 17 nur in text
+71,1899-einwohner-183-047,183,"— -Hiltbrand, Frau, Privatière, Länggasse, Bühlstr. 42",ja,,,
+72,1899-berufe-414-020,414,"Ringier, E. (en gros), Amthausg. 3",ja,,,
+73,1899-berufe-373-028,373,"Bolliger, C., Waisenhauspl. 4",ja,,,
+74,1899-berufe-362-025,362,"Bürgi, Fr. Erlachstrasse 16 a",ja,,telefon,"Hörerzeichen gedruckt, phone_flag leer"
+75,1899-einwohner-318-002,318,"☎ — Comp., Nähmaschinendepot, Bärenplatz 21",nein,"beruf: gelesen «Comp., Nähmaschinendepot», Druck Comp. als Firmenzusatz zu Singer; Beruf nur Nähmaschinendepot",,Auslegungsfall: Firmenzusatz im falschen Feld
+76,1899-einwohner-199-070,199,"— Rothenbühler, El., Wwe., Langmauerweg 17",nein,"strasse: gelesen Langmauerweg, Druck Langnauerweg",,Druckfehler still verbessert
+77,1899-einwohner-190-026,190,"— -Korporal Lanz, Weissenbühlweg 46",nein,"familienname/vorname: gelesen Feuerwehr-Kommandant Ernst Kuenzi / Lanz, Druck Feuerwehr-Korporal Lanz; Name vom Haupteintrag (dort Küenzi) geerbt",telefon,"Hörerzeichen gedruckt, phone_flag leer"
+78,1899-berufe-395-037,395,"Hürst-Wildbolz, Soph., Herrengasse 17",nein,"rubrik: gelesen Küfer und Kübler, Druck Krankenwärter und -Wärterinnen",,
+79,1899-berufe-376-004,376,"Küpper, Ed., Marktgasse 23",nein,"familienname: gelesen Küpper, Druck Küpfer",telefon,"Hörerzeichen gedruckt, phone_flag leer"
+80,1899-berufe-418-111,418,"Wyss, Joh., Junkerngasse 26",ja,,,

@@ -3392,7 +3392,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1891-berufe-342-077,1891,342,berufe,77,77,person,,0,Corbet,,,,F. Isid,,,,,,,1,,Waisenhausplatz,19,,Schleifer.,"qwen3.8-27b, Bild 2x",high,,"Corbet, F. Isid., Waisenhausplatz 19",Bern,
 1891-berufe-342-078,1891,342,berufe,78,78,firma,,0,Dupraz,,,,Gebr,,,,,,,1,,Metzgerg,67,,Schleifer.,"qwen3.8-27b, Bild 2x",high,,"Dupraz, Gebr., Metzgerg. 67",Bern,
 1891-berufe-342-079,1891,342,berufe,79,79,person,,0,Feller,,,,Ed,,,,Feinschleifer,,,1,,"Lorraine, Polygonweg",11,,Schleifer.,"qwen3.8-27b, Bild 2x",high,,"Feller, Ed. (Feinschleifer), Lorraine, Polygonweg 11",Bern,
-1891-berufe-343-001,1891,343,berufe,1,1,person,,0,Klöpfer,,,,C. G,,,,Feinschleiferei,,,1,,Schwamengasse,11,,Schleifer.,"qwen3.8-27b, Bild 2x",medium,,"Klöpfer, C. G. (Feinschleiferei), Schwamengasse 11",Bern,street_rare;heading_carried
+1891-berufe-343-001,1891,343,berufe,1,1,person,,0,Klöpfer,,,,C. G,,,,Feinschleiferei,,,1,,Schwanengasse,11,,Schleifer.,"qwen3.8-27b, Bild 2x",medium,,"Klöpfer, C. G. (Feinschleiferei), Schwanengasse 11",Bern,street_rare;heading_carried;korr_strasse
 1891-berufe-343-002,1891,343,berufe,2,2,firma,,0,Küenzi,,,,Joh,,,,,,,1,,Wasserwerksgasse,21,,Schleifer.,"qwen3.8-27b, Bild 2x",high,,"Küenzi & Sohn, Joh., Matte, Wasserwerksgasse 21",Bern,heading_carried
 1891-berufe-343-003,1891,343,berufe,3,3,firma,,0,Küenzi,,,,Sam,,,,,,,1,,Wasserwerksgasse,14,,Schleifer.,"qwen3.8-27b, Bild 2x",high,,"Küenzi & Söhne, Sam., Matte, Wasserwerksgasse 14",Bern,heading_carried
 1891-berufe-343-004,1891,343,berufe,4,4,person,,0,Monge,,,,Jules,,,,,,,1,,Waisenhauspl,19,,Schleifer.,"qwen3.8-27b, Bild 2x",high,,"Monge, Jules, Waisenhauspl. 19, neben dem Waaghaus",Bern,heading_carried

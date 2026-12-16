@@ -19,6 +19,16 @@ VOC = antiqua.Vocabulary([
     + [row("Wyder, A., Kramgasse 1", surname="Wyder", street="Wyder")] * 3])
 
 
+class Grenzen(unittest.TestCase):
+    def test_selten_waechst_mit_den_baenden(self):
+        """Eine Verlesung in jedem zweiten Band bleibt selten, auch wenn Bände dazukommen («Bepstr.» mit 1899)."""
+        self.assertEqual([antiqua.scaled(5, n) for n in (1, 12, 13, 24)], [5, 5, 6, 10])
+        band = [row("Meier, A., Belpstrasse 1", street="Belpstrasse")] * 60
+        fehler = [row("Meier, B., Bepstrasse 2", street="Bepstrasse")]
+        voc = antiqua.Vocabulary([band + fehler if i < 6 else band for i in range(13)])
+        self.assertEqual(voc.street.get("Bepstrasse"), "Belpstrasse")
+
+
 class Fix(unittest.TestCase):
     def fix(self, text, **kw):
         return antiqua.fix(row(text, **kw), VOC)

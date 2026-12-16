@@ -6238,7 +6238,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1900-berufe-479-040,1900,479,berufe,40,40,person,,0,Rickli,,,,G,,,,,,,1,,Gerbergasse,31,,Wagnermeister.,"qwen3.8-27b, Bild 2x",high,,"Rickli, G., Matte, Gerbergasse 31",Bern,
 1900-berufe-479-041,1900,479,berufe,41,41,person,,0,Schneider,,Burkhardt,,K,,,,,,,1,,Sulgeneckstrasse,56,,Waschanstalten.,"qwen3.8-27b, Bild 2x",high,,"Schneider-Burkhardt, K., Sulgeneckstrasse 56",Bern,
 1900-berufe-479-042,1900,479,berufe,42,42,person,,0,Stettler,,,,Fr,,,,,,,1,,Holligenstrasse,30 a,,Waschanstalten.,"qwen3.8-27b, Bild 2x",high,,"Stettler, Fr., Holligenstrasse 30 a",Bern,
-1900-berufe-479-043,1900,479,berufe,43,43,person,,0,Stettler,,,,Joh. Ulr,,,,,,,1,,Burgrenzielweg,27,,Waschanstalten.,"qwen3.8-27b, Bild 2x",medium,,"Stettler, Joh. Ulr., Schosshalde, Burgrenzielweg 27",Bern,street_rare
+1900-berufe-479-043,1900,479,berufe,43,43,person,,0,Stettler,,,,Joh. Ulr,,,,,,,1,,Burgerenzielweg,27,,Waschanstalten.,"qwen3.8-27b, Bild 2x",medium,,"Stettler, Joh. Ulr., Schosshalde, Burgerenzielweg 27",Bern,street_rare;korr_strasse
 1900-berufe-479-044,1900,479,berufe,44,44,person,,0,Wahli,,,,Rob,,,,,,,1,,Brunngasse,17,,Waschanstalten.,"qwen3.8-27b, Bild 2x",high,,"Wahli, Rob., Brunngasse 17",Bern,korr_strasse
 1900-berufe-479-045,1900,479,berufe,45,45,person,,0,Wehrli,,,,Hans,,,,,,,1,,Freie Strasse,13 a,,Waschanstalten.,"qwen3.8-27b, Bild 2x",high,,"Wehrli, Hans, Längg., Freie Strasse 13 a",Bern,
 1900-berufe-479-046,1900,479,berufe,46,46,person,,0,Zimmerli,,,,Gottfr,,,,,,,1,,Quartierg,17,,Waschanstalten.,"qwen3.8-27b, Bild 2x",high,,"Zimmerli, Gottfr., Lorraine, Quartierg. 17",Bern,

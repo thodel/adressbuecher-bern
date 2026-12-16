@@ -2270,7 +2270,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1891-einwohner-154-027,1891,154,einwohner,27,27,person,,1,Erb,1,,,Gust. Ad,,,,Schreiner,,,1,,Muesmattstrasse,39,,,"qwen3.8-27b, Bild 2x",high,,"— Gust. Ad., Schreiner, Längg., Muesmattstrasse 39",Bern,
 1891-einwohner-154-028,1891,154,einwohner,28,28,person,,1,Erb,1,,,Marie,,Wwe.,,,Stalden,,1,,Läuferpl,11,,,"qwen3.8-27b, Bild 2x",high,,"— Marie, Wwe., Stalden, Läuferpl. 11",Bern,korr_leerzeichen
 1891-einwohner-154-029,1891,154,einwohner,29,29,person,,0,Erhard,,Halder,,G. A,,,,Gypser u. Maler,,,1,,Marktgasse,7,,,"qwen3.8-27b, Bild 2x",high,,"Erhard-Halder, G. A., Gypser u. Maler, Marktgasse 7",Bern,
-1891-einwohner-154-030,1891,154,einwohner,30,30,person,,0,Eris mann,,,,W,,,,Schreiner,,,1,,Nydeckhof,23,,,"qwen3.8-27b, Bild 2x",high,,"Eris mann, W., Schreiner, Nydeckhof 23",Bern,
+1891-einwohner-154-030,1891,154,einwohner,30,30,person,,0,Erismann,,,,W,,,,Schreiner,,,1,,Nydeckhof,23,,,"qwen3.8-27b, Bild 2x",high,,"Erismann, W., Schreiner, Nydeckhof 23",Bern,korr_leerzeichen
 1891-einwohner-154-031,1891,154,einwohner,31,31,person,,0,v. Erlach,,,,Edg,,,,eidg. Beamter,,,1,,Mattenhofstrasse,16,,,"qwen3.8-27b, Bild 2x",high,,"v. Erlach, Edg., eidg. Beamter, Mattenhofstrasse 16",Bern,
 1891-einwohner-154-032,1891,154,einwohner,32,32,person,,1,v. Erlach,1,v. May,,G,,,,Ingenieur,,,1,,Muristr,1,,,"qwen3.8-27b, Bild 2x",high,,"— -v. May, G., Ingenieur, Muristr. 1 (Liebegg)",Bern,
 1891-einwohner-154-033,1891,154,einwohner,33,33,person,,1,v. Erlach,1,v. Steiger,,R,Oberst,,,Gutsbesitzer,,,1,,Junkerngasse,49,,,"qwen3.8-27b, Bild 2x",high,,"— -v. Steiger, R., Oberst, Gutsbesitzer, Junkerngasse 49 und Schwand bei Münsingen",Bern,
@@ -4957,7 +4957,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1891-einwohner-193-024,1891,193,einwohner,24,24,firma,,0,Kaiser,,,,A,Dr.,,,Apotheker,,,1,,Gesellschaftsstr,36,,K.,"qwen3.8-27b, Bild 2x",high,,"Kaiser, A., Dr., Apotheker, Längg., Gesellschaftsstr. 36",Bern,
 1891-einwohner-193-025,1891,193,einwohner,25,25,person,,1,Kaiser,1,,,E,,,,Sprachlehrerin,,,1,,Schanzeneckstr,7,,K.,"qwen3.8-27b, Bild 2x",high,,"— E., Sprachlehrerin, Schanzeneckstr. 7",Bern,
 1891-einwohner-193-026,1891,193,einwohner,26,26,person,,1,Kaiser,1,,,Fr,,,,Coiffeur,,,1,,Zeughausgasse,16,,K.,"qwen3.8-27b, Bild 2x",high,,"— Fr., Coiffeur (Brunng. 68), Zeughausgasse 16 u. Kornhausplatz 4",Bern,
-1891-einwohner-193-027,1891,193,einwohner,27,27,person,,1,Kaiser,1,,,Fr,,,,Postkondukteur,,,1,,Waisenhhpl,6,,K.,"qwen3.8-27b, Bild 2x",medium,,"— Fr., Postkondukteur, Waisenhhpl. 6",Bern,street_rare
+1891-einwohner-193-027,1891,193,einwohner,27,27,person,,1,Kaiser,1,,,Fr,,,,Postkondukteur,,,1,,Waisenhspl,6,,K.,"qwen3.8-27b, Bild 2x",medium,,"— Fr., Postkondukteur, Waisenhspl. 6",Bern,street_rare;korr_strasse
 1891-einwohner-193-028,1891,193,einwohner,28,28,person,,1,Kaiser,1,,,Frz. Lud,,,,Commis,,,1,,Amthausgasse,1,,K.,"qwen3.8-27b, Bild 2x",high,,"— Frz. Lud., Commis, Amthausgasse 1",Bern,
 1891-einwohner-193-029,1891,193,einwohner,29,29,person,,1,Kaiser,1,,,Jak,Dr.,,,eidg. Archivar,,,1,,Gerechtigkeitsgasse,61,,K.,"qwen3.8-27b, Bild 2x",high,,"— Jak., Dr., eidg. Archivar, Gerechtigkeitsgasse 61",Bern,
 1891-einwohner-193-030,1891,193,einwohner,30,30,person,,1,Kaiser,1,,,Louis,,,,Auswanderungsagentur,,,1,,Spitalg,23,,K.,"qwen3.8-27b, Bild 2x",high,,"— Louis, Auswanderungsagentur in Basel; Vertreter: HH. R. v. Bergen, Notar, Spitalg. 23 u. Friedr. Kunz, Käfichgässchen 26",Bern,korr_strasse
@@ -5171,7 +5171,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1891-einwohner-196-018,1891,196,einwohner,18,18,person,,1,Kilchenmann,1,,,K,,,,Posamenter,,,1,,Altenbergstr,14,,,"qwen3.8-27b, Bild 2x",high,,"— K., Posamenter, Altenbergstr. 14",Bern,
 1891-einwohner-196-019,1891,196,einwohner,19,19,person,,0,Kilian,,,,,Reg.-R.,Wwe. d.,,,,,1,,Christoffelg,3,,,"qwen3.8-27b, Bild 2x",high,,"Kilian, Wwe. d. Reg.-R., Christoffelg. 3",Bern,
 1891-einwohner-196-020,1891,196,einwohner,20,20,person,,0,Kinder,,Krippen,,,,,,,,,1,,Münzgraben,13,,,"qwen3.8-27b, Bild 2x",medium,,"Kinder-Krippen: Münzgraben 13, Lorrainestr. 15 u. Länggasse 74",Bern,surname_split
-1891-einwohner-196-021,1891,196,einwohner,21,21,person,,1,Kinder,,,,,,,,Spital,,,1,,Gerechtigkeitsg,60,1,,"qwen3.8-27b, Bild 2x",medium,,"☎ — -Spital, Gerechtigkeitsg. 60",Bern,surname_split;telefonzeichen;korr_allianz
+1891-einwohner-196-021,1891,196,einwohner,21,21,person,,1,Kinder,,Spital,,,,,,Spital,,,1,,Gerechtigkeitsg,60,1,,"qwen3.8-27b, Bild 2x",medium,,"☎ — -Spital, Gerechtigkeitsg. 60",Bern,surname_split;telefonzeichen;korr_allianz
 1891-einwohner-196-022,1891,196,einwohner,22,22,person,,0,Kindler,,,,Alfr,,,,Instruktor,,,1,,Marktg,32,,,"qwen3.8-27b, Bild 2x",high,,"Kindler, Alfr., Instruktor, Marktg. 32",Bern,
 1891-einwohner-196-023,1891,196,einwohner,23,23,person,,1,Kindler,1,,,El,,Frl.,,Placierin,,,1,,Aarbergerg,13,,,"qwen3.8-27b, Bild 2x",high,,"— El., Frl., Placierin, Aarbergerg. 13",Bern,korr_strasse
 1891-einwohner-196-024,1891,196,einwohner,24,24,person,,1,Kindler,1,,,Hans,,,,Commis,,,1,,Marktgasse,32,,,"qwen3.8-27b, Bild 2x",high,,"— Hans, Commis, Marktgasse 32",Bern,
