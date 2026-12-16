@@ -7045,317 +7045,523 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1905-einwohner-423-027,geprüft,Karl Zingg,1861–1944,023128,Q110572391,108024557X,,hls,"bestätigt: Arbeitersekretär, Gewerkschafter, gestorben in Bern"
 1905-einwohner-423-051,geprüft,Hans Zölly,1880–1950,031724,Q78076064,1046849867,Geodät|géodésiste|ingénieur civil|Bauingenieur,hls,"bestätigt: Ingenieur der Landestopografie, seltener Name"
 1905-einwohner-425-020,geprüft,Gertrud Züricher,1871–1956,012432,Q15450549,1045656801,folkloriste|Volkskundler|Künstler|artiste|enseignant ou enseignante|Lehrer,hls,bestätigt: Lehrerin an der Mädchenschule Bern ab 1896
-1906-berufe-421-009,wahrscheinlich,Henri Carrière,1865–1941,031841,Q112322920,1068159588,Politik|Arzt,hls,
-1906-berufe-421-017,wahrscheinlich,Eugénie Dutoit,1867–1933,009018,Q78076534,1062529952,Soziale Bewegungen|enseignant ou enseignante,hls,
+1906-berufe-421-007,geprüft,Emil Bürgi,1872–1947,014309,Q22582844,117142778,pharmacologue|Pharmakologe|Chemiker|chimiste|poète ou poétesse|Dichter,hls,"bestätigt: Arzt, Privatdozent und Professor für Pharmakologie"
+1906-berufe-421-009,geprüft,Henri Carrière,1865–1941,031841,Q112322920,1068159588,médecin|Arzt,hls,"bestätigt: Arzt, Adjunkt des eidgenössischen Gesundheitsamts ab 1894"
 1906-berufe-421-027,wahrscheinlich,Hans Guggisberg,1880–1977,,Q15447336,141866136,Hochschullehrer,wikidata,
+1906-berufe-422-004,geprüft,Josef Jadassohn,1863–1936,014421,Q84945,117610674,dermatologue|Dermatologe|Hochschullehrer|professeur d'université|Arzt|médecin,hls,bestätigt: Direktor der Universitätsklinik für Hautkrankheiten
+1906-berufe-422-008,geprüft,Albert Kocher,1872–1941,027737,Q55844417,122222431,chirurgien ou chirurgienne|Chirurg,hls,"bestätigt: Arzt, Dr. med., Laupenstrasse 25"
 1906-berufe-422-010,wahrscheinlich,Theodor Kocher,1841–1917,014435,Q115478,118564110,Bildung und Wissenschaft|Wirtschaft und Beruf|Chirurg,hls,
-1906-berufe-422-035,wahrscheinlich,Paul Niehans,1882–1971,014571,Q125033,118786172,Arzt,wikidata,
-1906-berufe-422-045,möglich,Walther Sahli,1860–1916,049123,Q78070595,1270646842,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Arzt,hls,
-1906-berufe-423-012,wahrscheinlich,Martha Sommer,1863–1944,014645,Q78071469,1047895781,Bildung und Wissenschaft|Soziale Bewegungen|Wirtschaft und Beruf|Gynäkologe,hls,
+1906-berufe-422-017,geprüft,Richard La Nicca,1867–1946,028872,Q138758594,1059783568,médecin|Arzt,hls,"bestätigt: Frauenarzt in Bern ab 1898, Marktgasse 40"
+1906-berufe-422-031,geprüft,Alfred Mürset,1860–1910,016553,Q1457789,1078906378,médecin|Arzt,hls,"bestätigt: Adjunkt des Oberfeldarztes, ab 1899 Oberfeldarzt"
+1906-berufe-422-044,geprüft,Hermann Sahli,1856–1933,014612,Q122191,117600008,hématologue|Hämatologe|médecin interniste|Internist|professeur d'université|Hoch,hls,"bestätigt: Professor der innern Medizin, Ehefrau Leibundgut; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-berufe-422-045,geprüft,Walther Sahli,1860–1916,049123,Q78070595,1270646842,médecin|Arzt,hls,"bestätigt: Arzt, Zentralsekretär des Roten Kreuzes"
+1906-berufe-423-012,geprüft,Martha Sommer,1863–1944,014645,Q78071469,1047895781,gynécologue|Gynäkologe,hls,bestätigt: Frauenärztin in Bern ab 1898
 1906-berufe-423-020,möglich,Viktor Surbek,1885–1975,022668,Q2522597,118757881,Künste und Literaturen|Maler,hls,
+1906-berufe-423-021,geprüft,Ernst Tavel,1858–1912,014662,Q96419754,1055418768,médecin|Arzt,hls,"bestätigt: Arzt, Direktor des Bakteriologischen Instituts, Professor der Chirurgie"
+1906-berufe-423-025,geprüft,Adolf Vogt,1823–1907,048320,Q57356825,117467197,personnalité politique locale|Kommunalpolitiker|Hochschullehrer|professeur d'uni,hls,"bestätigt: Arzt und Professor, Marktgasse, Spitalgasse, Falkenplatz 14"
 1906-berufe-423-032,wahrscheinlich,Hans Wildbolz,1873–1940,014693,Q94861903,117580414,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
 1906-berufe-424-063,möglich,Bernhard Studer,1820–1911,028958,Q16214283,1046341030,Politik|Wirtschaft und Beruf|Apotheker,wikidata,
+1906-berufe-425-005,geprüft,Johann Wilhelm Coaz,1822–1918,028802,Q118457,117691623,scientifique de la forêt|Forstwissenschaftler|Botaniker|botaniste|météorologue|M,hls,"bestätigt: Eidgenössischer Oberforstinspektor, Thunstrasse 11"
 1906-berufe-425-006,wahrscheinlich,Franz Fankhauser,1849–1932,041643,Q107044240,1058768808,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|forestier ou forestière,hls,
-1906-berufe-425-024,wahrscheinlich,Ernst Blumenstein,1876–1951,015789,Q58360162,123282578,Bildung und Wissenschaft|Jurist,hls,
-1906-berufe-425-027,wahrscheinlich,Alfred Brüstlein,1853–1924,004436,Q15433495,116751940,Politik|Wirtschaft und Beruf|personnalité politique,hls,
+1906-berufe-425-016,geprüft,Friedrich von Wattenwyl,1852–1912,005668,Q4024791,1052644589,personnalité politique|Politiker,hls,"plausibel: Förster passt zum Beruf, jedoch ohne Adresse"
+1906-berufe-425-024,geprüft,Ernst Blumenstein,1876–1951,015789,Q58360162,123282578,juriste|Jurist,hls,bestätigt: Fürsprecher und Professor in Bern
+1906-berufe-425-027,geprüft,Alfred Brüstlein,1853–1924,004436,Q15433495,116751940,Politiker|personnalité politique,hls,"bestätigt: Direktor des Betreibungs- und Konkursamtes, dann Anwalt in Bern"
+1906-berufe-425-044,geprüft,Marc Folletête,1865–1926,013610,Q96364126,1058877992,,hls,"bestätigt: Oberrichter 1903–1912, danach Professor, seltener Name"
 1906-berufe-425-047,möglich,Albert Gobat,1843–1914,004505,Q179458,116694300,Politik|Soziale Bewegungen|Politiker,hls,
 1906-berufe-425-055,möglich,Hermann Heller,1850–1917,004179,Q5740721,1063822203,personnalité politique,wikidata,
-1906-berufe-425-058,wahrscheinlich,Paul Hofer,1858–1940,031427,Q1764956,1064712576,Bildung und Wissenschaft|Politik|historien ou historienne,hls,
+1906-berufe-425-058,geprüft,Paul Hofer,1858–1940,031427,Q1764956,1064712576,Beamter|fonctionnaire|numismate|Numismatiker|Historiker|historien ou historienne,hls,"bestätigt: Eidgenössischer Beamter, Leiter des Zivilstandsamts; Sekretär für das Zivilstandswesen im Justizdepartement"
+1906-berufe-425-066,geprüft,Xavier Jobin,1864–1939,004552,Q78064769,1052299369,personnalité politique|Politiker,hls,bestätigt: Fürsprecher und Versicherungsinspektor in Bern
 1906-berufe-425-067,wahrscheinlich,Fritz Irmiger,1867–1926,011378,Q78064402,1068586443,Politik|Jurist,hls,
-1906-berufe-425-073,wahrscheinlich,Gustav König,1863–1934,004572,Q1556126,116292202,Politik|Rechtsanwalt,hls,
+1906-berufe-425-069,geprüft,Walter Kissling,1876–1945,016517,Q136636435,1068589515,,hls,bestätigt: Fürsprecher in Bern 1902–1909
+1906-berufe-425-073,geprüft,Gustav König,1863–1934,004572,Q1556126,116292202,personnalité politique|Politiker|avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Anwalt in Bern, Ehefrau Jäggi, Amthausgasse 8"
 1906-berufe-426-005,wahrscheinlich,Walter Ludwig Wilhelm Lauterburg,1861–1938,,Q2545422,,Hochschullehrer,wikidata,
-1906-berufe-426-015,wahrscheinlich,Leo Merz,1869–1952,004605,Q2800146,116912944,Politik|personnalité politique,hls,
-1906-berufe-426-020,wahrscheinlich,Eduard Müller,1848–1919,004619,Q115616,136655750,Politik|juge,hls,
+1906-berufe-426-009,geprüft,Hermann Lindt,1872–1937,014784,Q1611990,136727018,président de ville|Stadtpräsident|personnalité politique|Politiker,hls,"bestätigt: Fürsprecher bei Lindt und Wyss, Gemeinderat ab 1909"
+1906-berufe-426-015,geprüft,Leo Merz,1869–1952,004605,Q2800146,116912944,Politiker|personnalité politique,hls,bestätigt: Fürsprecher und Oberrichter 1903–1910
+1906-berufe-426-020,geprüft,Eduard Müller,1848–1919,004619,Q115616,136655750,Journalist|journaliste|juriste|Jurist|personnalité politique|Politiker|avocat ou,hls,"bestätigt: Fürsprech, Nationalrat, Stadtpräsident, dann Bundesrat; Falkenplatz 14; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-berufe-426-022,geprüft,Louis Mürset,1857–1921,026466,Q1610911,1068611146,secrétaire général ou secrétaire générale|Generalsekretär|juriste|Jurist,hls,"plausibel: Jurist, seltener Name, Register ohne Adresse"
+1906-berufe-426-027,geprüft,Ernst Reichel,1858–1922,016629,Q138758617,,,hls,bestätigt: Oberrichter ab 1904
 1906-berufe-426-031,wahrscheinlich,Johannes Ritschard,1845–1908,004664,Q2570436,1052434460,Politik|personnalité politique,hls,
 1906-berufe-426-034,möglich,Virgile Rossel,1858–1933,004668,Q2527707,119242346,Schriftsteller,wikidata,
-1906-berufe-426-037,wahrscheinlich,Hermann Rüfenacht,1867–1934,014886,Q120084,119088525,Politik|Diplomat,wikidata,
+1906-berufe-426-037,geprüft,Hermann Rüfenacht,1867–1934,014886,Q120084,119088525,juriste|Jurist|diplomate|Minister|ministre|personnalité politique|Politiker|Dipl,hls,"bestätigt: Fürsprecher in Bern 1893–1913, Ehefrau Studer"
 1906-berufe-426-041,wahrscheinlich,Karl Scheurer,1872–1929,004640,Q118187,1043068147,Politik|juge,hls,
-1906-berufe-426-053,wahrscheinlich,Adolf von Steiger,1859–1925,004745,Q364877,143054783,Politik|juge,hls,
-1906-berufe-426-061,wahrscheinlich,Philipp Thormann,1874–1960,015790,Q19513615,1157714048,Bildung und Wissenschaft|Politik|Rechtsanwalt,hls,
-1906-berufe-426-062,wahrscheinlich,Friedrich Trüssel,1873–1965,016630,Q1462563,117426385,Politik|Wirtschaft und Beruf|juge,hls,
-1906-berufe-426-064,möglich,Heinrich Türler,1861–1933,016571,Q21033477,117438189,Bildung und Wissenschaft|Politik|Historiker,hls,
-1906-berufe-426-066,wahrscheinlich,Friedrich Volmar,1875–1945,005670,Q2798293,128572418,Politik|Politiker,hls,
+1906-berufe-426-048,geprüft,Henri Simonin,1855–1927,013599,Q2047903,1052617573,Politiker|personnalité politique|Rechtsanwalt|avocat ou avocate|Richter|juge,hls,"bestätigt: Oberrichter 1884–1904, dann Regierungsrat, Schanzeneckstrasse 15"
+1906-berufe-426-051,geprüft,Franz Stämpfli,1881–1958,031888,Q96403896,1062589092,juriste|Jurist|avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Fürsprecher, Kammerschreiber des Obergerichts"
+1906-berufe-426-053,geprüft,Adolf von Steiger,1859–1925,004745,Q364877,143054783,juriste|Jurist|Politiker|personnalité politique|avocat ou avocate|Rechtsanwalt|R,hls,"plausibel: Fürsprecher ohne Adresse, wohl der Stadtpräsident im Patentverzeichnis"
+1906-berufe-426-054,geprüft,Eduard von Steiger,1881–1962,004645,Q546965,129967262,juriste|Jurist|Politiker|personnalité politique,hls,"bestätigt: Anwaltskanzlei in Bern ab 1909, Waisenhausplatz 4"
+1906-berufe-426-058,geprüft,Albert von Tavel,1859–1941,012344,Q96409934,1059369575,avocat ou avocate|Rechtsanwalt|écrivain ou écrivaine|Schriftsteller,hls,"bestätigt: Fürsprecher und Burgerratsschreiber, Ehefrau von Erlach"
+1906-berufe-426-061,geprüft,Philipp Thormann,1874–1960,015790,Q19513615,1157714048,professeur d'université|Hochschullehrer|juriste|Jurist|avocat ou avocate|Rechtsa,hls,"bestätigt: Fürsprecher und Strafrechtsprofessor, Kollerweg 6"
+1906-berufe-426-062,geprüft,Friedrich Trüssel,1873–1965,016630,Q1462563,117426385,juriste|Jurist|Richter|juge,hls,"bestätigt: Fürsprecher, Oberrichter ab 1908"
+1906-berufe-426-064,geprüft,Heinrich Türler,1861–1933,016571,Q21033477,117438189,Philologe|philologue|professeur d'université|Hochschullehrer|Archivar|archiviste,hls,bestätigt: Fürsprecher und Staatsarchivar
+1906-berufe-426-066,geprüft,Friedrich Volmar,1875–1945,005670,Q2798293,128572418,juriste|Jurist|personnalité politique|Politiker,hls,"bestätigt: Fürsprecher, Wohnsitz Ostermundigen, Praxis in Bern"
 1906-berufe-427-072,möglich,Adolphe-François Bandelier,1840–1914,041253,Q115793,119431033,Bildung und Wissenschaft|Schriftsteller,hls,
-1906-berufe-428-026,wahrscheinlich,Gustav Müller,1860–1921,004620,Q1556222,1052428959,Politik|Soziale Bewegungen|Politiker,hls,
+1906-berufe-428-017,geprüft,Gottfried Kunz,1859–1930,004577,Q1539300,1052921663,Politiker|personnalité politique,hls,"plausibel: Notariatspatent 1885, Register ohne Adresse"
+1906-berufe-428-026,geprüft,Gustav Müller,1860–1921,004620,Q1556222,1052428959,personnalité politique|Politiker,hls,"bestätigt: Notar, Adjunkt Eisenbahndepartement, Gemeinderat und Finanzdirektor"
 1906-berufe-433-018,wahrscheinlich,Ernst Baumgart,1858–1938,,Q15200199,,architecte,wikidata,
 1906-berufe-433-020,möglich,Arnold Blaser,1852–1935,,Q124899321,,Architekt,wikidata,
-1906-berufe-433-034,wahrscheinlich,Hans Eggimann,1872–1929,044032,Q1579295,120825953,Künste und Literaturen|architecte,hls,
-1906-berufe-433-041,wahrscheinlich,Albert Gerster,1864–1935,019852,Q19258730,143873768,Wirtschaft und Beruf|architecte,hls,
+1906-berufe-433-024,geprüft,Wilhelm Bracher,1866–1933,046545,Q107000138,130121614,Architekt|architecte,hls,"bestätigt: Architekt, Bracher und Widmer; Beatusstrasse 28"
+1906-berufe-433-027,geprüft,Friedrich Bürgi,1838–1909,004445,Q96270233,1052039308,maitre d'œuvre|Generalunternehmer|personnalité politique|Politiker,hls,"bestätigt: Baumeister und Nationalrat, Länggasse, Sennweg und Erlachstrasse; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-berufe-433-034,geprüft,Hans Eggimann,1872–1929,044032,Q1579295,120825953,graveur d'ex-libris|Exlibriskünstler|artiste visuel ou artiste visuelle|bildende,hls,"bestätigt: Architekt in Bern; Rubrik Fürsprecher verrutscht, gleiche Adresse"
+1906-berufe-433-037,geprüft,Henry Berthold von Fischer,1861–1949,019840,Q1606517,1046340034,Künstler|artiste|Architekt|architecte,hls,"bestätigt: Architekt in Bern ab 1893; zwei Rubriken verrutscht, Adresse gleich"
+1906-berufe-433-041,geprüft,Albert Gerster,1864–1935,019852,Q19258730,143873768,Architekt|architecte,hls,"bestätigt: Architekt; gleiche Adressen, zwei Rubriken sind Lesefehler"
 1906-berufe-433-043,wahrscheinlich,Theodor Gohl,1844–1910,019854,Q122535,132553066,Wirtschaft und Beruf|architecte,wikidata,
-1906-berufe-433-051,wahrscheinlich,Alfred Hodler,1851–1919,019865,Q94928567,135904447,Wirtschaft und Beruf|architecte,hls,
-1906-berufe-433-055,wahrscheinlich,Karl Indermühle,1877–1933,019881,Q1731760,1046575376,Bildung und Wissenschaft|Wirtschaft und Beruf|architecte,hls,
-1906-berufe-433-057,wahrscheinlich,Eduard Joos,1869–1917,019869,Q55679898,1019567848,Wirtschaft und Beruf|architecte,hls,
+1906-berufe-433-051,geprüft,Alfred Hodler,1851–1919,019865,Q94928567,135904447,Architekt|architecte,hls,"bestätigt: Architekt und städtischer Baudirektor, Ehefrau Laube, Könizstrasse; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-berufe-433-055,geprüft,Karl Indermühle,1877–1933,019881,Q1731760,1046575376,Architekt|architecte,hls,bestätigt: Architekt und Bauleiter am Berner Münster
+1906-berufe-433-057,geprüft,Eduard Joos,1869–1917,019869,Q55679898,1019567848,Architekt|architecte,hls,bestätigt: Architekt in Bern
 1906-berufe-433-058,wahrscheinlich,Walter Joss,1875–1915,,Q19840785,1089905882,architecte,wikidata,
+1906-berufe-434-010,geprüft,Max Münch,1859–1940,045367,Q138758612,,,hls,"bestätigt: Architekt in Bern ab 1891, Ehefrau Phipps; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-berufe-434-017,geprüft,Eduard Rodt,1849–1926,046211,Q15479959,123794528,Architekt|architecte|Historiker|historien ou historienne,hls,"bestätigt: Architekt, Ehefrau von Mülinen"
+1906-berufe-434-032,geprüft,Eugen Stettler,1840–1913,019938,Q15453753,122067304,Architekt|architecte,hls,"bestätigt: Ehefrau von Fischer, Architekt und Stadtbauinspektor; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1906-berufe-434-034,wahrscheinlich,Adolphe Tièche,1838–1912,013304,Q29487202,1047123053,Politik|Wirtschaft und Beruf|architecte,hls,
+1906-berufe-434-039,geprüft,Oskar Weber,1861–1930,031835,Q24192527,1047127474,Beamter|fonctionnaire|Architekt|architecte,hls,bestätigt: Architekt bei der eidgenössischen Baudirektion
+1906-berufe-434-041,geprüft,René von Wurstemberger,1857–1935,019954,Q72860471,129841978,Architekt|architecte,hls,"bestätigt: Architekt, Effingerstrasse 12 und Kramgasse 14"
 1906-berufe-434-043,möglich,Paul Zehnder,1884–1973,048946,Q1288408,1013369416,artiste peintre,wikidata,
-1906-berufe-439-030,möglich,Max Münch,1859–1940,045367,Q138758612,,Wirtschaft und Beruf,hls,
+1906-berufe-435-074,geprüft,Hans Nobs,1873–1945,029684,Q78067585,1080996303,,hls,"bestätigt: Bäckermeister, dann Kindermehlfabrik Berna, Spitalgasse 6"
+1906-berufe-439-030,geprüft,Max Münch,1859–1940,045367,Q138758612,,,hls,"bestätigt: Architekt in Bern ab 1891, Ehefrau Phipps; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-berufe-439-036,geprüft,Ferdinand Ramseyer,1865–1936,029810,Q96380700,1081095377,,hls,"bestätigt: Bauunternehmer im Breitenrain, Parkstrasse 9 und 11"
 1906-berufe-439-041,möglich,Fritz Steiner,1885–1955,027478,Q94916452,1069171751,Politik|Elektroingenieur,hls,
-1906-berufe-439-049,möglich,Philipp Gosset,1838–1911,016523,Q17636610,117550183,Ingenieur,wikidata,
-1906-berufe-445-021,möglich,Karl Adolf Baumann,1870–1944,029740,Q96261917,1051063329,Wirtschaft und Beruf,hls,
+1906-berufe-439-049,geprüft,Philipp Gosset,1838–1911,016523,Q17636610,117550183,ingénieur arpenteur ou ingénieure arpenteuse|Vermessungsingenieur|Glaziologe|gla,hls,"bestätigt: Ingenieur im eidg. Stabsbureau, Wabern; Baumschule in Wabern bis 1911, Wohn- und Todesort Wabern"
+1906-berufe-445-021,geprüft,Karl Adolf Baumann,1870–1944,029740,Q96261917,1051063329,,hls,"bestätigt: Ehefrau Niederhäuser, Druckerei Postgasse, Gerechtigkeitsgasse 75"
+1906-berufe-446-022,geprüft,Alexander Francke,1853–1925,011791,Q15455715,116695838,éditeur ou éditrice|Verleger|Buchhändler|libraire,hls,"bestätigt: Buchhändler und Verleger in Bern, Ehefrau Schmid"
 1906-berufe-450-015,möglich,Alexander Seiler,1864–1920,004133,Q21592068,120629488,Politik|Wirtschaft und Beruf|personnalité politique,hls,
-1906-berufe-457-019,möglich,Philipp Gosset,1838–1911,016523,Q17636610,117550183,Ingenieur,wikidata,
-1906-berufe-466-047,wahrscheinlich,Joseph Epper,1855–1924,031332,Q55842757,135910366,Politik|Wirtschaft und Beruf|Wasserbauingenieur,hls,
+1906-berufe-452-007,geprüft,Ludwig Steimle,1873–1950,029735,Q136636767,1081726199,,hls,"bestätigt: Möbelschreinerei in Bern-Weissenbühl, gleiche Adressen; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-berufe-457-019,geprüft,Philipp Gosset,1838–1911,016523,Q17636610,117550183,ingénieur arpenteur ou ingénieure arpenteuse|Vermessungsingenieur|Glaziologe|gla,hls,"bestätigt: Ingenieur im eidg. Stabsbureau, Wabern; Baumschule in Wabern bis 1911, Wohn- und Todesort Wabern"
+1906-berufe-460-017,geprüft,Ludwig Steimle,1873–1950,029735,Q136636767,1081726199,,hls,"bestätigt: Möbelschreinerei in Bern-Weissenbühl, gleiche Adressen; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-berufe-466-045,geprüft,Albert Einstein,1879–1955,028814,Q937,118529579,philosophe des sciences|Wissenschaftstheoretiker|professeur d'université|Hochsch,hls,"bestätigt: Patentamt, vorher Privatlehrer; Rubrik ab 1910 veraltet"
+1906-berufe-466-047,geprüft,Franz Joseph Epper,1855–1924,031332,Q55842757,135910366,ingénieur hydraulicien ou ingénieure hydraulicienne|Wasserbauingenieur,hls,"bestätigt: Ingenieur, Chef des hydrometrischen Bureaus, Bühlstrasse 31"
+1906-berufe-466-068,geprüft,Friedrich Berchtold Haller,1844–1936,031904,Q55851233,136925456,,hls,"plausibel: Ingenieurverzeichnis ohne Adresse, Initiale F"
+1906-berufe-466-071,geprüft,Leonz Held,1844–1925,031384,Q1819539,1068162120,topographe|Topograf|cartographe|Kartograf,hls,"bestätigt: Topograf, Direktor der Landestopographie"
 1906-berufe-466-074,möglich,Hans Herzog,1846–1913,045964,Q112918939,107060013X,Politik|Wirtschaft und Beruf|Bauingenieur,hls,
-1906-berufe-467-012,möglich,Hermann Liechti,1871–1952,031504,Q110557027,106499296X,Wirtschaft und Beruf|Ingenieur,hls,mehrere Personen möglich
-1906-berufe-467-039,möglich,Moritz Probst,1838–1916,031604,Q108491912,1063182034,Politik|Wirtschaft und Beruf|Ingenieur,hls,
-1906-berufe-467-042,wahrscheinlich,Julius Rebold,1859–1941,024175,Q78069211,1047134918,Politik,hls,
-1906-berufe-468-012,wahrscheinlich,Hans Zölly,1880–1950,031724,Q78076064,1046849867,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Bauingenieur,hls,
+1906-berufe-467-012,geprüft,Hermann Liechti [Liechty],1871–1952,031504,Q110557027,106499296X,ingénieur ou ingénieure|Ingenieur,hls,"plausibel: Eisenbahningenieur in Bern, Stelle beim Eisenbahndepartement im Artikel nicht genannt"
+1906-berufe-467-017,geprüft,Otto Lütschg,1872–1947,031509,Q55847869,102604827,Hydrologe|hydrologue|Glaziologe|glaciologue|ingénieur ou ingénieure|Ingenieur|Fo,hls,bestätigt: Ingenieur und Adjunkt der Landeshydrographie
+1906-berufe-467-023,geprüft,Albert von Morlot,1846–1931,027792,Q78067051,1068610972,fonctionnaire|Beamter|ingénieur civil|Bauingenieur,hls,"bestätigt: Ingenieur, dann eidgenössischer Oberbauinspektor, Junkerngasse 32"
+1906-berufe-467-039,geprüft,Moritz Probst,1838–1916,031604,Q108491912,1063182034,ingénieur ou ingénieure|Ingenieur,hls,"bestätigt: Ehefrau Schärer, Ingenieur bei Ott, Firma Probst, Chappuis und Wolf"
+1906-berufe-467-042,geprüft,Julius Rebold,1859–1941,024175,Q78069211,1047134918,,hls,bestätigt: Ingenieur und Chef des eidg. Befestigungsbureaus
+1906-berufe-467-069,geprüft,Friedrich Alexander von Steiger,1868–1939,027794,Q78071976,1069171719,,hls,"bestätigt: Ehefrau Stettler, Ingenieur beim Oberbauinspektorat"
+1906-berufe-467-072,geprüft,Ludwig von Stürler,1852–1920,024317,Q138911579,1070944475,,hls,"bestätigt: Ingenieur, Direktor der Maschinenfabrik, dann der Waffenfabrik"
+1906-berufe-467-083,geprüft,Eusebius Vogt,1849–1917,032134,Q78077210,1070953040,ingénieur ou ingénieure|Ingenieur,hls,"plausibel: Ingenieur E. Vogt, Jahre passen, Register ohne Adresse"
+1906-berufe-468-006,geprüft,Robert Winkler,1861–1922,026212,Q110212124,1069181943,,hls,bestätigt: Direktor der technischen Abteilung des Eisenbahndepartements
+1906-berufe-468-012,geprüft,Hans Zölly,1880–1950,031724,Q78076064,1046849867,Geodät|géodésiste|ingénieur civil|Bauingenieur,hls,"bestätigt: Ingenieur der Landestopografie, seltener Name"
 1906-berufe-472-044,möglich,Andreas Fischer,1865–1912,044273,Q94896263,119263564,Sport|Wirtschaft und Beruf,hls,
 1906-berufe-474-046,möglich,Hans Weber,1839–1918,003805,Q17305236,1050805860,Politik|Wirtschaft und Beruf|juge,hls,
 1906-berufe-486-015,möglich,Christian Baumgartner,1855–1942,,Q38121791,111657442X,Maler,wikidata,
 1906-berufe-486-017,möglich,Karl Ludwig Born,1864–1914,,Q52155765,128362502,Maler,wikidata,
+1906-berufe-486-020,geprüft,Emil Cardinaux,1877–1936,021997,Q3052207,123796873,graveur d'ex-libris|Exlibriskünstler|designer ou designeuse|Designer|artiste gra,hls,bestätigt: Kunstmaler in Bern und Muri
+1906-berufe-486-021,geprüft,Plinio Colombi,1873–1951,022190,Q28343430,1018014586,artiste|artiste peintre|Maler|Plakatkünstler|affichiste|Grafikdesigner|graphiste,hls,"bestätigt: Kunstmaler, seltener Name; Gleiche Adressen wie Plinio Colombi, Dekorationsmaler"
 1906-berufe-486-027,wahrscheinlich,Otto Haberer,1866–1941,022428,Q3357808,116349417,Künste und Literaturen,hls,
 1906-berufe-486-033,wahrscheinlich,Ernst Linck,1874–1935,,Q1359265,1017139571,illustrateur ou illustratrice,wikidata,
-1906-berufe-486-050,wahrscheinlich,Max Girardet,1857–1927,022412,Q94926877,107210136X,Künste und Literaturen,hls,
+1906-berufe-486-039,geprüft,Anton Reckziegel,1865–1936,028668,Q20926473,1072155451,Maler|artiste peintre,hls,"bestätigt: Kunstmaler, seltener Name, um 1898 nach Bern"
+1906-berufe-486-050,geprüft,Max Girardet,1857–1927,022412,Q94926877,107210136X,illustrateur ou illustratrice|Illustrator|Künstler|artiste|orfèvre graveur ou gr,hls,"bestätigt: Kupferdruckerei in Bern ab 1882, Belpstrasse 41"
 1906-berufe-497-032,möglich,Hans Weber,1839–1918,003805,Q17305236,1050805860,Politik|Wirtschaft und Beruf|juge,hls,
+1906-berufe-500-005,geprüft,Joseph Wyss,1868–1956,030381,Q50133057,1082222321,personnalité du monde des affaires|Geschäftsmann,hls,"bestätigt: Kunstschlosserei und Automobilfabrikation, Stockerenweg 6; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1906-berufe-500-059,möglich,Wilhelm Ludwig Lehmann,1861–1932,022491,Q19238777,118957457,Künste und Literaturen,hls,
+1906-berufe-504-031,geprüft,Niklaus Bill,1858–1917,047880,Q78057778,108009234X,,hls,plausibel: Kostgeberei an gleichen Adressen wie der Schreiner
 1906-berufe-508-037,möglich,Fritz Brun,1878–1959,020552,Q124166,116776323,Künste und Literaturen,hls,
+1906-berufe-508-059,geprüft,Carl Hess,1859–1912,047528,Q55196811,128665785,professeur ou professeure de musique|Musiklehrer|Organist|organiste|Komponist|co,hls,"bestätigt: Ehefrau Rüetschi, Organist am Berner Münster"
 1906-berufe-509-013,möglich,Wilhelm Ludwig Lehmann,1861–1932,022491,Q19238777,118957457,Künste und Literaturen,hls,
+1906-berufe-509-018,geprüft,Carl Munzinger,1842–1911,020717,Q4307568,117186309,chef ou cheffe d'orchestre ou de chœur|Dirigent|compositeur ou compositrice|Komp,hls,"bestätigt: Musikdirektor in Bern, Kanonenweg 14"
 1906-berufe-509-052,möglich,Marie-Louise Herking,1883–1960,,Q111589341,,écrivain ou écrivaine,wikidata,
 1906-berufe-510-019,wahrscheinlich,Albert Blau,1858–1931,,Q130373710,,Maler,wikidata,
-1906-berufe-511-007,wahrscheinlich,Hans Blösch,1878–1945,028187,Q17626760,116203943,Künste und Literaturen|Schriftsteller,hls,
-1906-berufe-511-011,wahrscheinlich,Michael Bühler,1853–1925,004442,Q1927110,1052037283,Politik|personnalité politique,hls,
+1906-berufe-511-007,geprüft,Hans Bloesch,1878–1945,028187,Q17626760,116203943,bibliographe|Bibliograph|Journalist|journaliste|Historiker|historien ou historie,hls,bestätigt: Schriftsteller und Redaktor in Bern
+1906-berufe-511-011,geprüft,Michael Bühler,1853–1925,004442,Q1927110,1052037283,Politiker|personnalité politique,hls,"bestätigt: Redaktor des Bund, Ehefrau Flückiger"
 1906-berufe-511-013,wahrscheinlich,Fritz Burren,1860–1927,004452,Q13638138,1052045561,Politik|Politiker,hls,
-1906-berufe-511-021,wahrscheinlich,Karl Geiser,1862–1930,011820,Q76655985,136365736,Bildung und Wissenschaft|Künste und Literaturen|Politik|Jurist,hls,
-1906-berufe-511-047,wahrscheinlich,Naum Reichesberg,1867–1928,023060,Q15720392,116399600,Bildung und Wissenschaft|Migration|économiste,hls,
+1906-berufe-511-015,geprüft,Heinrich Dübi,1848–1942,044282,Q19210570,117657441,alpiniste|Bergsteiger|Philologe|éditeur associé|Redakteur|auteur ou autrice|Auto,hls,"bestätigt: Lehrer an Realschule und Gymnasium, Alpinist, Rabbentalstrasse 49"
+1906-berufe-511-017,geprüft,Franz von Ernst,1879–1957,042544,Q136637785,106488363X,avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Fürsprecher, Korrespondent des Vaterlands, Rabbentalstrasse 77"
+1906-berufe-511-021,geprüft,Karl Geiser,1862–1930,011820,Q76655985,136365736,Akademiker|universitaire|historien ou historienne du droit|Rechtshistoriker|juri,hls,"bestätigt: Adjunkt der Landesbibliothek, Privatdozent, Adressen verbinden die Gruppen"
+1906-berufe-511-047,geprüft,Naum Reichesberg,1867–1928,023060,Q15720392,116399600,statisticien ou statisticienne|Statistiker|professeur d'université|Hochschullehr,hls,"bestätigt: Privatdozent und Professor, sehr seltener Name; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1906-berufe-511-053,wahrscheinlich,Johannes Strickler,1835–1910,031600,Q16216002,1029719446,Bildung und Wissenschaft|Schriftsteller,hls,
-1906-berufe-511-060,möglich,Josef Viktor Widmann,1842–1911,012396,Q1518888,118632302,Künste und Literaturen|Wirtschaft und Beruf|critique littéraire,hls,
+1906-berufe-511-055,geprüft,Rudolf von Tavel,1866–1934,012345,Q124667,11875629X,Journalist|journaliste|écrivain ou écrivaine|Schriftsteller,hls,"bestätigt: Redaktor am Berner Tagblatt, Ehefrau Stettler"
+1906-berufe-511-060,geprüft,Joseph Victor Widmann,1842–1911,012396,Q1518888,118632302,Journalist|journaliste|Dramatiker|dramaturge|poète ou poétesse|Dichter|écrivain ,hls,"bestätigt: Literaturredaktor des Bund, Kleiner Muristalden 26"
+1906-berufe-522-058,geprüft,Ludwig Steimle,1873–1950,029735,Q136636767,1081726199,,hls,"bestätigt: Möbelschreinerei in Bern-Weissenbühl, gleiche Adressen; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-berufe-528-024,geprüft,Ferdinand Ramseyer,1865–1936,029810,Q96380700,1081095377,,hls,"plausibel: Steinhauer an gleicher Adresse Parkstrasse 11, evtl. Verwandter"
 1906-berufe-539-030,möglich,Alexander Seiler,1864–1920,004133,Q21592068,120629488,Politik|Wirtschaft und Beruf|personnalité politique,hls,
-1906-berufe-539-031,wahrscheinlich,Johann Sommer,1852–1933,048781,Q110521925,1081684593,Wirtschaft und Beruf,hls,
+1906-berufe-539-031,geprüft,Johann Sommer,1852–1933,048781,Q110521925,1081684593,,hls,"bestätigt: Kolonialwaren Joh. Sommer und Cie., Ehefrau Wälti; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1906-einwohner-156-001,möglich,Hedwig Anneler,1888–1969,011473,Q1423263,1025286871,Schriftsteller,wikidata,
 1906-einwohner-158-007,möglich,Leon Asher,1865–1943,,Q1818855,117666823,Arzt,wikidata,
-1906-einwohner-160-032,wahrscheinlich,Eduard Balsiger,1845–1924,028140,Q21033928,103160345,Bildung und Wissenschaft|Lehrer,hls,
+1906-einwohner-160-032,geprüft,Eduard Balsiger,1845–1924,028140,Q21033928,103160345,enseignant ou enseignante|Lehrer,hls,bestätigt: Leiter der Mädchenschule Bern ab 1891
 1906-einwohner-160-034,wahrscheinlich,Felix Balsiger,1878–1962,,Q20605005,1128321769,Lehrer,wikidata,
-1906-einwohner-161-046,wahrscheinlich,Fritz Barth,1856–1912,010516,Q1465603,116063386,Bildung und Wissenschaft|Religion|Soziale Bewegungen|curé,hls,
+1906-einwohner-160-066,geprüft,Gottfried Bangerter,1847–1923,004411,Q78057187,1020252103,entrepreneur ou entrepreneuse|Unternehmer|personnalité politique|Politiker,hls,"bestätigt: Fabrikant und Nationalrat, gestorben in Bern"
+1906-einwohner-161-046,geprüft,Fritz Barth,1856–1912,010516,Q1465603,116063386,professeur d'université|Hochschullehrer|Theologe|théologien ou théologienne|hist,hls,"bestätigt: Professor der Theologie in Bern, Ehefrau Sartorius"
+1906-einwohner-162-012,geprüft,Emil Baudenbacher,1874–1921,011549,Q94830841,1047349752,Pfarrer|curé,hls,"bestätigt: Pfarrer an der Pauluskirche, Ehefrau Tschiemer"
 1906-einwohner-163-011,möglich,Karl Adolf Baumann,1870–1944,029740,Q96261917,1051063329,Wirtschaft und Beruf,hls,
-1906-einwohner-163-014,möglich,Karl Adolf Baumann,1870–1944,029740,Q96261917,1051063329,Wirtschaft und Beruf,hls,
+1906-einwohner-163-014,geprüft,Karl Adolf Baumann,1870–1944,029740,Q96261917,1051063329,,hls,"bestätigt: Ehefrau Niederhäuser, Druckerei Postgasse, Gerechtigkeitsgasse 75"
 1906-einwohner-163-022,wahrscheinlich,Ernst Baumgart,1858–1938,,Q15200199,,architecte,wikidata,
 1906-einwohner-163-058,möglich,Christian Baumgartner,1855–1942,,Q38121791,111657442X,Maler,wikidata,
-1906-einwohner-165-029,möglich,Albert Benteli,1843–1917,043582,Q55847398,126035970,Bildung und Wissenschaft|naturaliste,hls,
-1906-einwohner-168-054,wahrscheinlich,Arnold Biberstein,1865–1934,005014,Q78057722,1076341624,Politik,hls,
+1906-einwohner-164-048,geprüft,Johann Gottlieb Beck,1852–1937,013194,Q125303119,1051818931,Lehrer|enseignant ou enseignante,hls,"bestätigt: Lehrer am Freien Gymnasium (Lerberschule), Redaktor Berner Tagblatt, Ehefrau Simon; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-einwohner-165-029,geprüft,Albrecht Benteli,1843–1917,043582,Q55847398,126035970,directeur ou directrice d'école|Schulleiter|mathématicien ou mathématicienne|Mat,hls,"bestätigt: Ingenieur, Mathematiklehrer, Rektor der Real- und Handelsschule"
+1906-einwohner-168-054,geprüft,Arnold Biberstein,1865–1934,005014,Q78057722,1076341624,,hls,bestätigt: Instruktionsoffizier der Infanterie
+1906-einwohner-169-007,geprüft,Karl Biedermann,1865–1954,027126,Q96251876,1068147016,Beamter|fonctionnaire,hls,bestätigt: Sekretär des Eisenbahndepartements
+1906-einwohner-170-038,geprüft,Niklaus Bill,1858–1917,047880,Q78057778,108009234X,,hls,"bestätigt: Schreiner mit wechselnden Adressen, seltener Vorname"
 1906-einwohner-171-054,möglich,Arnold Blaser,1852–1935,,Q124899321,,Architekt,wikidata,
 1906-einwohner-172-003,möglich,Emil Blattner,1874–1950,031898,Q78057990,1068158913,Politik|Jurist,hls,
 1906-einwohner-173-001,wahrscheinlich,Ernst Blumenstein,1876–1951,015789,Q58360162,123282578,Bildung und Wissenschaft|Jurist,hls,
-1906-einwohner-177-035,wahrscheinlich,Ernst Brenner,1856–1911,004434,Q546077,1046349171,Rechtsanwalt,wikidata,
-1906-einwohner-178-020,möglich,Hans Brugger,1860–1915,043954,Q94927797,135674719,Bildung und Wissenschaft|Künste und Literaturen|Schriftsteller,hls,
+1906-einwohner-173-040,geprüft,Arnold Bohren,1875–1957,031926,Q78058185,1068158948,chercheur ou chercheuse|Forscher,hls,bestätigt: Seminarlehrer und Privatdozent in Bern
+1906-einwohner-175-060,geprüft,Wilhelm Bracher,1866–1933,046545,Q107000138,130121614,Architekt|architecte,hls,"bestätigt: Architekt, Bracher und Widmer; Beatusstrasse 28"
+1906-einwohner-177-035,geprüft,Ernst Brenner,1856–1911,004434,Q546077,1046349171,juriste|Jurist|Politiker|personnalité politique|avocat ou avocate|Rechtsanwalt,hls,bestätigt: Bundesrat bis 1911
+1906-einwohner-178-020,geprüft,Hans Brugger,1860–1915,043954,Q94927797,135674719,Pädagoge|pédagogue|historien ou historienne|Historiker|écrivain ou écrivaine|Sch,hls,"bestätigt: Dr., Seminarlehrer; 1886 Lehrer am Knabenwaisenhaus"
 1906-einwohner-178-047,möglich,Fritz Brun,1878–1959,020552,Q124166,116776323,Künste und Literaturen,hls,
-1906-einwohner-180-052,wahrscheinlich,Arnold Gottlieb Bühler,1855–1937,004441,Q695243,1063321751,personnalité politique,wikidata,
+1906-einwohner-179-030,geprüft,Alfred Brüstlein,1853–1924,004436,Q15433495,116751940,Politiker|personnalité politique,hls,"bestätigt: Direktor des Betreibungs- und Konkursamtes, dann Anwalt in Bern"
+1906-einwohner-181-008,geprüft,Michael Bühler,1853–1925,004442,Q1927110,1052037283,Politiker|personnalité politique,hls,"bestätigt: Redaktor des Bund, Ehefrau Flückiger"
 1906-einwohner-182-034,wahrscheinlich,Emil Bürgi,1872–1947,014309,Q22582844,117142778,Bildung und Wissenschaft|Dichter,hls,
-1906-einwohner-182-043,wahrscheinlich,Moritz Bürgi,1878–1932,017456,Q55676376,12635619X,Politik|Tierarzt,hls,
-1906-einwohner-185-048,wahrscheinlich,Henri Carrière,1865–1941,031841,Q112322920,1068159588,Politik|Arzt,hls,
-1906-einwohner-188-033,wahrscheinlich,Robert Comtesse,1847–1922,004460,Q118264,126430020,juge,wikidata,
+1906-einwohner-182-037,geprüft,Friedrich Bürgi,1838–1909,004445,Q96270233,1052039308,maitre d'œuvre|Generalunternehmer|personnalité politique|Politiker,hls,"bestätigt: Baumeister und Nationalrat, Länggasse, Sennweg und Erlachstrasse; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-einwohner-182-043,geprüft,Moritz Bürgi,1878–1932,017456,Q55676376,12635619X,vétérinaire|Tierarzt,hls,"bestätigt: Tierarzt, Prosektor der Veterinäranatomie"
+1906-einwohner-185-029,geprüft,Arnold Calame,1855–1919,022615,Q96281546,1115808524,,hls,bestätigt: Sekretär des Schweizerischen Gewerkschaftsbundes
+1906-einwohner-185-041,geprüft,Emil Cardinaux,1877–1936,021997,Q3052207,123796873,graveur d'ex-libris|Exlibriskünstler|designer ou designeuse|Designer|artiste gra,hls,bestätigt: Kunstmaler in Bern und Muri
+1906-einwohner-185-048,geprüft,Henri Carrière,1865–1941,031841,Q112322920,1068159588,médecin|Arzt,hls,"bestätigt: Arzt, Adjunkt des eidgenössischen Gesundheitsamts ab 1894"
+1906-einwohner-188-015,geprüft,Johann Wilhelm Coaz,1822–1918,028802,Q118457,117691623,scientifique de la forêt|Forstwissenschaftler|Botaniker|botaniste|météorologue|M,hls,"bestätigt: Eidgenössischer Oberforstinspektor, Thunstrasse 11"
+1906-einwohner-188-033,geprüft,Robert Comtesse,1847–1922,004460,Q118264,126430020,juriste|Jurist|personnalité politique|Politiker|avocat ou avocate|Rechtsanwalt|R,hls,"bestätigt: Bundesrat ab 1899, danach Direktor an gleicher Adresse Schänzlistrasse 15"
 1906-einwohner-188-043,möglich,Antoine Contat,1869–1927,021255,Q1993280,1052772897,Politik|personnalité politique,hls,
-1906-einwohner-191-024,möglich,Adolf Deucher,1831–1912,004056,Q361258,119410826,Politik|Politiker,hls,mehrere Personen möglich
-1906-einwohner-192-040,wahrscheinlich,Hans Dinkelmann,1857–1934,032850,Q96317504,1052054919,Politik|Wirtschaft und Beruf|personnalité politique,hls,
-1906-einwohner-194-001,möglich,Paul Dubois,1848–1918,014337,Q117434,123547512,Bildung und Wissenschaft|Wirtschaft und Beruf|Neurologe,hls,
-1906-einwohner-196-006,wahrscheinlich,Hans Eggimann,1872–1929,044032,Q1579295,120825953,Künste und Literaturen|architecte,hls,
+1906-einwohner-191-024,geprüft,Adolf Deucher,1831–1912,004056,Q361258,119410826,personnalité politique|Politiker,hls,bestätigt: Bundesrat 1883–1912
+1906-einwohner-192-007,geprüft,Walter Dietiker,1875–1948,028196,Q94887154,1046078518,poète ou poétesse|Dichter|Schriftsteller|écrivain ou écrivaine,hls,"plausibel: Bahnbeamter, seltener Name; Bahngesellschaft weicht vom Artikel ab"
+1906-einwohner-192-040,geprüft,Hans Dinkelmann,1857–1934,032850,Q96317504,1052054919,Politiker|personnalité politique,hls,"bestätigt: Ingenieur, Generaldirektor der SBB, Waldhöheweg 16"
+1906-einwohner-193-055,geprüft,Heinrich Dübi,1848–1942,044282,Q19210570,117657441,alpiniste|Bergsteiger|Philologe|éditeur associé|Redakteur|auteur ou autrice|Auto,hls,"bestätigt: Lehrer an Realschule und Gymnasium, Alpinist, Rabbentalstrasse 49"
+1906-einwohner-194-001,geprüft,Paul Dubois,1848–1918,014337,Q117434,123547512,psychothérapeute|Psychotherapeut|Facharzt für Neuropathologie|neuropathologiste|,hls,"bestätigt: Arzt und Privatdozent in Bern, Falkenhöheweg 20"
+1906-einwohner-196-006,geprüft,Hans Eggimann,1872–1929,044032,Q1579295,120825953,graveur d'ex-libris|Exlibriskünstler|artiste visuel ou artiste visuelle|bildende,hls,"bestätigt: Architekt in Bern; Rubrik Fürsprecher verrutscht, gleiche Adresse"
+1906-einwohner-197-019,geprüft,Arnold Eichmann,1853–1936,017074,Q78061303,106816073X,,hls,"bestätigt: Handelssekretär, dann Chef der Handelsabteilung"
 1906-einwohner-197-028,wahrscheinlich,Albert Einstein,1879–1955,028814,Q937,118529579,Bildung und Wissenschaft|Politik|Soziale Bewegungen|Pädagoge,hls,
 1906-einwohner-197-059,möglich,Emil Elsässer,1846–1924,004479,Q1336018,1052227651,Politiker,wikidata,
 1906-einwohner-198-040,möglich,Fritz Ephraim,1876–1935,032079,Q52150603,116516305,Bildung und Wissenschaft|chimiste,hls,
-1906-einwohner-198-042,wahrscheinlich,Joseph Epper,1855–1924,031332,Q55842757,135910366,Politik|Wirtschaft und Beruf|Wasserbauingenieur,hls,
-1906-einwohner-200-041,wahrscheinlich,Franz Fankhauser,1849–1932,041643,Q107044240,1058768808,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|forestier ou forestière,hls,
-1906-einwohner-200-053,möglich,Gottfried Farner,1836–1925,026303,Q94929170,1068160780,Politik,hls,
+1906-einwohner-198-042,geprüft,Franz Joseph Epper,1855–1924,031332,Q55842757,135910366,ingénieur hydraulicien ou ingénieure hydraulicienne|Wasserbauingenieur,hls,"bestätigt: Ingenieur, Chef des hydrometrischen Bureaus, Bühlstrasse 31"
+1906-einwohner-199-004,geprüft,Franz von Ernst,1879–1957,042544,Q136637785,106488363X,avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Fürsprecher, Korrespondent des Vaterlands, Rabbentalstrasse 77"
+1906-einwohner-200-041,geprüft,Franz Fankhauser,1849–1932,041643,Q107044240,1058768808,Förster|forestier ou forestière,hls,"bestätigt: Adjunkt, dann eidg. Forstinspektor; anfangs als Sohn bezeichnet; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-einwohner-200-053,geprüft,Gottfried Farner,1836–1925,026303,Q94929170,1068160780,,hls,"bestätigt: Eisenbahndepartement ab 1878, Vizedirektor des Zentralamts für Eisenbahntransport"
 1906-einwohner-201-045,möglich,Richard Feller,1877–1958,016564,Q1308240,124498124,Bildung und Wissenschaft|Hochschullehrer,hls,
 1906-einwohner-203-004,möglich,Georg Finsler,1852–1916,043436,Q1504207,116524219,Bildung und Wissenschaft|Lehrer,hls,
-1906-einwohner-205-025,möglich,Ludwig Forrer,1845–1921,003631,Q118183,13600346X,Politik|Wirtschaft und Beruf|Rechtsanwalt,hls,
-1906-einwohner-205-056,wahrscheinlich,Alexander Francke,1853–1925,011791,Q15455715,116695838,Künste und Literaturen|Wirtschaft und Beruf|libraire,hls,
+1906-einwohner-203-007,geprüft,Karl Fisch,1850–1930,023679,Q125846473,1208254936,officier|Offizier,hls,bestätigt: Stabsoffizier und Beamter des Militärdepartements
+1906-einwohner-203-011,geprüft,Henry Berthold von Fischer,1861–1949,019840,Q1606517,1046340034,Künstler|artiste|Architekt|architecte,hls,"bestätigt: Architekt in Bern ab 1893; zwei Rubriken verrutscht, Adresse gleich"
+1906-einwohner-203-018,geprüft,Eduard Fischer,1861–1939,028819,Q115780,117508659,Botaniker|botaniste|Mykologe|mycologue|Hochschullehrer|professeur d'université|S,hls,"bestätigt: Botaniker an der Universität Bern, Ehefrau Gruner"
+1906-einwohner-204-031,geprüft,Arnold Flückiger,1845–1920,031834,Q96364157,1068161094,,hls,"bestätigt: Ehefrau Walker, Oberbauinspektorat, eidgenössischer Baudirektor"
+1906-einwohner-205-008,geprüft,Josef Flury,1851–1911,032130,Q96364133,107059802X,,hls,bestätigt: Generaldirektor der SBB
+1906-einwohner-205-011,geprüft,Marc Folletête,1865–1926,013610,Q96364126,1058877992,,hls,"bestätigt: Oberrichter 1903–1912, danach Professor, seltener Name"
+1906-einwohner-205-025,geprüft,Ludwig Forrer,1845–1921,003631,Q118183,13600346X,procureur ou procureure|Staatsanwalt|juriste|Jurist|personnalité politique|Polit,hls,"bestätigt: Direktor Zentralamt Eisenbahntransport, Bundesrat und Bundespräsident"
+1906-einwohner-205-055,geprüft,Alexander Francke,1853–1925,011791,Q15455715,116695838,éditeur ou éditrice|Verleger|Buchhändler|libraire,hls,"bestätigt: Buchhändler und Verleger in Bern, Ehefrau Schmid"
+1906-einwohner-205-056,geprüft,Alexander Francke,1853–1925,011791,Q15455715,116695838,éditeur ou éditrice|Verleger|Buchhändler|libraire,hls,"bestätigt: Buchhändler und Verleger in Bern, Ehefrau Schmid"
 1906-einwohner-208-041,möglich,Ferdinand Fuchs,1860–1935,031059,Q55035340,1080538992,Wirtschaft und Beruf|entomologiste,hls,
-1906-einwohner-222-022,wahrscheinlich,Albert Gerster,1864–1935,019852,Q19258730,143873768,Wirtschaft und Beruf|architecte,hls,
+1906-einwohner-219-011,geprüft,Arnold Gassmann,1873–1943,011381,Q78061847,1068161388,,hls,"plausibel: Zollbeamter, aber laut Artikel erst 1907 in Bern genannt"
+1906-einwohner-220-012,geprüft,Karl Geiser,1862–1930,011820,Q76655985,136365736,Akademiker|universitaire|historien ou historienne du droit|Rechtshistoriker|juri,hls,"bestätigt: Adjunkt der Landesbibliothek, Privatdozent, Adressen verbinden die Gruppen"
+1906-einwohner-222-022,geprüft,Albert Gerster,1864–1935,019852,Q19258730,143873768,Architekt|architecte,hls,"bestätigt: Architekt; gleiche Adressen, zwei Rubriken sind Lesefehler"
 1906-einwohner-223-067,wahrscheinlich,Charles Joseph Gigandet,1855–1913,048105,Q2525617,1068161426,Politik|Lehrer,hls,
+1906-einwohner-224-033,geprüft,Max Girardet,1857–1927,022412,Q94926877,107210136X,illustrateur ou illustratrice|Illustrator|Künstler|artiste|orfèvre graveur ou gr,hls,"bestätigt: Kupferdruckerei in Bern ab 1882, Belpstrasse 41"
+1906-einwohner-226-005,geprüft,Max Gmür,1871–1923,045916,Q62068685,116685204,Rechtsanwalt|avocat ou avocate,hls,"bestätigt: Privatdozent 1899, dann Professor Dr. jur."
 1906-einwohner-226-008,möglich,Albert Gobat,1843–1914,004505,Q179458,116694300,Politik|Soziale Bewegungen|Politiker,hls,
-1906-einwohner-226-031,wahrscheinlich,Philipp Gosset,1838–1911,016523,Q17636610,117550183,Ingenieur,wikidata,
+1906-einwohner-226-031,geprüft,Philipp Gosset,1838–1911,016523,Q17636610,117550183,ingénieur arpenteur ou ingénieure arpenteuse|Vermessungsingenieur|Glaziologe|gla,hls,"bestätigt: Ingenieur im eidg. Stabsbureau, Wabern; Baumschule in Wabern bis 1911, Wohn- und Todesort Wabern"
 1906-einwohner-227-003,wahrscheinlich,Emma Graf,1865–1926,009309,Q1338029,119424371,Bildung und Wissenschaft|Soziale Bewegungen|Wirtschaft und Beruf|enseignant ou e,hls,
-1906-einwohner-230-005,wahrscheinlich,Paul Gruner,1869–1957,032081,Q15244025,116900571,Bildung und Wissenschaft|Physiker,hls,
+1906-einwohner-227-015,geprüft,Johann Graf,1852–1918,032080,Q37732739,116815078,mathématicien ou mathématicienne|Mathematiker,hls,"bestätigt: Lehrer an der Lerberschule, Professor der Mathematik, Gemeinderat; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-einwohner-230-005,geprüft,Paul Gruner,1869–1957,032081,Q15244025,116900571,professeur d'université|Hochschullehrer|physicien ou physicienne|Physiker,hls,"bestätigt: Gymnasiallehrer, Professor für Physik, Ehefrau Bovet"
 1906-einwohner-231-019,wahrscheinlich,Hans Guggisberg,1880–1977,,Q15447336,141866136,Hochschullehrer,wikidata,
-1906-einwohner-231-027,möglich,Rudolf Guggisberg,1853–1913,014173,Q138758567,104950593X,Bildung und Wissenschaft|Politik|Sport,hls,
+1906-einwohner-231-027,geprüft,Rudolf Guggisberg,1853–1913,014173,Q138758567,104950593X,,hls,"bestätigt: Lehrer, Turnlehrer, Gemeinderat und Polizeidirektor"
 1906-einwohner-231-035,wahrscheinlich,Theo Guhl,1880–1957,015791,Q52156347,10185675X,Bildung und Wissenschaft|Politik|Jurist,hls,
-1906-einwohner-232-007,möglich,Daniel Gurtner,1838–1919,041642,Q78063705,1068162082,Politik,hls,
+1906-einwohner-232-007,geprüft,Daniel Gurtner,1838–1919,041642,Q78063705,1068162082,,hls,bestätigt: Eidgenössischer Bibliothekar im Departement des Innern
+1906-einwohner-233-024,geprüft,Friedrich Haag,1846–1914,008237,Q46309893,117640522,philologue classique|Klassischer Philologe|Philologe|philologue|Linguist|linguis,hls,"bestätigt: Prof. Dr. phil., Professor in Bern 1887–1906"
 1906-einwohner-234-047,wahrscheinlich,Ernst Haffter,1866–1955,,Q132946481,101880138,bibliothécaire,wikidata,
 1906-einwohner-235-065,wahrscheinlich,Friedrich Haller,1844–1936,031904,Q55851233,136925456,Politik,hls,
-1906-einwohner-239-035,wahrscheinlich,Otto Hebbel,1847–1912,023771,Q94521807,1078432651,Politik|Militär,hls,
-1906-einwohner-241-002,wahrscheinlich,Leonz Held,1844–1925,031384,Q1819539,1068162120,Bildung und Wissenschaft|Politik|Kartograf,hls,
+1906-einwohner-239-035,geprüft,Otto Hebbel,1847–1912,023771,Q94521807,1078432651,militaire|Militär,hls,"bestätigt: Waffenchef der Artillerie 1900–1909, danach ohne Amt"
+1906-einwohner-241-002,geprüft,Leonz Held,1844–1925,031384,Q1819539,1068162120,topographe|Topograf|cartographe|Kartograf,hls,"bestätigt: Topograf, Direktor der Landestopographie"
 1906-einwohner-241-020,möglich,Hermann Heller,1850–1917,004179,Q5740721,1063822203,personnalité politique,wikidata,
-1906-einwohner-243-023,möglich,Eduard Herzog,1841–1924,010669,Q123311,116762152,Bildung und Wissenschaft|Religion|professeur d'université,hls,
+1906-einwohner-243-023,geprüft,Eduard Herzog,1841–1924,010669,Q123311,116762152,théologien ou théologienne catholique|katholischer Theologe|katholischer Prieste,hls,bestätigt: Christkatholischer Bischof und Professor in Bern
 1906-einwohner-243-025,möglich,Hans Herzog,1846–1913,045964,Q112918939,107060013X,Politik|Wirtschaft und Beruf|Bauingenieur,hls,
-1906-einwohner-245-069,wahrscheinlich,Alfred Hodler,1851–1919,019865,Q94928567,135904447,Wirtschaft und Beruf|architecte,hls,
-1906-einwohner-246-002,wahrscheinlich,Emma Hodler,1840–1913,011956,Q73513064,116922680,Künste und Literaturen|Schriftsteller,hls,
+1906-einwohner-243-061,geprüft,Carl Hess,1859–1912,047528,Q55196811,128665785,professeur ou professeure de musique|Musiklehrer|Organist|organiste|Komponist|co,hls,"bestätigt: Ehefrau Rüetschi, Organist am Berner Münster"
+1906-einwohner-244-023,geprüft,Otto Hilfiker,1873–1948,023785,Q96321891,1078432724,,hls,"bestätigt: Maschinentechniker, dann Instruktionsoffizier, gleiche Adresse Beundenfeldstrasse 33"
+1906-einwohner-244-046,geprüft,Carl Hilty,1833–1909,003987,Q123268,118705032,Philosoph|philosophe|suffragiste|Suffragist|Hochschullehrer|historien ou histori,hls,"bestätigt: Professor für Staatsrecht, gleiche Adresse Falkenplatz 18"
+1906-einwohner-245-032,geprüft,Johann Hirter,1855–1926,004531,Q1641554,1052288634,personnalité politique|Politiker,hls,"bestätigt: Ehefrauen Böhlen und Weber, Spedition und Kohlenhandlung Gurtengasse 3; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-einwohner-245-069,geprüft,Alfred Hodler,1851–1919,019865,Q94928567,135904447,Architekt|architecte,hls,"bestätigt: Architekt und städtischer Baudirektor, Ehefrau Laube, Könizstrasse; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-einwohner-246-002,geprüft,Emma Hodler,1840–1913,011956,Q73513064,116922680,écrivain ou écrivaine|Schriftsteller,hls,bestätigt: Lehrerin und Schriftstellerin in Bern
 1906-einwohner-248-029,wahrscheinlich,Franz Homberg,1851–1922,,Q132230216,1151049182,orfèvre graveur ou graveuse,wikidata,
-1906-einwohner-250-021,wahrscheinlich,Eugen Huber,1849–1923,004533,Q115883,118554026,Bildung und Wissenschaft|Politik|juge,hls,
+1906-einwohner-249-062,geprüft,Johannes Howald,1854–1953,011961,Q1697723,124015301,Lehrer|enseignant ou enseignante|écrivain ou écrivaine|Schriftsteller,hls,"bestätigt: Seminarlehrer am Muristalden, Ehefrau Sommer"
+1906-einwohner-250-021,geprüft,Eugen Huber,1849–1923,004533,Q115883,118554026,professeur d'université|Hochschullehrer|juriste|Jurist|personnalité politique|Po,hls,"bestätigt: Professor Dr. jur., Gryphenhübeliweg, dann Rabbentalstrasse"
 1906-einwohner-251-038,wahrscheinlich,August Huggler,1877–1944,003655,Q94942192,126149631,Politik|Soziale Bewegungen|Wirtschaft und Beruf|personnalité politique,hls,
-1906-einwohner-253-015,wahrscheinlich,Ferdinand Huttenlocher,1856–1925,042542,Q1405417,122044843,Künste und Literaturen|Bildhauer,hls,
+1906-einwohner-253-015,geprüft,Ferdinand Huttenlocher,1856–1925,042542,Q1405417,122044843,sculpteur ou sculptrice|Bildhauer,hls,bestätigt: Lehrer für Kunstgewerbe ab 1900
+1906-einwohner-254-011,geprüft,Karl Indermühle,1877–1933,019881,Q1731760,1046575376,Architekt|architecte,hls,bestätigt: Architekt und Bauleiter am Berner Münster
 1906-einwohner-255-048,möglich,Arnold Isler,1882–1941,027564,Q78064457,120097486,Politik|Soldat,hls,
 1906-einwohner-255-050,wahrscheinlich,Emil Isler,1851–1936,003766,Q2074697,1050186966,Politiker,wikidata,
-1906-einwohner-258-060,wahrscheinlich,Xavier Jobin,1864–1939,004552,Q78064769,1052299369,Politik|Politiker,hls,
-1906-einwohner-259-018,wahrscheinlich,Eduard Joos,1869–1917,019869,Q55679898,1019567848,Wirtschaft und Beruf|architecte,hls,
-1906-einwohner-262-044,wahrscheinlich,Robert Käslin,1871–1934,020358,Q117685,1050720652,Politik|avocat ou avocate,hls,
-1906-einwohner-263-006,wahrscheinlich,Franz Kaufmann,1859–1939,017085,Q136636431,1068587741,Politik,hls,
-1906-einwohner-264-026,wahrscheinlich,Arnold Keller,1841–1934,023942,Q695558,119057212,Politik|Autor,hls,
+1906-einwohner-256-013,geprüft,Josef Jadassohn,1863–1936,014421,Q84945,117610674,dermatologue|Dermatologe|Hochschullehrer|professeur d'université|Arzt|médecin,hls,bestätigt: Direktor der Universitätsklinik für Hautkrankheiten
+1906-einwohner-258-060,geprüft,Xavier Jobin,1864–1939,004552,Q78064769,1052299369,personnalité politique|Politiker,hls,bestätigt: Fürsprecher und Versicherungsinspektor in Bern
+1906-einwohner-259-006,geprüft,Adolf Jöhr,1878–1953,046271,Q78512154,137727569,Bankier|banquier,hls,bestätigt: Stellvertreter des Generalsekretärs der SBB
+1906-einwohner-259-018,geprüft,Eduard Joos,1869–1917,019869,Q55679898,1019567848,Architekt|architecte,hls,bestätigt: Architekt in Bern
+1906-einwohner-261-004,geprüft,Bruno Kaiser,1877–1941,044365,Q94814233,1050782771,éditeur ou éditrice|Verleger,hls,"bestätigt: Firma Kaiser & Co., väterliches Geschäft"
+1906-einwohner-261-008,geprüft,Jakob Kaiser,1833–1918,031750,Q131296411,,,hls,bestätigt: Eidgenössischer Archivar
+1906-einwohner-262-044,geprüft,Robert Käslin,1871–1934,020358,Q117685,1050720652,Journalist|journaliste|juriste|Jurist|Rechtsanwalt|avocat ou avocate,hls,"bestätigt: Adjunkt im Justizdepartement, Ehefrau Merker"
+1906-einwohner-263-006,geprüft,Franz Kaufmann,1859–1939,017085,Q136636431,1068587741,,hls,"bestätigt: Sekretär im Handelsdepartement, Abteilungschef Industrie"
+1906-einwohner-264-026,geprüft,Arnold Keller,1841–1934,023942,Q695558,119057212,officier|Offizier|auteur ou autrice|Autor,hls,"bestätigt: Ehefrau Schmidlin, Chef des Generalstabsbureaus"
 1906-einwohner-264-033,wahrscheinlich,Hans Kempf,1869–1940,,Q133344269,1158627254,Bergsteiger,wikidata,
-1906-einwohner-266-013,wahrscheinlich,Walter Kissling,1876–1945,016517,Q136636435,1068589515,Politik,hls,
+1906-einwohner-266-013,geprüft,Walter Kissling,1876–1945,016517,Q136636435,1068589515,,hls,bestätigt: Fürsprecher in Bern 1902–1909
+1906-einwohner-266-017,geprüft,Hermann Kistler,1853–1916,023010,Q96322075,,,hls,"bestätigt: Pfarrer, dann Staatsschreiber ab 1892"
+1906-einwohner-268-020,geprüft,Albert Kocher,1872–1941,027737,Q55844417,122222431,chirurgien ou chirurgienne|Chirurg,hls,"bestätigt: Arzt, Dr. med., Laupenstrasse 25"
+1906-einwohner-268-029,geprüft,Theodor Kocher,1841–1917,014435,Q115478,118564110,Physiologe|physiologiste|Hochschullehrer|professeur d'université|chirurgien ou c,hls,"bestätigt: Professor der Chirurgie, Laupenstrasse 25"
 1906-einwohner-268-031,wahrscheinlich,Theodor Kocher,1841–1917,014435,Q115478,118564110,Bildung und Wissenschaft|Wirtschaft und Beruf|Chirurg,hls,
-1906-einwohner-269-044,wahrscheinlich,Emil König,1871–1948,031916,Q138758593,,Bildung und Wissenschaft|Politik,hls,
-1906-einwohner-269-059,wahrscheinlich,Gustav König,1863–1934,004572,Q1556126,116292202,Politik|Rechtsanwalt,hls,
-1906-einwohner-274-035,möglich,Johann Jakob Kummer,1828–1913,005660,Q2193822,116609907,Politik|Religion|personnalité politique,hls,
-1906-einwohner-278-024,wahrscheinlich,Theodor Langhans,1839–1915,014460,Q75510,116724161,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
+1906-einwohner-269-044,geprüft,Emil König,1871–1948,031916,Q138758593,,,hls,"bestätigt: Gymnasiallehrer, Direktor des Amts für Mass und Gewicht"
+1906-einwohner-269-059,geprüft,Gustav König,1863–1934,004572,Q1556126,116292202,personnalité politique|Politiker|avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Anwalt in Bern, Ehefrau Jäggi, Amthausgasse 8"
+1906-einwohner-271-049,geprüft,Ernst Werner Krebs,1854–1937,012046,Q96322300,1089345895,imprimeur-libraire ou imprimeuse-libraire|Buchdrucker|éditeur ou éditrice|Verleg,hls,"bestätigt: Buchdrucker, dann Sekretär des Schweizerischen Gewerbevereins, Ehefrau Schindler; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-einwohner-274-035,geprüft,Johann Jakob Kummer,1828–1913,005660,Q2193822,116609907,statisticien ou statisticienne|Statistiker|Pädagoge|pédagogue|Politiker|personna,hls,"bestätigt: Regierungsrat, dann Direktor des Eidgenössischen Statistischen Bureaus"
+1906-einwohner-277-053,geprüft,Carl Emil Lang,1876–1963,043898,Q94908744,118972901,éditeur ou éditrice|Verleger,hls,"bestätigt: Buchhändler, Emil K. Lang, Firma Francke; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-einwohner-278-024,geprüft,Theodor Langhans,1839–1915,014460,Q75510,116724161,anatomiste|Anatom|pathologiste|Pathologe|professeur d'université|Hochschullehrer,hls,"bestätigt: Professor in Bern 1872–1913, Rainmattstrasse und Kasino"
+1906-einwohner-278-036,geprüft,Richard La Nicca,1867–1946,028872,Q138758594,1059783568,médecin|Arzt,hls,"bestätigt: Frauenarzt in Bern ab 1898, Marktgasse 40"
 1906-einwohner-280-008,wahrscheinlich,Walter Ludwig Wilhelm Lauterburg,1861–1938,,Q2545422,,Hochschullehrer,wikidata,
+1906-einwohner-291-032,geprüft,Rudolf Leuenberger,1830–1908,004592,Q96337452,1052420621,Politiker|juriste|Jurist|personnalité politique,hls,"bestätigt: Bezirksprokurator, Fürsprecher, Oberrichter, Obergerichtspräsident nach Artikel; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1906-einwohner-291-038,möglich,Fritz Leuenberger,1860–1936,032090,Q96337459,1059783622,Bildung und Wissenschaft,hls,
-1906-einwohner-292-023,möglich,Hermann Liechti,1871–1952,031504,Q110557027,106499296X,Wirtschaft und Beruf|Ingenieur,hls,mehrere Personen möglich
-1906-einwohner-292-030,wahrscheinlich,Paul Liechti,1866–1927,031508,Q1622089,137271921,Bildung und Wissenschaft|Wirtschaft und Beruf|chimiste,hls,
-1906-einwohner-292-048,wahrscheinlich,Adèle Lilljeqvist,1862–1927,027739,Q63485527,128247630,Künste und Literaturen|Maler,hls,
+1906-einwohner-292-023,geprüft,Hermann Liechti [Liechty],1871–1952,031504,Q110557027,106499296X,ingénieur ou ingénieure|Ingenieur,hls,"plausibel: Eisenbahningenieur in Bern, Stelle beim Eisenbahndepartement im Artikel nicht genannt"
+1906-einwohner-292-030,geprüft,Paul Liechti,1866–1927,031508,Q1622089,137271921,agrochimiste|Agrikulturchemiker|chercheur en chimie alimentaire|Lebensmittelchem,hls,"bestätigt: Adjunkt, dann Vorstand der chemischen Versuchsstation"
+1906-einwohner-292-048,geprüft,Adèle Lilljequvist-Wieland,1862–1927,027739,Q63485527,128247630,artiste peintre|Maler,hls,"bestätigt: Ledigname Wieland, Vorname Adele"
+1906-einwohner-293-015,geprüft,Hermann Lindt,1872–1937,014784,Q1611990,136727018,président de ville|Stadtpräsident|personnalité politique|Politiker,hls,"bestätigt: Fürsprecher bei Lindt und Wyss, Gemeinderat ab 1909"
 1906-einwohner-293-017,wahrscheinlich,Rodolphe Lindt,1855–1909,030995,Q122742,129429929,Wirtschaft und Beruf|Unternehmer,wikidata,
-1906-einwohner-294-056,wahrscheinlich,Philipp Lotmar,1850–1922,015787,Q52150180,119096722,Bildung und Wissenschaft|Jurist,hls,
-1906-einwohner-295-011,wahrscheinlich,Hermann Lüdemann,1842–1933,010741,Q1379282,117292796,Theologe,wikidata,
-1906-einwohner-296-068,möglich,Emanuel Lüthi,1843–1924,046009,Q78065466,124812368,Bildung und Wissenschaft|Lehrer,hls,
-1906-einwohner-297-023,möglich,Heinrich Lutz,1845–1915,031818,Q96651593,1068602163,Wirtschaft und Beruf|Leiter,hls,
-1906-einwohner-299-053,möglich,Karl Marti,1855–1925,010748,Q20978924,116801727,Religion|orientaliste,hls,
+1906-einwohner-294-056,geprüft,Philipp Lotmar,1850–1922,015787,Q52150180,119096722,Philosoph|philosophe|professeur d'université|Hochschullehrer|juriste|Jurist,hls,"bestätigt: Professor in Bern ab 1888, Feldeckweg 3"
+1906-einwohner-295-011,geprüft,Hermann Lüdemann,1842–1933,010741,Q1379282,117292796,Philosoph|philosophe|professeur d'université|Hochschullehrer|théologien ou théol,hls,"bestätigt: Dr. theol., Professor laut Eintragstext, ab 1884 in Bern"
+1906-einwohner-296-068,geprüft,Emanuel Lüthi,1843–1924,046009,Q78065466,124812368,enseignant ou enseignante|Lehrer,hls,"bestätigt: Gymnasiallehrer, Ehefrau Falb, Schulausstellung"
+1906-einwohner-297-014,geprüft,Otto Lütschg,1872–1947,031509,Q55847869,102604827,Hydrologe|hydrologue|Glaziologe|glaciologue|ingénieur ou ingénieure|Ingenieur|Fo,hls,bestätigt: Ingenieur und Adjunkt der Landeshydrographie
+1906-einwohner-297-023,geprüft,Heinrich Lutz,1845–1915,031818,Q96651593,1068602163,directeur ou directrice|Leiter,hls,"bestätigt: Abteilungschef, dann Oberpostdirektor"
+1906-einwohner-298-056,geprüft,Georges Marcuard,1881–1958,024017,Q78065769,1078433682,,hls,"bestätigt: Fürsprecher seit 1906, Vorname Georg, Berner Familie"
+1906-einwohner-299-053,geprüft,Karl Marti,1855–1925,010748,Q20978924,116801727,professeur d'université|Hochschullehrer|théologien ou théologienne|Theologe|Orie,hls,"bestätigt: Professor der Theologie in Bern, Marienstrasse 25; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1906-einwohner-300-017,wahrscheinlich,Emanuel Martig,1839–1906,008734,Q95689726,1031939156,Bildung und Wissenschaft|Religion|Theologe,hls,
-1906-einwohner-307-010,wahrscheinlich,Eugène Michaud,1839–1917,027554,Q23806382,101562071,Bildung und Wissenschaft|Religion|théologien ou théologienne,hls,
+1906-einwohner-307-010,geprüft,Eugène Michaud,1839–1917,027554,Q23806382,101562071,katholischer Priester|prêtre catholique|Theologe|théologien ou théologienne,hls,bestätigt: Professor der katholisch-theologischen Fakultät
 1906-einwohner-308-055,möglich,Josef Moos,1862–1911,005788,Q136637633,1053698003,Politik,hls,
 1906-einwohner-309-017,wahrscheinlich,Walter Morgenthaler,1882–1965,014559,Q1114603,124730442,Bildung und Wissenschaft|Wirtschaft und Beruf,hls,
+1906-einwohner-309-034,geprüft,Albert von Morlot,1846–1931,027792,Q78067051,1068610972,fonctionnaire|Beamter|ingénieur civil|Bauingenieur,hls,"bestätigt: Ingenieur, dann eidgenössischer Oberbauinspektor, Junkerngasse 32"
+1906-einwohner-309-056,geprüft,Christian Moser,1861–1935,031895,Q33012657,116937211,professeur d'université|Hochschullehrer|mathématicien ou mathématicienne|Mathema,hls,"bestätigt: Mathematiker im Industriedepartement, Direktor des Versicherungsamtes; Privatdozent und Mathematiker im Industriedepartement"
 1906-einwohner-309-064,möglich,Franz Moser-Schär,1872–1935,004190,Q1448317,141060379,Politiker,wikidata,
+1906-einwohner-311-055,geprüft,Helene von Mülinen,1850–1924,009044,Q1602036,117165999,féministe|Feminist|suffragette|Suffragette|personnalité politique|Politiker,hls,"plausibel: Ledige Bernerin, Name selten, Wegmühle; kein Beruf genannt"
+1906-einwohner-311-057,geprüft,Wolfgang Friedrich von Mülinen,1863–1917,046783,Q1155918,117166251,Hochschullehrer|historien ou historienne|Historiker|Bibliothekar|bibliothécaire|,hls,"bestätigt: Oberbibliothekar und Professor, Ehefrau von Hallwyl"
 1906-einwohner-312-022,möglich,Eduard Müller,1848–1919,004619,Q115616,136655750,Politik|juge,hls,
 1906-einwohner-312-023,möglich,Eduard Müller,1848–1919,004619,Q115616,136655750,Politik|juge,hls,
+1906-einwohner-312-052,geprüft,Franz Müller,1845–1934,017346,Q98920622,1068611057,,hls,bestätigt: Leiter der Abteilung Landwirtschaft im eidg. Departement
 1906-einwohner-312-054,möglich,Guido Müller,1875–1963,006428,Q122825,1052428916,Politiker,wikidata,
-1906-einwohner-314-054,wahrscheinlich,Max Münch,1859–1940,045367,Q138758612,,Wirtschaft und Beruf,hls,
+1906-einwohner-312-057,geprüft,Gustav Müller,1860–1921,004620,Q1556222,1052428959,personnalité politique|Politiker,hls,"bestätigt: Notar, Adjunkt Eisenbahndepartement, Gemeinderat und Finanzdirektor"
+1906-einwohner-313-064,geprüft,Eduard Müller-Hess,1853–1923,043935,Q5999350,117171700,Indologe|indianiste,hls,"bestätigt: Professor, Ehefrau Hess"
+1906-einwohner-314-054,geprüft,Max Münch,1859–1940,045367,Q138758612,,,hls,"bestätigt: Architekt in Bern ab 1891, Ehefrau Phipps; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1906-einwohner-314-065,wahrscheinlich,Rudolf Münger,1862–1929,022543,Q1713599,118801147,Künste und Literaturen|Illustrator,hls,
-1906-einwohner-315-012,wahrscheinlich,Karl Munzinger,1842–1911,020717,Q4307568,117186309,Künste und Literaturen|Komponist,hls,
+1906-einwohner-315-012,geprüft,Carl Munzinger,1842–1911,020717,Q4307568,117186309,chef ou cheffe d'orchestre ou de chœur|Dirigent|compositeur ou compositrice|Komp,hls,"bestätigt: Musikdirektor in Bern, Kanonenweg 14"
+1906-einwohner-315-025,geprüft,Louis Mürset,1857–1921,026466,Q1610911,1068611146,secrétaire général ou secrétaire générale|Generalsekretär|juriste|Jurist,hls,"bestätigt: Sekretär des Eisenbahndepartements, dann Generalsekretär SBB"
 1906-einwohner-318-007,wahrscheinlich,Otfried Nippold,1864–1938,045620,Q88528,117022020,Bildung und Wissenschaft|juge,hls,
 1906-einwohner-318-008,möglich,Arsène Niquille,1866–1931,031785,Q78067556,1068611839,Wirtschaft und Beruf|avocat ou avocate,hls,
-1906-einwohner-320-055,wahrscheinlich,Otto Adolf Oesterle,1866–1932,046491,Q96418192,1055412417,Bildung und Wissenschaft|Wirtschaft und Beruf,hls,
-1906-einwohner-322-065,wahrscheinlich,Max Pestalozzi,1857–1925,026417,Q16031105,1068612800,Politik|Sport|Wirtschaft und Beruf,hls,
-1906-einwohner-328-037,wahrscheinlich,Ferdinand Ramseyer,1865–1936,029810,Q96380700,1081095377,Wirtschaft und Beruf,hls,
-1906-einwohner-329-054,wahrscheinlich,Anton Reckziegel,1865–1936,028668,Q20926473,1072155451,Künste und Literaturen,hls,
-1906-einwohner-333-038,möglich,Gottlieb Ringier,1837–1929,003785,Q117755,139200037,Politik|Wirtschaft und Beruf|avocat ou avocate,hls,
+1906-einwohner-318-015,geprüft,Hans Nobs,1873–1945,029684,Q78067585,1080996303,,hls,"bestätigt: Bäckermeister, dann Kindermehlfabrik Berna, Spitalgasse 6"
+1906-einwohner-320-020,geprüft,August Oncken,1844–1911,044476,Q87004,117124125,professeur d'université|Hochschullehrer|Volkswirt|économiste|Wirtschaftswissensc,hls,bestätigt: Professor für Nationalökonomie in Bern 1878–1909
+1906-einwohner-320-055,geprüft,Otto Adolf Oesterle,1866–1932,046491,Q96418192,1055412417,,hls,"bestätigt: Privatdozent und Professor in Bern, Ehefrau Flückiger"
+1906-einwohner-322-017,geprüft,Joseph Pauchard,1873–1937,009686,Q96366547,1071905902,,hls,bestätigt: Römisch-katholischer Vikar in Bern vor 1906
+1906-einwohner-322-065,geprüft,Max Pestalozzi,1857–1925,026417,Q16031105,1068612800,joueur ou joueuse d'échecs|Schachspieler,hls,"bestätigt: Hoher Eisenbahnbeamter, SBB und Eisenbahndepartement"
+1906-einwohner-324-019,geprüft,Hans Pfister,1873–1944,017164,Q136639214,1068612843,,hls,bestätigt: Fürsprecher in Bern ab 1902
+1906-einwohner-327-009,geprüft,Moritz Probst,1838–1916,031604,Q108491912,1063182034,ingénieur ou ingénieure|Ingenieur,hls,"bestätigt: Ehefrau Schärer, Ingenieur bei Ott, Firma Probst, Chappuis und Wolf"
+1906-einwohner-328-037,geprüft,Ferdinand Ramseyer,1865–1936,029810,Q96380700,1081095377,,hls,"bestätigt: Bauunternehmer im Breitenrain, Parkstrasse 9 und 11"
+1906-einwohner-329-047,geprüft,Julius Rebold,1859–1941,024175,Q78069211,1047134918,,hls,bestätigt: Ingenieur und Chef des eidg. Befestigungsbureaus
+1906-einwohner-329-054,geprüft,Anton Reckziegel,1865–1936,028668,Q20926473,1072155451,Maler|artiste peintre,hls,"bestätigt: Kunstmaler, seltener Name, um 1898 nach Bern"
+1906-einwohner-330-004,geprüft,Ernst Reichel,1858–1922,016629,Q138758617,,,hls,bestätigt: Oberrichter ab 1904
+1906-einwohner-330-010,geprüft,Naum Reichesberg,1867–1928,023060,Q15720392,116399600,statisticien ou statisticienne|Statistiker|professeur d'université|Hochschullehr,hls,"bestätigt: Privatdozent und Professor, sehr seltener Name; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-einwohner-331-017,geprüft,Hermann Rennefahrt,1878–1968,031771,Q55673544,102013934,Jurist|juriste|professeur d'université|Hochschullehrer,hls,"bestätigt: Fürsprecher in Bern, seltener Name"
+1906-einwohner-333-038,geprüft,Gottlieb Ringier,1837–1929,003785,Q117755,139200037,juriste|Jurist|personnalité politique|Politiker|Rechtsanwalt|avocat ou avocate,hls,"bestätigt: Eidgenössischer Kanzler, später gew. Bundeskanzler"
 1906-einwohner-333-055,wahrscheinlich,Johannes Ritschard,1845–1908,004664,Q2570436,1052434460,Politik|personnalité politique,hls,
+1906-einwohner-334-028,geprüft,Eduard Rodt,1849–1926,046211,Q15479959,123794528,Architekt|architecte|Historiker|historien ou historienne,hls,"bestätigt: Architekt, Ehefrau von Mülinen"
 1906-einwohner-335-006,möglich,Marie Rollé,1865–1942,,Q85291441,1235944395,artiste peintre,wikidata,
 1906-einwohner-335-020,möglich,Auguste Rollier,1874–1954,014593,Q9162084,116603208,Bildung und Wissenschaft|Wirtschaft und Beruf,hls,
-1906-einwohner-335-037,wahrscheinlich,Hans Rooschüz,1865–1919,029686,Q1578454,,Wirtschaft und Beruf|Unternehmer,hls,
+1906-einwohner-335-037,geprüft,Hans Albert Rooschüz,1865–1919,029686,Q1578454,,entrepreneur ou entrepreneuse|Unternehmer,hls,"bestätigt: Fabrikant und Kaufmann, Firma Rooschüz"
 1906-einwohner-335-039,möglich,Heinrich Roost,1872–1936,024218,Q17489976,1078924104,Politik,hls,
 1906-einwohner-336-009,möglich,Virgile Rossel,1858–1933,004668,Q2527707,119242346,Schriftsteller,wikidata,
-1906-einwohner-337-026,wahrscheinlich,Ernst Röthlisberger,1858–1926,048290,Q24175479,116596139,Bildung und Wissenschaft|Politik|Hochschullehrer,hls,
-1906-einwohner-338-014,möglich,Marc Ruchet,1853–1912,004361,Q124106,129954241,Politik|Rechtsanwalt,hls,
-1906-einwohner-339-045,wahrscheinlich,Hermann Rüfenacht,1867–1934,014886,Q120084,119088525,Politik|Diplomat,wikidata,
+1906-einwohner-337-026,geprüft,Ernst Röthlisberger,1858–1926,048290,Q24175479,116596139,historien ou historienne|Historiker|juriste|Jurist|professeur d'université|Hochs,hls,"bestätigt: Ehefrau Ancizar, Sekretär des Büros für geistiges Eigentum"
+1906-einwohner-337-053,geprüft,Theodor Oskar Rubeli,1861–1952,042579,Q2418069,127878653,professeur d'université|Hochschullehrer|Tierarzt|vétérinaire,hls,bestätigt: Professor an der Tierarzneischule Bern
+1906-einwohner-338-014,geprüft,Marc Ruchet,1853–1912,004361,Q124106,129954241,juriste|Jurist|personnalité politique|Politiker|avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Bundesrat ab 1900, im Amt 1912 gestorben"
+1906-einwohner-339-045,geprüft,Hermann Rüfenacht,1867–1934,014886,Q120084,119088525,juriste|Jurist|diplomate|Minister|ministre|personnalité politique|Politiker|Dipl,hls,"bestätigt: Fürsprecher in Bern 1893–1913, Ehefrau Studer"
+1906-einwohner-340-009,geprüft,Eugène Ruffy,1854–1919,004363,Q118215,1046592335,juriste|Jurist|personnalité politique|Politiker|avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Bundesrat, danach Direktor des Weltpostvereins, gleiche Adresse"
 1906-einwohner-341-037,möglich,Julie Ryff,1831–1908,009377,Q107883281,1050395611,Soziale Bewegungen|comptable,hls,
-1906-einwohner-342-026,wahrscheinlich,Hermann Sahli,1856–1933,014612,Q122191,117600008,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1906-einwohner-342-034,möglich,Walther Sahli,1860–1916,049123,Q78070595,1270646842,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Arzt,hls,
+1906-einwohner-341-039,geprüft,Hans Ryffel,1878–1949,011897,Q112567764,1069166278,,hls,"bestätigt: Beamter der Oberpostdirektion 1903–1915, seltener Name"
+1906-einwohner-342-026,geprüft,Hermann Sahli,1856–1933,014612,Q122191,117600008,hématologue|Hämatologe|médecin interniste|Internist|professeur d'université|Hoch,hls,"bestätigt: Professor der innern Medizin, Ehefrau Leibundgut; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-einwohner-342-034,geprüft,Walther Sahli,1860–1916,049123,Q78070595,1270646842,médecin|Arzt,hls,"bestätigt: Arzt, Zentralsekretär des Roten Kreuzes"
+1906-einwohner-343-063,geprüft,Théodore Schaeck,1856–1911,043500,Q106839203,1070932949,aérostier|Ballonfahrer,hls,bestätigt: Sektionschef in der Generalstabsabteilung
+1906-einwohner-344-008,geprüft,Walter Schädelin,1873–1953,031259,Q2546275,117095486,professeur d'université|Hochschullehrer,hls,"bestätigt: Forstwissenschafter, Ehefrau Bühlmann, Stadtoberförster"
 1906-einwohner-346-020,möglich,Hans Schatzmann,1849–1923,020373,Q682470,1050988485,Politik|Rechtsanwalt,hls,
-1906-einwohner-346-054,möglich,Jakob Scheidegger,1845–1925,004680,Q78070792,1052445020,Politik|Wirtschaft und Beruf|Politiker,hls,
+1906-einwohner-346-054,geprüft,Jakob Scheidegger,1845–1925,004680,Q78070792,1052445020,personnalité politique|Politiker,hls,"bestätigt: Schuhfabrikant, Ehefrau Dietiker, Präsident Gewerbeverband; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1906-einwohner-346-056,möglich,Jakob Scheidegger,1845–1925,004680,Q78070792,1052445020,Politik|Wirtschaft und Beruf|Politiker,hls,
-1906-einwohner-351-047,wahrscheinlich,Wilhelm Schmid,1858–1939,024284,Q2574895,1023314339,Politik|Offizier,hls,
+1906-einwohner-349-058,geprüft,Hans Schlapbach,1864–1921,024282,Q110526315,1079247742,,hls,"bestätigt: Schriftsetzer, dann Instruktionsoffizier, Kavallerieoberst"
+1906-einwohner-351-026,geprüft,Johann Friedrich Schmid,1850–1916,031840,Q84477787,1069168270,médecin|Arzt,hls,bestätigt: Direktor des schweizerischen Gesundheitsamtes; eidgenössischer Sanitätsreferent
+1906-einwohner-351-033,geprüft,Karl Schmid,1827–1909,043897,Q19946255,136975410,Verleger|éditeur ou éditrice|Buchhändler|libraire,hls,"bestätigt: Inhaber der Dalpschen Buchhandlung, später Schmid, Francke, Rainmattstrasse 15; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-einwohner-351-047,geprüft,Wilhelm Schmid,1858–1939,024284,Q2574895,1023314339,soldat|Soldat|officier|Offizier,hls,"bestätigt: Instruktor und Waffenchef der Artillerie, Dufourstrasse 18"
 1906-einwohner-361-017,möglich,Oskar Schneeberger,1868–1945,004689,Q99305224,1062524330,Politik|Soziale Bewegungen|Wirtschaft und Beruf|Politiker,hls,
-1906-einwohner-370-026,wahrscheinlich,Georg Sidler,1831–1907,032100,Q22920755,117337870,Bildung und Wissenschaft|astronome,hls,
-1906-einwohner-371-019,möglich,Franz Siegwart,1854–1933,011893,Q96381758,1069169595,Politik,hls,
-1906-einwohner-371-057,möglich,Henri Simonin,1855–1927,013599,Q2047903,1052617573,Politik|juge,hls,
-1906-einwohner-371-060,möglich,Samuel Singer,1860–1948,011683,Q23639455,118797417,Bildung und Wissenschaft|Hochschullehrer,hls,
-1906-einwohner-372-048,wahrscheinlich,Martha Sommer,1863–1944,014645,Q78071469,1047895781,Bildung und Wissenschaft|Soziale Bewegungen|Wirtschaft und Beruf|Gynäkologe,hls,
-1906-einwohner-373-046,wahrscheinlich,Wilhelm Spiess,1854–1930,028290,Q94866779,1045657050,Künste und Literaturen|Schriftsteller,hls,
-1906-einwohner-375-059,wahrscheinlich,Franz Stämpfli,1881–1958,031888,Q96403896,1062589092,Politik,hls,
-1906-einwohner-376-013,möglich,Emma Stämpfli,1848–1930,012306,Q1338098,1073347400,Künste und Literaturen|Wirtschaft und Beruf|Geschäftsmann,hls,
-1906-einwohner-377-013,wahrscheinlich,Rudolf Steck,1842–1924,010857,Q24192517,117224634,Religion|Schriftsteller,hls,
+1906-einwohner-361-043,geprüft,Ernst Schneider,1878–1957,008988,Q119473,116824557,Psychoanalytiker|psychanalyste|maître d'école élémentaire|Grundschullehrer|Psych,hls,bestätigt: Direktor des Oberseminars ab 1905
+1906-einwohner-370-026,geprüft,Georg Joseph Sidler,1831–1907,032100,Q22920755,117337870,Mathematiker|mathématicien ou mathématicienne|Astronom|astronome,hls,"plausibel: Georg Sidler ohne Beruf, Zeit passt, neue Adresse"
+1906-einwohner-371-019,geprüft,Franz Siegwart,1854–1933,011893,Q96381758,1069169595,,hls,"bestätigt: Eidg. Finanzverwaltung, Revisor, Chef der Finanzkontrolle"
+1906-einwohner-371-057,geprüft,Henri Simonin,1855–1927,013599,Q2047903,1052617573,Politiker|personnalité politique|Rechtsanwalt|avocat ou avocate|Richter|juge,hls,"bestätigt: Oberrichter 1884–1904, dann Regierungsrat, Schanzeneckstrasse 15"
+1906-einwohner-371-060,geprüft,Samuel Singer,1860–1948,011683,Q23639455,118797417,Germanist|germaniste|professeur d'université|Hochschullehrer,hls,"bestätigt: Privatdozent, dann Professor für Literaturgeschichte, Falkenplatz 9"
+1906-einwohner-372-048,geprüft,Martha Sommer,1863–1944,014645,Q78071469,1047895781,gynécologue|Gynäkologe,hls,bestätigt: Frauenärztin in Bern ab 1898
+1906-einwohner-372-055,geprüft,Johann Sommer,1852–1933,048781,Q110521925,1081684593,,hls,"bestätigt: Kolonialwaren Joh. Sommer und Cie., Ehefrau Wälti; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-einwohner-373-046,geprüft,Wilhelm Spieß,1854–1930,028290,Q94866779,1045657050,professeur d'éducation physique et sportive|historien ou historienne de l'art|Ku,hls,"bestätigt: Primarlehrer in Bern, Friedbühlschule"
+1906-einwohner-374-067,geprüft,Johann Anton Stäger,1850–1942,031819,Q96403678,1082548359,,hls,"bestätigt: Postbeamter in Bern, Kursinspektor, Stellvertreter des Oberpostdirektors, Effingerstrasse 46"
+1906-einwohner-375-059,geprüft,Franz Stämpfli,1881–1958,031888,Q96403896,1062589092,juriste|Jurist|avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Fürsprecher, Kammerschreiber des Obergerichts"
+1906-einwohner-376-013,geprüft,Emma Stämpfli-Studer,1848–1930,012306,Q1338098,1073347400,personnalité du monde des affaires|Geschäftsmann,hls,"bestätigt: Buchdruckereibesitzerin am Falkenweg 11, Ehename Stämpfli-Studer"
+1906-einwohner-377-013,geprüft,Rudolf Steck,1842–1924,010857,Q24192517,117224634,théologien ou théologienne|Theologe|professeur d'université|Hochschullehrer|Past,hls,"bestätigt: Theologe, Professor ab 1881, Oberweg 5 und Sonnenbergstrasse 12"
 1906-einwohner-377-014,wahrscheinlich,Theodor Steck,1857–1937,032102,Q55072867,1059895382,Bildung und Wissenschaft|entomologiste,hls,
-1906-einwohner-377-044,möglich,Jakob Steiger,1861–1934,049691,Q94907630,1044308621,Bildung und Wissenschaft|Wirtschaft und Beruf,hls,
-1906-einwohner-377-045,möglich,Jakob Steiger,1861–1934,049691,Q94907630,1044308621,Bildung und Wissenschaft|Wirtschaft und Beruf,hls,
-1906-einwohner-378-032,wahrscheinlich,Ludwig Stein,1859–1930,044335,Q3839175,117243426,Bildung und Wissenschaft|rabbin,hls,
-1906-einwohner-378-045,wahrscheinlich,Alfred Steiner,1879–1968,032103,Q96404110,1059895412,Bildung und Wissenschaft,hls,
+1906-einwohner-377-045,geprüft,Jakob Steiger,1861–1934,049691,Q94907630,1044308621,,hls,"bestätigt: Redaktor, ab 1903 Privatdozent; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-einwohner-378-005,geprüft,Friedrich Alexander von Steiger,1868–1939,027794,Q78071976,1069171719,,hls,"bestätigt: Ehefrau Stettler, Ingenieur beim Oberbauinspektorat"
+1906-einwohner-378-011,geprüft,Edmund von Steiger,1836–1908,004746,Q125315,140298886,Theologe|théologien ou théologienne|Pfarrer|curé|personnalité politique|Politike,hls,"plausibel: Seltener Vorname, Zeit passt, Beruf nicht genannt"
+1906-einwohner-378-012,geprüft,Eduard von Steiger,1881–1962,004645,Q546965,129967262,juriste|Jurist|Politiker|personnalité politique,hls,"bestätigt: Anwaltskanzlei in Bern ab 1909, Waisenhausplatz 4"
+1906-einwohner-378-022,geprüft,Adolf von Steiger,1859–1925,004745,Q364877,143054783,juriste|Jurist|Politiker|personnalité politique|avocat ou avocate|Rechtsanwalt|R,hls,"bestätigt: Ehefrau Hofer; Fürsprecher, Oberrichter, Stadtpräsident"
+1906-einwohner-378-025,geprüft,Hans von Steiger,1859–1945,016519,Q78071992,1077057903,graveur sur cuivre|Kupferstecher|officier|Offizier,hls,"bestätigt: Ehefrau Thormann, Kupferstecher beim Topographischen Bureau"
+1906-einwohner-378-030,geprüft,Ludwig Steimle,1873–1950,029735,Q136636767,1081726199,,hls,"bestätigt: Möbelschreinerei in Bern-Weissenbühl, gleiche Adressen; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1906-einwohner-378-032,geprüft,Ludwig Stein,1859–1930,044335,Q3839175,117243426,Philosoph|philosophe|publiciste|Publizist|journaliste|professeur d'université|Ho,hls,bestätigt: Professor Dr. phil. in Bern 1891–1910
+1906-einwohner-378-044,geprüft,Jakob Steinemann,1876–1945,049181,Q78072016,1049792890,enseignant ou enseignante|Lehrer,hls,"bestätigt: Lehrer am städtischen Gymnasium, Ehefrau von Grünigen"
+1906-einwohner-380-036,geprüft,Eugen Stettler,1840–1913,019938,Q15453753,122067304,Architekt|architecte,hls,"bestätigt: Ehefrau von Fischer, Architekt und Stadtbauinspektor; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1906-einwohner-381-071,möglich,Hans Strasser,1852–1927,014656,Q24191153,117308161,Bildung und Wissenschaft|Arzt,hls,
+1906-einwohner-383-038,geprüft,Gottlieb Stucki,1834–1908,009644,Q55846997,1060405636,enseignant ou enseignante|Lehrer,hls,"bestätigt: Schulinspektor bis 1890, dann Lehrer an der Mädchenschule"
 1906-einwohner-383-058,möglich,Bernhard Studer,1820–1911,028958,Q16214283,1046341030,Politik|Wirtschaft und Beruf|Apotheker,wikidata,
-1906-einwohner-384-010,wahrscheinlich,Theophil Studer,1845–1922,028959,Q122600,117354120,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1906-einwohner-384-063,möglich,Viktor Surbek,1885–1975,022668,Q2522597,118757881,Künste und Literaturen|Maler,hls,
+1906-einwohner-384-010,geprüft,Theophil Studer,1845–1922,028959,Q122600,117354120,collectionneur ou collectionneuse zoologique|Sammler zoologischer Objekte|Kynolo,hls,bestätigt: Professor der Zoologie
+1906-einwohner-384-035,geprüft,Ludwig von Stürler,1852–1920,024317,Q138911579,1070944475,,hls,"bestätigt: Ingenieur, Direktor der Maschinenfabrik, dann der Waffenfabrik"
+1906-einwohner-385-015,geprüft,Hermann Suter,1853–1914,011377,Q108705943,1053395132,,hls,"bestätigt: Kanzlist Militärdepartement, dann Sekretär der Oberzolldirektion"
 1906-einwohner-385-030,wahrscheinlich,Werner Sutermeister,1868–1939,,Q124600,1026389917,écrivain ou écrivaine,wikidata,
+1906-einwohner-386-007,geprüft,Ernst Tavel,1858–1912,014662,Q96419754,1055418768,médecin|Arzt,hls,"bestätigt: Arzt, Direktor des Bakteriologischen Instituts, Professor der Chirurgie"
+1906-einwohner-386-008,geprüft,Albert von Tavel,1859–1941,012344,Q96409934,1059369575,avocat ou avocate|Rechtsanwalt|écrivain ou écrivaine|Schriftsteller,hls,"bestätigt: Fürsprecher und Burgerratsschreiber, Ehefrau von Erlach"
 1906-einwohner-386-009,wahrscheinlich,Franz von Tavel,1863–1941,029071,Q21610280,117615072,Religion|botaniste,hls,
-1906-einwohner-386-010,wahrscheinlich,Rudolf von Tavel,1866–1934,012345,Q124667,11875629X,Künste und Literaturen|Schriftsteller,hls,
+1906-einwohner-386-010,geprüft,Rudolf von Tavel,1866–1934,012345,Q124667,11875629X,Journalist|journaliste|écrivain ou écrivaine|Schriftsteller,hls,"bestätigt: Redaktor am Berner Tagblatt, Ehefrau Stettler"
 1906-einwohner-387-018,möglich,Adrien Thélin,1842–1922,004367,Q377222,1054262918,Politiker,wikidata,
-1906-einwohner-388-002,wahrscheinlich,Philipp Thormann,1874–1960,015790,Q19513615,1157714048,Bildung und Wissenschaft|Politik|Rechtsanwalt,hls,
-1906-einwohner-388-013,wahrscheinlich,Adolf Thürlings,1844–1915,027560,Q47518530,117359106,Bildung und Wissenschaft|Religion|Lehrer,hls,
+1906-einwohner-388-002,geprüft,Philipp Thormann,1874–1960,015790,Q19513615,1157714048,professeur d'université|Hochschullehrer|juriste|Jurist|avocat ou avocate|Rechtsa,hls,"bestätigt: Fürsprecher und Strafrechtsprofessor, Kollerweg 6"
+1906-einwohner-388-013,geprüft,Adolf Thürlings,1844–1915,027560,Q47518530,117359106,théologien ou théologienne|Theologe|professeur d'université|Hochschullehrer|ense,hls,bestätigt: christkatholischer Theologieprofessor in Bern
+1906-einwohner-388-039,geprüft,Gustav Tobler,1855–1921,027118,Q19278443,117402486,Sekundarlehrer|enseignant ou enseignante du secondaire|Historiker|historien ou h,hls,"bestätigt: Gymnasiallehrer, Privatdozent, dann Professor; Sulgeneckstrasse"
+1906-einwohner-388-044,geprüft,Theodor Tobler,1876–1941,029665,Q2418392,11941063X,idiste|Idist|entrepreneur ou entrepreneuse|Unternehmer,hls,"bestätigt: Direktor der Schokoladefabrik Tobler, Länggassstrasse 49"
+1906-einwohner-389-025,geprüft,Friedrich Wilhelm Trefzer,1863–1926,031896,Q78073300,1049216881,,hls,bestätigt: Mathematiker und Vizedirektor des eidgenössischen Versicherungsamts
 1906-einwohner-389-026,möglich,Johann Jakob Treichler,1822–1906,003714,Q1694945,118623753,professeur d'université,wikidata,
-1906-einwohner-391-005,möglich,Alexander Tschirch,1856–1939,014671,Q75096,119034654,Bildung und Wissenschaft|Apotheker,hls,
-1906-einwohner-391-018,wahrscheinlich,Hans Tschumi,1858–1944,004765,Q3307520,1052638678,Politik|Lehrer,hls,
-1906-einwohner-391-021,wahrscheinlich,Otto Tschumi,1878–1960,009592,Q77577312,117432806,Bildung und Wissenschaft|Historiker,hls,
-1906-einwohner-391-028,möglich,Heinrich Türler,1861–1933,016571,Q21033477,117438189,Bildung und Wissenschaft|Politik|Historiker,hls,
+1906-einwohner-391-005,geprüft,Alexander Tschirch,1856–1939,014671,Q75096,119034654,Botaniker|botaniste|Mykologe|mycologue|professeur d'université|Hochschullehrer|p,hls,"bestätigt: Professor, Direktor des pharmazeutischen Instituts"
+1906-einwohner-391-018,geprüft,Hans Tschumi,1858–1944,004765,Q3307520,1052638678,personnalité politique|Politiker|enseignant ou enseignante|Lehrer,hls,"bestätigt: Kantonaler Lebensmittelinspektor, Redaktor, ab 1912 Regierungsrat"
+1906-einwohner-391-021,geprüft,Otto Tschumi,1878–1960,009592,Q77577312,117432806,préhistorien ou préhistorienne|Prähistoriker|historien ou historienne de l'Antiq,hls,"plausibel: Seltener Name, Lehrer, Rückkehr aus Russland 1905"
+1906-einwohner-391-028,geprüft,Heinrich Türler,1861–1933,016571,Q21033477,117438189,Philologe|philologue|professeur d'université|Hochschullehrer|Archivar|archiviste,hls,bestätigt: Fürsprecher und Staatsarchivar
 1906-einwohner-392-052,möglich,Luigi Vanoni,1854–1940,010282,Q66737774,106917999X,Wirtschaft und Beruf,hls,
-1906-einwohner-394-038,wahrscheinlich,Adolf Vogt,1823–1907,048320,Q57356825,117467197,Bildung und Wissenschaft|Soziale Bewegungen|Wirtschaft und Beruf|Arzt,hls,
-1906-einwohner-394-041,wahrscheinlich,Eusebius Vogt,1849–1917,032134,Q78077210,1070953040,Politik|Wirtschaft und Beruf|Ingenieur,hls,
+1906-einwohner-393-038,geprüft,Ferdinand Vetter,1847–1924,012366,Q1351559,117396257,Philologe|philologue|Mediävist|médiéviste|Germanist|germaniste|professeur d'univ,hls,"bestätigt: Professor in Bern, gleiche Adresse Alter Aargauerstalden 13"
+1906-einwohner-394-038,geprüft,Adolf Vogt,1823–1907,048320,Q57356825,117467197,personnalité politique locale|Kommunalpolitiker|Hochschullehrer|professeur d'uni,hls,"bestätigt: Arzt und Professor, Marktgasse, Spitalgasse, Falkenplatz 14"
+1906-einwohner-394-041,geprüft,Eusebius Vogt,1849–1917,032134,Q78077210,1070953040,ingénieur ou ingénieure|Ingenieur,hls,"bestätigt: Oberingenieur der Bundesbahnen, seltener Vorname"
+1906-einwohner-395-021,geprüft,Karl Vorbrodt,1865–1932,044924,Q25525701,1089903227,Entomologe|entomologiste|Lepidopterologe|lépidoptériste,hls,"bestätigt: Instruktionsoffizier, seltener Name"
 1906-einwohner-395-036,wahrscheinlich,Adolf Wäber,1841–1913,,Q96758102,128024143,Lehrer,wikidata,
-1906-einwohner-396-047,wahrscheinlich,Hermann Walser,1870–1919,032106,Q78074579,117128228,Bildung und Wissenschaft|Geograph,hls,
+1906-einwohner-396-047,geprüft,Hermann Walser,1870–1919,032106,Q78074579,117128228,Sekundarlehrer|enseignant ou enseignante du secondaire|professeur d'université|H,hls,"bestätigt: Gymnasiallehrer in Bern, dann Professor, Junkerngasse 53"
 1906-einwohner-397-065,wahrscheinlich,Oskar Walzel,1864–1944,,Q90520,11876425X,spécialiste de la littérature,wikidata,
-1906-einwohner-400-006,wahrscheinlich,Leo Weber,1841–1935,003089,Q16216919,139263098,Politik|Religion|Wirtschaft und Beruf|juge,hls,
+1906-einwohner-398-040,geprüft,Friedrich von Wattenwyl,1852–1912,005668,Q4024791,1052644589,personnalité politique|Politiker,hls,"bestätigt: Stadtoberförster 1887–1892, dann Regierungsrat, Marienstrasse 24"
+1906-einwohner-398-048,geprüft,Friedrich Moritz von Wattenwyl,1867–1942,024391,Q24248558,1079567232,officier|Offizier,hls,"bestätigt: Ehefrau Bürky, Generalstabsoffizier; Doppelvorname Friedrich Moritz, Adresse der Eltern Muristrasse 80"
+1906-einwohner-399-048,geprüft,Oskar Weber,1861–1930,031835,Q24192527,1047127474,Beamter|fonctionnaire|Architekt|architecte,hls,bestätigt: Architekt bei der eidgenössischen Baudirektion
+1906-einwohner-400-006,geprüft,Leo Weber,1841–1935,003089,Q16216919,139263098,Abgeordneter|parlementaire|juriste|Jurist|personnalité politique|Politiker|avoca,hls,"bestätigt: Ehefrau Perty; Sekretär für Gesetzgebung, dann alt Bundesrichter; Adjunkt des Justizdepartements 1883, nach Rücktritt als Nationalrat 1882"
 1906-einwohner-400-018,wahrscheinlich,Artur Weese,1868–1934,,Q19753774,104069279,professeur d'université,wikidata,
-1906-einwohner-401-007,wahrscheinlich,Ulrich Weidmann,1857–1921,017351,Q121788401,1069181226,Politik,hls,
-1906-einwohner-403-017,wahrscheinlich,Martin Werner,1887–1964,010911,Q1905244,11876716X,Religion|Theologe,wikidata,
-1906-einwohner-404-015,möglich,Josef Viktor Widmann,1842–1911,012396,Q1518888,118632302,Künste und Literaturen|Wirtschaft und Beruf|critique littéraire,hls,
+1906-einwohner-401-007,geprüft,Ulrich Weidmann,1857–1921,017351,Q121788401,1069181226,,hls,bestätigt: Sekretär und Chef der eidgenössischen Abteilung Landwirtschaft
+1906-einwohner-401-063,geprüft,Friedrich Emil Welti,1857–1940,032177,Q1458961,117278955,mécène|Mäzen|historien ou historienne du droit|Rechtshistoriker|Versicherungskau,hls,"bestätigt: Präsident der Mobiliarversicherung, Junkerngasse 33"
+1906-einwohner-404-015,geprüft,Joseph Victor Widmann,1842–1911,012396,Q1518888,118632302,Journalist|journaliste|Dramatiker|dramaturge|poète ou poétesse|Dichter|écrivain ,hls,"bestätigt: Literaturredaktor des Bund, Kleiner Muristalden 26"
 1906-einwohner-404-029,möglich,Friedrich Widmer,1870–1943,046546,Q44112825,130121630,Wirtschaft und Beruf|architecte,hls,
-1906-einwohner-405-026,wahrscheinlich,Hans Wildbolz,1873–1940,014693,Q94861903,117580414,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1906-einwohner-405-032,möglich,Eduard Wildbolz,1858–1932,024431,Q18019870,1057035793,Politik|Offizier,hls,
-1906-einwohner-405-054,wahrscheinlich,Eduard Will,1854–1927,004774,Q15450094,118771930,Politik|Wirtschaft und Beruf|Politiker,hls,
-1906-einwohner-406-007,möglich,Johann Winkler,1845–1918,043786,Q94900091,1049453964,Politik|Religion|Wirtschaft und Beruf,hls,
+1906-einwohner-405-026,geprüft,Hans Wildbolz,1873–1940,014693,Q94861903,117580414,urologue|Urologe|chirurgien ou chirurgienne|Chirurg|médecin|Arzt,hls,"bestätigt: Arzt, Privatdozent für Chirurgie, Harnorgane"
+1906-einwohner-405-032,geprüft,Eduard Wildbolz,1858–1932,024431,Q18019870,1057035793,officier|Offizier,hls,"bestätigt: Kavallerieinstruktor und Waffenchef, Ehefrau Marcuard"
+1906-einwohner-405-054,geprüft,Eduard Will,1854–1927,004774,Q15450094,118771930,personnalité politique|Politiker,hls,"bestätigt: Direktor der Kander- und Hagneckwerke, dann der Bernischen Kraftwerke"
+1906-einwohner-406-007,geprüft,Johann Winkler,1845–1918,043786,Q94900091,1049453964,juriste|Jurist|personnalité politique|Politiker,hls,"bestätigt: Bundesrichter, dann Direktor des Zentralamts für Eisenbahntransport"
+1906-einwohner-406-010,geprüft,Robert Winkler,1861–1922,026212,Q110212124,1069181943,,hls,bestätigt: Direktor der technischen Abteilung des Eisenbahndepartements
+1906-einwohner-407-047,geprüft,Philipp Woker,1848–1924,027127,Q55897652,117458155,professeur d'université|Hochschullehrer|historien ou historienne de l'Église|Kir,hls,"bestätigt: Prof. Dr. phil., seltener Name"
+1906-einwohner-408-034,geprüft,René von Wurstemberger,1857–1935,019954,Q72860471,129841978,Architekt|architecte,hls,"bestätigt: Architekt, Effingerstrasse 12 und Kramgasse 14"
 1906-einwohner-411-049,wahrscheinlich,Ernst Rudolf Zaugg,1880–1976,031719,Q78077235,1070954799,Bildung und Wissenschaft|Wirtschaft und Beruf,hls,
+1906-einwohner-411-050,geprüft,Ernst Rudolf Zaugg,1880–1976,031719,Q78077235,1070954799,,hls,"bestätigt: Elektrotechniker, Aufseher Centralbahn ab 1900, dann SBB in Bern"
 1906-einwohner-412-065,möglich,Rudolf Zeller,1869–1940,044108,Q110208877,104684993X,Bildung und Wissenschaft|Sport|ethnologue,hls,
+1906-einwohner-412-068,geprüft,Josef Zemp,1834–1908,004218,Q546091,136932363,Politiker|personnalité politique,hls,"bestätigt: Bundesrat, 1908 alt Bundesrat"
 1906-einwohner-413-014,möglich,Karl Zgraggen,1861–1929,014787,Q78075947,1052652085,Politik|Soziale Bewegungen|Wirtschaft und Beruf|Jurist,hls,
-1906-einwohner-414-050,wahrscheinlich,Karl Zingg,1861–1944,023128,Q110572391,108024557X,Politik|Soziale Bewegungen|Wirtschaft und Beruf,hls,
-1906-einwohner-415-013,wahrscheinlich,Hans Zölly,1880–1950,031724,Q78076064,1046849867,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Bauingenieur,hls,
-1906-einwohner-416-039,wahrscheinlich,Gertrud Züricher,1871–1956,012432,Q15450549,1045656801,Künste und Literaturen|Lehrer,hls,
-1907-berufe-421-010,wahrscheinlich,Henri Carrière,1865–1941,031841,Q112322920,1068159588,Politik|Arzt,hls,
+1906-einwohner-414-050,geprüft,Karl Zingg,1861–1944,023128,Q110572391,108024557X,,hls,"bestätigt: Arbeitersekretär, Gewerkschafter, gestorben in Bern"
+1906-einwohner-415-013,geprüft,Hans Zölly,1880–1950,031724,Q78076064,1046849867,Geodät|géodésiste|ingénieur civil|Bauingenieur,hls,"bestätigt: Ingenieur der Landestopografie, seltener Name"
+1906-einwohner-416-039,geprüft,Gertrud Züricher,1871–1956,012432,Q15450549,1045656801,folkloriste|Volkskundler|Künstler|artiste|enseignant ou enseignante|Lehrer,hls,bestätigt: Lehrerin an der Mädchenschule Bern ab 1896
+1907-berufe-421-007,geprüft,Emil Bürgi,1872–1947,014309,Q22582844,117142778,pharmacologue|Pharmakologe|Chemiker|chimiste|poète ou poétesse|Dichter,hls,"bestätigt: Arzt, Privatdozent und Professor für Pharmakologie"
+1907-berufe-421-010,geprüft,Henri Carrière,1865–1941,031841,Q112322920,1068159588,médecin|Arzt,hls,"bestätigt: Arzt, Adjunkt des eidgenössischen Gesundheitsamts ab 1894"
 1907-berufe-421-029,wahrscheinlich,Hans Guggisberg,1880–1977,,Q15447336,141866136,Hochschullehrer,wikidata,
+1907-berufe-422-005,geprüft,Josef Jadassohn,1863–1936,014421,Q84945,117610674,dermatologue|Dermatologe|Hochschullehrer|professeur d'université|Arzt|médecin,hls,bestätigt: Direktor der Universitätsklinik für Hautkrankheiten
+1907-berufe-422-009,geprüft,Albert Kocher,1872–1941,027737,Q55844417,122222431,chirurgien ou chirurgienne|Chirurg,hls,"bestätigt: Arzt, Dr. med., Laupenstrasse 25"
 1907-berufe-422-011,wahrscheinlich,Theodor Kocher,1841–1917,014435,Q115478,118564110,Bildung und Wissenschaft|Wirtschaft und Beruf|Chirurg,hls,
-1907-berufe-422-038,wahrscheinlich,Paul Niehans,1882–1971,014571,Q125033,118786172,Arzt,wikidata,
-1907-berufe-423-002,möglich,Walther Sahli,1860–1916,049123,Q78070595,1270646842,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Arzt,hls,
-1907-berufe-423-017,wahrscheinlich,Martha Sommer,1863–1944,014645,Q78071469,1047895781,Bildung und Wissenschaft|Soziale Bewegungen|Wirtschaft und Beruf|Gynäkologe,hls,
-1907-berufe-423-025,möglich,Viktor Surbek,1885–1975,022668,Q2522597,118757881,Künste und Literaturen|Maler,hls,
-1907-berufe-423-037,wahrscheinlich,Hans Wildbolz,1873–1940,014693,Q94861903,117580414,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
+1907-berufe-422-019,geprüft,Richard La Nicca,1867–1946,028872,Q138758594,1059783568,médecin|Arzt,hls,"bestätigt: Frauenarzt in Bern ab 1898, Marktgasse 40"
+1907-berufe-422-034,geprüft,Alfred Mürset,1860–1910,016553,Q1457789,1078906378,médecin|Arzt,hls,"bestätigt: Adjunkt des Oberfeldarztes, ab 1899 Oberfeldarzt"
+1907-berufe-423-001,geprüft,Hermann Sahli,1856–1933,014612,Q122191,117600008,hématologue|Hämatologe|médecin interniste|Internist|professeur d'université|Hoch,hls,"bestätigt: Professor der innern Medizin, Ehefrau Leibundgut; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-berufe-423-002,geprüft,Walther Sahli,1860–1916,049123,Q78070595,1270646842,médecin|Arzt,hls,"bestätigt: Arzt, Zentralsekretär des Roten Kreuzes"
+1907-berufe-423-017,geprüft,Martha Sommer,1863–1944,014645,Q78071469,1047895781,gynécologue|Gynäkologe,hls,bestätigt: Frauenärztin in Bern ab 1898
+1907-berufe-423-026,geprüft,Ernst Tavel,1858–1912,014662,Q96419754,1055418768,médecin|Arzt,hls,"bestätigt: Arzt, Direktor des Bakteriologischen Instituts, Professor der Chirurgie"
+1907-berufe-423-030,geprüft,Adolf Vogt,1823–1907,048320,Q57356825,117467197,personnalité politique locale|Kommunalpolitiker|Hochschullehrer|professeur d'uni,hls,"bestätigt: Arzt und Professor, Marktgasse, Spitalgasse, Falkenplatz 14"
+1907-berufe-423-037,geprüft,Hans Wildbolz,1873–1940,014693,Q94861903,117580414,urologue|Urologe|chirurgien ou chirurgienne|Chirurg|médecin|Arzt,hls,"bestätigt: Arzt, Privatdozent für Chirurgie, Harnorgane"
 1907-berufe-424-076,möglich,Bernhard Studer,1820–1911,028958,Q16214283,1046341030,Politik|Wirtschaft und Beruf|Apotheker,wikidata,
+1907-berufe-425-009,geprüft,Johann Wilhelm Coaz,1822–1918,028802,Q118457,117691623,scientifique de la forêt|Forstwissenschaftler|Botaniker|botaniste|météorologue|M,hls,"bestätigt: Eidgenössischer Oberforstinspektor, Thunstrasse 11"
 1907-berufe-425-011,wahrscheinlich,Franz Fankhauser,1849–1932,041643,Q107044240,1058768808,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|forestier ou forestière,hls,
-1907-berufe-425-027,wahrscheinlich,Ernst Blumenstein,1876–1951,015789,Q58360162,123282578,Bildung und Wissenschaft|Jurist,hls,
-1907-berufe-425-031,wahrscheinlich,Alfred Brüstlein,1853–1924,004436,Q15433495,116751940,Politik|Wirtschaft und Beruf|personnalité politique,hls,
+1907-berufe-425-016,geprüft,Walter Schädelin,1873–1953,031259,Q2546275,117095486,professeur d'université|Hochschullehrer,hls,"bestätigt: Forstwissenschafter, Ehefrau Bühlmann, Stadtoberförster"
+1907-berufe-425-020,geprüft,Friedrich von Wattenwyl,1852–1912,005668,Q4024791,1052644589,personnalité politique|Politiker,hls,"plausibel: Förster passt zum Beruf, jedoch ohne Adresse"
+1907-berufe-425-027,geprüft,Ernst Blumenstein,1876–1951,015789,Q58360162,123282578,juriste|Jurist,hls,bestätigt: Fürsprecher und Professor in Bern
+1907-berufe-425-031,geprüft,Alfred Brüstlein,1853–1924,004436,Q15433495,116751940,Politiker|personnalité politique,hls,"bestätigt: Direktor des Betreibungs- und Konkursamtes, dann Anwalt in Bern"
+1907-berufe-425-046,geprüft,Marc Folletête,1865–1926,013610,Q96364126,1058877992,,hls,"bestätigt: Oberrichter 1903–1912, danach Professor, seltener Name"
 1907-berufe-425-049,möglich,Albert Gobat,1843–1914,004505,Q179458,116694300,Politik|Soziale Bewegungen|Politiker,hls,
 1907-berufe-425-057,möglich,Hermann Heller,1850–1917,004179,Q5740721,1063822203,personnalité politique,wikidata,
-1907-berufe-425-061,wahrscheinlich,Paul Hofer,1858–1940,031427,Q1764956,1064712576,Bildung und Wissenschaft|Politik|historien ou historienne,hls,
-1907-berufe-426-012,wahrscheinlich,Gustav König,1863–1934,004572,Q1556126,116292202,Politik|Rechtsanwalt,hls,
+1907-berufe-425-061,geprüft,Paul Hofer,1858–1940,031427,Q1764956,1064712576,Beamter|fonctionnaire|numismate|Numismatiker|Historiker|historien ou historienne,hls,"bestätigt: Eidgenössischer Beamter, Leiter des Zivilstandsamts; Sekretär für das Zivilstandswesen im Justizdepartement"
+1907-berufe-426-006,geprüft,Xavier Jobin,1864–1939,004552,Q78064769,1052299369,personnalité politique|Politiker,hls,bestätigt: Fürsprecher und Versicherungsinspektor in Bern
+1907-berufe-426-008,geprüft,Walter Kissling,1876–1945,016517,Q136636435,1068589515,,hls,bestätigt: Fürsprecher in Bern 1902–1909
+1907-berufe-426-012,geprüft,Gustav König,1863–1934,004572,Q1556126,116292202,personnalité politique|Politiker|avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Anwalt in Bern, Ehefrau Jäggi, Amthausgasse 8"
 1907-berufe-426-018,wahrscheinlich,Walter Ludwig Wilhelm Lauterburg,1861–1938,,Q2545422,,Hochschullehrer,wikidata,
-1907-berufe-426-028,wahrscheinlich,Leo Merz,1869–1952,004605,Q2800146,116912944,Politik|personnalité politique,hls,
+1907-berufe-426-022,geprüft,Hermann Lindt,1872–1937,014784,Q1611990,136727018,président de ville|Stadtpräsident|personnalité politique|Politiker,hls,"bestätigt: Fürsprecher bei Lindt und Wyss, Gemeinderat ab 1909"
+1907-berufe-426-028,geprüft,Leo Merz,1869–1952,004605,Q2800146,116912944,Politiker|personnalité politique,hls,bestätigt: Fürsprecher und Oberrichter 1903–1910
 1907-berufe-426-031,wahrscheinlich,Franz Moser-Schär,1872–1935,004190,Q1448317,141060379,Politiker,wikidata,
-1907-berufe-426-033,wahrscheinlich,Eduard Müller,1848–1919,004619,Q115616,136655750,Politik|juge,hls,
+1907-berufe-426-033,geprüft,Eduard Müller,1848–1919,004619,Q115616,136655750,Journalist|journaliste|juriste|Jurist|personnalité politique|Politiker|avocat ou,hls,"bestätigt: Fürsprech, Nationalrat, Stadtpräsident, dann Bundesrat; Falkenplatz 14; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-berufe-426-034,geprüft,Louis Mürset,1857–1921,026466,Q1610911,1068611146,secrétaire général ou secrétaire générale|Generalsekretär|juriste|Jurist,hls,"plausibel: Jurist, seltener Name, Register ohne Adresse"
+1907-berufe-426-035,geprüft,Otfried Nippold,1864–1938,045620,Q88528,117022020,Hochschullehrer|professeur d'université|juriste|Jurist|avocat ou avocate|Rechtsa,hls,"bestätigt: Dozent und Fürsprecher, seltener Name, Marktgasse 39"
+1907-berufe-426-039,geprüft,Ernst Reichel,1858–1922,016629,Q138758617,,,hls,bestätigt: Oberrichter ab 1904
 1907-berufe-426-043,wahrscheinlich,Johannes Ritschard,1845–1908,004664,Q2570436,1052434460,Politik|personnalité politique,hls,
 1907-berufe-426-046,möglich,Virgile Rossel,1858–1933,004668,Q2527707,119242346,Schriftsteller,wikidata,
-1907-berufe-426-049,wahrscheinlich,Hermann Rüfenacht,1867–1934,014886,Q120084,119088525,Politik|Diplomat,wikidata,
+1907-berufe-426-049,geprüft,Hermann Rüfenacht,1867–1934,014886,Q120084,119088525,juriste|Jurist|diplomate|Minister|ministre|personnalité politique|Politiker|Dipl,hls,"bestätigt: Fürsprecher in Bern 1893–1913, Ehefrau Studer"
 1907-berufe-426-052,wahrscheinlich,Karl Scheurer,1872–1929,004640,Q118187,1043068147,Politik|juge,hls,
-1907-berufe-426-064,wahrscheinlich,Adolf von Steiger,1859–1925,004745,Q364877,143054783,Politik|juge,hls,
-1907-berufe-426-072,wahrscheinlich,Philipp Thormann,1874–1960,015790,Q19513615,1157714048,Bildung und Wissenschaft|Politik|Rechtsanwalt,hls,
-1907-berufe-426-073,wahrscheinlich,Friedrich Trüssel,1873–1965,016630,Q1462563,117426385,Politik|Wirtschaft und Beruf|juge,hls,
-1907-berufe-426-075,möglich,Heinrich Türler,1861–1933,016571,Q21033477,117438189,Bildung und Wissenschaft|Politik|Historiker,hls,
-1907-berufe-426-077,wahrscheinlich,Friedrich Volmar,1875–1945,005670,Q2798293,128572418,Politik|Politiker,hls,
+1907-berufe-426-059,geprüft,Henri Simonin,1855–1927,013599,Q2047903,1052617573,Politiker|personnalité politique|Rechtsanwalt|avocat ou avocate|Richter|juge,hls,"bestätigt: Oberrichter 1884–1904, dann Regierungsrat, Schanzeneckstrasse 15"
+1907-berufe-426-062,geprüft,Franz Stämpfli,1881–1958,031888,Q96403896,1062589092,juriste|Jurist|avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Fürsprecher, Kammerschreiber des Obergerichts"
+1907-berufe-426-064,geprüft,Adolf von Steiger,1859–1925,004745,Q364877,143054783,juriste|Jurist|Politiker|personnalité politique|avocat ou avocate|Rechtsanwalt|R,hls,"plausibel: Fürsprecher ohne Adresse, wohl der Stadtpräsident im Patentverzeichnis"
+1907-berufe-426-065,geprüft,Eduard von Steiger,1881–1962,004645,Q546965,129967262,juriste|Jurist|Politiker|personnalité politique,hls,"bestätigt: Anwaltskanzlei in Bern ab 1909, Waisenhausplatz 4"
+1907-berufe-426-069,geprüft,Albert von Tavel,1859–1941,012344,Q96409934,1059369575,avocat ou avocate|Rechtsanwalt|écrivain ou écrivaine|Schriftsteller,hls,"bestätigt: Fürsprecher und Burgerratsschreiber, Ehefrau von Erlach"
+1907-berufe-426-072,geprüft,Philipp Thormann,1874–1960,015790,Q19513615,1157714048,professeur d'université|Hochschullehrer|juriste|Jurist|avocat ou avocate|Rechtsa,hls,"bestätigt: Fürsprecher und Strafrechtsprofessor, Kollerweg 6"
+1907-berufe-426-073,geprüft,Friedrich Trüssel,1873–1965,016630,Q1462563,117426385,juriste|Jurist|Richter|juge,hls,"bestätigt: Fürsprecher, Oberrichter ab 1908"
+1907-berufe-426-075,geprüft,Heinrich Türler,1861–1933,016571,Q21033477,117438189,Philologe|philologue|professeur d'université|Hochschullehrer|Archivar|archiviste,hls,bestätigt: Fürsprecher und Staatsarchivar
+1907-berufe-426-077,geprüft,Friedrich Volmar,1875–1945,005670,Q2798293,128572418,juriste|Jurist|personnalité politique|Politiker,hls,"bestätigt: Fürsprecher, Wohnsitz Ostermundigen, Praxis in Bern"
 1907-berufe-427-068,möglich,Adolphe-François Bandelier,1840–1914,041253,Q115793,119431033,Bildung und Wissenschaft|Schriftsteller,hls,
+1907-berufe-428-016,geprüft,Gottfried Kunz,1859–1930,004577,Q1539300,1052921663,Politiker|personnalité politique,hls,"plausibel: Notariatspatent 1885, Register ohne Adresse"
 1907-berufe-428-019,wahrscheinlich,Emil Moser,1837–1913,032825,Q1336558,137572980,personnalité politique,wikidata,
-1907-berufe-428-023,wahrscheinlich,Gustav Müller,1860–1921,004620,Q1556222,1052428959,Politik|Soziale Bewegungen|Politiker,hls,
+1907-berufe-428-023,geprüft,Gustav Müller,1860–1921,004620,Q1556222,1052428959,personnalité politique|Politiker,hls,"bestätigt: Notar, Adjunkt Eisenbahndepartement, Gemeinderat und Finanzdirektor"
+1907-berufe-428-070,geprüft,Moritz Bürgi,1878–1932,017456,Q55676376,12635619X,vétérinaire|Tierarzt,hls,"bestätigt: Tierarzt, Prosektor der Veterinäranatomie"
+1907-berufe-429-009,geprüft,Theodor Oskar Rubeli,1861–1952,042579,Q2418069,127878653,professeur d'université|Hochschullehrer|Tierarzt|vétérinaire,hls,bestätigt: Professor an der Tierarzneischule Bern
 1907-berufe-432-029,wahrscheinlich,Ernst Rudolf Zaugg,1880–1976,031719,Q78077235,1070954799,Bildung und Wissenschaft|Wirtschaft und Beruf,hls,
-1907-berufe-433-023,wahrscheinlich,Friedrich Bürgi,1838–1909,004445,Q96270233,1052039308,Politik|Wirtschaft und Beruf|Politiker,hls,
+1907-berufe-433-020,geprüft,Wilhelm Bracher,1866–1933,046545,Q107000138,130121614,Architekt|architecte,hls,"bestätigt: Architekt, Bracher und Widmer; Beatusstrasse 28"
+1907-berufe-433-023,geprüft,Friedrich Bürgi,1838–1909,004445,Q96270233,1052039308,maitre d'œuvre|Generalunternehmer|personnalité politique|Politiker,hls,"bestätigt: Baumeister und Nationalrat, Länggasse, Sennweg und Erlachstrasse; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-berufe-433-028,geprüft,Horace Edouard Davinet,1839–1922,027594,Q1273647,126181217,architecte|Architekt,hls,"bestätigt: Architekt, Waisenhausstrasse 12, seltener Name"
+1907-berufe-433-031,geprüft,Hans Eggimann,1872–1929,044032,Q1579295,120825953,graveur d'ex-libris|Exlibriskünstler|artiste visuel ou artiste visuelle|bildende,hls,"bestätigt: Architekt in Bern; Rubrik Fürsprecher verrutscht, gleiche Adresse"
+1907-berufe-433-035,geprüft,Henry Berthold von Fischer,1861–1949,019840,Q1606517,1046340034,Künstler|artiste|Architekt|architecte,hls,"bestätigt: Architekt in Bern ab 1893; zwei Rubriken verrutscht, Adresse gleich"
+1907-berufe-433-039,geprüft,Albert Gerster,1864–1935,019852,Q19258730,143873768,Architekt|architecte,hls,"bestätigt: Architekt; gleiche Adressen, zwei Rubriken sind Lesefehler"
 1907-berufe-433-042,wahrscheinlich,Theodor Gohl,1844–1910,019854,Q122535,132553066,Wirtschaft und Beruf|architecte,wikidata,
-1907-berufe-433-055,wahrscheinlich,Karl Indermühle,1877–1933,019881,Q1731760,1046575376,Bildung und Wissenschaft|Wirtschaft und Beruf|architecte,hls,
-1907-berufe-433-057,wahrscheinlich,Eduard Joos,1869–1917,019869,Q55679898,1019567848,Wirtschaft und Beruf|architecte,hls,
+1907-berufe-433-051,geprüft,Alfred Hodler,1851–1919,019865,Q94928567,135904447,Architekt|architecte,hls,"bestätigt: Architekt und städtischer Baudirektor, Ehefrau Laube, Könizstrasse; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-berufe-433-055,geprüft,Karl Indermühle,1877–1933,019881,Q1731760,1046575376,Architekt|architecte,hls,"plausibel: seltener Name, aber Rubrik Fürsprecher, wohl verrutscht"
+1907-berufe-433-057,geprüft,Eduard Joos,1869–1917,019869,Q55679898,1019567848,Architekt|architecte,hls,"plausibel: Gleiche Adresse Amthausgasse 2, Rubrik Fürsprecher wohl fehlerhaft"
+1907-berufe-434-001,geprüft,Max Münch,1859–1940,045367,Q138758612,,,hls,"bestätigt: Architekt in Bern ab 1891, Ehefrau Phipps; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-berufe-434-009,geprüft,Eduard Rodt,1849–1926,046211,Q15479959,123794528,Architekt|architecte|Historiker|historien ou historienne,hls,"bestätigt: Architekt, Ehefrau von Mülinen"
+1907-berufe-434-026,geprüft,Eugen Stettler,1840–1913,019938,Q15453753,122067304,Architekt|architecte,hls,"bestätigt: Ehefrau von Fischer, Architekt und Stadtbauinspektor; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1907-berufe-434-029,wahrscheinlich,Adolphe Tièche,1838–1912,013304,Q29487202,1047123053,Politik|Wirtschaft und Beruf|architecte,hls,
-1907-berufe-439-018,möglich,Max Münch,1859–1940,045367,Q138758612,,Wirtschaft und Beruf,hls,
+1907-berufe-434-034,geprüft,Oskar Weber,1861–1930,031835,Q24192527,1047127474,Beamter|fonctionnaire|Architekt|architecte,hls,bestätigt: Architekt bei der eidgenössischen Baudirektion
+1907-berufe-434-036,geprüft,René von Wurstemberger,1857–1935,019954,Q72860471,129841978,Architekt|architecte,hls,"bestätigt: Architekt, Effingerstrasse 12 und Kramgasse 14"
+1907-berufe-435-072,geprüft,Hans Nobs,1873–1945,029684,Q78067585,1080996303,,hls,"bestätigt: Bäckermeister, dann Kindermehlfabrik Berna, Spitalgasse 6"
+1907-berufe-439-018,geprüft,Max Münch,1859–1940,045367,Q138758612,,,hls,"bestätigt: Architekt in Bern ab 1891, Ehefrau Phipps; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-berufe-439-022,geprüft,Ferdinand Ramseyer,1865–1936,029810,Q96380700,1081095377,,hls,"bestätigt: Bauunternehmer im Breitenrain, Parkstrasse 9 und 11"
 1907-berufe-439-028,möglich,Fritz Steiner,1885–1955,027478,Q94916452,1069171751,Politik|Elektroingenieur,hls,
-1907-berufe-439-035,möglich,Philipp Gosset,1838–1911,016523,Q17636610,117550183,Ingenieur,wikidata,
-1907-berufe-444-077,möglich,Karl Adolf Baumann,1870–1944,029740,Q96261917,1051063329,Wirtschaft und Beruf,hls,
+1907-berufe-439-035,geprüft,Philipp Gosset,1838–1911,016523,Q17636610,117550183,ingénieur arpenteur ou ingénieure arpenteuse|Vermessungsingenieur|Glaziologe|gla,hls,"bestätigt: Ingenieur im eidg. Stabsbureau, Wabern; Baumschule in Wabern bis 1911, Wohn- und Todesort Wabern"
+1907-berufe-443-025,geprüft,Johann Hirter,1855–1926,004531,Q1641554,1052288634,personnalité politique|Politiker,hls,"bestätigt: Ehefrauen Böhlen und Weber, Spedition und Kohlenhandlung Gurtengasse 3; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-berufe-444-077,geprüft,Karl Adolf Baumann,1870–1944,029740,Q96261917,1051063329,,hls,"bestätigt: Ehefrau Niederhäuser, Druckerei Postgasse, Gerechtigkeitsgasse 75"
+1907-berufe-446-010,geprüft,Alexander Francke,1853–1925,011791,Q15455715,116695838,éditeur ou éditrice|Verleger|Buchhändler|libraire,hls,"bestätigt: Buchhändler und Verleger in Bern, Ehefrau Schmid"
 1907-berufe-449-088,möglich,Alexander Seiler,1864–1920,004133,Q21592068,120629488,Politik|Wirtschaft und Beruf|personnalité politique,hls,
 1907-berufe-451-011,möglich,Johann Klauser,1880–1968,,Q124848503,1188744593,architecte,wikidata,
-1907-berufe-457-006,möglich,Philipp Gosset,1838–1911,016523,Q17636610,117550183,Ingenieur,wikidata,
+1907-berufe-451-049,geprüft,Ludwig Steimle,1873–1950,029735,Q136636767,1081726199,,hls,"bestätigt: Möbelschreinerei in Bern-Weissenbühl, gleiche Adressen; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-berufe-457-006,geprüft,Philipp Gosset,1838–1911,016523,Q17636610,117550183,ingénieur arpenteur ou ingénieure arpenteuse|Vermessungsingenieur|Glaziologe|gla,hls,"bestätigt: Ingenieur im eidg. Stabsbureau, Wabern; Baumschule in Wabern bis 1911, Wohn- und Todesort Wabern"
+1907-berufe-468-010,geprüft,Ludwig Steimle,1873–1950,029735,Q136636767,1081726199,,hls,"bestätigt: Möbelschreinerei in Bern-Weissenbühl, gleiche Adressen; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1907-berufe-470-013,wahrscheinlich,Franz Homberg,1851–1922,,Q132230216,1151049182,orfèvre graveur ou graveuse,wikidata,
-1907-berufe-474-022,wahrscheinlich,Joseph Epper,1855–1924,031332,Q55842757,135910366,Politik|Wirtschaft und Beruf|Wasserbauingenieur,hls,
+1907-berufe-474-020,geprüft,Albert Einstein,1879–1955,028814,Q937,118529579,philosophe des sciences|Wissenschaftstheoretiker|professeur d'université|Hochsch,hls,"bestätigt: Patentamt, vorher Privatlehrer; Rubrik ab 1910 veraltet"
+1907-berufe-474-022,geprüft,Franz Joseph Epper,1855–1924,031332,Q55842757,135910366,ingénieur hydraulicien ou ingénieure hydraulicienne|Wasserbauingenieur,hls,"bestätigt: Ingenieur, Chef des hydrometrischen Bureaus, Bühlstrasse 31"
+1907-berufe-474-027,geprüft,Hans Frey,1873–1947,023699,Q1244364,1077528809,Militär|militaire,hls,"plausibel: Ingenieur in Bern, passt zur Landestopografie, Name verbreitet"
+1907-berufe-474-041,geprüft,Friedrich Berchtold Haller,1844–1936,031904,Q55851233,136925456,,hls,"plausibel: Ingenieurverzeichnis ohne Adresse, Initiale F"
+1907-berufe-474-045,geprüft,Leonz Held,1844–1925,031384,Q1819539,1068162120,topographe|Topograf|cartographe|Kartograf,hls,"bestätigt: Topograf, Direktor der Landestopographie"
 1907-berufe-474-048,möglich,Hans Herzog,1846–1913,045964,Q112918939,107060013X,Politik|Wirtschaft und Beruf|Bauingenieur,hls,
-1907-berufe-474-068,möglich,Hermann Liechti,1871–1952,031504,Q110557027,106499296X,Wirtschaft und Beruf|Ingenieur,hls,mehrere Personen möglich
-1907-berufe-474-074,wahrscheinlich,Otto Lütschg,1872–1947,031509,Q55847869,102604827,photographe,wikidata,
-1907-berufe-475-006,möglich,Moritz Probst,1838–1916,031604,Q108491912,1063182034,Politik|Wirtschaft und Beruf|Ingenieur,hls,
-1907-berufe-475-009,wahrscheinlich,Julius Rebold,1859–1941,024175,Q78069211,1047134918,Politik,hls,
-1907-berufe-475-062,wahrscheinlich,Hans Zölly,1880–1950,031724,Q78076064,1046849867,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Bauingenieur,hls,
+1907-berufe-474-068,geprüft,Hermann Liechti [Liechty],1871–1952,031504,Q110557027,106499296X,ingénieur ou ingénieure|Ingenieur,hls,"plausibel: Eisenbahningenieur in Bern, Stelle beim Eisenbahndepartement im Artikel nicht genannt"
+1907-berufe-474-074,geprüft,Otto Lütschg,1872–1947,031509,Q55847869,102604827,Hydrologe|hydrologue|Glaziologe|glaciologue|ingénieur ou ingénieure|Ingenieur|Fo,hls,bestätigt: Ingenieur und Adjunkt der Landeshydrographie
+1907-berufe-474-080,geprüft,Albert von Morlot,1846–1931,027792,Q78067051,1068610972,fonctionnaire|Beamter|ingénieur civil|Bauingenieur,hls,"bestätigt: Ingenieur, dann eidgenössischer Oberbauinspektor, Junkerngasse 32"
+1907-berufe-475-006,geprüft,Moritz Probst,1838–1916,031604,Q108491912,1063182034,ingénieur ou ingénieure|Ingenieur,hls,"bestätigt: Ehefrau Schärer, Ingenieur bei Ott, Firma Probst, Chappuis und Wolf"
+1907-berufe-475-009,geprüft,Julius Rebold,1859–1941,024175,Q78069211,1047134918,,hls,bestätigt: Ingenieur und Chef des eidg. Befestigungsbureaus
+1907-berufe-475-033,geprüft,Friedrich Alexander von Steiger,1868–1939,027794,Q78071976,1069171719,,hls,"bestätigt: Ehefrau Stettler, Ingenieur beim Oberbauinspektorat"
+1907-berufe-475-038,geprüft,Ludwig von Stürler,1852–1920,024317,Q138911579,1070944475,,hls,"bestätigt: Ingenieur, Direktor der Maschinenfabrik, dann der Waffenfabrik"
+1907-berufe-475-048,geprüft,Eusebius Vogt,1849–1917,032134,Q78077210,1070953040,ingénieur ou ingénieure|Ingenieur,hls,"plausibel: Ingenieur E. Vogt, Jahre passen, Register ohne Adresse"
+1907-berufe-475-055,geprüft,Robert Winkler,1861–1922,026212,Q110212124,1069181943,,hls,bestätigt: Direktor der technischen Abteilung des Eisenbahndepartements
+1907-berufe-475-062,geprüft,Hans Zölly,1880–1950,031724,Q78076064,1046849867,Geodät|géodésiste|ingénieur civil|Bauingenieur,hls,"bestätigt: Ingenieur der Landestopografie, seltener Name"
 1907-berufe-485-034,möglich,Christian Baumgartner,1855–1942,,Q38121791,111657442X,Maler,wikidata,
 1907-berufe-485-036,möglich,Karl Ludwig Born,1864–1914,,Q52155765,128362502,Maler,wikidata,
 1907-berufe-485-045,wahrscheinlich,Ernst Linck,1874–1935,,Q1359265,1017139571,illustrateur ou illustratrice,wikidata,
 1907-berufe-485-053,wahrscheinlich,Marie Rollé,1865–1942,,Q85291441,1235944395,artiste peintre,wikidata,
-1907-berufe-485-062,wahrscheinlich,Max Girardet,1857–1927,022412,Q94926877,107210136X,Künste und Literaturen,hls,
+1907-berufe-485-062,geprüft,Max Girardet,1857–1927,022412,Q94926877,107210136X,illustrateur ou illustratrice|Illustrator|Künstler|artiste|orfèvre graveur ou gr,hls,"bestätigt: Kupferdruckerei in Bern ab 1882, Belpstrasse 41"
 1907-berufe-496-016,möglich,Hans Weber,1839–1918,003805,Q17305236,1050805860,Politik|Wirtschaft und Beruf|juge,hls,
 1907-berufe-499-047,möglich,Wilhelm Ludwig Lehmann,1861–1932,022491,Q19238777,118957457,Künste und Literaturen,hls,
+1907-berufe-504-036,geprüft,Johann Graf,1852–1918,032080,Q37732739,116815078,mathématicien ou mathématicienne|Mathematiker,hls,"bestätigt: Lehrer an der Lerberschule, Professor der Mathematik, Gemeinderat; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1907-berufe-507-010,möglich,Fritz Brun,1878–1959,020552,Q124166,116776323,Künste und Literaturen,hls,
+1907-berufe-507-031,geprüft,Carl Hess,1859–1912,047528,Q55196811,128665785,professeur ou professeure de musique|Musiklehrer|Organist|organiste|Komponist|co,hls,"bestätigt: Ehefrau Rüetschi, Organist am Berner Münster"
 1907-berufe-507-043,möglich,Wilhelm Ludwig Lehmann,1861–1932,022491,Q19238777,118957457,Künste und Literaturen,hls,
+1907-berufe-507-049,geprüft,Carl Munzinger,1842–1911,020717,Q4307568,117186309,chef ou cheffe d'orchestre ou de chœur|Dirigent|compositeur ou compositrice|Komp,hls,"bestätigt: Musikdirektor in Bern, Kanonenweg 14"
 1907-berufe-508-017,möglich,Marie-Louise Herking,1883–1960,,Q111589341,,écrivain ou écrivaine,wikidata,
 1907-berufe-508-044,wahrscheinlich,Albert Blau,1858–1931,,Q130373710,,Maler,wikidata,
 1907-berufe-509-042,wahrscheinlich,Michael Bühler,1853–1925,004442,Q1927110,1052037283,Politik|personnalité politique,hls,
@@ -7365,189 +7571,289 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1907-berufe-510-008,wahrscheinlich,Franz Schmid,1841–1923,004687,Q1448915,1053285094,juriste,wikidata,
 1907-berufe-510-012,wahrscheinlich,Johannes Strickler,1835–1910,031600,Q16216002,1029719446,Bildung und Wissenschaft|Schriftsteller,hls,
 1907-berufe-510-015,wahrscheinlich,Hans Tschumi,1858–1944,004765,Q3307520,1052638678,Politik|Lehrer,hls,
+1907-berufe-524-055,geprüft,Ludwig Steimle,1873–1950,029735,Q136636767,1081726199,,hls,"bestätigt: Möbelschreinerei in Bern-Weissenbühl, gleiche Adressen; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-berufe-530-014,geprüft,Ferdinand Ramseyer,1865–1936,029810,Q96380700,1081095377,,hls,"plausibel: Steinhauer an gleicher Adresse Parkstrasse 11, evtl. Verwandter"
 1907-berufe-540-058,möglich,Alexander Seiler,1864–1920,004133,Q21592068,120629488,Politik|Wirtschaft und Beruf|personnalité politique,hls,
-1907-berufe-540-060,wahrscheinlich,Johann Sommer,1852–1933,048781,Q110521925,1081684593,Wirtschaft und Beruf,hls,
+1907-berufe-540-060,geprüft,Johann Sommer,1852–1933,048781,Q110521925,1081684593,,hls,"bestätigt: Kolonialwaren Joh. Sommer und Cie., Ehefrau Wälti; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1907-berufe-544-056,möglich,Hans Weber,1839–1918,003805,Q17305236,1050805860,Politik|Wirtschaft und Beruf|juge,hls,
 1907-einwohner-161-069,möglich,Hedwig Anneler,1888–1969,011473,Q1423263,1025286871,Schriftsteller,wikidata,
 1907-einwohner-164-007,möglich,Leon Asher,1865–1943,,Q1818855,117666823,Arzt,wikidata,
-1907-einwohner-166-040,wahrscheinlich,Eduard Balsiger,1845–1924,028140,Q21033928,103160345,Bildung und Wissenschaft|Lehrer,hls,
+1907-einwohner-166-040,geprüft,Eduard Balsiger,1845–1924,028140,Q21033928,103160345,enseignant ou enseignante|Lehrer,hls,bestätigt: Leiter der Mädchenschule Bern ab 1891
 1907-einwohner-166-043,wahrscheinlich,Felix Balsiger,1878–1962,,Q20605005,1128321769,Lehrer,wikidata,
-1907-einwohner-167-062,wahrscheinlich,Fritz Barth,1856–1912,010516,Q1465603,116063386,Bildung und Wissenschaft|Religion|Soziale Bewegungen|curé,hls,
+1907-einwohner-167-006,geprüft,Gottfried Bangerter,1847–1923,004411,Q78057187,1020252103,entrepreneur ou entrepreneuse|Unternehmer|personnalité politique|Politiker,hls,"bestätigt: Fabrikant und Nationalrat, gestorben in Bern"
+1907-einwohner-167-062,geprüft,Fritz Barth,1856–1912,010516,Q1465603,116063386,professeur d'université|Hochschullehrer|Theologe|théologien ou théologienne|hist,hls,"bestätigt: Professor der Theologie in Bern, Ehefrau Sartorius"
+1907-einwohner-168-003,geprüft,Ernst Bärtschi,1882–1976,006164,Q125296,1063321689,personnalité politique|Politiker,hls,"bestätigt: Sekundar-, dann Gymnasiallehrer in Bern"
+1907-einwohner-168-031,geprüft,Emil Baudenbacher,1874–1921,011549,Q94830841,1047349752,Pfarrer|curé,hls,"bestätigt: Pfarrer an der Pauluskirche, Ehefrau Tschiemer"
 1907-einwohner-169-028,möglich,Karl Adolf Baumann,1870–1944,029740,Q96261917,1051063329,Wirtschaft und Beruf,hls,
-1907-einwohner-169-031,möglich,Karl Adolf Baumann,1870–1944,029740,Q96261917,1051063329,Wirtschaft und Beruf,hls,
+1907-einwohner-169-031,geprüft,Karl Adolf Baumann,1870–1944,029740,Q96261917,1051063329,,hls,"bestätigt: Ehefrau Niederhäuser, Druckerei Postgasse, Gerechtigkeitsgasse 75"
 1907-einwohner-169-037,wahrscheinlich,Ernst Baumgart,1858–1938,,Q15200199,,architecte,wikidata,
 1907-einwohner-170-010,möglich,Christian Baumgartner,1855–1942,,Q38121791,111657442X,Maler,wikidata,
 1907-einwohner-170-024,wahrscheinlich,Louis Baur,1858–1915,043758,Q33883098,1080271945,Wirtschaft und Beruf,hls,
 1907-einwohner-171-003,möglich,Johann Gottlieb Beck,1852–1937,013194,Q125303119,1051818931,Wirtschaft und Beruf|enseignant ou enseignante,hls,
-1907-einwohner-171-004,möglich,Johann Gottlieb Beck,1852–1937,013194,Q125303119,1051818931,Wirtschaft und Beruf|enseignant ou enseignante,wikidata,
+1907-einwohner-171-004,geprüft,Johann Gottlieb Beck,1852–1937,013194,Q125303119,1051818931,Lehrer|enseignant ou enseignante,hls,"bestätigt: Lehrer am Freien Gymnasium (Lerberschule), Redaktor Berner Tagblatt, Ehefrau Simon; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-einwohner-171-059,geprüft,Albrecht Benteli,1843–1917,043582,Q55847398,126035970,directeur ou directrice d'école|Schulleiter|mathématicien ou mathématicienne|Mat,hls,"bestätigt: Ingenieur, Mathematiklehrer, Rektor der Real- und Handelsschule"
 1907-einwohner-172-002,wahrscheinlich,Albert Benteli,1867–1944,041739,Q96251917,1080274081,Wirtschaft und Beruf|éditeur ou éditrice,hls,
-1907-einwohner-175-023,wahrscheinlich,Arnold Biberstein,1865–1934,005014,Q78057722,1076341624,Politik,hls,
+1907-einwohner-172-007,geprüft,Carl Benziger,1877–1951,042724,Q90985644,100834264,Bibliothekar|bibliothécaire,hls,"bestätigt: Unterbibliothekar der Stadtbibliothek, Historiker, voller Vorname"
+1907-einwohner-175-023,geprüft,Arnold Biberstein,1865–1934,005014,Q78057722,1076341624,,hls,bestätigt: Instruktionsoffizier der Infanterie
+1907-einwohner-175-047,geprüft,Karl Biedermann,1865–1954,027126,Q96251876,1068147016,Beamter|fonctionnaire,hls,bestätigt: Sekretär des Eisenbahndepartements
+1907-einwohner-176-072,geprüft,Niklaus Bill,1858–1917,047880,Q78057778,108009234X,,hls,"bestätigt: Schreiner mit wechselnden Adressen, seltener Vorname"
 1907-einwohner-178-024,möglich,Arnold Blaser,1852–1935,,Q124899321,,Architekt,wikidata,
 1907-einwohner-178-040,möglich,Emil Blattner,1874–1950,031898,Q78057990,1068158913,Politik|Jurist,hls,
-1907-einwohner-179-029,wahrscheinlich,Ernst Blumenstein,1876–1951,015789,Q58360162,123282578,Bildung und Wissenschaft|Jurist,hls,
-1907-einwohner-183-061,wahrscheinlich,Ernst Brenner,1856–1911,004434,Q546077,1046349171,Rechtsanwalt,wikidata,
-1907-einwohner-184-046,möglich,Hans Brugger,1860–1915,043954,Q94927797,135674719,Bildung und Wissenschaft|Künste und Literaturen|Schriftsteller,hls,
+1907-einwohner-179-029,geprüft,Ernst Blumenstein,1876–1951,015789,Q58360162,123282578,juriste|Jurist,hls,bestätigt: Fürsprecher und Professor in Bern
+1907-einwohner-180-006,geprüft,Arnold Bohren,1875–1957,031926,Q78058185,1068158948,chercheur ou chercheuse|Forscher,hls,bestätigt: Seminarlehrer und Privatdozent in Bern
+1907-einwohner-182-019,geprüft,Wilhelm Bracher,1866–1933,046545,Q107000138,130121614,Architekt|architecte,hls,"bestätigt: Architekt, Bracher und Widmer; Beatusstrasse 28"
+1907-einwohner-183-061,geprüft,Ernst Brenner,1856–1911,004434,Q546077,1046349171,juriste|Jurist|Politiker|personnalité politique|avocat ou avocate|Rechtsanwalt,hls,bestätigt: Bundesrat bis 1911
+1907-einwohner-184-046,geprüft,Hans Brugger,1860–1915,043954,Q94927797,135674719,Pädagoge|pédagogue|historien ou historienne|Historiker|écrivain ou écrivaine|Sch,hls,"bestätigt: Dr., Seminarlehrer; 1886 Lehrer am Knabenwaisenhaus"
 1907-einwohner-185-001,möglich,Fritz Brun,1878–1959,020552,Q124166,116776323,Künste und Literaturen,hls,
-1907-einwohner-187-014,wahrscheinlich,Arnold Gottlieb Bühler,1855–1937,004441,Q695243,1063321751,personnalité politique,wikidata,
+1907-einwohner-185-058,geprüft,Alfred Brüstlein,1853–1924,004436,Q15433495,116751940,Politiker|personnalité politique,hls,"bestätigt: Direktor des Betreibungs- und Konkursamtes, dann Anwalt in Bern"
+1907-einwohner-187-031,geprüft,Michael Bühler,1853–1925,004442,Q1927110,1052037283,Politiker|personnalité politique,hls,"bestätigt: Redaktor des Bund, Ehefrau Flückiger"
 1907-einwohner-188-053,wahrscheinlich,Emil Bürgi,1872–1947,014309,Q22582844,117142778,Bildung und Wissenschaft|Dichter,hls,
-1907-einwohner-189-001,wahrscheinlich,Moritz Bürgi,1878–1932,017456,Q55676376,12635619X,Politik|Tierarzt,hls,
-1907-einwohner-192-008,wahrscheinlich,Henri Carrière,1865–1941,031841,Q112322920,1068159588,Politik|Arzt,hls,
-1907-einwohner-194-048,wahrscheinlich,Robert Comtesse,1847–1922,004460,Q118264,126430020,juge,wikidata,
+1907-einwohner-188-056,geprüft,Friedrich Bürgi,1838–1909,004445,Q96270233,1052039308,maitre d'œuvre|Generalunternehmer|personnalité politique|Politiker,hls,"bestätigt: Baumeister und Nationalrat, Länggasse, Sennweg und Erlachstrasse; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-einwohner-189-001,geprüft,Moritz Bürgi,1878–1932,017456,Q55676376,12635619X,vétérinaire|Tierarzt,hls,"bestätigt: Tierarzt, Prosektor der Veterinäranatomie"
+1907-einwohner-191-046,geprüft,Arnold Calame,1855–1919,022615,Q96281546,1115808524,,hls,bestätigt: Sekretär des Schweizerischen Gewerkschaftsbundes
+1907-einwohner-192-008,geprüft,Henri Carrière,1865–1941,031841,Q112322920,1068159588,médecin|Arzt,hls,"bestätigt: Arzt, Adjunkt des eidgenössischen Gesundheitsamts ab 1894"
+1907-einwohner-194-029,geprüft,Johann Wilhelm Coaz,1822–1918,028802,Q118457,117691623,scientifique de la forêt|Forstwissenschaftler|Botaniker|botaniste|météorologue|M,hls,"bestätigt: Eidgenössischer Oberforstinspektor, Thunstrasse 11"
+1907-einwohner-194-048,geprüft,Robert Comtesse,1847–1922,004460,Q118264,126430020,juriste|Jurist|personnalité politique|Politiker|avocat ou avocate|Rechtsanwalt|R,hls,"bestätigt: Bundesrat ab 1899, danach Direktor an gleicher Adresse Schänzlistrasse 15"
 1907-einwohner-195-001,möglich,Antoine Contat,1869–1927,021255,Q1993280,1052772897,Politik|personnalité politique,hls,
-1907-einwohner-197-037,möglich,Adolf Deucher,1831–1912,004056,Q361258,119410826,Politik|Politiker,hls,mehrere Personen möglich
-1907-einwohner-198-051,wahrscheinlich,Hans Dinkelmann,1857–1934,032850,Q96317504,1052054919,Politik|Wirtschaft und Beruf|personnalité politique,hls,
-1907-einwohner-200-009,möglich,Paul Dubois,1848–1918,014337,Q117434,123547512,Bildung und Wissenschaft|Wirtschaft und Beruf|Neurologe,hls,
-1907-einwohner-203-030,wahrscheinlich,Albert Einstein,1879–1955,028814,Q937,118529579,Bildung und Wissenschaft|Politik|Soziale Bewegungen|Pädagoge,hls,
+1907-einwohner-196-041,geprüft,Horace Edouard Davinet,1839–1922,027594,Q1273647,126181217,architecte|Architekt,hls,"bestätigt: Architekt, Waisenhausstrasse 12, seltener Name"
+1907-einwohner-197-037,geprüft,Adolf Deucher,1831–1912,004056,Q361258,119410826,personnalité politique|Politiker,hls,bestätigt: Bundesrat 1883–1912
+1907-einwohner-198-020,geprüft,Walter Dietiker,1875–1948,028196,Q94887154,1046078518,poète ou poétesse|Dichter|Schriftsteller|écrivain ou écrivaine,hls,"plausibel: Bahnbeamter, seltener Name; Bahngesellschaft weicht vom Artikel ab"
+1907-einwohner-198-051,geprüft,Hans Dinkelmann,1857–1934,032850,Q96317504,1052054919,Politiker|personnalité politique,hls,"bestätigt: Ingenieur, Generaldirektor der SBB, Waldhöheweg 16"
+1907-einwohner-199-065,geprüft,Heinrich Dübi,1848–1942,044282,Q19210570,117657441,alpiniste|Bergsteiger|Philologe|éditeur associé|Redakteur|auteur ou autrice|Auto,hls,"bestätigt: Lehrer an Realschule und Gymnasium, Alpinist, Rabbentalstrasse 49"
+1907-einwohner-200-009,geprüft,Paul Dubois,1848–1918,014337,Q117434,123547512,psychothérapeute|Psychotherapeut|Facharzt für Neuropathologie|neuropathologiste|,hls,"bestätigt: Arzt und Privatdozent in Bern, Falkenhöheweg 20"
+1907-einwohner-202-011,geprüft,Hans Eggimann,1872–1929,044032,Q1579295,120825953,graveur d'ex-libris|Exlibriskünstler|artiste visuel ou artiste visuelle|bildende,hls,"bestätigt: Architekt in Bern; Rubrik Fürsprecher verrutscht, gleiche Adresse"
+1907-einwohner-203-021,geprüft,Arnold Eichmann,1853–1936,017074,Q78061303,106816073X,,hls,"bestätigt: Handelssekretär, dann Chef der Handelsabteilung"
+1907-einwohner-203-030,geprüft,Albert Einstein,1879–1955,028814,Q937,118529579,philosophe des sciences|Wissenschaftstheoretiker|professeur d'université|Hochsch,hls,"bestätigt: Patentamt, vorher Privatlehrer; Rubrik ab 1910 veraltet"
 1907-einwohner-204-003,möglich,Emil Elsässer,1846–1924,004479,Q1336018,1052227651,Politiker,wikidata,
 1907-einwohner-204-042,möglich,Fritz Ephraim,1876–1935,032079,Q52150603,116516305,Bildung und Wissenschaft|chimiste,hls,
-1907-einwohner-204-044,wahrscheinlich,Joseph Epper,1855–1924,031332,Q55842757,135910366,Politik|Wirtschaft und Beruf|Wasserbauingenieur,hls,
-1907-einwohner-206-039,wahrscheinlich,Franz Fankhauser,1849–1932,041643,Q107044240,1058768808,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|forestier ou forestière,hls,
-1907-einwohner-206-052,möglich,Gottfried Farner,1836–1925,026303,Q94929170,1068160780,Politik,hls,
+1907-einwohner-204-044,geprüft,Franz Joseph Epper,1855–1924,031332,Q55842757,135910366,ingénieur hydraulicien ou ingénieure hydraulicienne|Wasserbauingenieur,hls,"bestätigt: Ingenieur, Chef des hydrometrischen Bureaus, Bühlstrasse 31"
+1907-einwohner-205-003,geprüft,Franz von Ernst,1879–1957,042544,Q136637785,106488363X,avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Fürsprecher, Korrespondent des Vaterlands, Rabbentalstrasse 77"
+1907-einwohner-206-039,geprüft,Franz Fankhauser,1849–1932,041643,Q107044240,1058768808,Förster|forestier ou forestière,hls,"bestätigt: Adjunkt, dann eidg. Forstinspektor; anfangs als Sohn bezeichnet; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-einwohner-206-044,geprüft,Gottfried Fankhauser,1870–1962,011782,Q1539160,105527750,auteur ou autrice de non-fiction|Sachbuchautor,hls,"bestätigt: Lehrer und Redaktor ab 1908, Herausgeber des Sonntagsblatts"
+1907-einwohner-206-052,geprüft,Gottfried Farner,1836–1925,026303,Q94929170,1068160780,,hls,"bestätigt: Eisenbahndepartement ab 1878, Vizedirektor des Zentralamts für Eisenbahntransport"
 1907-einwohner-207-037,möglich,Richard Feller,1877–1958,016564,Q1308240,124498124,Bildung und Wissenschaft|Hochschullehrer,hls,
 1907-einwohner-208-061,möglich,Georg Finsler,1852–1916,043436,Q1504207,116524219,Bildung und Wissenschaft|Lehrer,hls,
-1907-einwohner-219-013,möglich,Ludwig Forrer,1845–1921,003631,Q118183,13600346X,Politik|Wirtschaft und Beruf|Rechtsanwalt,hls,
-1907-einwohner-219-041,wahrscheinlich,Alexander Francke,1853–1925,011791,Q15455715,116695838,Künste und Literaturen|Wirtschaft und Beruf|libraire,hls,
-1907-einwohner-220-037,möglich,Emil Frey,1838–1922,003823,Q118257,11883505X,Politiker,wikidata,mehrere Personen möglich
-1907-einwohner-220-041,möglich,Heinrich Frey,1878–1957,046513,Q137342379,1137655909,Wirtschaft und Beruf|Geograph,hls,
+1907-einwohner-208-066,geprüft,Karl Fisch,1850–1930,023679,Q125846473,1208254936,officier|Offizier,hls,bestätigt: Stabsoffizier und Beamter des Militärdepartements
+1907-einwohner-217-003,geprüft,Henry Berthold von Fischer,1861–1949,019840,Q1606517,1046340034,Künstler|artiste|Architekt|architecte,hls,"bestätigt: Architekt in Bern ab 1893; zwei Rubriken verrutscht, Adresse gleich"
+1907-einwohner-217-009,geprüft,Eduard Fischer,1861–1939,028819,Q115780,117508659,Botaniker|botaniste|Mykologe|mycologue|Hochschullehrer|professeur d'université|S,hls,"bestätigt: Botaniker an der Universität Bern, Ehefrau Gruner"
+1907-einwohner-218-019,geprüft,Arnold Flückiger,1845–1920,031834,Q96364157,1068161094,,hls,"bestätigt: Ehefrau Walker, Oberbauinspektorat, eidgenössischer Baudirektor"
+1907-einwohner-218-065,geprüft,Josef Flury,1851–1911,032130,Q96364133,107059802X,,hls,bestätigt: Generaldirektor der SBB
+1907-einwohner-219-002,geprüft,Marc Folletête,1865–1926,013610,Q96364126,1058877992,,hls,"bestätigt: Oberrichter 1903–1912, danach Professor, seltener Name"
+1907-einwohner-219-013,geprüft,Ludwig Forrer,1845–1921,003631,Q118183,13600346X,procureur ou procureure|Staatsanwalt|juriste|Jurist|personnalité politique|Polit,hls,"bestätigt: Direktor Zentralamt Eisenbahntransport, Bundesrat und Bundespräsident"
+1907-einwohner-219-040,geprüft,Alexander Francke,1853–1925,011791,Q15455715,116695838,éditeur ou éditrice|Verleger|Buchhändler|libraire,hls,"bestätigt: Buchhändler und Verleger in Bern, Ehefrau Schmid"
+1907-einwohner-219-041,geprüft,Alexander Francke,1853–1925,011791,Q15455715,116695838,éditeur ou éditrice|Verleger|Buchhändler|libraire,hls,"bestätigt: Buchhändler und Verleger in Bern, Ehefrau Schmid"
+1907-einwohner-220-037,geprüft,Emil Frey,1838–1922,003823,Q118257,11883505X,Journalist|journaliste|éditeur associé|Redakteur|Diplomat|diplomate|officier|Off,hls,"bestätigt: Bundesrat, danach Direktor des internationalen Telegraphenbüros"
 1907-einwohner-220-043,möglich,Hans Frey,1873–1947,023699,Q1244364,1077528809,Politik|militaire,hls,
 1907-einwohner-222-026,möglich,Ferdinand Fuchs,1860–1935,031059,Q55035340,1080538992,Wirtschaft und Beruf|entomologiste,hls,
 1907-einwohner-224-059,wahrscheinlich,Arnold Gassmann,1873–1943,011381,Q78061847,1068161388,Politik,hls,
-1907-einwohner-228-006,wahrscheinlich,Albert Gerster,1864–1935,019852,Q19258730,143873768,Wirtschaft und Beruf|architecte,hls,
+1907-einwohner-225-058,geprüft,Karl Geiser,1862–1930,011820,Q76655985,136365736,Akademiker|universitaire|historien ou historienne du droit|Rechtshistoriker|juri,hls,"bestätigt: Adjunkt der Landesbibliothek, Privatdozent, Adressen verbinden die Gruppen"
+1907-einwohner-228-006,geprüft,Albert Gerster,1864–1935,019852,Q19258730,143873768,Architekt|architecte,hls,"bestätigt: Architekt; gleiche Adressen, zwei Rubriken sind Lesefehler"
 1907-einwohner-229-045,wahrscheinlich,Charles Joseph Gigandet,1855–1913,048105,Q2525617,1068161426,Politik|Lehrer,hls,
+1907-einwohner-230-015,geprüft,Max Girardet,1857–1927,022412,Q94926877,107210136X,illustrateur ou illustratrice|Illustrator|Künstler|artiste|orfèvre graveur ou gr,hls,"bestätigt: Kupferdruckerei in Bern ab 1882, Belpstrasse 41"
+1907-einwohner-231-049,geprüft,Max Gmür,1871–1923,045916,Q62068685,116685204,Rechtsanwalt|avocat ou avocate,hls,"bestätigt: Privatdozent 1899, dann Professor Dr. jur."
 1907-einwohner-231-052,möglich,Albert Gobat,1843–1914,004505,Q179458,116694300,Politik|Soziale Bewegungen|Politiker,hls,
 1907-einwohner-231-059,möglich,Emil August Göldi,1859–1917,044552,Q115643,116703873,Bildung und Wissenschaft,hls,
-1907-einwohner-232-010,wahrscheinlich,Philipp Gosset,1838–1911,016523,Q17636610,117550183,Ingenieur,wikidata,
+1907-einwohner-232-010,geprüft,Philipp Gosset,1838–1911,016523,Q17636610,117550183,ingénieur arpenteur ou ingénieure arpenteuse|Vermessungsingenieur|Glaziologe|gla,hls,"bestätigt: Ingenieur im eidg. Stabsbureau, Wabern; Baumschule in Wabern bis 1911, Wohn- und Todesort Wabern"
+1907-einwohner-232-029,geprüft,Mathilde von Goumoëns [-von Wurstemberger],1841–1915,031799,Q96318997,105011924X,,hls,"bestätigt: Ledigname von Wurstemberger, Vorname Mathilde"
 1907-einwohner-232-043,wahrscheinlich,Emma Graf,1865–1926,009309,Q1338029,119424371,Bildung und Wissenschaft|Soziale Bewegungen|Wirtschaft und Beruf|enseignant ou e,hls,
-1907-einwohner-235-040,wahrscheinlich,Paul Gruner,1869–1957,032081,Q15244025,116900571,Bildung und Wissenschaft|Physiker,hls,
+1907-einwohner-235-040,geprüft,Paul Gruner,1869–1957,032081,Q15244025,116900571,professeur d'université|Hochschullehrer|physicien ou physicienne|Physiker,hls,"bestätigt: Gymnasiallehrer, Professor für Physik, Ehefrau Bovet"
 1907-einwohner-236-007,möglich,Paulin Gschwind,1833–1914,010648,Q78063398,116902906,Publizist,wikidata,
 1907-einwohner-236-048,wahrscheinlich,Hans Guggisberg,1880–1977,,Q15447336,141866136,Hochschullehrer,wikidata,
-1907-einwohner-236-056,möglich,Rudolf Guggisberg,1853–1913,014173,Q138758567,104950593X,Bildung und Wissenschaft|Politik|Sport,hls,
+1907-einwohner-236-056,geprüft,Rudolf Guggisberg,1853–1913,014173,Q138758567,104950593X,,hls,"bestätigt: Lehrer, Turnlehrer, Gemeinderat und Polizeidirektor"
 1907-einwohner-236-064,wahrscheinlich,Theo Guhl,1880–1957,015791,Q52156347,10185675X,Bildung und Wissenschaft|Politik|Jurist,hls,
-1907-einwohner-237-037,möglich,Daniel Gurtner,1838–1919,041642,Q78063705,1068162082,Politik,hls,
-1907-einwohner-239-062,wahrscheinlich,Wilhelm Hadorn,1869–1929,010654,Q1566370,116358238,Bildung und Wissenschaft|Religion|Hochschullehrer,hls,
+1907-einwohner-237-037,geprüft,Daniel Gurtner,1838–1919,041642,Q78063705,1068162082,,hls,bestätigt: Eidgenössischer Bibliothekar im Departement des Innern
+1907-einwohner-238-054,geprüft,Friedrich Haag,1846–1914,008237,Q46309893,117640522,philologue classique|Klassischer Philologe|Philologe|philologue|Linguist|linguis,hls,"bestätigt: Prof. Dr. phil., Professor in Bern 1887–1906"
+1907-einwohner-239-062,geprüft,Wilhelm Hadorn,1869–1929,010654,Q1566370,116358238,historien ou historienne de l'Église|Kirchenhistoriker|théologien ou théologienn,hls,bestätigt: Pfarrer am Münster 1903–1922
 1907-einwohner-240-005,wahrscheinlich,Ernst Haffter,1866–1955,,Q132946481,101880138,bibliothécaire,wikidata,
-1907-einwohner-244-047,wahrscheinlich,Otto Hebbel,1847–1912,023771,Q94521807,1078432651,Politik|Militär,hls,
+1907-einwohner-244-047,geprüft,Otto Hebbel,1847–1912,023771,Q94521807,1078432651,militaire|Militär,hls,"bestätigt: Waffenchef der Artillerie 1900–1909, danach ohne Amt"
 1907-einwohner-246-027,möglich,Hermann Heller,1850–1917,004179,Q5740721,1063822203,personnalité politique,wikidata,
-1907-einwohner-248-029,möglich,Eduard Herzog,1841–1924,010669,Q123311,116762152,Bildung und Wissenschaft|Religion|professeur d'université,hls,
+1907-einwohner-248-029,geprüft,Eduard Herzog,1841–1924,010669,Q123311,116762152,théologien ou théologienne catholique|katholischer Theologe|katholischer Prieste,hls,bestätigt: Christkatholischer Bischof und Professor in Bern
 1907-einwohner-248-031,möglich,Hans Herzog,1846–1913,045964,Q112918939,107060013X,Politik|Wirtschaft und Beruf|Bauingenieur,hls,
+1907-einwohner-248-063,geprüft,Carl Hess,1859–1912,047528,Q55196811,128665785,professeur ou professeure de musique|Musiklehrer|Organist|organiste|Komponist|co,hls,"bestätigt: Ehefrau Rüetschi, Organist am Berner Münster"
+1907-einwohner-249-025,geprüft,Otto Hilfiker,1873–1948,023785,Q96321891,1078432724,,hls,"bestätigt: Maschinentechniker, dann Instruktionsoffizier, gleiche Adresse Beundenfeldstrasse 33"
+1907-einwohner-249-046,geprüft,Carl Hilty,1833–1909,003987,Q123268,118705032,Philosoph|philosophe|suffragiste|Suffragist|Hochschullehrer|historien ou histori,hls,"bestätigt: Professor für Staatsrecht, gleiche Adresse Falkenplatz 18"
+1907-einwohner-250-030,geprüft,Johann Hirter,1855–1926,004531,Q1641554,1052288634,personnalité politique|Politiker,hls,"bestätigt: Ehefrauen Böhlen und Weber, Spedition und Kohlenhandlung Gurtengasse 3; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1907-einwohner-250-031,wahrscheinlich,Johann Hirter,1855–1926,004531,Q1641554,1052288634,Politik|Wirtschaft und Beruf|Politiker,wikidata,
-1907-einwohner-250-067,wahrscheinlich,Alfred Hodler,1851–1919,019865,Q94928567,135904447,Wirtschaft und Beruf|architecte,hls,
-1907-einwohner-250-071,wahrscheinlich,Emma Hodler,1840–1913,011956,Q73513064,116922680,Künste und Literaturen|Schriftsteller,hls,
+1907-einwohner-250-034,geprüft,Johann Hirter,1855–1926,004531,Q1641554,1052288634,personnalité politique|Politiker,hls,"bestätigt: Ehefrauen Böhlen und Weber, Spedition und Kohlenhandlung Gurtengasse 3; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-einwohner-250-067,geprüft,Alfred Hodler,1851–1919,019865,Q94928567,135904447,Architekt|architecte,hls,"bestätigt: Architekt und städtischer Baudirektor, Ehefrau Laube, Könizstrasse; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-einwohner-250-071,geprüft,Emma Hodler,1840–1913,011956,Q73513064,116922680,écrivain ou écrivaine|Schriftsteller,hls,bestätigt: Lehrerin und Schriftstellerin in Bern
 1907-einwohner-251-062,wahrscheinlich,Paul Hofer,1858–1940,031427,Q1764956,1064712576,Bildung und Wissenschaft|Politik|historien ou historienne,hls,
 1907-einwohner-253-023,wahrscheinlich,Franz Homberg,1851–1922,,Q132230216,1151049182,orfèvre graveur ou graveuse,wikidata,
-1907-einwohner-255-003,wahrscheinlich,Eugen Huber,1849–1923,004533,Q115883,118554026,Bildung und Wissenschaft|Politik|juge,hls,
+1907-einwohner-254-050,geprüft,Johannes Howald,1854–1953,011961,Q1697723,124015301,Lehrer|enseignant ou enseignante|écrivain ou écrivaine|Schriftsteller,hls,"bestätigt: Seminarlehrer am Muristalden, Ehefrau Sommer"
+1907-einwohner-255-003,geprüft,Eugen Huber,1849–1923,004533,Q115883,118554026,professeur d'université|Hochschullehrer|juriste|Jurist|personnalité politique|Po,hls,"bestätigt: Professor Dr. jur., Gryphenhübeliweg, dann Rabbentalstrasse"
 1907-einwohner-256-021,wahrscheinlich,August Huggler,1877–1944,003655,Q94942192,126149631,Politik|Soziale Bewegungen|Wirtschaft und Beruf|personnalité politique,hls,
-1907-einwohner-257-067,wahrscheinlich,Ferdinand Huttenlocher,1856–1925,042542,Q1405417,122044843,Künste und Literaturen|Bildhauer,hls,
-1907-einwohner-258-061,wahrscheinlich,Karl Indermühle,1877–1933,019881,Q1731760,1046575376,Bildung und Wissenschaft|Wirtschaft und Beruf|architecte,hls,
+1907-einwohner-257-067,geprüft,Ferdinand Huttenlocher,1856–1925,042542,Q1405417,122044843,sculpteur ou sculptrice|Bildhauer,hls,bestätigt: Lehrer für Kunstgewerbe ab 1900
+1907-einwohner-258-061,geprüft,Karl Indermühle,1877–1933,019881,Q1731760,1046575376,Architekt|architecte,hls,bestätigt: Architekt und Bauleiter am Berner Münster
 1907-einwohner-260-038,wahrscheinlich,Emil Isler,1851–1936,003766,Q2074697,1050186966,Politiker,wikidata,
-1907-einwohner-260-052,wahrscheinlich,Karl Jaberg,1877–1958,042191,Q1424860,118775707,Bildung und Wissenschaft,hls,
-1907-einwohner-263-037,wahrscheinlich,Xavier Jobin,1864–1939,004552,Q78064769,1052299369,Politik|Politiker,hls,
-1907-einwohner-263-055,wahrscheinlich,Eduard Joos,1869–1917,019869,Q55679898,1019567848,Wirtschaft und Beruf|architecte,hls,
-1907-einwohner-267-017,wahrscheinlich,Robert Käslin,1871–1934,020358,Q117685,1050720652,Politik|avocat ou avocate,hls,
-1907-einwohner-267-044,wahrscheinlich,Franz Kaufmann,1859–1939,017085,Q136636431,1068587741,Politik,hls,
-1907-einwohner-268-060,wahrscheinlich,Arnold Keller,1841–1934,023942,Q695558,119057212,Politik|Autor,hls,
+1907-einwohner-260-052,geprüft,Karl Jaberg,1877–1958,042191,Q1424860,118775707,Linguist|linguiste|Philologe|philologue|Romanist|romaniste|Hochschullehrer|profe,hls,bestätigt: Professor an der Universität Bern ab 1907
+1907-einwohner-261-006,geprüft,Josef Jadassohn,1863–1936,014421,Q84945,117610674,dermatologue|Dermatologe|Hochschullehrer|professeur d'université|Arzt|médecin,hls,bestätigt: Direktor der Universitätsklinik für Hautkrankheiten
+1907-einwohner-263-037,geprüft,Xavier Jobin,1864–1939,004552,Q78064769,1052299369,personnalité politique|Politiker,hls,bestätigt: Fürsprecher und Versicherungsinspektor in Bern
+1907-einwohner-263-055,geprüft,Eduard Joos,1869–1917,019869,Q55679898,1019567848,Architekt|architecte,hls,bestätigt: Architekt in Bern
+1907-einwohner-265-022,geprüft,Albert Junod,1865–1951,030769,Q78064870,1044308419,,hls,bestätigt: Eidgenössischer Inspektor für kaufmännisches Bildungswesen
+1907-einwohner-265-052,geprüft,Bruno Kaiser,1877–1941,044365,Q94814233,1050782771,éditeur ou éditrice|Verleger,hls,"bestätigt: Firma Kaiser & Co., väterliches Geschäft"
+1907-einwohner-265-056,geprüft,Jakob Kaiser,1833–1918,031750,Q131296411,,,hls,bestätigt: Eidgenössischer Archivar
+1907-einwohner-267-017,geprüft,Robert Käslin,1871–1934,020358,Q117685,1050720652,Journalist|journaliste|juriste|Jurist|Rechtsanwalt|avocat ou avocate,hls,"bestätigt: Adjunkt im Justizdepartement, Ehefrau Merker"
+1907-einwohner-267-044,geprüft,Franz Kaufmann,1859–1939,017085,Q136636431,1068587741,,hls,"bestätigt: Sekretär im Handelsdepartement, Abteilungschef Industrie"
+1907-einwohner-268-060,geprüft,Arnold Keller,1841–1934,023942,Q695558,119057212,officier|Offizier|auteur ou autrice|Autor,hls,"bestätigt: Ehefrau Schmidlin, Chef des Generalstabsbureaus"
 1907-einwohner-269-004,wahrscheinlich,Hans Kempf,1869–1940,,Q133344269,1158627254,Bergsteiger,wikidata,
-1907-einwohner-269-064,wahrscheinlich,Friedrich Kilchenmann,1886–1946,008433,Q96322091,1020107227,Bildung und Wissenschaft,hls,
-1907-einwohner-270-045,wahrscheinlich,Walter Kissling,1876–1945,016517,Q136636435,1068589515,Politik,hls,
+1907-einwohner-269-064,geprüft,Friedrich Kilchenmann,1886–1946,008433,Q96322091,1020107227,,hls,"plausibel: Lehrer in Bern 1908–1914, Primarlehrer ab 1906, Studium in Bern"
+1907-einwohner-270-045,geprüft,Walter Kissling,1876–1945,016517,Q136636435,1068589515,,hls,bestätigt: Fürsprecher in Bern 1902–1909
+1907-einwohner-272-037,geprüft,Albert Kocher,1872–1941,027737,Q55844417,122222431,chirurgien ou chirurgienne|Chirurg,hls,"bestätigt: Arzt, Dr. med., Laupenstrasse 25"
+1907-einwohner-272-044,geprüft,Theodor Kocher,1841–1917,014435,Q115478,118564110,Physiologe|physiologiste|Hochschullehrer|professeur d'université|chirurgien ou c,hls,"bestätigt: Professor der Chirurgie, Laupenstrasse 25"
 1907-einwohner-272-046,wahrscheinlich,Theodor Kocher,1841–1917,014435,Q115478,118564110,Bildung und Wissenschaft|Wirtschaft und Beruf|Chirurg,hls,
-1907-einwohner-273-060,wahrscheinlich,Emil König,1871–1948,031916,Q138758593,,Bildung und Wissenschaft|Politik,hls,
-1907-einwohner-274-008,wahrscheinlich,Gustav König,1863–1934,004572,Q1556126,116292202,Politik|Rechtsanwalt,hls,
-1907-einwohner-278-037,möglich,Johann Jakob Kummer,1828–1913,005660,Q2193822,116609907,Politik|Religion|personnalité politique,hls,
-1907-einwohner-279-034,möglich,Gottfried Kunz,1859–1930,004577,Q1539300,1052921663,Politik|personnalité politique,hls,
-1907-einwohner-289-035,wahrscheinlich,Julius Landmann,1877–1931,042117,Q1712782,118569139,Bildung und Wissenschaft|Wirtschaft und Beruf,hls,
-1907-einwohner-290-015,wahrscheinlich,Theodor Langhans,1839–1915,014460,Q75510,116724161,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
+1907-einwohner-273-060,geprüft,Emil König,1871–1948,031916,Q138758593,,,hls,"bestätigt: Gymnasiallehrer, Direktor des Amts für Mass und Gewicht"
+1907-einwohner-274-008,geprüft,Gustav König,1863–1934,004572,Q1556126,116292202,personnalité politique|Politiker|avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Anwalt in Bern, Ehefrau Jäggi, Amthausgasse 8"
+1907-einwohner-276-022,geprüft,Ernst Werner Krebs,1854–1937,012046,Q96322300,1089345895,imprimeur-libraire ou imprimeuse-libraire|Buchdrucker|éditeur ou éditrice|Verleg,hls,"bestätigt: Buchdrucker, dann Sekretär des Schweizerischen Gewerbevereins, Ehefrau Schindler; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-einwohner-278-037,geprüft,Johann Jakob Kummer,1828–1913,005660,Q2193822,116609907,statisticien ou statisticienne|Statistiker|Pädagoge|pédagogue|Politiker|personna,hls,"bestätigt: Regierungsrat, dann Direktor des Eidgenössischen Statistischen Bureaus"
+1907-einwohner-279-034,geprüft,Gottfried Kunz,1859–1930,004577,Q1539300,1052921663,Politiker|personnalité politique,hls,"bestätigt: Ehefrau Conrad, Regierungsrat, Bahndirektor"
+1907-einwohner-289-035,geprüft,Julius Landmann,1877–1931,042117,Q1712782,118569139,professeur d'université|Hochschullehrer|Volkswirt|économiste|Wirtschaftswissensc,hls,"plausibel: Seltener Name, Bankbeamter; Berner Stelle im gekürzten Artikel nicht sichtbar"
+1907-einwohner-289-048,geprüft,Carl Emil Lang,1876–1963,043898,Q94908744,118972901,éditeur ou éditrice|Verleger,hls,"bestätigt: Buchhändler, Emil K. Lang, Firma Francke; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-einwohner-290-015,geprüft,Theodor Langhans,1839–1915,014460,Q75510,116724161,anatomiste|Anatom|pathologiste|Pathologe|professeur d'université|Hochschullehrer,hls,"bestätigt: Professor in Bern 1872–1913, Rainmattstrasse und Kasino"
+1907-einwohner-290-026,geprüft,Richard La Nicca,1867–1946,028872,Q138758594,1059783568,médecin|Arzt,hls,"bestätigt: Frauenarzt in Bern ab 1898, Marktgasse 40"
 1907-einwohner-291-058,wahrscheinlich,Walter Ludwig Wilhelm Lauterburg,1861–1938,,Q2545422,,Hochschullehrer,wikidata,
-1907-einwohner-296-008,möglich,Hermann Liechti,1871–1952,031504,Q110557027,106499296X,Wirtschaft und Beruf|Ingenieur,hls,mehrere Personen möglich
-1907-einwohner-296-016,wahrscheinlich,Paul Liechti,1866–1927,031508,Q1622089,137271921,Bildung und Wissenschaft|Wirtschaft und Beruf|chimiste,hls,
-1907-einwohner-296-037,wahrscheinlich,Adèle Lilljeqvist,1862–1927,027739,Q63485527,128247630,Künste und Literaturen|Maler,hls,
+1907-einwohner-295-019,geprüft,Rudolf Leuenberger,1830–1908,004592,Q96337452,1052420621,Politiker|juriste|Jurist|personnalité politique,hls,"bestätigt: Bezirksprokurator, Fürsprecher, Oberrichter, Obergerichtspräsident nach Artikel; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-einwohner-296-008,geprüft,Hermann Liechti [Liechty],1871–1952,031504,Q110557027,106499296X,ingénieur ou ingénieure|Ingenieur,hls,"plausibel: Eisenbahningenieur in Bern, Stelle beim Eisenbahndepartement im Artikel nicht genannt"
+1907-einwohner-296-016,geprüft,Paul Liechti,1866–1927,031508,Q1622089,137271921,agrochimiste|Agrikulturchemiker|chercheur en chimie alimentaire|Lebensmittelchem,hls,"bestätigt: Adjunkt, dann Vorstand der chemischen Versuchsstation"
+1907-einwohner-296-037,geprüft,Adèle Lilljequvist-Wieland,1862–1927,027739,Q63485527,128247630,artiste peintre|Maler,hls,"bestätigt: Ledigname Wieland, Vorname Adele"
+1907-einwohner-297-003,geprüft,Hermann Lindt,1872–1937,014784,Q1611990,136727018,président de ville|Stadtpräsident|personnalité politique|Politiker,hls,"bestätigt: Fürsprecher bei Lindt und Wyss, Gemeinderat ab 1909"
 1907-einwohner-297-005,wahrscheinlich,Rodolphe Lindt,1855–1909,030995,Q122742,129429929,Wirtschaft und Beruf|Unternehmer,wikidata,
-1907-einwohner-298-033,wahrscheinlich,Philipp Lotmar,1850–1922,015787,Q52150180,119096722,Bildung und Wissenschaft|Jurist,hls,
-1907-einwohner-298-052,wahrscheinlich,Hermann Lüdemann,1842–1933,010741,Q1379282,117292796,Theologe,wikidata,
-1907-einwohner-300-049,möglich,Emanuel Lüthi,1843–1924,046009,Q78065466,124812368,Bildung und Wissenschaft|Lehrer,hls,
-1907-einwohner-300-069,möglich,Heinrich Lutz,1845–1915,031818,Q96651593,1068602163,Wirtschaft und Beruf|Leiter,hls,
-1907-einwohner-303-035,möglich,Karl Marti,1855–1925,010748,Q20978924,116801727,Religion|orientaliste,hls,
-1907-einwohner-310-033,wahrscheinlich,Eugène Michaud,1839–1917,027554,Q23806382,101562071,Bildung und Wissenschaft|Religion|théologien ou théologienne,hls,
+1907-einwohner-298-033,geprüft,Philipp Lotmar,1850–1922,015787,Q52150180,119096722,Philosoph|philosophe|professeur d'université|Hochschullehrer|juriste|Jurist,hls,"bestätigt: Professor in Bern ab 1888, Feldeckweg 3"
+1907-einwohner-298-052,geprüft,Hermann Lüdemann,1842–1933,010741,Q1379282,117292796,Philosoph|philosophe|professeur d'université|Hochschullehrer|théologien ou théol,hls,"bestätigt: Dr. theol., Professor laut Eintragstext, ab 1884 in Bern"
+1907-einwohner-300-049,geprüft,Emanuel Lüthi,1843–1924,046009,Q78065466,124812368,enseignant ou enseignante|Lehrer,hls,"bestätigt: Gymnasiallehrer, Ehefrau Falb, Schulausstellung"
+1907-einwohner-300-069,geprüft,Heinrich Lutz,1845–1915,031818,Q96651593,1068602163,directeur ou directrice|Leiter,hls,"bestätigt: Abteilungschef, dann Oberpostdirektor"
+1907-einwohner-302-030,geprüft,Georges Marcuard,1881–1958,024017,Q78065769,1078433682,,hls,"bestätigt: Fürsprecher seit 1906, Vorname Georg, Berner Familie"
+1907-einwohner-303-035,geprüft,Karl Marti,1855–1925,010748,Q20978924,116801727,professeur d'université|Hochschullehrer|théologien ou théologienne|Theologe|Orie,hls,"bestätigt: Professor der Theologie in Bern, Marienstrasse 25; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-einwohner-310-033,geprüft,Eugène Michaud,1839–1917,027554,Q23806382,101562071,katholischer Priester|prêtre catholique|Theologe|théologien ou théologienne,hls,bestätigt: Professor der katholisch-theologischen Fakultät
 1907-einwohner-312-008,möglich,Josef Moos,1862–1911,005788,Q136637633,1053698003,Politik,hls,
 1907-einwohner-312-040,wahrscheinlich,Walter Morgenthaler,1882–1965,014559,Q1114603,124730442,Bildung und Wissenschaft|Wirtschaft und Beruf,hls,
+1907-einwohner-312-058,geprüft,Albert von Morlot,1846–1931,027792,Q78067051,1068610972,fonctionnaire|Beamter|ingénieur civil|Bauingenieur,hls,"bestätigt: Ingenieur, dann eidgenössischer Oberbauinspektor, Junkerngasse 32"
+1907-einwohner-313-017,geprüft,Christian Moser,1861–1935,031895,Q33012657,116937211,professeur d'université|Hochschullehrer|mathématicien ou mathématicienne|Mathema,hls,"bestätigt: Mathematiker im Industriedepartement, Direktor des Versicherungsamtes; Privatdozent und Mathematiker im Industriedepartement"
 1907-einwohner-313-021,möglich,Emil Moser,1837–1913,032825,Q1336558,137572980,personnalité politique,wikidata,
 1907-einwohner-313-026,möglich,Franz Moser-Schär,1872–1935,004190,Q1448317,141060379,Politiker,wikidata,
+1907-einwohner-315-011,geprüft,Helene von Mülinen,1850–1924,009044,Q1602036,117165999,féministe|Feminist|suffragette|Suffragette|personnalité politique|Politiker,hls,"plausibel: Ledige Bernerin, Name selten, Wegmühle; kein Beruf genannt"
+1907-einwohner-315-013,geprüft,Wolfgang Friedrich von Mülinen,1863–1917,046783,Q1155918,117166251,Hochschullehrer|historien ou historienne|Historiker|Bibliothekar|bibliothécaire|,hls,"bestätigt: Oberbibliothekar und Professor, Ehefrau von Hallwyl"
 1907-einwohner-315-042,möglich,Eduard Müller,1848–1919,004619,Q115616,136655750,Politik|juge,hls,
 1907-einwohner-315-043,möglich,Eduard Müller,1848–1919,004619,Q115616,136655750,Politik|juge,hls,
+1907-einwohner-315-059,geprüft,Franz Müller,1845–1934,017346,Q98920622,1068611057,,hls,bestätigt: Leiter der Abteilung Landwirtschaft im eidg. Departement
 1907-einwohner-316-002,möglich,Guido Müller,1875–1963,006428,Q122825,1052428916,Politiker,wikidata,
-1907-einwohner-318-006,wahrscheinlich,Max Münch,1859–1940,045367,Q138758612,,Wirtschaft und Beruf,hls,
+1907-einwohner-316-004,geprüft,Gustav Müller,1860–1921,004620,Q1556222,1052428959,personnalité politique|Politiker,hls,"bestätigt: Notar, Adjunkt Eisenbahndepartement, Gemeinderat und Finanzdirektor"
+1907-einwohner-317-012,geprüft,Eduard Müller-Hess,1853–1923,043935,Q5999350,117171700,Indologe|indianiste,hls,"bestätigt: Professor, Ehefrau Hess"
+1907-einwohner-318-003,geprüft,Eugen Münch,1880–1919,023045,Q62007371,,journaliste|suffragiste|Suffragist|Journalist,hls,"bestätigt: Typograf und Journalist in Bern, gleiche Adressen"
+1907-einwohner-318-006,geprüft,Max Münch,1859–1940,045367,Q138758612,,,hls,"bestätigt: Architekt in Bern ab 1891, Ehefrau Phipps; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1907-einwohner-318-018,wahrscheinlich,Rudolf Münger,1862–1929,022543,Q1713599,118801147,Künste und Literaturen|Illustrator,hls,
-1907-einwohner-318-031,wahrscheinlich,Karl Munzinger,1842–1911,020717,Q4307568,117186309,Künste und Literaturen|Komponist,hls,
-1907-einwohner-321-020,wahrscheinlich,Otfried Nippold,1864–1938,045620,Q88528,117022020,Bildung und Wissenschaft|juge,hls,
+1907-einwohner-318-031,geprüft,Carl Munzinger,1842–1911,020717,Q4307568,117186309,chef ou cheffe d'orchestre ou de chœur|Dirigent|compositeur ou compositrice|Komp,hls,"bestätigt: Musikdirektor in Bern, Kanonenweg 14"
+1907-einwohner-318-040,geprüft,Alfred Mürset,1860–1910,016553,Q1457789,1078906378,médecin|Arzt,hls,"bestätigt: Adjunkt des Oberfeldarztes, ab 1899 Oberfeldarzt"
+1907-einwohner-318-043,geprüft,Louis Mürset,1857–1921,026466,Q1610911,1068611146,secrétaire général ou secrétaire générale|Generalsekretär|juriste|Jurist,hls,"bestätigt: Sekretär des Eisenbahndepartements, dann Generalsekretär SBB"
+1907-einwohner-321-020,geprüft,Otfried Nippold,1864–1938,045620,Q88528,117022020,Hochschullehrer|professeur d'université|juriste|Jurist|avocat ou avocate|Rechtsa,hls,"bestätigt: Dozent und Fürsprecher, seltener Name, Marktgasse 39"
 1907-einwohner-321-021,möglich,Arsène Niquille,1866–1931,031785,Q78067556,1068611839,Wirtschaft und Beruf|avocat ou avocate,hls,
-1907-einwohner-324-004,wahrscheinlich,Otto Adolf Oesterle,1866–1932,046491,Q96418192,1055412417,Bildung und Wissenschaft|Wirtschaft und Beruf,hls,
-1907-einwohner-325-066,wahrscheinlich,Max Pestalozzi,1857–1925,026417,Q16031105,1068612800,Politik|Sport|Wirtschaft und Beruf,hls,
-1907-einwohner-330-012,möglich,Moritz Probst,1838–1916,031604,Q108491912,1063182034,Politik|Wirtschaft und Beruf|Ingenieur,hls,
-1907-einwohner-331-037,wahrscheinlich,Ferdinand Ramseyer,1865–1936,029810,Q96380700,1081095377,Wirtschaft und Beruf,hls,
-1907-einwohner-332-051,wahrscheinlich,Anton Reckziegel,1865–1936,028668,Q20926473,1072155451,Künste und Literaturen,hls,
-1907-einwohner-334-011,wahrscheinlich,Hermann Rennefahrt,1878–1968,031771,Q55673544,102013934,Bildung und Wissenschaft|Wirtschaft und Beruf|Hochschullehrer,hls,
-1907-einwohner-336-029,möglich,Gottlieb Ringier,1837–1929,003785,Q117755,139200037,Politik|Wirtschaft und Beruf|avocat ou avocate,hls,
+1907-einwohner-321-030,geprüft,Hans Nobs,1873–1945,029684,Q78067585,1080996303,,hls,"bestätigt: Bäckermeister, dann Kindermehlfabrik Berna, Spitalgasse 6"
+1907-einwohner-323-027,geprüft,August Oncken,1844–1911,044476,Q87004,117124125,professeur d'université|Hochschullehrer|Volkswirt|économiste|Wirtschaftswissensc,hls,bestätigt: Professor für Nationalökonomie in Bern 1878–1909
+1907-einwohner-324-004,geprüft,Otto Adolf Oesterle,1866–1932,046491,Q96418192,1055412417,,hls,"bestätigt: Privatdozent und Professor in Bern, Ehefrau Flückiger"
+1907-einwohner-325-066,geprüft,Max Pestalozzi,1857–1925,026417,Q16031105,1068612800,joueur ou joueuse d'échecs|Schachspieler,hls,"bestätigt: Hoher Eisenbahnbeamter, SBB und Eisenbahndepartement"
+1907-einwohner-327-019,geprüft,Hans Pfister,1873–1944,017164,Q136639214,1068612843,,hls,bestätigt: Fürsprecher in Bern ab 1902
+1907-einwohner-330-012,geprüft,Moritz Probst,1838–1916,031604,Q108491912,1063182034,ingénieur ou ingénieure|Ingenieur,hls,"bestätigt: Ehefrau Schärer, Ingenieur bei Ott, Firma Probst, Chappuis und Wolf"
+1907-einwohner-331-037,geprüft,Ferdinand Ramseyer,1865–1936,029810,Q96380700,1081095377,,hls,"bestätigt: Bauunternehmer im Breitenrain, Parkstrasse 9 und 11"
+1907-einwohner-332-045,geprüft,Julius Rebold,1859–1941,024175,Q78069211,1047134918,,hls,bestätigt: Ingenieur und Chef des eidg. Befestigungsbureaus
+1907-einwohner-332-051,geprüft,Anton Reckziegel,1865–1936,028668,Q20926473,1072155451,Maler|artiste peintre,hls,"bestätigt: Kunstmaler, seltener Name, um 1898 nach Bern"
+1907-einwohner-333-001,geprüft,Ernst Reichel,1858–1922,016629,Q138758617,,,hls,bestätigt: Oberrichter ab 1904
+1907-einwohner-334-011,geprüft,Hermann Rennefahrt,1878–1968,031771,Q55673544,102013934,Jurist|juriste|professeur d'université|Hochschullehrer,hls,"bestätigt: Fürsprecher in Bern, seltener Name"
+1907-einwohner-336-029,geprüft,Gottlieb Ringier,1837–1929,003785,Q117755,139200037,juriste|Jurist|personnalité politique|Politiker|Rechtsanwalt|avocat ou avocate,hls,"bestätigt: Eidgenössischer Kanzler, später gew. Bundeskanzler"
 1907-einwohner-336-045,wahrscheinlich,Johannes Ritschard,1845–1908,004664,Q2570436,1052434460,Politik|personnalité politique,hls,
-1907-einwohner-338-026,wahrscheinlich,Hans Rooschüz,1865–1919,029686,Q1578454,,Wirtschaft und Beruf|Unternehmer,hls,
+1907-einwohner-337-016,geprüft,Eduard Rodt,1849–1926,046211,Q15479959,123794528,Architekt|architecte|Historiker|historien ou historienne,hls,"bestätigt: Architekt, Ehefrau von Mülinen"
+1907-einwohner-338-026,geprüft,Hans Albert Rooschüz,1865–1919,029686,Q1578454,,entrepreneur ou entrepreneuse|Unternehmer,hls,"bestätigt: Fabrikant und Kaufmann, Firma Rooschüz"
 1907-einwohner-338-027,möglich,Heinrich Roost,1872–1936,024218,Q17489976,1078924104,Politik,hls,
 1907-einwohner-338-053,möglich,Virgile Rossel,1858–1933,004668,Q2527707,119242346,Schriftsteller,wikidata,
-1907-einwohner-340-003,wahrscheinlich,Ernst Röthlisberger,1858–1926,048290,Q24175479,116596139,Bildung und Wissenschaft|Politik|Hochschullehrer,hls,
-1907-einwohner-340-061,möglich,Marc Ruchet,1853–1912,004361,Q124106,129954241,Politik|Rechtsanwalt,hls,
-1907-einwohner-342-025,wahrscheinlich,Hermann Rüfenacht,1867–1934,014886,Q120084,119088525,Politik|Diplomat,wikidata,
-1907-einwohner-345-008,wahrscheinlich,Hermann Sahli,1856–1933,014612,Q122191,117600008,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1907-einwohner-345-015,möglich,Walther Sahli,1860–1916,049123,Q78070595,1270646842,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Arzt,hls,
-1907-einwohner-349-020,möglich,Jakob Scheidegger,1845–1925,004680,Q78070792,1052445020,Politik|Wirtschaft und Beruf|Politiker,hls,
+1907-einwohner-340-003,geprüft,Ernst Röthlisberger,1858–1926,048290,Q24175479,116596139,historien ou historienne|Historiker|juriste|Jurist|professeur d'université|Hochs,hls,"bestätigt: Ehefrau Ancizar, Sekretär des Büros für geistiges Eigentum"
+1907-einwohner-340-035,geprüft,Theodor Oskar Rubeli,1861–1952,042579,Q2418069,127878653,professeur d'université|Hochschullehrer|Tierarzt|vétérinaire,hls,bestätigt: Professor an der Tierarzneischule Bern
+1907-einwohner-340-061,geprüft,Marc Ruchet,1853–1912,004361,Q124106,129954241,juriste|Jurist|personnalité politique|Politiker|avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Bundesrat ab 1900, im Amt 1912 gestorben"
+1907-einwohner-342-025,geprüft,Hermann Rüfenacht,1867–1934,014886,Q120084,119088525,juriste|Jurist|diplomate|Minister|ministre|personnalité politique|Politiker|Dipl,hls,"bestätigt: Fürsprecher in Bern 1893–1913, Ehefrau Studer"
+1907-einwohner-342-056,geprüft,Eugène Ruffy,1854–1919,004363,Q118215,1046592335,juriste|Jurist|personnalité politique|Politiker|avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Bundesrat, danach Direktor des Weltpostvereins, gleiche Adresse"
+1907-einwohner-344-020,geprüft,Hans Ryffel,1878–1949,011897,Q112567764,1069166278,,hls,"bestätigt: Beamter der Oberpostdirektion 1903–1915, seltener Name"
+1907-einwohner-345-008,geprüft,Hermann Sahli,1856–1933,014612,Q122191,117600008,hématologue|Hämatologe|médecin interniste|Internist|professeur d'université|Hoch,hls,"bestätigt: Professor der innern Medizin, Ehefrau Leibundgut; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-einwohner-345-015,geprüft,Walther Sahli,1860–1916,049123,Q78070595,1270646842,médecin|Arzt,hls,"bestätigt: Arzt, Zentralsekretär des Roten Kreuzes"
+1907-einwohner-346-048,geprüft,Walter Schädelin,1873–1953,031259,Q2546275,117095486,professeur d'université|Hochschullehrer,hls,"bestätigt: Forstwissenschafter, Ehefrau Bühlmann, Stadtoberförster"
+1907-einwohner-349-020,geprüft,Jakob Scheidegger,1845–1925,004680,Q78070792,1052445020,personnalité politique|Politiker,hls,"bestätigt: Schuhfabrikant, Ehefrau Dietiker, Präsident Gewerbeverband; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1907-einwohner-349-022,möglich,Jakob Scheidegger,1845–1925,004680,Q78070792,1052445020,Politik|Wirtschaft und Beruf|Politiker,hls,
-1907-einwohner-361-059,wahrscheinlich,Wilhelm Schmid,1858–1939,024284,Q2574895,1023314339,Politik|Offizier,hls,
+1907-einwohner-352-009,geprüft,Hans Schlapbach,1864–1921,024282,Q110526315,1079247742,,hls,"bestätigt: Schriftsetzer, dann Instruktionsoffizier, Kavallerieoberst"
+1907-einwohner-361-039,geprüft,Johann Friedrich Schmid,1850–1916,031840,Q84477787,1069168270,médecin|Arzt,hls,bestätigt: Direktor des schweizerischen Gesundheitsamtes; eidgenössischer Sanitätsreferent
+1907-einwohner-361-045,geprüft,Karl Schmid,1827–1909,043897,Q19946255,136975410,Verleger|éditeur ou éditrice|Buchhändler|libraire,hls,"bestätigt: Inhaber der Dalpschen Buchhandlung, später Schmid, Francke, Rainmattstrasse 15; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-einwohner-361-059,geprüft,Wilhelm Schmid,1858–1939,024284,Q2574895,1023314339,soldat|Soldat|officier|Offizier,hls,"bestätigt: Instruktor und Waffenchef der Artillerie, Dufourstrasse 18"
 1907-einwohner-363-027,möglich,Oskar Schneeberger,1868–1945,004689,Q99305224,1062524330,Politik|Soziale Bewegungen|Wirtschaft und Beruf|Politiker,hls,
-1907-einwohner-373-017,möglich,Franz Siegwart,1854–1933,011893,Q96381758,1069169595,Politik,hls,
-1907-einwohner-373-058,möglich,Henri Simonin,1855–1927,013599,Q2047903,1052617573,Politik|juge,hls,
-1907-einwohner-373-061,möglich,Samuel Singer,1860–1948,011683,Q23639455,118797417,Bildung und Wissenschaft|Hochschullehrer,hls,
-1907-einwohner-374-046,wahrscheinlich,Martha Sommer,1863–1944,014645,Q78071469,1047895781,Bildung und Wissenschaft|Soziale Bewegungen|Wirtschaft und Beruf|Gynäkologe,hls,
-1907-einwohner-375-042,wahrscheinlich,Wilhelm Spiess,1854–1930,028290,Q94866779,1045657050,Künste und Literaturen|Schriftsteller,hls,
-1907-einwohner-377-055,wahrscheinlich,Franz Stämpfli,1881–1958,031888,Q96403896,1062589092,Politik,hls,
-1907-einwohner-378-007,möglich,Emma Stämpfli,1848–1930,012306,Q1338098,1073347400,Künste und Literaturen|Wirtschaft und Beruf|Geschäftsmann,hls,
-1907-einwohner-379-006,wahrscheinlich,Rudolf Steck,1842–1924,010857,Q24192517,117224634,Religion|Schriftsteller,hls,
-1907-einwohner-379-007,wahrscheinlich,Theodor Steck,1857–1937,032102,Q55072867,1059895382,Bildung und Wissenschaft|entomologiste,hls,
-1907-einwohner-379-039,möglich,Jakob Steiger,1861–1934,049691,Q94907630,1044308621,Bildung und Wissenschaft|Wirtschaft und Beruf,hls,
-1907-einwohner-379-040,möglich,Jakob Steiger,1861–1934,049691,Q94907630,1044308621,Bildung und Wissenschaft|Wirtschaft und Beruf,hls,
-1907-einwohner-380-026,wahrscheinlich,Ludwig Stein,1859–1930,044335,Q3839175,117243426,Bildung und Wissenschaft|rabbin,hls,
-1907-einwohner-380-037,wahrscheinlich,Alfred Steiner,1879–1968,032103,Q96404110,1059895412,Bildung und Wissenschaft,hls,
+1907-einwohner-363-049,geprüft,Ernst Schneider,1878–1957,008988,Q119473,116824557,Psychoanalytiker|psychanalyste|maître d'école élémentaire|Grundschullehrer|Psych,hls,bestätigt: Direktor des Oberseminars ab 1905
+1907-einwohner-373-017,geprüft,Franz Siegwart,1854–1933,011893,Q96381758,1069169595,,hls,"bestätigt: Eidg. Finanzverwaltung, Revisor, Chef der Finanzkontrolle"
+1907-einwohner-373-058,geprüft,Henri Simonin,1855–1927,013599,Q2047903,1052617573,Politiker|personnalité politique|Rechtsanwalt|avocat ou avocate|Richter|juge,hls,"bestätigt: Oberrichter 1884–1904, dann Regierungsrat, Schanzeneckstrasse 15"
+1907-einwohner-373-061,geprüft,Samuel Singer,1860–1948,011683,Q23639455,118797417,Germanist|germaniste|professeur d'université|Hochschullehrer,hls,"bestätigt: Privatdozent, dann Professor für Literaturgeschichte, Falkenplatz 9"
+1907-einwohner-374-046,geprüft,Martha Sommer,1863–1944,014645,Q78071469,1047895781,gynécologue|Gynäkologe,hls,bestätigt: Frauenärztin in Bern ab 1898
+1907-einwohner-374-051,geprüft,Johann Sommer,1852–1933,048781,Q110521925,1081684593,,hls,"bestätigt: Kolonialwaren Joh. Sommer und Cie., Ehefrau Wälti; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-einwohner-375-042,geprüft,Wilhelm Spieß,1854–1930,028290,Q94866779,1045657050,professeur d'éducation physique et sportive|historien ou historienne de l'art|Ku,hls,"bestätigt: Primarlehrer in Bern, Friedbühlschule"
+1907-einwohner-376-066,geprüft,Johann Anton Stäger,1850–1942,031819,Q96403678,1082548359,,hls,"bestätigt: Postbeamter in Bern, Kursinspektor, Stellvertreter des Oberpostdirektors, Effingerstrasse 46"
+1907-einwohner-377-055,geprüft,Franz Stämpfli,1881–1958,031888,Q96403896,1062589092,juriste|Jurist|avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Fürsprecher, Kammerschreiber des Obergerichts"
+1907-einwohner-378-007,geprüft,Emma Stämpfli-Studer,1848–1930,012306,Q1338098,1073347400,personnalité du monde des affaires|Geschäftsmann,hls,"bestätigt: Buchdruckereibesitzerin am Falkenweg 11, Ehename Stämpfli-Studer"
+1907-einwohner-379-006,geprüft,Rudolf Steck,1842–1924,010857,Q24192517,117224634,théologien ou théologienne|Theologe|professeur d'université|Hochschullehrer|Past,hls,"bestätigt: Theologe, Professor ab 1881, Oberweg 5 und Sonnenbergstrasse 12"
+1907-einwohner-379-007,geprüft,Theodor Steck-Hofmann,1857–1937,032102,Q55072867,1059895382,Entomologe|entomologiste,hls,"bestätigt: Konservator der entomologischen Sammlung, Bibliothekar der Stadtbibliothek"
+1907-einwohner-379-040,geprüft,Jakob Steiger,1861–1934,049691,Q94907630,1044308621,,hls,"bestätigt: Redaktor, ab 1903 Privatdozent; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-einwohner-380-004,geprüft,Edmund von Steiger,1836–1908,004746,Q125315,140298886,Theologe|théologien ou théologienne|Pfarrer|curé|personnalité politique|Politike,hls,"plausibel: Seltener Vorname, Zeit passt, Beruf nicht genannt"
+1907-einwohner-380-005,geprüft,Eduard von Steiger,1881–1962,004645,Q546965,129967262,juriste|Jurist|Politiker|personnalité politique,hls,"bestätigt: Anwaltskanzlei in Bern ab 1909, Waisenhausplatz 4"
+1907-einwohner-380-015,geprüft,Adolf von Steiger,1859–1925,004745,Q364877,143054783,juriste|Jurist|Politiker|personnalité politique|avocat ou avocate|Rechtsanwalt|R,hls,"bestätigt: Ehefrau Hofer; Fürsprecher, Oberrichter, Stadtpräsident"
+1907-einwohner-380-018,geprüft,Friedrich Alexander von Steiger,1868–1939,027794,Q78071976,1069171719,,hls,"bestätigt: Ehefrau Stettler, Ingenieur beim Oberbauinspektorat"
+1907-einwohner-380-019,geprüft,Hans von Steiger,1859–1945,016519,Q78071992,1077057903,graveur sur cuivre|Kupferstecher|officier|Offizier,hls,"bestätigt: Ehefrau Thormann, Kupferstecher beim Topographischen Bureau"
+1907-einwohner-380-024,geprüft,Ludwig Steimle,1873–1950,029735,Q136636767,1081726199,,hls,"bestätigt: Möbelschreinerei in Bern-Weissenbühl, gleiche Adressen; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1907-einwohner-380-026,geprüft,Ludwig Stein,1859–1930,044335,Q3839175,117243426,Philosoph|philosophe|publiciste|Publizist|journaliste|professeur d'université|Ho,hls,bestätigt: Professor Dr. phil. in Bern 1891–1910
+1907-einwohner-380-036,geprüft,Jakob Steinemann,1876–1945,049181,Q78072016,1049792890,enseignant ou enseignante|Lehrer,hls,"bestätigt: Lehrer am städtischen Gymnasium, Ehefrau von Grünigen"
+1907-einwohner-382-027,geprüft,Eugen Stettler,1840–1913,019938,Q15453753,122067304,Architekt|architecte,hls,"bestätigt: Ehefrau von Fischer, Architekt und Stadtbauinspektor; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1907-einwohner-383-056,möglich,Hans Strasser,1852–1927,014656,Q24191153,117308161,Bildung und Wissenschaft|Arzt,hls,
+1907-einwohner-385-024,geprüft,Gottlieb Stucki,1834–1908,009644,Q55846997,1060405636,enseignant ou enseignante|Lehrer,hls,"bestätigt: Schulinspektor bis 1890, dann Lehrer an der Mädchenschule"
 1907-einwohner-385-044,möglich,Bernhard Studer,1820–1911,028958,Q16214283,1046341030,Politik|Wirtschaft und Beruf|Apotheker,wikidata,
-1907-einwohner-385-061,wahrscheinlich,Theophil Studer,1845–1922,028959,Q122600,117354120,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1907-einwohner-386-043,möglich,Viktor Surbek,1885–1975,022668,Q2522597,118757881,Künste und Literaturen|Maler,hls,
+1907-einwohner-385-061,geprüft,Theophil Studer,1845–1922,028959,Q122600,117354120,collectionneur ou collectionneuse zoologique|Sammler zoologischer Objekte|Kynolo,hls,bestätigt: Professor der Zoologie
 1907-einwohner-387-010,wahrscheinlich,Werner Sutermeister,1868–1939,,Q124600,1026389917,écrivain ou écrivaine,wikidata,
+1907-einwohner-387-055,geprüft,Ernst Tavel,1858–1912,014662,Q96419754,1055418768,médecin|Arzt,hls,"bestätigt: Arzt, Direktor des Bakteriologischen Instituts, Professor der Chirurgie"
+1907-einwohner-387-056,geprüft,Albert von Tavel,1859–1941,012344,Q96409934,1059369575,avocat ou avocate|Rechtsanwalt|écrivain ou écrivaine|Schriftsteller,hls,"bestätigt: Fürsprecher und Burgerratsschreiber, Ehefrau von Erlach"
+1907-einwohner-387-058,geprüft,Rudolf von Tavel,1866–1934,012345,Q124667,11875629X,Journalist|journaliste|écrivain ou écrivaine|Schriftsteller,hls,"bestätigt: Redaktor am Berner Tagblatt, Ehefrau Stettler"
 1907-einwohner-388-058,möglich,Adrien Thélin,1842–1922,004367,Q377222,1054262918,Politiker,wikidata,
-1907-einwohner-389-040,wahrscheinlich,Philipp Thormann,1874–1960,015790,Q19513615,1157714048,Bildung und Wissenschaft|Politik|Rechtsanwalt,hls,
-1907-einwohner-389-050,wahrscheinlich,Adolf Thürlings,1844–1915,027560,Q47518530,117359106,Bildung und Wissenschaft|Religion|Lehrer,hls,
+1907-einwohner-389-040,geprüft,Philipp Thormann,1874–1960,015790,Q19513615,1157714048,professeur d'université|Hochschullehrer|juriste|Jurist|avocat ou avocate|Rechtsa,hls,"bestätigt: Fürsprecher und Strafrechtsprofessor, Kollerweg 6"
+1907-einwohner-389-050,geprüft,Adolf Thürlings,1844–1915,027560,Q47518530,117359106,théologien ou théologienne|Theologe|professeur d'université|Hochschullehrer|ense,hls,bestätigt: christkatholischer Theologieprofessor in Bern
+1907-einwohner-390-010,geprüft,Gustav Tobler,1855–1921,027118,Q19278443,117402486,Sekundarlehrer|enseignant ou enseignante du secondaire|Historiker|historien ou h,hls,"bestätigt: Gymnasiallehrer, Privatdozent, dann Professor; Sulgeneckstrasse"
+1907-einwohner-390-015,geprüft,Theodor Tobler,1876–1941,029665,Q2418392,11941063X,idiste|Idist|entrepreneur ou entrepreneuse|Unternehmer,hls,"bestätigt: Direktor der Schokoladefabrik Tobler, Länggassstrasse 49"
+1907-einwohner-390-057,geprüft,Friedrich Wilhelm Trefzer,1863–1926,031896,Q78073300,1049216881,,hls,bestätigt: Mathematiker und Vizedirektor des eidgenössischen Versicherungsamts
 1907-einwohner-391-031,wahrscheinlich,Friedrich Trüssel,1873–1965,016630,Q1462563,117426385,Politik|Wirtschaft und Beruf|juge,hls,
-1907-einwohner-392-029,möglich,Alexander Tschirch,1856–1939,014671,Q75096,119034654,Bildung und Wissenschaft|Apotheker,hls,
-1907-einwohner-392-041,wahrscheinlich,Hans Tschumi,1858–1944,004765,Q3307520,1052638678,Politik|Lehrer,hls,
-1907-einwohner-392-044,wahrscheinlich,Otto Tschumi,1878–1960,009592,Q77577312,117432806,Bildung und Wissenschaft|Historiker,hls,
-1907-einwohner-392-050,möglich,Heinrich Türler,1861–1933,016571,Q21033477,117438189,Bildung und Wissenschaft|Politik|Historiker,hls,
+1907-einwohner-392-029,geprüft,Alexander Tschirch,1856–1939,014671,Q75096,119034654,Botaniker|botaniste|Mykologe|mycologue|professeur d'université|Hochschullehrer|p,hls,"bestätigt: Professor, Direktor des pharmazeutischen Instituts"
+1907-einwohner-392-041,geprüft,Hans Tschumi,1858–1944,004765,Q3307520,1052638678,personnalité politique|Politiker|enseignant ou enseignante|Lehrer,hls,"bestätigt: Kantonaler Lebensmittelinspektor, Redaktor, ab 1912 Regierungsrat"
+1907-einwohner-392-044,geprüft,Otto Tschumi,1878–1960,009592,Q77577312,117432806,préhistorien ou préhistorienne|Prähistoriker|historien ou historienne de l'Antiq,hls,"plausibel: Seltener Name, Lehrer, Rückkehr aus Russland 1905"
+1907-einwohner-392-050,geprüft,Heinrich Türler,1861–1933,016571,Q21033477,117438189,Philologe|philologue|professeur d'université|Hochschullehrer|Archivar|archiviste,hls,bestätigt: Fürsprecher und Staatsarchivar
 1907-einwohner-394-011,möglich,Luigi Vanoni,1854–1940,010282,Q66737774,106917999X,Wirtschaft und Beruf,hls,
-1907-einwohner-395-050,wahrscheinlich,Adolf Vogt,1823–1907,048320,Q57356825,117467197,Bildung und Wissenschaft|Soziale Bewegungen|Wirtschaft und Beruf|Arzt,hls,
-1907-einwohner-395-053,wahrscheinlich,Eusebius Vogt,1849–1917,032134,Q78077210,1070953040,Politik|Wirtschaft und Beruf|Ingenieur,hls,
+1907-einwohner-394-049,geprüft,Ferdinand Vetter,1847–1924,012366,Q1351559,117396257,Philologe|philologue|Mediävist|médiéviste|Germanist|germaniste|professeur d'univ,hls,"bestätigt: Professor in Bern, gleiche Adresse Alter Aargauerstalden 13"
+1907-einwohner-395-050,geprüft,Adolf Vogt,1823–1907,048320,Q57356825,117467197,personnalité politique locale|Kommunalpolitiker|Hochschullehrer|professeur d'uni,hls,"bestätigt: Arzt und Professor, Marktgasse, Spitalgasse, Falkenplatz 14"
+1907-einwohner-395-053,geprüft,Eusebius Vogt,1849–1917,032134,Q78077210,1070953040,ingénieur ou ingénieure|Ingenieur,hls,"bestätigt: Oberingenieur der Bundesbahnen, seltener Vorname"
+1907-einwohner-396-033,geprüft,Karl Vorbrodt,1865–1932,044924,Q25525701,1089903227,Entomologe|entomologiste|Lepidopterologe|lépidoptériste,hls,"bestätigt: Instruktionsoffizier, seltener Name"
 1907-einwohner-396-048,wahrscheinlich,Adolf Wäber,1841–1913,,Q96758102,128024143,Lehrer,wikidata,
-1907-einwohner-397-059,wahrscheinlich,Hermann Walser,1870–1919,032106,Q78074579,117128228,Bildung und Wissenschaft|Geograph,hls,
-1907-einwohner-400-063,wahrscheinlich,Leo Weber,1841–1935,003089,Q16216919,139263098,Politik|Religion|Wirtschaft und Beruf|juge,hls,
+1907-einwohner-397-059,geprüft,Hermann Walser,1870–1919,032106,Q78074579,117128228,Sekundarlehrer|enseignant ou enseignante du secondaire|professeur d'université|H,hls,"bestätigt: Gymnasiallehrer in Bern, dann Professor, Junkerngasse 53"
+1907-einwohner-399-042,geprüft,Friedrich von Wattenwyl,1852–1912,005668,Q4024791,1052644589,personnalité politique|Politiker,hls,"bestätigt: Stadtoberförster 1887–1892, dann Regierungsrat, Marienstrasse 24"
+1907-einwohner-399-047,geprüft,Friedrich Moritz von Wattenwyl,1867–1942,024391,Q24248558,1079567232,officier|Offizier,hls,"bestätigt: Ehefrau Bürky, Generalstabsoffizier; Doppelvorname Friedrich Moritz, Adresse der Eltern Muristrasse 80"
+1907-einwohner-400-043,geprüft,Oskar Weber,1861–1930,031835,Q24192527,1047127474,Beamter|fonctionnaire|Architekt|architecte,hls,bestätigt: Architekt bei der eidgenössischen Baudirektion
+1907-einwohner-400-063,geprüft,Leo Weber,1841–1935,003089,Q16216919,139263098,Abgeordneter|parlementaire|juriste|Jurist|personnalité politique|Politiker|avoca,hls,"bestätigt: Ehefrau Perty; Sekretär für Gesetzgebung, dann alt Bundesrichter; Adjunkt des Justizdepartements 1883, nach Rücktritt als Nationalrat 1882"
 1907-einwohner-401-009,wahrscheinlich,Artur Weese,1868–1934,,Q19753774,104069279,professeur d'université,wikidata,
-1907-einwohner-401-064,wahrscheinlich,Ulrich Weidmann,1857–1921,017351,Q121788401,1069181226,Politik,hls,
-1907-einwohner-403-061,wahrscheinlich,Martin Werner,1887–1964,010911,Q1905244,11876716X,Religion|Theologe,hls,
-1907-einwohner-404-047,wahrscheinlich,Josef Viktor Widmann,1842–1911,012396,Q1518888,118632302,Künste und Literaturen|Wirtschaft und Beruf|critique littéraire,hls,
+1907-einwohner-401-064,geprüft,Ulrich Weidmann,1857–1921,017351,Q121788401,1069181226,,hls,bestätigt: Sekretär und Chef der eidgenössischen Abteilung Landwirtschaft
+1907-einwohner-402-030,geprüft,Plazid Weissenbach junior,1841–1914,003811,Q1417624,127935037,juriste|Jurist|personnalité politique|Rechtsanwalt|Politiker|avocat ou avocate,hls,"bestätigt: Ehefrau Wydler, Generaldirektor SBB und Eisenbahndepartement"
+1907-einwohner-402-044,geprüft,Friedrich Emil Welti,1857–1940,032177,Q1458961,117278955,mécène|Mäzen|historien ou historienne du droit|Rechtshistoriker|Versicherungskau,hls,"bestätigt: Präsident der Mobiliarversicherung, Junkerngasse 33"
+1907-einwohner-404-047,geprüft,Joseph Victor Widmann,1842–1911,012396,Q1518888,118632302,Journalist|journaliste|Dramatiker|dramaturge|poète ou poétesse|Dichter|écrivain ,hls,"bestätigt: Literaturredaktor des Bund, Kleiner Muristalden 26"
 1907-einwohner-405-003,möglich,Hans Widmer,1889–1939,006757,Q59388360,143147846,Arzt,wikidata,
-1907-einwohner-405-021,möglich,Friedrich Widmer,1870–1943,046546,Q44112825,130121630,Wirtschaft und Beruf|architecte,hls,
-1907-einwohner-405-057,wahrscheinlich,Hans Wildbolz,1873–1940,014693,Q94861903,117580414,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1907-einwohner-405-062,möglich,Eduard Wildbolz,1858–1932,024431,Q18019870,1057035793,Politik|Offizier,hls,
-1907-einwohner-406-022,wahrscheinlich,Eduard Will,1854–1927,004774,Q15450094,118771930,Politik|Wirtschaft und Beruf|Politiker,hls,
-1907-einwohner-406-036,möglich,Johann Winkler,1845–1918,043786,Q94900091,1049453964,Politik|Religion|Wirtschaft und Beruf,hls,
+1907-einwohner-405-021,geprüft,Friedrich Widmer,1870–1943,046546,Q44112825,130121630,Architekt|architecte,hls,"bestätigt: Architekt bei Bracher und Widmer, Ehefrau Fahrländer"
+1907-einwohner-405-057,geprüft,Hans Wildbolz,1873–1940,014693,Q94861903,117580414,urologue|Urologe|chirurgien ou chirurgienne|Chirurg|médecin|Arzt,hls,"bestätigt: Arzt, Privatdozent für Chirurgie, Harnorgane"
+1907-einwohner-405-062,geprüft,Eduard Wildbolz,1858–1932,024431,Q18019870,1057035793,officier|Offizier,hls,"bestätigt: Kavallerieinstruktor und Waffenchef, Ehefrau Marcuard"
+1907-einwohner-406-022,geprüft,Eduard Will,1854–1927,004774,Q15450094,118771930,personnalité politique|Politiker,hls,"bestätigt: Direktor der Kander- und Hagneckwerke, dann der Bernischen Kraftwerke"
+1907-einwohner-406-036,geprüft,Johann Winkler,1845–1918,043786,Q94900091,1049453964,juriste|Jurist|personnalité politique|Politiker,hls,"bestätigt: Bundesrichter, dann Direktor des Zentralamts für Eisenbahntransport"
+1907-einwohner-406-039,geprüft,Robert Winkler,1861–1922,026212,Q110212124,1069181943,,hls,bestätigt: Direktor der technischen Abteilung des Eisenbahndepartements
+1907-einwohner-408-009,geprüft,Philipp Woker,1848–1924,027127,Q55897652,117458155,professeur d'université|Hochschullehrer|historien ou historienne de l'Église|Kir,hls,"bestätigt: Prof. Dr. phil., seltener Name"
+1907-einwohner-408-063,geprüft,René von Wurstemberger,1857–1935,019954,Q72860471,129841978,Architekt|architecte,hls,"bestätigt: Architekt, Effingerstrasse 12 und Kramgasse 14"
 1907-einwohner-412-004,wahrscheinlich,Ernst Rudolf Zaugg,1880–1976,031719,Q78077235,1070954799,Bildung und Wissenschaft|Wirtschaft und Beruf,hls,
+1907-einwohner-412-005,geprüft,Ernst Rudolf Zaugg,1880–1976,031719,Q78077235,1070954799,,hls,"bestätigt: Elektrotechniker, Aufseher Centralbahn ab 1900, dann SBB in Bern"
 1907-einwohner-412-064,wahrscheinlich,Max Zeerleder,1880–1964,,Q133641547,123794552,architecte,wikidata,
 1907-einwohner-413-020,möglich,Rudolf Zeller,1869–1940,044108,Q110208877,104684993X,Bildung und Wissenschaft|Sport|ethnologue,hls,
+1907-einwohner-413-023,geprüft,Josef Zemp,1834–1908,004218,Q546091,136932363,Politiker|personnalité politique,hls,"bestätigt: Bundesrat, 1908 alt Bundesrat"
 1907-einwohner-413-042,möglich,Karl Zgraggen,1861–1929,014787,Q78075947,1052652085,Politik|Soziale Bewegungen|Wirtschaft und Beruf|Jurist,hls,
-1907-einwohner-415-012,wahrscheinlich,Karl Zingg,1861–1944,023128,Q110572391,108024557X,Politik|Soziale Bewegungen|Wirtschaft und Beruf,hls,
-1907-einwohner-415-034,wahrscheinlich,Hans Zölly,1880–1950,031724,Q78076064,1046849867,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Bauingenieur,hls,
-1907-einwohner-416-061,wahrscheinlich,Gertrud Züricher,1871–1956,012432,Q15450549,1045656801,Künste und Literaturen|Lehrer,hls,
+1907-einwohner-415-012,geprüft,Karl Zingg,1861–1944,023128,Q110572391,108024557X,,hls,"bestätigt: Arbeitersekretär, Gewerkschafter, gestorben in Bern"
+1907-einwohner-415-034,geprüft,Hans Zölly,1880–1950,031724,Q78076064,1046849867,Geodät|géodésiste|ingénieur civil|Bauingenieur,hls,"bestätigt: Ingenieur der Landestopografie, seltener Name"
+1907-einwohner-416-061,geprüft,Gertrud Züricher,1871–1956,012432,Q15450549,1045656801,folkloriste|Volkskundler|Künstler|artiste|enseignant ou enseignante|Lehrer,hls,bestätigt: Lehrerin an der Mädchenschule Bern ab 1896
 1908-berufe-407-004,möglich,Paul Andres,1882–1974,033469,Q2058709,1047349795,Politik|Arzt,hls,
 1908-berufe-407-009,geprüft,Emil Bürgi,1872–1947,014309,Q22582844,117142778,pharmacologue|Pharmakologe|Chemiker|chimiste|poète ou poétesse|Dichter,hls,"bestätigt: Arzt, Privatdozent und Professor für Pharmakologie"
 1908-berufe-407-012,geprüft,Henri Carrière,1865–1941,031841,Q112322920,1068159588,médecin|Arzt,hls,"bestätigt: Arzt, Adjunkt des eidgenössischen Gesundheitsamts ab 1894"

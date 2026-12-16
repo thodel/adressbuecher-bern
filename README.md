@@ -199,11 +199,12 @@ Schema wie [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau),
   Berufsregisters, am 27.11.2026 nachgelesen (0,012 $, 13 Einträge). Im Berufsregister 1862 waren bis 26.11.2026 die Wirthschaften (Bild 201–202, 68
   Einträge) mitgezählt.
 - **Normdaten, am HLS-Artikel geprüft** (16.12.2026, `data/csv/32_hls_check.csv` → `scripts/83_geprueft.py` → `10_authority_links.csv`):
-  536 Personen des Historischen Lexikons an 7 391 Einträgen, davon 511 bestätigt (Ehefrau, Amt oder Beruf und Ort stimmen) und
-  25 nur plausibel; 1 219 Einträge sind als Verwechslung ausgeschlossen (Vater, Sohn, Namensvetter). Gelesen wurden 725 Personen,
+  536 Personen des Historischen Lexikons an 7 985 Einträgen, davon 511 bestätigt (Ehefrau, Amt oder Beruf und Ort stimmen) und
+  25 nur plausibel; 1 293 Einträge sind als Verwechslung ausgeschlossen (Vater, Sohn, Namensvetter). Gelesen wurden 725 Personen,
   bei denen Ehefrau oder Beruf und voller Vorname zum Artikel passen. Die Urteile stammen vom Modell; eine Gegenprobe von
   40 zufälligen Zuordnungen am Artikel ergab 39 stimmige und eine, die nur plausibel ist. Nicht am Seitenbild geprüft. Nicht gelesen sind Personen, für
-  die nur der Name spricht (306) oder nur eine Initiale mit passendem Beruf (272).
+  die nur der Name spricht (306) oder nur eine Initiale mit passendem Beruf (272). Auf 1906 und 1907 sind die Urteile übertragen
+  (gleicher Name, Allianzname und Beruf wie in einem geprüften Band, 668 Einträge; 25 zufällige am Text durchgesehen, alle stimmig).
 - Keine Nachkorrektur von Hand; `qa_flags` markiert Verdachtsfälle. Zwei regelhafte Lesefehler von Gemini in den
   Fraktur-Bänden berichtigt `convert.py` (seit 27.11.2026, am Seitenbild geprüft; die Lesungen in `data/gemini/` bleiben):
   - die tz-Ligatur als z gelesen («Mezg.», «Mezgerg.», «Mezger», «Schriftſezer» für «Metzg.» usw.; 18 von 18
