@@ -4997,7 +4997,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1888-berufe-320-054,1888,320,berufe,54,54,person,,0,Stämpfli,,,,Karl,,,,,,,1,,Seftigenstrasse,75,,Zimmermeister.,"qwen3.8-27b, Bild 2x",high,,"Stämpfli, Karl, Weissenbühl, Seftigenstrasse 75; Ablage: Spezerrei handlg. Herndl, Spitalgasse 47",Bern,
 1888-berufe-320-055,1888,320,berufe,55,55,person,,0,Wyder,,,,Rud,,,,,,,1,,Turnweg,33,,Zimmermeister.,"qwen3.8-27b, Bild 2x",high,,"Wyder, Rud., Breitenr., Turnweg 33",Bern,
 1888-berufe-320-056,1888,320,berufe,56,56,firma,,0,Wyder,,,,Nikl,,,,,,,1,,Neufeldstr,29,,Zimmermeister.,"qwen3.8-27b, Bild 2x",high,,"Wyder & Sohn, Nikl., Lgg., Neufeldstr. 29",Bern,
-1888-berufe-320-057,1888,320,berufe,57,57,person,,0,Borocco,,,,Karl,,,,,,,1,,Marktg,47,,Zinn giesser.,"qwen3.8-27b, Bild 2x",high,,"Borocco, Karl, Marktg. 47",Bern,
+1888-berufe-320-057,1888,320,berufe,57,57,person,,0,Borocco,,,,Karl,,,,,,,1,,Marktg,47,,Zinngiesser.,"qwen3.8-27b, Bild 2x",high,,"Borocco, Karl, Marktg. 47",Bern,
 1888-berufe-320-058,1888,320,berufe,58,58,person,,0,Bandi,,,,El,,Wwe.,,,,,1,,Spitalgasse,12,,Zucker- und Pastetenbäcker.,"qwen3.8-27b, Bild 2x",high,,"Bandi, El., Wwe., Spitalgasse 12",Bern,
 1888-berufe-320-059,1888,320,berufe,59,59,person,,0,Beyeler,,,,Gottlieb,,,,,,,1,,Zeughausgasse,5,,Zucker- und Pastetenbäcker.,"qwen3.8-27b, Bild 2x",high,,"Beyeler, Gottlieb, Zeughausgasse 5",Bern,
 1888-berufe-320-060,1888,320,berufe,60,60,person,,0,Brand,,Meyer,,Fr,,,,,,,1,,Gerechtigkeitsg,68,,Zucker- und Pastetenbäcker.,"qwen3.8-27b, Bild 2x",high,,"Brand-Meyer, Fr., Gerechtigkeitsg. 68",Bern,

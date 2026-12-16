@@ -3743,7 +3743,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-241-006,1883,241,berufe,6,6,person,,0,Küenzi,,,,M,,,,,,,1,,"Matte, Mühlenpl",7,,Waschanstalten.,"qwen3.8-27b, Bild 2x",high,,"Küenzi, M., Matte, Mühlenpl. 7",Bern,
 1883-berufe-241-007,1883,241,berufe,7,7,person,,0,Küenzi,,,,Schwest,,,,,,,1,,"Matte, Gerberg",1,,Waschanstalten.,"qwen3.8-27b, Bild 2x",high,,"Küenzi, Schwest., Matte, Gerberg. 1",Bern,
 1883-berufe-241-008,1883,241,berufe,8,8,person,,0,Kuhn,,,,,,Frau,,,,,1,,"Matte, Gerberg",17,,Waschanstalten.,"qwen3.8-27b, Bild 2x",high,,"Kuhn, Frau, Matte, Gerberg. 17",Bern,korr_zivilstand
-1883-berufe-241-009,1883,241,berufe,9,9,person,,0,Lanz,,,,J,,,,,,,1,,"Längg., Wyderrein",9,,Waschanstalten.,"qwen3.8-27b, Bild 2x",medium,,"Lanz, J., Längg., Wyderrein 9",Bern,street_rare
+1883-berufe-241-009,1883,241,berufe,9,9,person,,0,Lanz,,,,J,,,,,,,1,,"Längg., Wyderrain",9,,Waschanstalten.,"qwen3.8-27b, Bild 2x",medium,,"Lanz, J., Längg., Wyderrain 9",Bern,street_rare;korr_strasse
 1883-berufe-241-010,1883,241,berufe,10,10,person,,0,Lehmann,,,,,,geb. Blank,,,,,1,,Altenbergstr,30,,Waschanstalten.,"qwen3.8-27b, Bild 2x",high,,"Lehmann geb. Blank, Altenbergstr. 30",Bern,
 1883-berufe-241-011,1883,241,berufe,11,11,person,,0,Leuenberger,,,,,,Frau,,,,,1,,Brunng,4,,Waschanstalten.,"qwen3.8-27b, Bild 2x",high,,"Leuenberger, Frau, Brunng. 4",Bern,korr_leerzeichen;korr_zivilstand
 1883-berufe-241-012,1883,241,berufe,12,12,person,,0,Magdalenen-Stift,,,,,,,,,,,1,,Elfenauweg,16 c,,Waschanstalten.,"qwen3.8-27b, Bild 2x",high,,"Magdalenen-Stift, Elfenauweg 16 c",Bern,

@@ -60,7 +60,10 @@ STREETS = [(re.compile(p), good) for p, good in (
     (r"\bLängmauerweg", "Langmauerweg"), (r"\bMatt(?:henh|eh)of", "Mattenhof"), (r"\bMatthenh\.", "Mattenh."),
     # bis 15.12.2026 über die Häufigkeit berichtigt; mit 1899 kommen zwei häufige Formen in Frage (Weissenbühlw./-weg)
     (r"\bWeissenbühllw", "Weissenbühlw"), (r"\bSchönaweg", "Schönauweg"), (r"\bFalkenhöherw", "Falkenhöhew"),
-    (r"\bInseispital", "Inselspital"), (r"\bPostgashalde", "Postgasshalde"), (r"\bAmtsausg", "Amthausg"))]
+    (r"\bInseispital", "Inselspital"), (r"\bPostgashalde", "Postgasshalde"), (r"\bAmtsausg", "Amthausg"),
+    # ebenso mit 1902 und 1903 (zu oft oder zu nah an der Grenze für die Häufigkeit)
+    (r"\bErachstr", "Erlachstr"), (r"\bFelsenastr", "Felsenaustr"), (r"\bAlpenackstr", "Alpeneckstr"),
+    (r"\bGrezerzweg", "Greyerzweg"), (r"\bAargauerstalten", "Aargauerstalden"), (r"\bWagnhaus(?=g\.|gasse)", "Waghaus"))]
 JOBS = [(re.compile(p), good) for p, good in (
     (r"\bPferdehy(?=[aäd])", "Pferdeh"), (r"\bPferdedwärter", "Pferdewärter"), (r"\bMilch[wk]ändler", "Milchhändler"),
     (r"\bMehländler", "Mehlhändler"), (r"\bDroschenhalter", "Droschkenhalter"), (r"\bPrivat(?:ère|iére)\b", "Privatière"),
@@ -71,9 +74,25 @@ JOBS = [(re.compile(p), good) for p, good in (
     (r"\b(Schreiner|Bäcker|Schuhmacher|Schlosser|Schneider|Wagner|Spengler|Metzger|Schmied|Hafner|Sattler|Zimmer|"
      r"Dachdecker|Gypser|Gipser|Kaminfeger|Buchbinder|Küfer)str\.", r"\1mstr."),
     (r"\bZimmermrstr", "Zimmermstr"), (r"\bWasherin", "Wascherin"), (r"\bWirtshaft", "Wirtschaft"),
-    (r"\bBandirektion", "Baudirektion"))]
+    (r"\bBandirektion", "Baudirektion"), (r"\bVorstehrer", "Vorsteher"), (r"\bArmeindirektion", "Armendirektion"),
+    (r"\bParkerterie", "Parketterie"), (r"\bNegoziant", "Negotiant"), (r"\bLadentöchter", "Ladentochter"))]
 # Schreibweise der Zeit, vom Modell modernisiert: bis zu diesem Jahr steht im Druck immer die Form rechts
 UNTIL = [(1891, re.compile(r"\bKäfig(?=g)"), "Käfich"), (1901, re.compile(r"(?i)(geh)ilf(?=e|in)"), r"\1ülf")]
+
+
+# Seltene, aber gedruckte Form neben einem häufigen Wort: nicht berichtigen («Handlang.» = Handlanger, nicht Handlung;
+# «Schoss halde» = Schosshalde, nicht Schloss)
+PRINTED = {"Handlang", "Schoss"}
+
+
+def keeps_list(table: dict[str, str], rules: list) -> dict[str, str]:
+    """Ohne Paare, die eine Berichtigung der festen Liste umkehren: «Schreinerstr.» → «Schreinermstr.» steht in JOBS; roh
+    ist «Schreinerstr» häufig, und der Wortschatz machte daraus wieder «Schreinerstr.» (ab 1902 in allen Bänden)."""
+    def listed(w: str) -> str:
+        for pat, good in rules:
+            w = pat.sub(good, w)
+        return w
+    return {w: good for w, good in table.items() if w not in PRINTED and listed(good + ".") != w + "."}
 
 
 class Vocabulary:
@@ -93,10 +112,10 @@ class Vocabulary:
                 job.update(WORD.findall(self.join(r["occupation"])))
         # «Selten» ist an 12 Bänden bestimmt (5 bzw. 3 Stellen) und wächst mit: sonst fällt eine Verlesung, die in jedem
         # zweiten Band vorkommt («Bepstr.»), mit jedem neuen Band eher aus der Berichtigung, auch in den alten Bänden
-        self.street = rare_to_common(street, rare=scaled(5, len(volumes)), common=50, ratio=50, length=5)
+        self.street = keeps_list(rare_to_common(street, rare=scaled(5, len(volumes)), common=50, ratio=50, length=5), STREETS)
         # im ganzen Text (zweite Adresse) nur, was kein Familienname ist: Wyder/Wyler, Gruner/Grüner
         self.street_text = {w: good for w, good in self.street.items() if names[w] < 2}
-        self.job = rare_to_common(job, rare=scaled(3, len(volumes)), common=40, ratio=40, length=8)
+        self.job = keeps_list(rare_to_common(job, rare=scaled(3, len(volumes)), common=40, ratio=40, length=8), JOBS)
 
     def join(self, s: str) -> str:
         """Leerzeichen und Trennstriche im Wort entfernen."""

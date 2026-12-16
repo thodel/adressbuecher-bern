@@ -87,9 +87,15 @@ SECTIONS = {
     "1897": [("einwohner", 133, 352), ("berufe", 353, 434)],
     "1899": [("einwohner", 146, 359), ("berufe", 360, 446)],  # 62 von 80 (77 %), unter der Schwelle; übernommen auf Entscheid von Tobias (16.12.2026)
     "1901": [("einwohner", 155, 409), ("berufe", 413, 523)],
+    "1902": [("einwohner", 151, 427), ("berufe", 431, 542)],  # am 16.12.2026 nachgelesen; Inseratenblätter 221–236, 349–364
+    "1903": [("einwohner", 145, 417), ("berufe", 421, 532)],  # am 16.12.2026 nachgelesen; Inseratenblätter 223–238, 351–366
     "1883": [("einwohner", 83, 192), ("berufe", 193, 246)],
     "1900": [("einwohner", 142, 385), ("berufe", 386, 491)],
 }
+
+# Beilagen mit eigener Seitenzählung mitten im Verzeichnis, die mehr als MIN_ENTRIES Zeilen haben («Gesellschaft für
+# Arbeitersäle & Kaffeehallen»); am Bild geprüft
+SKIP_PAGES = {"1902": {229}, "1903": {231}}
 
 MIN_ENTRIES = 10  # weniger Einträge auf einer Seite: Inserat oder Zwischenseite
 MIN_ENTRIES_GEMINI = 3
@@ -267,7 +273,7 @@ def convert(volume: str, voc: antiqua.Vocabulary | None = None) -> tuple[list[di
         if not sec:
             stats["ausserhalb der Verzeichnisse"] += 1
             continue
-        if pages[page] < min_entries:
+        if pages[page] < min_entries or page in SKIP_PAGES.get(volume, ()):
             stats["Inserat- oder Zwischenseite"] += 1
             continue
         if NOT_ENTRY.search(r["text"]) or (reader(volume) == "qwen" and antiqua.reference(r)):

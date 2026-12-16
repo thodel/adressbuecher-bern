@@ -12487,7 +12487,7 @@ entry_id,street_1882,no,match,how,lat,lon,precision,old,frueh,frueh_ids
 1900-einwohner-247-049,Kramgasse,53,haus,genau,46.947762,7.44977,genau,grün 209,16,1810-p091-L019;1822-p024-L011;1822-p027-L017;1822-p028-L012;1822-p031-L004
 1900-einwohner-247-050,Junkerngasse,32,haus,genau,46.947797,7.453912,genau,weiss 150,12,1822-p040-L028;1822-p068-L022;1836-p081-L030;1836-p088-L037;1836-p090-L044
 1900-einwohner-247-051,Christoffelgasse,6,haus,genau,46.946632,7.440797,genau,rot 186 e,2,1836-p414-L045;1848-p177-L023
-1900-einwohner-247-052,Waaghausgasse,10,haus,aehnlich,46.948458,7.444089,zwischen Nachbarnummern,gelb 24,5,1810-p107-L011;1836-p050-L039;1839-p496-L041;1848-p017-L036;1848-p176-L025
+1900-einwohner-247-052,Waaghausgasse,10,haus,abkuerzung,46.948458,7.444089,zwischen Nachbarnummern,gelb 24,5,1810-p107-L011;1836-p050-L039;1839-p496-L041;1848-p017-L036;1848-p176-L025
 1900-einwohner-247-053,Kramgasse,3,haus,genau,46.947883,7.452078,genau,grün 183,12,1810-p083-L016;1810-p084-L019;1810-p085-L015;1822-p013-L008;1822-p019-L005
 1900-einwohner-247-054,Kirchgasse,4,haus,genau,46.947161,7.450585,nach alten Nachbarnummern im Quartier,grün 273,,
 1900-einwohner-247-055,Kramgasse,3,haus,genau,46.947883,7.452078,genau,grün 183,12,1810-p083-L016;1810-p084-L019;1810-p085-L015;1822-p013-L008;1822-p019-L005
@@ -22752,6 +22752,7 @@ entry_id,street_1882,no,match,how,lat,lon,precision,old,frueh,frueh_ids
 1883-berufe-241-006,Mühlenplatz,7,haus,genau,46.94686,7.456442,zwischen Nachbarnummern,schwarz 105 a,3,1810-p117-L014;1836-p081-L053;1836-p116-L044
 1883-berufe-241-007,Gerbergasse,1,haus,genau,46.948359,7.457849,genau,schwarz 120/121,4,1836-p079-L010;1836-p081-L051;1836-p412-L014;1848-p030-L013
 1883-berufe-241-008,Gerbergasse,17,haus,genau,46.947643,7.457224,genau,schwarz 113 a,7,1810-p089-L014;1836-p053-L011;1836-p409-L049;1839-p471-L018;1848-p130-L004
+1883-berufe-241-009,Wyderrain,9,haus,genau,46.956546,7.430012,genau,Länggass-Drittel 381 e,,
 1883-berufe-241-010,Altenbergstrasse,30,haus,genau,46.950685,7.457616,genau,Altenberg-Drittel 176 a,1,1836-p092-L015
 1883-berufe-241-011,Brunngasse,4,haus,genau,46.948984,7.450382,nach alten Nachbarnummern im Quartier,grün 2,10,1810-p080-L004;1822-p049-L028;1822-p050-L015;1836-p080-L048;1839-p474-L009
 1883-berufe-241-012,Elfenauweg,16c,haus,genau,46.937818,7.467915,ohne Buchstabe,Brunnadern-Drittel 28 a,1,1836-p116-L012

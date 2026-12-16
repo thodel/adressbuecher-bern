@@ -71,7 +71,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1891-einwohner-122-019,1891,122,einwohner,19,19,person,,1,Affolter,1,,,J,,,,Fuhrmann,,,1,,Mattenenge,18,,,"qwen3.8-27b, Bild 2x",medium,,"— J., Fuhrmann, Mattenenge 18",Bern,street_rare;korr_strasse
 1891-einwohner-122-020,1891,122,einwohner,20,20,person,,1,Affolter,1,,,Joh,,,,Schreiner,,,1,,Weissenbühlweg,43,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Schreiner, Weissenbühlweg 43",Bern,
 1891-einwohner-122-021,1891,122,einwohner,21,21,person,,1,Affolter,1,Eidam,,M. J. B,,,,Schneiderin,,,1,,Weissenbühlweg,43,,,"qwen3.8-27b, Bild 2x",high,,"— -Eidam, M. J. B., Schneiderin, Weissenbühlweg 43",Bern,alliance_from_forename
-1891-einwohner-122-022,1891,122,einwohner,22,22,person,,0,Agentschaften d. Auslandes,,,,,,,,,,,1,,,,,,"qwen3.8-27b, Bild 2x",high,,Agentschaften d. Auslandes (s. Gesandt schafts- und Konsulatskanzleien),Bern,
+1891-einwohner-122-022,1891,122,einwohner,22,22,person,,0,Agentschaften d. Auslandes,,,,,,,,,,,1,,,,,,"qwen3.8-27b, Bild 2x",high,,Agentschaften d. Auslandes (s. Gesandtschafts- und Konsulatskanzleien),Bern,korr_leerzeichen
 1891-einwohner-122-023,1891,122,einwohner,23,23,person,,0,Agentur d. blauen Kreuzes,,,,,,,,,,,1,,Bärenpl,35,,,"qwen3.8-27b, Bild 2x",high,,"Agentur d. blauen Kreuzes, Bärenpl. 35",Bern,
 1891-einwohner-122-024,1891,122,einwohner,24,24,person,,1,Agentur d. blauen Kreuzes,1,,,d. Sonntagsschulvereins,,,,,,,1,,Kramg,43,,,"qwen3.8-27b, Bild 2x",high,,"— d. Sonntagsschulvereins, Kramg. 43",Bern,
 1891-einwohner-122-025,1891,122,einwohner,25,25,person,,0,Aegerter,,,,Chr,,,,Holzhauer,,,1,,Dammweg,23,,,"qwen3.8-27b, Bild 2x",high,,"Aegerter, Chr., Holzhauer, Lorraine, Dammweg 23",Bern,
@@ -165,7 +165,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1891-einwohner-123-044,1891,123,einwohner,44,44,person,,0,Amstutz,,,,Anna,,,,Privatière,,,1,,Murtenstr,30,,,"qwen3.8-27b, Bild 2x",high,,"Amstutz, Anna, Privatière, Murtenstr. 30",Bern,
 1891-einwohner-123-045,1891,123,einwohner,45,45,person,,1,Amstutz,1,,,,,Wwe. d. Fürsprechers,,,,,1,,Aarbergerg,13,,,"qwen3.8-27b, Bild 2x",high,,"- Wwe. d. Fürsprechers, Aarbergerg. 13",Bern,korr_strasse
 1891-einwohner-123-046,1891,123,einwohner,46,46,person,,1,Amstutz,1,Frau,,,,Frau,,Schneiderin,,,1,,Mattenhofstr,25,,,"qwen3.8-27b, Bild 2x",high,,"- Frau, Schneiderin, Mattenhofstr. 25",Bern,alliance_from_text
-1891-einwohner-123-047,1891,123,einwohner,47,47,person,,0,"Amt, eidg.",,,,,,,,f. Gold- und Silberwaaren,,,1,,Wallgasse,4,,,"qwen3.8-27b, Bild 2x",high,,"Amt, eidg., f. Gold- und Silberwaaren, Wallgasse 4",Bern,
+1891-einwohner-123-047,1891,123,einwohner,47,47,person,,0,"Amt, eidg.",,,,,,,,f. Gold- und Silberwaren,,,1,,Wallgasse,4,,,"qwen3.8-27b, Bild 2x",high,,"Amt, eidg., f. Gold- und Silberwaren, Wallgasse 4",Bern,korr_wort
 1891-einwohner-123-048,1891,123,einwohner,48,48,person,,0,Amthaus,,,,,,,,,,,1,,Amthausgasse,7,,,"qwen3.8-27b, Bild 2x",high,,"Amthaus, Amthausgasse 7",Bern,
 1891-einwohner-123-049,1891,123,einwohner,49,49,person,,0,Amtsblattdruckerei,,,,,,,,,,,1,,Hirschengraben,12,,,"qwen3.8-27b, Bild 2x",high,,"Amtsblattdruckerei, Hirschengraben 12",Bern,
 1891-einwohner-123-050,1891,123,einwohner,50,50,person,,0,Amtschaffnerei,,,,,,,,,,,1,,Amthausgasse,7,,,"qwen3.8-27b, Bild 2x",high,,"Amtschaffnerei, Amthausgasse 7",Bern,
@@ -2767,7 +2767,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1891-einwohner-161-048,1891,161,einwohner,48,48,person,,1,Furrer,1,,,J. H,,,,Schlossermstr.,,,1,,Brunng. 21 u. Metzgergasse,58,,,"qwen3.8-27b, Bild 2x",medium,,"— J. H., Schlossermstr. (Brunng. 48), Brunng. 21 u. Metzgergasse 58",Bern,street_rare;korr_leerzeichen
 1891-einwohner-161-049,1891,161,einwohner,49,49,person,,0,Fürst,,,,E,,Frau,,Modiste u. Bandhandlg.,,,1,,Marktgasse,48,,,"qwen3.8-27b, Bild 2x",high,,"Fürst, E. Frau, Modiste u. Bandhandlg., Marktgasse 48",Bern,
 1891-einwohner-161-050,1891,161,einwohner,50,50,person,,1,Fürst,1,,,W. G,,,,Bahnhofeinnehmer,,,1,,Finstergässchen,4,,,"qwen3.8-27b, Bild 2x",medium,,"— W. G., Bahnhofeinnehmer, Finstergässchen 4",Bern,street_rare;korr_leerzeichen
-1891-einwohner-161-051,1891,161,einwohner,51,51,person,,0,Füssinger,,,,Alois,,,,Glaser u. Diamant eur,,,1,,Klösterlistutz,10,,,"qwen3.8-27b, Bild 2x",high,,"Füssinger, Alois, Glaser u. Diamant eur, Klösterlistutz 10",Bern,
+1891-einwohner-161-051,1891,161,einwohner,51,51,person,,0,Füssinger,,,,Alois,,,,Glaser u. Diamanteur,,,1,,Klösterlistutz,10,,,"qwen3.8-27b, Bild 2x",high,,"Füssinger, Alois, Glaser u. Diamanteur, Klösterlistutz 10",Bern,korr_leerzeichen
 1891-einwohner-161-052,1891,161,einwohner,52,52,person,,0,Fütterlieb,,,,A. L. J,,,,Angestellt. d. J.-S.,,,1,,"Mattenhof, Effingerstrasse",65,,,"qwen3.8-27b, Bild 2x",high,,"Fütterlieb, A. L. J., Angestellt. d. J.-S., Mattenhof, Effingerstrasse 65",Bern,
 1891-einwohner-161-053,1891,161,einwohner,53,53,person,,0,Fyg,,,,Magdal,,,,Damenschneiderin,,,1,,Junkerngasse,29,,,"qwen3.8-27b, Bild 2x",high,,"Fyg, Magdal., Damenschneiderin, Junkerngasse 29",Bern,korr_leerzeichen
 1891-einwohner-161-054,1891,161,einwohner,54,54,person,,0,Gabarel,,,,Marg. J,,,,Priv.,,,1,,Spitalgasse,6,,G.,"qwen3.8-27b, Bild 2x",high,,"Gabarel, Marg. J., Priv., Spitalgasse 6",Bern,korr_feld

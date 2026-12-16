@@ -2173,7 +2173,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1893-berufe-335-064,1893,335,berufe,64,64,person,,0,Brand,,,,R,,,,,,,1,,Marktgasse,19,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Brand, R., Marktgasse 19",Bern,
 1893-berufe-335-065,1893,335,berufe,65,65,person,,0,Brechbühl,,,,Chr,,,,,,,1,,Stalden,6,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Brechbühl, Chr., Stalden 6",Bern,
 1893-berufe-335-066,1893,335,berufe,66,66,person,,0,Brechbühl,,,,Joh,,,,,,,1,,"Längg., Seidenw",33,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Brechbühl, Joh., Längg., Seidenw. 33",Bern,
-1893-berufe-335-067,1893,335,berufe,67,67,person,,0,Brenzikof er,,,,Chr,,,,,,,1,,"Mattenh., Belpstr",50,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Brenzikof er, Chr., Mattenh., Belpstr. 50",Bern,
+1893-berufe-335-067,1893,335,berufe,67,67,person,,0,Brenzikofer,,,,Chr,,,,,,,1,,"Mattenh., Belpstr",50,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Brenzikofer, Chr., Mattenh., Belpstr. 50",Bern,korr_leerzeichen
 1893-berufe-335-068,1893,335,berufe,68,68,person,,0,Cornaz,,,,P,,,,,,,1,,Neuengasse,36,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Cornaz, P., Neuengasse 36",Bern,korr_strasse
 1893-berufe-335-069,1893,335,berufe,69,69,person,,0,Dick,,,,Joh,,,,,,,1,,Neuengasse,29,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Dick, Joh., Neuengasse 29",Bern,korr_strasse
 1893-berufe-335-070,1893,335,berufe,70,70,person,,0,Fellmann,,,,Hrch,,,,,,,1,,"Längg., Seidenweg",31,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Fellmann, Hrch., Längg., Seidenweg 31",Bern,
@@ -5506,7 +5506,7 @@ Marktgasse 9",Bern,
 1893-berufe-377-025,1893,377,berufe,25,25,person,,0,Stämpfli,,,,Karl,,Sohn,,,,,1,,"Weissenbühl, Rosenweg",11,,Zimmermeister.,"qwen3.8-27b, Bild 2x",high,,"Stämpfli, Karl, Sohn, Weissenbühl, Rosenweg 11",Bern,korr_feld
 1893-berufe-377-026,1893,377,berufe,26,26,person,,0,Wyder,,,,N,,Sohn,,,,,1,,"Längg., Neufeldstr",29,,Zimmermeister.,"qwen3.8-27b, Bild 2x",high,,"Wyder, N., Sohn, Längg., Neufeldstr. 29",Bern,korr_feld
 1893-berufe-377-027,1893,377,berufe,27,27,firma,,0,Schüler & Balmer,,,,,,,,,,,1,,"Mattenhof, Philosophenweg",39 a,,Zinkotypie-Atelier.,"qwen3.8-27b, Bild 2x",high,,"Schüler & Balmer, Mattenhof, Philosophenweg 39 a",Bern,dehyphen
-1893-berufe-377-028,1893,377,berufe,28,28,person,,0,Borocco,,,,Karl,,,,,,,1,,Marktg,47,,Zinn giesser.,"qwen3.8-27b, Bild 2x",high,,"Borocco, Karl, Marktg. 47 (siehe Inseratenteil, pag 43)",Bern,
+1893-berufe-377-028,1893,377,berufe,28,28,person,,0,Borocco,,,,Karl,,,,,,,1,,Marktg,47,,Zinngiesser.,"qwen3.8-27b, Bild 2x",high,,"Borocco, Karl, Marktg. 47 (siehe Inseratenteil, pag 43)",Bern,
 1893-berufe-377-029,1893,377,berufe,29,29,firma,,0,Balzli & Lüthi,,,,,,,,,,,1,,"Frauen, Brunngasse",6,,Zucker- und Pastetenbäcker.,"qwen3.8-27b, Bild 2x",high,,"Balzli & Lüthi, Frauen, Brunngasse 6",Bern,korr_strasse
 1893-berufe-377-030,1893,377,berufe,30,30,person,,0,Bandi,,,,El,,Wwe.,,,,,1,,Spitalgasse,12,,Zucker- und Pastetenbäcker.,"qwen3.8-27b, Bild 2x",high,,"Bandi, El., Wwe., Spitalgasse 12",Bern,
 1893-berufe-377-031,1893,377,berufe,31,31,person,,0,Brand,,Meyer,,Fr,,,,,,,1,,Gerechtigkeitsg,68,,Zucker- und Pastetenbäcker.,"qwen3.8-27b, Bild 2x",medium,,"Brand-Meyer, Fr., Gerechtigkeitsg. 68",Bern,surname_split

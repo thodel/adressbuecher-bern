@@ -28,6 +28,21 @@ class Grenzen(unittest.TestCase):
         voc = antiqua.Vocabulary([band + fehler if i < 6 else band for i in range(13)])
         self.assertEqual(voc.street.get("Bepstrasse"), "Belpstrasse")
 
+    def test_wortschatz_kehrt_die_feste_liste_nicht_um(self):
+        """Roh steht «Schreinerstr.» oft; mit 1902 wurde daraus «Schreinermstr.» → «Schreinerstr.» in allen Bänden."""
+        band = [row("Meier, A., Schreinerstr.", occupation="Schreinerstr.")] * 60
+        voc = antiqua.Vocabulary([band + [row("Meier, B., Schreinermstr.", occupation="Schreinermstr.")]]
+                                 + [[row("Meier, C., Handlung", occupation="Handlung")] * 60
+                                    + [row("Meier, D., Handlang.", occupation="Handlang.")]])
+        for job, want in (("Schreinerstr.", "Schreinermstr."), ("Schreinermstr.", "Schreinermstr."), ("Handlang.", "Handlang.")):
+            self.assertEqual(antiqua.fix(row(f"Meier, A., {job}", occupation=job), voc)["occupation"], want)
+
+    def test_feste_liste_statt_haeufigkeit(self):
+        """Verlesungen, die mit 1902 und 1903 über die Grenze für «selten» kamen."""
+        for got, want in (("Erachstr.", "Erlachstr."), ("Felsenastrasse", "Felsenaustrasse"), ("Alpenackstr.", "Alpeneckstr."),
+                          ("Grezerzweg", "Greyerzweg"), ("Aargauerstalten", "Aargauerstalden"), ("Wagnhausgasse", "Waghausgasse")):
+            self.assertEqual(antiqua.fix(row(f"X, {got} 4", street=got), VOC)["street"], want)
+
 
 class Fix(unittest.TestCase):
     def fix(self, text, **kw):

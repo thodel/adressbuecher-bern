@@ -1,4 +1,4 @@
-# Adressbücher der Stadt Bern 1861–1901
+# Adressbücher der Stadt Bern 1861–1904
 
 Einträge der Berner Adressbücher, maschinell gelesen. Quelle für
 [Vernetzte Schweiz 1860–1914](https://thodel.github.io/vernetzte-schweiz/), wo sie mit den
@@ -38,6 +38,8 @@ die Seite im PDF, bei den übrigen Bänden die Bildnummer bei e-rara.
 | Adressbuch der Stadt Bern 1899 | 667 | 13 379 (Bild 146–359) | 6 114 (Bild 360–446) | qwen3.8 | 62/80 |
 | Adressbuch der Stadt Bern 1900 | 677 | 14 910 (S. 142–385) | 7 094 (S. 386–491) | qwen3.8 | 121/146 |
 | Adressbuch der Stadt Bern 1901–1902 | 721 | 15 573 (Bild 155–409) | 7 265 (Bild 413–523) | qwen3.8 | 64/80 |
+| Adressbuch der Stadt Bern 1902–1903 | 686 | 14 713 (Bild 151–427) | 7 357 (Bild 431–542) | qwen3.8 | 70/80 |
+| Adressbuch der Stadt Bern 1903–1904 | 684 | 15 483 (Bild 145–417) | 7 171 (Bild 421–532) | qwen3.8 | 72/80 |
 
 ## Seite
 
@@ -135,7 +137,7 @@ Schema wie [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau),
   «Privatier», Quartiere), zwei Adressen im Strassenfeld (die erste bleibt im Feld, beide stehen in `text`), falsch geerbte
   Allianznamen und Inserate als Rubrik. Wörter werden nur ersetzt, wenn die gelesene Form in allen Antiqua-Bänden selten und die
   ähnliche Form häufig ist. Was als selten gilt, wächst
-  mit der Zahl der Bände (`scaled`, seit 16.12.2026). Jede Änderung steht in `qa_flags` («korr_…»). Verweise («Rüdt, s. auch Rüd») fallen weg.
+  mit der Zahl der Bände (`scaled`, seit 16.12.2026); eine Berichtigung der festen Liste macht der Wortschatz nicht rückgängig (`keeps_list`). Jede Änderung steht in `qa_flags` («korr_…»). Verweise («Rüdt, s. auch Rüd») fallen weg.
 - **Stichproben 1881–1901** (15.12.2026, je 80 Einträge, Regeln vorher festgelegt, `data/review/weekly_<Band>.csv`): 1881 74,
   1886 71, 1888 73, 1891 68, 1893 64, 1893 Supplement 67, 1895 65, 1897 64, 1901 64. 1896 Supplement zuerst 63, mit frischen 80
   Einträgen nach weiteren Regeln 67. **1899:** 61, mit frischen 80 Einträgen
@@ -143,6 +145,11 @@ Schema wie [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau),
   vermerkt: ein gedrucktes Hörerzeichen fehlt in `phone_flag` (48 von 800), oder die zweite Adresse steht nur in `text` (35 von 800).
   Häufigste Fehler sonst: einzelne Buchstaben in Namen («Schneider» für «Schneiter»), eine falsche Rubrik am Spaltenanfang,
   angeglichene Schreibweise («Aushilfe» für «Aushülfe»).
+- **Stichproben 1902 und 1903** (16.12.2026, je 80 Einträge, gleiche Regeln): 70 und 72 (88 und 90 %). Fehler: einzelne Buchstaben in
+  Namen und Strassen («Gründer» für «Grunder», «Schiffslabe» für «Schifflaube»), zweimal der Seitentitel als Rubrik, zweimal die
+  Geschäftsadresse im Strassenfeld. Beide Bände sind am 16.12.2026 auf tei nachgelesen (`be_nachlese.py`): Inseratenblätter mit eigener
+  Zählung stehen mitten im Verzeichnis (1902 Bild 221–236 und 349–364, 1903 Bild 223–238 und 351–366), und der erste Lauf hatte nur den
+  längsten Block dazwischen gelesen. Die Seite «Gesellschaft für Arbeitersäle & Kaffeehallen» darin (`SKIP_PAGES`) zählt nicht.
 - **Supplemente:** «1893–1894, Supplement» und «1896–1897, Supplement» sind vollständige Einwohnerverzeichnisse ohne Berufsregister,
   abgeschlossen auf den 15. Juni 1894 und den 15. November 1896 (Titelblatt); Vernetzte Schweiz führt sie als 1894 und 1896.
 - **Stichprobe, von Hand am Seitenbild:** 1883–84 61 von 73 Einträgen voll korrekt (84 %), 1900 121 von
@@ -181,6 +188,6 @@ Der Band 1860 (Fraktur) ist nicht ganz gelesen: in der Probe waren nur 40–60 %
 
 Die Bücher sind vor 1914 erschienen; ihr Inhalt ist gemeinfrei (URG Art. 2 Abs. 1, Art. 29 Abs. 2).
 Die Daten in `data/` stehen unter [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), der Code
-unter MIT. Gelesen haben qwen3.8 (1881–1901) und Gemini (1861–1863, 1865–1868, 1870, 1871, 1873, 1875, 1877, 1879); der Leser steht je Eintrag in
+unter MIT. Gelesen haben qwen3.8 (1881–1903) und Gemini (1861–1863, 1865–1868, 1870, 1871, 1873, 1875, 1877, 1879); der Leser steht je Eintrag in
 `parse_method`. Die Scans liegen nicht in diesem Repo. `ref/bernhist/` enthält Einzelwerte aus BERNHIST und
 steht wie BERNHIST unter der MIT-Lizenz (© 2019 Universität Bern, Universitätsbibliothek; `ref/bernhist/LICENSE`).

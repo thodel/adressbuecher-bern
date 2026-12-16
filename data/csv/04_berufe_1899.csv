@@ -3210,7 +3210,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1899-berufe-408-003,1899,408,berufe,3,3,person,,0,Frenz,,,,W,,,,transportable Kachelöfen,,,1,,"Längg., Magazinweg",6,,Ofenplatten.,"qwen3.8-27b, Bild 2x",high,,"Frenz, W. (transportable Kachelöfen), Längg., Magazinweg 6",Bern,
 1899-berufe-408-004,1899,408,berufe,4,4,person,,0,Joho,,,,G,,,,,,,1,,Zeughausgasse,20,,Ofenplatten.,"qwen3.8-27b, Bild 2x",high,,"Joho, G., Zeughausgasse 20",Bern,
 1899-berufe-408-005,1899,408,berufe,5,5,person,,0,Küenzi,,,,G,,,,,,,1,,Beundenfeldstrasse,32,,Ofenplatten.,"qwen3.8-27b, Bild 2x",high,,"Küenzi, G., Beundenfeldstrasse 32 und Kramgasse 30",Bern,
-1899-berufe-408-006,1899,408,berufe,6,6,person,,0,Labhardt,,,,Jean,,,,,,,1,,"Mattenhof, Mülemattstr",8,,Ofenplatten.,"qwen3.8-27b, Bild 2x",medium,,"Labhardt, Jean, Mattenhof, Mülemattstr. 8",Bern,street_rare
+1899-berufe-408-006,1899,408,berufe,6,6,person,,0,Labhardt,,,,Jean,,,,,,,1,,"Mattenhof, Mühlemattstr",8,,Ofenplatten.,"qwen3.8-27b, Bild 2x",medium,,"Labhardt, Jean, Mattenhof, Mühlemattstr. 8",Bern,street_rare;korr_strasse
 1899-berufe-408-007,1899,408,berufe,7,7,person,,0,Lauterburg,,,,G,,,,„A la Menagère“ (amerikanisches System),,,1,,Marktgasse,9,,Ofenplatten.,"qwen3.8-27b, Bild 2x",high,,"Lauterburg, G., „A la Menagère“ (amerikanisches System), Marktgasse 9",Bern,
 1899-berufe-408-008,1899,408,berufe,8,8,person,,0,Meyer,,,,Rob,,,,,,,1,,Aarbergerg,56,,Ofenplatten.,"qwen3.8-27b, Bild 2x",high,,"Meyer, Rob., Aarbergerg. 56 (siehe Inseratenteil, pag. 43)",Bern,
 1899-berufe-408-009,1899,408,berufe,9,9,person,,0,Pfeifer,,,,J. H,,,,,,,1,,Waghg,20,,Ofenplatten.,"qwen3.8-27b, Bild 2x",high,,"Pfeifer, J. H., Waghg. 20",Bern,

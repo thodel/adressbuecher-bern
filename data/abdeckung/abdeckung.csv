@@ -16,7 +16,7 @@ band,jahr,gruppe,zaehler,zaehler_was,nenner,nenner_art,nenner_herleitung,quote_p
 1883–84,1883,3. Sektor,3502,Personen nach erster Berufsangabe,9286,geschätzt,geschätzte Erwerbstätige mal Anteil des 3. Sektors 1910,37.7,Nenner mit der Struktur von 1910
 1883–84,1883,Berufsregister: Einheiten,3855,verschiedene Namen mit Adresse im Berufsregister,6151,geschätzt,"Bevölkerung mal Anteil der Selbständigen, zwischen 1856 und 1930 interpoliert",62.7,eine Einheit kann in mehreren Rubriken stehen
 1883–84,1883,Berufsregister: im Einwohnerverzeichnis wiedergefunden,3575,gleicher Name mit gleicher Adresse oder gleichem ersten Buchstaben des Vornamens,4222,direkt,Einträge im Berufsregister ohne Verweise,84.7,grosszügig: häufige Namen treffen auch Fremde
-1883–84,1883,Berufsregister: mit gleicher Adresse wiedergefunden,1830,"gleicher Name, gleiche Strasse und Hausnummer",4222,direkt,Einträge im Berufsregister ohne Verweise,43.3,streng: Geschäfts- und Wohnadresse weichen oft ab
+1883–84,1883,Berufsregister: mit gleicher Adresse wiedergefunden,1831,"gleicher Name, gleiche Strasse und Hausnummer",4222,direkt,Einträge im Berufsregister ohne Verweise,43.4,streng: Geschäfts- und Wohnadresse weichen oft ab
 1883–84,1883,Ärzte (Beruf nennt «Arzt»),21,"erste Berufsangabe mit «Arzt», ohne Zahn- und Tierärzte",82,interpoliert,"Zahl der Ärzte 1856 und 1910, linear",25.8,
 1883–84,1883,Ärzte (dazu Titel «Dr. med.»),51,"wie oben, dazu alle mit «med.» im Titel",82,interpoliert,"Zahl der Ärzte 1856 und 1910, linear",62.6,"mit Professoren, Beamten und Assistenten"
 1883–84,1883,"Ärzte (dazu Titel «Dr. med.», gegen Ärztedichte)",51,wie oben,69,geschätzt,"Bevölkerung mal Ärztedichte, zwischen 1856 und 1910 interpoliert",73.5,

@@ -17,7 +17,10 @@ Zeiten in MEZ. Nie einen Schlüssel ausgeben.
 - Höchstens zwei Bände je Lauf, älteste zuerst.
 - Strom B ist vollständig übernommen (1864 am 27.11.2026 nach 67/80 mit der tz-Korrektur, 1867 nach 66/80).
 - Strom A, Stand 15.12.2026: 1881, 1886, 1888, 1891, 1893, 1893s, 1895, 1896s, 1897 und 1901 sind übernommen, 1899 am 16.12.2026
-  auf Entscheid von Tobias mit 62 von 80 (Nachbesserung: Issue #4). Die Ausnahme gilt nur für 1899. 1902–1914 haben grosse Lücken und werden auf tei nachgelesen (`be_nachlese.py`): erst danach übernehmen.
+  auf Entscheid von Tobias mit 62 von 80 (Nachbesserung: Issue #4). Die Ausnahme gilt nur für 1899.
+  1902 und 1903 sind am 16.12.2026 nach der Nachlese übernommen (70 und 72 von 80). 1904–1914 haben grosse Lücken und werden auf tei
+  nachgelesen (`be_nachlese.py`): einen Band erst übernehmen, wenn `state.json` auf tei bei ihm das Feld `nachlese` hat. Inseratenblätter
+  mitten im Verzeichnis prüfen: Seiten mit zehn und mehr Zeilen gehören in `SKIP_PAGES` (convert.py).
 - Einen Band nicht übernehmen, wenn die Seitenbereiche nicht stimmen, die Stichprobe unter 80 % voll
   korrekter Einträge liegt oder die Tests rot sind: melden und weiter.
 
