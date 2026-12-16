@@ -2082,7 +2082,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1896s-einwohner-042-018,1896s,42,einwohner,18,18,person,,0,Dähler,,,,Em,,,,Hauswart i. alten Bundesrathaus,,,1,,Bundesg,1,,D.,"qwen3.8-27b, Bild 2x",high,,"Dähler, Em., Hauswart i. alten Bundesrathaus, Bundesg. 1",Bern,dehyphen
 1896s-einwohner-042-019,1896s,42,einwohner,19,19,person,,1,Dähler,1,,,Ernst,,,,Spengler,,,1,,Badg,15,,D.,"qwen3.8-27b, Bild 2x",high,,"— Ernst, Spengler, Matte, Badg. 15",Bern,
 1896s-einwohner-042-020,1896s,42,einwohner,20,20,person,,1,Dähler,1,,,Eug,,,,gew. Handelsmann,,,1,,Kornhausplatz,10,,D.,"qwen3.8-27b, Bild 2x",high,,"— Eug., gew. Handelsmann, Kornhausplatz 10",Bern,dehyphen
-1896s-einwohner-042-021,1896s,42,einwohner,21,21,person,,1,Dähler,1,,,Fr,,,,Vorsteher der Waisenanstalt Brün nen,,,1,,,,,D.,"qwen3.8-27b, Bild 2x",high,,"— Fr., Vorsteher der Waisenanstalt Brün nen",Bern,
+1896s-einwohner-042-021,1896s,42,einwohner,21,21,person,,1,Dähler,1,,,Fr,,,,Vorsteher der Waisenanstalt Brünnen,,,1,,,,,D.,"qwen3.8-27b, Bild 2x",high,,"— Fr., Vorsteher der Waisenanstalt Brünnen",Bern,korr_leerzeichen
 1896s-einwohner-042-022,1896s,42,einwohner,22,22,person,,1,Dähler,1,,,Fr,,,,Droschkenh.,,,1,,Sulgenrain,22,,D.,"qwen3.8-27b, Bild 2x",high,,"— Fr., Droschkenh., Sulgenrain 22",Bern,
 1896s-einwohner-042-023,1896s,42,einwohner,23,23,person,,1,Dähler,1,,,Fr,,,,Maurer,,,1,,Jurastr,44,,D.,"qwen3.8-27b, Bild 2x",high,,"— Fr., Maurer, Lorraine, Jurastr. 44",Bern,
 1896s-einwohner-042-024,1896s,42,einwohner,24,24,person,,1,Dähler,1,,,Jak,,,,Schlosser,,,1,,Altenbergstr,128,,D.,"qwen3.8-27b, Bild 2x",high,,"— Jak., Schlosser, Altenbergstr. 128",Bern,
@@ -2612,7 +2612,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1896s-einwohner-050-020,1896s,50,einwohner,20,20,person,,0,Evang. Lehrer-Seminar,,,,,,,,,,,1,,Muristrasse,8,,,"qwen3.8-27b, Bild 2x",high,,"Evang. Lehrer-Seminar, Muristrasse 8",Bern,
 1896s-einwohner-050-021,1896s,50,einwohner,21,21,person,,1,Evang. Lehrer-Seminar,1,,,,,,,"Taufgesinnte, Versammlungs-Lokal",,,1,,Junkerngasse,28,,,"qwen3.8-27b, Bild 2x",high,,"— Taufgesinnte, Versammlungs-Lokal Junkerngasse 28",Bern,korr_strasse
 1896s-einwohner-050-022,1896s,50,einwohner,22,22,firma,,0,Exel,,,,Joh. Fr,,,,in Fa. Exel & Kiefer,,,1,,Predigergasse,6,,,"qwen3.8-27b, Bild 2x",high,,"Exel, Joh. Fr., in Fa. Exel & Kiefer, Predigergasse 6",Bern,
-1896s-einwohner-050-023,1896s,50,einwohner,23,23,firma,,1,Exel,1,,,,,,,"& Kiefer, Coiffurgeschäft",,,1,,Christoffelplatz,5,,,"qwen3.8-27b, Bild 2x",high,,"— & Kiefer, Coiffurgeschäft, Christoffelplatz 5",Bern,dehyphen
+1896s-einwohner-050-023,1896s,50,einwohner,23,23,firma,,1,Exel,1,,,,,,,"& Kiefer, Coiffeurgeschäft",,,1,,Christoffelplatz,5,,,"qwen3.8-27b, Bild 2x",high,,"— & Kiefer, Coiffeurgeschäft, Christoffelplatz 5",Bern,dehyphen;korr_wort
 1896s-einwohner-050-024,1896s,50,einwohner,24,24,person,,0,Expedition,,,,,,,,des Amtsblatt,,,1,,Bundesg,34,,,"qwen3.8-27b, Bild 2x",high,,"Expedition des Amtsblatt, Bundesg. 34",Bern,
 1896s-einwohner-050-025,1896s,50,einwohner,25,25,person,,1,Expedition,1,,,,,,,des Anzeiger (Vereinsdruckerei),,,1,,Ryffligässchen,5,,,"qwen3.8-27b, Bild 2x",high,,"— des Anzeiger (Vereinsdruckerei), Ryffligässchen 5",Bern,
 1896s-einwohner-050-026,1896s,50,einwohner,26,26,person,,1,Expedition,1,,,,,,,der bern. Blätter f. Landwirtschaft,,,1,,"Bahnhofgebäude, Christoffelplatz",,,,"qwen3.8-27b, Bild 2x",high,,"— der bern. Blätter f. Landwirtschaft, Bahnhofgebäude, Christoffelplatz",Bern,
@@ -2749,7 +2749,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1896s-einwohner-052-025,1896s,52,einwohner,25,25,person,,1,Fetscherin,1,,,B,,Frl.,,Vorsteherin der Spinnanstalt,,,1,,Nydeckgasse,15,,,"qwen3.8-27b, Bild 2x",high,,"— B., Frl., Vorsteherin der Spinnanstalt, Nydeckgasse 15",Bern,
 1896s-einwohner-052-026,1896s,52,einwohner,26,26,person,,1,Fetscherin,1,,,C. A. E,,,,Schlosser,,,1,,"Breitenr., Turnweg",31,,,"qwen3.8-27b, Bild 2x",high,,"— C. A. E., Schlosser, Breitenr., Turnweg 31",Bern,
 1896s-einwohner-052-027,1896s,52,einwohner,27,27,person,,1,Fetscherin,1,,,Ed,Dr.,,,amerik. Zahnarzt,,,1,,Marktgasse,38,,,"qwen3.8-27b, Bild 2x",high,,"— Ed., Dr., amerik. Zahnarzt, Marktgasse 38",Bern,
-1896s-einwohner-052-028,1896s,52,einwohner,28,28,person,,1,Fetscherin,1,,,Fr,,Sohn,,Hafner,,,1,,Ryffliggässch,16,,,"qwen3.8-27b, Bild 2x",medium,,"— Fr., Sohn, Hafner, Ryffliggässch. 16",Bern,street_rare;korr_feld
+1896s-einwohner-052-028,1896s,52,einwohner,28,28,person,,1,Fetscherin,1,,,Fr,,Sohn,,Hafner,,,1,,Ryffligässch,16,,,"qwen3.8-27b, Bild 2x",medium,,"— Fr., Sohn, Hafner, Ryffligässch. 16",Bern,street_rare;korr_strasse;korr_feld
 1896s-einwohner-052-029,1896s,52,einwohner,29,29,person,,1,Fetscherin,1,,,Frz,,,,Kupferschmied,,,1,,"Lorr. (Schmidweg 7), Quartierhot",14,,,"qwen3.8-27b, Bild 2x",medium,,"— Frz., Kupferschmied, Lorr. (Schmidweg 7), Quartierhot 14",Bern,street_rare
 1896s-einwohner-052-030,1896s,52,einwohner,30,30,person,,1,Fetscherin,1,,,F. R,,,,Prokurist,,,1,,"Weissenb., Oberer Beaumontweg",5,,,"qwen3.8-27b, Bild 2x",high,,"— F. R., Prokurist, Weissenb., Oberer Beaumontweg 5",Bern,
 1896s-einwohner-052-031,1896s,52,einwohner,31,31,person,,1,Fetscherin,1,,,Julie,,Frl.,,Privatlehrerin,,,1,,Schauplatzgasse,35,,,"qwen3.8-27b, Bild 2x",high,,"— Julie, Frl., Privatlehrerin, Schauplatzgasse 35",Bern,
@@ -4607,7 +4607,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1896s-einwohner-081-004,1896s,81,einwohner,4,4,person,,1,Hofer,1,,,Alex,,,,Wirt z. Klösterli,,,1,,Klösterlistutz,18,,,"qwen3.8-27b, Bild 2x",high,,"— Alex., Wirt z. Klösterli, Klösterlistutz 18 (siehe Inseratenteil, pag. 13)",Bern,
 1896s-einwohner-081-005,1896s,81,einwohner,5,5,person,,1,Hofer,1,,,Anna,,Frl.,,Cuisinière cordon bleu,,,1,,Kramgasse,44,,,"qwen3.8-27b, Bild 2x",high,,"— Anna, Frl., Cuisinière cordon bleu, Kramgasse 44",Bern,
 1896s-einwohner-081-006,1896s,81,einwohner,6,6,person,,1,Hofer,1,,,A. D,,,,Spengler,,,1,,Zeughausgasse,37,,,"qwen3.8-27b, Bild 2x",high,,"— A. D., Spengler, Zeughausgasse 37",Bern,
-1896s-einwohner-081-007,1896s,81,einwohner,7,7,person,,1,Hofer,1,,,A. F,,,,Bahnanangestellt.,,,1,,Stationsweg,25 b,,,"qwen3.8-27b, Bild 2x",high,,"— A. F., Bahnanangestellt., Schosshalde, Stationsweg 25 b",Bern,
+1896s-einwohner-081-007,1896s,81,einwohner,7,7,person,,1,Hofer,1,,,A. F,,,,Bahnangestellt.,,,1,,Stationsweg,25 b,,,"qwen3.8-27b, Bild 2x",high,,"— A. F., Bahnangestellt., Schosshalde, Stationsweg 25 b",Bern,korr_wort
 1896s-einwohner-081-008,1896s,81,einwohner,8,8,person,,1,Hofer,1,,,B,,,,,,,1,,Moosaffoltern b. Münchenbuchsee,,,,"qwen3.8-27b, Bild 2x",medium,,"— B., Moosaffoltern b. Münchenbuchsee",Bern,street_rare
 1896s-einwohner-081-009,1896s,81,einwohner,9,9,person,,1,Hofer,1,,,Bend,,,,Steinhauer,,,1,,Länggassstr,30,,,"qwen3.8-27b, Bild 2x",high,,"— Bend., Steinhauer, Länggassstr. 30",Bern,
 1896s-einwohner-081-010,1896s,81,einwohner,10,10,person,,1,Hofer,1,,,C,,,,Privatière,,,1,,Postg,47,,,"qwen3.8-27b, Bild 2x",high,,"— C., Privatière, Postg. 47",Bern,
@@ -9204,7 +9204,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1896s-einwohner-148-020,1896s,148,einwohner,20,20,firma,,1,Rollier,1,Kinkelin,,A,,,,Oberzoll-Inspektor,,,1,,"Länggasse, Gesellschaftsstrasse",15,,,"qwen3.8-27b, Bild 2x",high,,"— -Kinkelin, A., Oberzoll-Inspektor, Länggasse, Gesellschaftsstrasse 15",Bern,
 1896s-einwohner-148-021,1896s,148,einwohner,21,21,person,,1,Rollier,1,Michel,,M,,Frau,,Pensionshalterin,,,1,,Wallgasse,4,,,"qwen3.8-27b, Bild 2x",high,,"— -Michel, M., Frau, Pensionshalterin, Wallgasse 4",Bern,
 1896s-einwohner-148-022,1896s,148,einwohner,22,22,person,,0,Romang,,,,Fr,,,,gew. Pfarrer,,,1,,Gurteng,6,,,"qwen3.8-27b, Bild 2x",high,,"Romang, Fr., gew. Pfarrer, Gurteng. 6",Bern,
-1896s-einwohner-148-023,1896s,148,einwohner,23,23,person,,0,Römer,,,,Emma,,,,Lehrerin,,,1,,Dalmalziw,61,,,"qwen3.8-27b, Bild 2x",medium,,"Römer, Emma, Lehrerin, Dalmalziw. 61",Bern,street_rare
+1896s-einwohner-148-023,1896s,148,einwohner,23,23,person,,0,Römer,,,,Emma,,,,Lehrerin,,,1,,Dalmaziw,61,,,"qwen3.8-27b, Bild 2x",medium,,"Römer, Emma, Lehrerin, Dalmaziw. 61",Bern,street_rare;korr_strasse
 1896s-einwohner-148-024,1896s,148,einwohner,24,24,person,,1,Römer,1,,,J,,,,Bundesweibel,,,1,,Dalmaziweg,61,,,"qwen3.8-27b, Bild 2x",high,,"— J., Bundesweibel, Dalmaziweg 61",Bern,
 1896s-einwohner-148-025,1896s,148,einwohner,25,25,person,,0,Römisch-kathol. Kapelle,,,,,,,,,,,1,,Polizeigasse,3,,,"qwen3.8-27b, Bild 2x",medium,,"Römisch-kathol. Kapelle, Polizeigasse 3",Bern,hyphen
 1896s-einwohner-148-026,1896s,148,einwohner,26,26,firma,,0,Rommel & Comp.,,,,,,,,Auswand.-Agentur in Basel; Vertreter: Hr. Wilhelm Arnold Krebs,,,1,,Bärenplatz,21,,,"qwen3.8-27b, Bild 2x",high,,"Rommel & Comp., Auswand.-Agentur in Basel; Vertreter: Hr. Wilhelm Arnold Krebs, Bärenplatz 21",Bern,
@@ -12978,7 +12978,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1896s-einwohner-203-068,1896s,203,einwohner,68,68,person,,0,Wynistorf,,,,Nikl,,,,Holzträger,,,1,,Nydeckh,23,,Wynistorf.,"qwen3.8-27b, Bild 2x",high,,"Wynistorf, Nikl., Holzträger, Nydeckh. 23",Bern,
 1896s-einwohner-203-069,1896s,203,einwohner,69,69,person,,1,Wynistorf,1,,,Frz. Fr,,,,Lumpensammler,,,1,,Münzgraben,3,,Wynistorf.,"qwen3.8-27b, Bild 2x",high,,"— Frz. Fr., Lumpensammler, Münzgraben 3",Bern,
 1896s-einwohner-204-001,1896s,204,einwohner,1,1,person,,0,Wysard,,,,Jules,,,,Tramkontroleur,,,1,,Gerechtigkeitsgasse,84,,,"qwen3.8-27b, Bild 2x",high,,"Wysard, Jules, Tramkontroleur, Gerechtigkeitsgasse 84",Bern,
-1896s-einwohner-204-002,1896s,204,einwohner,2,2,person,,0,Wyser,,,,Alb,,,,Bahnanangestellter u. Pension,,,1,,Vereinsweg,6,,,"qwen3.8-27b, Bild 2x",high,,"Wyser, Alb., Bahnanangestellter u. Pension, Längg., Vereinsweg 6",Bern,
+1896s-einwohner-204-002,1896s,204,einwohner,2,2,person,,0,Wyser,,,,Alb,,,,Bahnangestellter u. Pension,,,1,,Vereinsweg,6,,,"qwen3.8-27b, Bild 2x",high,,"Wyser, Alb., Bahnangestellter u. Pension, Längg., Vereinsweg 6",Bern,korr_wort
 1896s-einwohner-204-003,1896s,204,einwohner,3,3,person,,1,Wyser,1,,,Eug,,,,Kommis,,,1,,Lorrainestrasse,38,,,"qwen3.8-27b, Bild 2x",high,,"— Eug., Kommis, Lorrainestrasse 38",Bern,
 1896s-einwohner-204-005,1896s,204,einwohner,5,5,person,,1,Wyss,1,,,A,,,,Wirt,,,1,,Metzgergasse,69,,,"qwen3.8-27b, Bild 2x",high,,"— A., Wirt, Metzgergasse 69",Bern,
 1896s-einwohner-204-006,1896s,204,einwohner,6,6,person,,1,Wyss,1,,,Arn,,,,Notar,,,1,,Neufeldstr,7,,,"qwen3.8-27b, Bild 2x",high,,"— Arn., Notar, Längg., Neufeldstr. 7",Bern,

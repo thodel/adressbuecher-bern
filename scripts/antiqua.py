@@ -67,16 +67,18 @@ STREETS = [(re.compile(p), good) for p, good in (
     (r"\bGrezerzweg", "Greyerzweg"), (r"\bAargauerstalten", "Aargauerstalden"), (r"\bWagnhaus(?=g\.|gasse)", "Waghaus"),
     # ebenso mit 1904 und 1905, am Bild geprüft
     (r"\bRabentalstr", "Rabbentalstr"), (r"\bAussenholligen", "Ausserholligen"), (r"\bWyderrein", "Wyderrain"),
-    (r"\bSchöneegg", "Schönegg"), (r"\bGreverzweg", "Greyerzweg"), (r"\bBubenberg[lg]pl", "Bubenbergpl"))]
+    (r"\bSchöneegg", "Schönegg"), (r"\bGreverzweg", "Greyerzweg"), (r"\bBubenberg[lg]pl", "Bubenbergpl"),
+    # ebenso mit 1906 und 1907 (28 Stellen «Zenghausgasse», neben 8 665 richtigen; 7 «Gümmligen» neben 167)
+    (r"\bZenghaus", "Zeughaus"), (r"\bGümmligen", "Gümligen"))]
 JOBS = [(re.compile(p), good) for p, good in (
     (r"\bPferdehy(?=[aäd])", "Pferdeh"), (r"\bPferdedwärter", "Pferdewärter"), (r"\bMilch[wk]ändler", "Milchhändler"),
     (r"\bMehländler", "Mehlhändler"), (r"\bDroschenhalter", "Droschkenhalter"), (r"\bPrivat(?:ère|iére)\b", "Privatière"),
-    (r"\bRentiére", "Rentière"), (r"\bDepescenträger", "Depeschenträger"), (r"\bBah(?:an|n)gest", "Bahnangest"),
+    (r"\bRentiére", "Rentière"), (r"\bDepescenträger", "Depeschenträger"), (r"\bBah(?:an|n|nanan)gest", "Bahnangest"),
     (r"\bDiensmann", "Dienstmann"), (r"\bOberichter", "Oberrichter"), (r"\bGyser\b", "Gypser"),
     (r"\bBureauist", "Bureaulist"), (r"dienner\b", "diener"), (r"\bMilcht?räger", "Milchträger"),
     (r"\bSchumacher(?=$|[ ,.])", "Schuhmacher"), (r"\bSpezerieih", "Spezereih"), (r"\bSpezerie(?=[a-zäöü])", "Spezerei"),
     (r"\b(Schreiner|Bäcker|Schuhmacher|Schlosser|Schneider|Wagner|Spengler|Metzger|Schmied|Hafner|Sattler|Zimmer|"
-     r"Dachdecker|Gypser|Gipser|Kaminfeger|Buchbinder|Küfer)str\.", r"\1mstr."),
+     r"Dachdecker|Gypser|Gipser|Kaminfeger|Buchbinder|Küfer|Gärtner)str\.", r"\1mstr."),
     (r"\bZimmermrstr", "Zimmermstr"), (r"\bWasherin", "Wascherin"), (r"\bWirtshaft", "Wirtschaft"),
     (r"\bBandirektion", "Baudirektion"), (r"\bVorstehrer", "Vorsteher"), (r"\bArmeindirektion", "Armendirektion"),
     (r"\bParkerterie", "Parketterie"), (r"\bNegoziant", "Negotiant"), (r"\bLadentöchter", "Ladentochter"),
@@ -88,7 +90,7 @@ UNTIL = [(1891, re.compile(r"\bKäfig(?=g)"), "Käfich"), (1901, re.compile(r"(?
 
 # Seltene, aber gedruckte Form neben einem häufigen Wort: nicht berichtigen («Handlang.» = Handlanger, nicht Handlung;
 # «Schoss halde» = Schosshalde, nicht Schloss; «Kolonialwaaren» 1881–1886; «Aaregg» = Ort in der Enge, nicht Aarbgg.)
-PRINTED = {"Handlang", "Schoss", "Kolonialwaaren", "Aaregg", "Hogantweg"}
+PRINTED = {"Handlang", "Schoss", "Kolonialwaaren", "Korbwaarenhandlung", "Aaregg", "Hogantweg"}
 
 
 def keeps_list(table: dict[str, str], rules: list) -> dict[str, str]:

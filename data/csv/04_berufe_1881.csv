@@ -4282,7 +4282,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-248-065,1881,248,berufe,65,65,person,,0,Andres,,,,,,,,,,,1,,Spitalg,167,,c. Speisewirthschaften.,"qwen3.8-27b, Bild 2x",high,,"Andres, Spitalg. 167",Bern,
 1881-berufe-248-066,1881,248,berufe,66,66,person,,0,Bachofner,,,,,,,,,,,1,,Spitalg. und Schauplatzgasse,173 und 190,,c. Speisewirthschaften.,"qwen3.8-27b, Bild 2x",high,,"Bachofner, Spitalg. 173 und Schauplatzgasse 190",Bern,
 1881-berufe-248-067,1881,248,berufe,67,67,person,,0,Berchten,,,,Alfred,,,,,,,1,,Matte,95,,c. Speisewirthschaften.,"qwen3.8-27b, Bild 2x",high,,"Berchten, Alfred, Matte 95",Bern,
-1881-berufe-248-068,1881,248,berufe,68,68,person,,0,Biehly,,,,H,,,,Cantine d. Kaserne Beunenf,,,1,,,,,c. Speisewirthschaften.,"qwen3.8-27b, Bild 2x",high,,"Biehly, H., Cantine d. Kaserne Beunenf",Bern,
+1881-berufe-248-068,1881,248,berufe,68,68,person,,0,Biehly,,,,H,,,,Cantine d. Kaserne Beunenf,,,1,,,,,c. Speisewirthschaften.,"qwen3.8-27b, Bild 2x",high,,"Biehly, H., Cantine d. Kaserne Beundenf",Bern,korr_strasse
 1881-berufe-248-069,1881,248,berufe,69,69,person,,0,Brändle,,,,Jak,,,,zum Frohsinn,,,1,,Lorraine,203 a,,c. Speisewirthschaften.,"qwen3.8-27b, Bild 2x",high,,"Brändle, Jak., zum Frohsinn, Lorraine 203 a",Bern,
 1881-berufe-248-070,1881,248,berufe,70,70,person,,0,Bühler,,,,Heinr,,,,,,,1,,Spitalg,159,,c. Speisewirthschaften.,"qwen3.8-27b, Bild 2x",high,,"Bühler, Heinr., Spitalg. 159",Bern,
 1881-berufe-248-071,1881,248,berufe,71,71,person,,0,Burckhard,,,,,,Frau,,,,,1,,Breitenrain,140 h,,c. Speisewirthschaften.,"qwen3.8-27b, Bild 2x",high,,"Burckhard, Frau, Breitenrain 140 h",Bern,

@@ -3291,7 +3291,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-365-075,1895,365,berufe,75,75,person,,0,Rupp,,,,J. U,,,,,,,1,,"Längg., Mittelstrasse",16,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Rupp, J. U., Längg., Mittelstrasse 16",Bern,
 1895-berufe-365-076,1895,365,berufe,76,76,person,,0,Ruppnig,,,,Jak,,,,,,,1,,Kesslergasse,13,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Ruppnig, Jak., Kesslergasse 13",Bern,
 1895-berufe-365-077,1895,365,berufe,77,77,person,,0,Sahli,,,,Friedrich,,,,,,,1,,Postgasse,22,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Sahli, Friedrich, Postgasse 22",Bern,
-1895-berufe-365-078,1895,365,berufe,78,78,person,,0,Sahli,,,,Jakob,,,,,,,1,,Zwiebelngässchen,16,,Schneider.,"qwen3.8-27b, Bild 2x",medium,,"Sahli, Jakob, Zwiebelngässchen 16",Bern,street_rare;korr_strasse
+1895-berufe-365-078,1895,365,berufe,78,78,person,,0,Sahli,,,,Jakob,,,,,,,1,,Zwiebelgässchen,16,,Schneider.,"qwen3.8-27b, Bild 2x",medium,,"Sahli, Jakob, Zwiebelgässchen 16",Bern,street_rare
 1895-berufe-365-079,1895,365,berufe,79,79,person,,0,Schäfer,,,,J. P,,,,,,,1,,Metzgerg,4,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Schäfer, J. P., Metzgerg. 4",Bern,
 1895-berufe-365-080,1895,365,berufe,80,80,person,,0,Schaffner,,Schürch,,,,,,,,,1,,Brunngasse,8,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Schaffner-Schürch, Brunngasse 8",Bern,triple
 1895-berufe-365-081,1895,365,berufe,81,81,person,,0,Schär,,,,J. U,,,,,,,1,,Metzgergasse,74,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Schär, J. U., Metzgergasse 74",Bern,

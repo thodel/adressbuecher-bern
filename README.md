@@ -42,6 +42,8 @@ die Seite im PDF, bei den übrigen Bänden die Bildnummer bei e-rara.
 | Adressbuch der Stadt Bern 1903–1904 | 684 | 15 483 (Bild 145–417) | 7 171 (Bild 421–532) | qwen3.8 | 72/80 |
 | Adressbuch der Stadt Bern 1904–1905 | 687 | 16 885 (Bild 145–423) | 7 291 (Bild 427–540) | qwen3.8 | 70/80 |
 | Adressbuch der Stadt Bern 1905–1906 | 695 | 16 443 (Bild 149–425) | 7 318 (Bild 429–551) | qwen3.8 | 71/80 |
+| Adressbuch der Stadt Bern 1906–1907 | 692 | 15 453 (Bild 151–417) | 7 389 (Bild 421–548) | qwen3.8 | 71/80 |
+| Adressbuch der Stadt Bern 1907–1908 | 699 | 15 242 (Bild 157–417) | 7 263 (Bild 421–549) | qwen3.8 | 68/80 |
 | Adressbuch der Stadt Bern 1908–1909 | 689 | 15 407 (Bild 165–402) | 7 299 (Bild 407–536) | qwen3.8 | 68/80 |
 | Adressbuch der Stadt Bern 1909–1910 | 742 | 16 325 (Bild 157–436) | 7 049 (Bild 441–582) | qwen3.8 | 67/80 |
 | Adressbuch der Stadt Bern 1910–1911 | 748 | 17 119 (Bild 163–433) | 7 273 (Bild 437–580) | qwen3.8 | 68/80 |
@@ -164,12 +166,17 @@ Schema wie [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau),
   (abgetrennter Buchstabe, sechs Inserate und Fussnoten als Rubrik, Initiale als Allianzname); gezählt ist der Stand davor. «§ praktiziert
   nicht.» war auch 1900 und 1901 als Rubrik gelesen; dort steht jetzt «Fürsprecher.» (124 Einträge). Inseratenblätter: 1904 Bild 209–216,
   281–288 und 353–360, 1905 Bild 225–232, 297–304, 369–376 und 491–498. Geerbtes «Stämpfli's» (1905 Bild 383) ist berichtigt.
+- **Stichproben 1906 und 1907** (16.12.2026, je 80 Einträge, gleiche Regeln): 71 und 68 (89 und 85 %). Fehler: einzelne Buchstaben in
+  Namen, Strassen und Berufen («Horoszewski» für «Horoszowski»), bei Firmen mit «&» nur der erste Name im Feld, zweimal der Allianzname
+  als Vorname, einmal der Kolumnentitel als Rubrik. Inseratenblätter: 1906 Bild 209–216, 281–288, 353–360 und 475–482,
+  1907 Bild 209–216, 281–288, 353–360, 459–466 und 515–518. Seither in `antiqua.py`: «Bahnanangestellter» (gedruckt «Bahnangestellter»),
+  «Zenghausgasse» und «Gümmligen», die der grössere Wortschatz nicht mehr von selbst berichtigte.
 - **Stichproben 1908–1912 und 1914** (16.12.2026, je 80 Einträge, gleiche Regeln; einen Band 1913 gibt es nicht): 1908 68, 1909 67,
   1910 68, 1911 70, 1912 71, 1914 70 (84–89 %). Häufigster Fehler war eine falsche Rubrik (16 von 66), sonst einzelne Buchstaben
   in Namen, Strassen und Berufen und zerlegte Firmennamen.
 - **Kolumnentitel als Rubrik** (seit 16.12.2026, alle Antiqua-Bände): Oben auf der Seite steht die letzte Rubrik der Seite. Das Modell
   setzte sie oft schon an den Anfang einer Spalte, wo noch die vorige Rubrik weiterläuft. `antiqua.running_heads` erkennt das an der
-  Alphabetfolge der Familiennamen und setzt die vorige Rubrik ein; ebenso bei Inseraten mitten in einer Rubrik. 5 185 Einträge in den
+  Alphabetfolge der Familiennamen und setzt die vorige Rubrik ein; ebenso bei Inseraten mitten in einer Rubrik. 5 719 Einträge in den
   Berufsregistern 1881–1914, `qa_flags` «korr_rubrik» (das Feld steht auch bei den älteren Rubrikregeln). Beginnt die nächste Rubrik zufällig im Alphabet nach der vorigen,
   kann die Regel einzelne Einträge falsch zuordnen; der Fall ist nicht ausgezählt.
 - **Supplemente:** «1893–1894, Supplement» und «1896–1897, Supplement» sind vollständige Einwohnerverzeichnisse ohne Berufsregister,

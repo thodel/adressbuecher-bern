@@ -20,8 +20,8 @@ Zeiten in MEZ. Nie einen Schlüssel ausgeben.
   auf Entscheid von Tobias mit 62 von 80 (Nachbesserung: Issue #4). Die Ausnahme gilt nur für 1899.
   1902 und 1903 sind am 16.12.2026 nach der Nachlese übernommen (70 und 72 von 80), 1904 und 1905 am selben
   Tag (70 und 71 von 80). 1908–1912 und 1914 sind ebenfalls am 16.12.2026 übernommen (67 bis 71 von 80; 1913 gibt es nicht).
-  Es bleiben 1906 und 1907, auf tei nachgelesen (`be_nachlese.py`): einen Band erst übernehmen, wenn `state.json` auf tei bei ihm das Feld `nachlese` hat. Inseratenblätter
-  mitten im Verzeichnis prüfen: Seiten mit zehn und mehr Zeilen gehören in `SKIP_PAGES` (convert.py).
+  1906 und 1907 sind ebenfalls am 16.12.2026 übernommen (71 und 68 von 80). Damit ist auch Strom A vollständig; offen ist nur
+  noch Vernetzte Schweiz (Schritt 4) für die Bände mit «steht aus» in `ingested.csv`.
 - Einen Band nicht übernehmen, wenn die Seitenbereiche nicht stimmen, die Stichprobe unter 80 % voll
   korrekter Einträge liegt oder die Tests rot sind: melden und weiter.
 

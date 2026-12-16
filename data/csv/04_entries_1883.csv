@@ -33,7 +33,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-083-033,1883,83,einwohner,33,33,person,,0,Aebi,,,,El,,,,Damenschneiderin,,,1,,Kornhausplatz,5,,A.,"qwen3.8-27b, Bild 2x",high,,"Aebi, El., Damenschneiderin, Kornhausplatz 5",Bern,
 1883-einwohner-083-034,1883,83,einwohner,34,34,person,,1,Aebi,1,,,Luise,,,,Damenschneid.,,,1,,Herreng,28,,A.,"qwen3.8-27b, Bild 2x",high,,"— Luise, Damenschneid., Herreng. 28",Bern,korr_leerzeichen
 1883-einwohner-083-035,1883,83,einwohner,35,35,person,,1,Aebi,1,,,Maria,,,,Schneiderin,,,1,,Metzgerg,37,,A.,"qwen3.8-27b, Bild 2x",high,,"— Maria, Schneiderin, Metzgerg. 37",Bern,
-1883-einwohner-083-036,1883,83,einwohner,36,36,person,,1,Aebi,1,,,,,,,Wirth zur Neu brücke,,,1,,,,,A.,"qwen3.8-27b, Bild 2x",high,,— Wirth zur Neu brücke,Bern,
+1883-einwohner-083-036,1883,83,einwohner,36,36,person,,1,Aebi,1,,,,,,,Wirth zur Neubrücke,,,1,,,,,A.,"qwen3.8-27b, Bild 2x",high,,— Wirth zur Neubrücke,Bern,korr_leerzeichen
 1883-einwohner-083-037,1883,83,einwohner,37,37,person,,1,Aebi,1,,,J. J. F,,,,Landökonom,,,1,,"Aebi-Schlösschen, Bühlstr",16,,A.,"qwen3.8-27b, Bild 2x",medium,,"— J. J. F., Landökonom, Aebi-Schlösschen, Bühlstr. 16",Bern,street_rare
 1883-einwohner-083-038,1883,83,einwohner,38,38,person,,1,Aebi,1,,,Jakob,,,,Kommission,,,1,,"Matte, Frickweg",34,,A.,"qwen3.8-27b, Bild 2x",high,,"— Jakob, Kommission, Matte, Frickweg 34",Bern,
 1883-einwohner-083-039,1883,83,einwohner,39,39,person,,1,Aebi,1,,,Ludwig,,,,Steinhauer,,,1,,Herreng,28,,A.,"qwen3.8-27b, Bild 2x",high,,"— Ludwig, Steinhauer, Herreng. 28",Bern,korr_leerzeichen
@@ -3301,7 +3301,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-127-004,1883,127,einwohner,4,4,person,,1,v. Jenner,1,,,Max,,,,Cavalleriehauptm.,,,1,,Hirschengraben,6,,,"qwen3.8-27b, Bild 2x",high,,"— Max, Cavalleriehauptm., Hirschengraben 6",Bern,korr_allianz
 1883-einwohner-127-005,1883,127,einwohner,5,5,person,,1,v. Jenner,1,,,Marie,,Frl.,,Arbeitslehrerin,,,1,,Schwarzhorn,32,,,"qwen3.8-27b, Bild 2x",high,,"— Frl. Marie, Arbeitslehrerin, Schwarzhorn 32",Bern,korr_allianz
 1883-einwohner-127-006,1883,127,einwohner,6,6,person,,1,v. Jenner,1,Lutz,,Lutz,,Wittwe,,,,,1,,Hirschengr,6,,,"qwen3.8-27b, Bild 2x",high,,"— Lutz, Wittwe, Hirschengr. 6",Bern,korr_allianz
-1883-einwohner-127-007,1883,127,einwohner,7,7,person,,1,v. Jenner,1,,,Frymann,,Frau,,,,,1,,Kramg,53,,,"qwen3.8-27b, Bild 2x",high,,"— Frymann, Frau, Kramg. 53",Bern,korr_allianz
+1883-einwohner-127-007,1883,127,einwohner,7,7,person,,1,v. Jenner,1,Frymann,,Frymann,,Frau,,,,,1,,Kramg,53,,,"qwen3.8-27b, Bild 2x",high,,"— Frymann, Frau, Kramg. 53",Bern,korr_allianz
 1883-einwohner-127-008,1883,127,einwohner,8,8,person,,1,v. Jenner,1,,,Herzog,,Wittwe,,,,,1,,Zähringerstrasse,38,,,"qwen3.8-27b, Bild 2x",high,,"— Herzog, Wittwe, Länggasse, Zähringerstrasse 38",Bern,korr_allianz
 1883-einwohner-127-009,1883,127,einwohner,9,9,person,,1,v. Jenner,1,,,R. G. E,,,,Abwart der Stadtbibliothek,,,1,,Kesslergasse,41,,,"qwen3.8-27b, Bild 2x",high,,"— R. G. E., Abwart der Stadtbibliothek, Kesslergasse 41",Bern,korr_allianz
 1883-einwohner-127-010,1883,127,einwohner,10,10,person,,0,Jenni,,,,,,Frau des Metzgermeisters,,,,,1,,Metzgergasse,41,,,"qwen3.8-27b, Bild 2x",high,,"Jenni, Frau des Metzgermeisters, Metzgergasse 41",Bern,

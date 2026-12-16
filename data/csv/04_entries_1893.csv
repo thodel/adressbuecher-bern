@@ -4100,7 +4100,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1893-einwohner-185-029,1893,185,einwohner,29,29,person,,1,Herrmann,1,,,Elise,,Witwe,,Wascherin,,,1,,Metzgergasse,43,,,"qwen3.8-27b, Bild 2x",high,,"— Elise, Witwe, Wascherin, Metzgergasse 43",Bern,
 1893-einwohner-185-030,1893,185,einwohner,30,30,person,,1,Herrmann,1,,,Ernst,,,,Volontär d. J.-S.,,,1,,Vereinsweg,7,,,"qwen3.8-27b, Bild 2x",high,,"— Ernst, Volontär d. J.-S., Länggasse, Vereinsweg 7",Bern,
 1893-einwohner-185-031,1893,185,einwohner,31,31,person,,1,Herrmann,1,,,Fr,,,,Metzgermeister,,,1,,Waisenhausplatz,6,,,"qwen3.8-27b, Bild 2x",high,,"— Fr., Metzgermeister (Neuengasse 3), Waisenhausplatz 6",Bern,
-1893-einwohner-185-032,1893,185,einwohner,32,32,person,,1,Herrmann,1,,,Gottl,,,,Bahnanangestellt.,,,1,,Metzgerg,56,,,"qwen3.8-27b, Bild 2x",high,,"— Gottl., Bahnanangestellt., Metzgerg. 56",Bern,
+1893-einwohner-185-032,1893,185,einwohner,32,32,person,,1,Herrmann,1,,,Gottl,,,,Bahnangestellt.,,,1,,Metzgerg,56,,,"qwen3.8-27b, Bild 2x",high,,"— Gottl., Bahnangestellt., Metzgerg. 56",Bern,korr_wort
 1893-einwohner-185-033,1893,185,einwohner,33,33,person,,1,Herrmann,1,,,H,,,,Maurer,,,1,,Marzielhestr,49,,,"qwen3.8-27b, Bild 2x",medium,,"— H., Maurer, Marzielhestr. 49",Bern,street_rare
 1893-einwohner-185-034,1893,185,einwohner,34,34,person,,1,Herrmann,1,,,J,,,,Angestellter der J.-S.,,,1,,Vereinsweg,7,,,"qwen3.8-27b, Bild 2x",high,,"— J., Angestellter der J.-S., Längg., Vereinsweg 7",Bern,
 1893-einwohner-185-035,1893,185,einwohner,35,35,person,,1,Herrmann,1,,,Jak,,,,Samenhändler,,,1,,Zeughausg,41,,,"qwen3.8-27b, Bild 2x",high,,"— Jak., Samenhändler, Zeughausg. 41",Bern,
@@ -5183,7 +5183,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1893-einwohner-201-016,1893,201,einwohner,16,16,person,,1,Kaufmann,1,,,Lina,,,,Damenschneid.,,,1,,Falkenplatz,6 a,,Katasterbureau.,"qwen3.8-27b, Bild 2x",high,,"— Lina, Damenschneid., Gr. Schanze, Falkenplatz 6 a",Bern,
 1893-einwohner-201-017,1893,201,einwohner,17,17,person,,1,Kaufmann,1,,,Ros,,,,Schneid.,,,1,,Zwiebelngässch,14,,Katasterbureau.,"qwen3.8-27b, Bild 2x",high,,"— Ros., Schneid., Zwiebelngässch. 14",Bern,
 1893-einwohner-201-018,1893,201,einwohner,18,18,person,,1,Kaufmann,1,,,Rud,,,,Commis,,,1,,Zwiebelngässch,14,,Katasterbureau.,"qwen3.8-27b, Bild 2x",high,,"— Rud., Commis, Zwiebelngässch. 14",Bern,
-1893-einwohner-201-019,1893,201,einwohner,19,19,person,,1,Kaufmann,1,,,Urs Jos,,,,Bahnanangestellter,,,1,,Könizstr,63,,Katasterbureau.,"qwen3.8-27b, Bild 2x",high,,"— Urs Jos., Bahnanangestellter, Sulgenbach, Könizstr. 63",Bern,
+1893-einwohner-201-019,1893,201,einwohner,19,19,person,,1,Kaufmann,1,,,Urs Jos,,,,Bahnangestellter,,,1,,Könizstr,63,,Katasterbureau.,"qwen3.8-27b, Bild 2x",high,,"— Urs Jos., Bahnangestellter, Sulgenbach, Könizstr. 63",Bern,korr_wort
 1893-einwohner-201-020,1893,201,einwohner,20,20,person,,1,Kaufmann,1,Bourquin,,Elise,,Frau,,Militärschneid.,,,1,,Falkenpl,6 a,,Katasterbureau.,"qwen3.8-27b, Bild 2x",medium,,"— -Bourquin, Elise, Frau, Militärschneid., Gr. Schanze, Falkenpl. 6 a",Bern,hyphen;korr_trennstrich
 1893-einwohner-201-021,1893,201,einwohner,21,21,person,,0,Kaupert,,Wiederkehr,,Elisab,,,,Anstaltsvorsteherin,,,1,,Neufeldstr,31,,Katasterbureau.,"qwen3.8-27b, Bild 2x",medium,,"Kaupert-Wiederkehr, Elisab., Anstaltsvorsteherin, Längg., Neufeldstr. 31",Bern,hyphen;korr_trennstrich
 1893-einwohner-201-022,1893,201,einwohner,22,22,person,,0,Keberle,,,,A,,,,Pflästerer,,,1,,Jurastr,36,,Katasterbureau.,"qwen3.8-27b, Bild 2x",high,,"Keberle, A., Pflästerer, Lorr., Jurastr. 36",Bern,
@@ -6801,7 +6801,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1893-einwohner-224-055,1893,224,einwohner,55,55,person,,1,Maurer,1,,,Gottf,,,,Milchhändler,,,1,,Postgasse,27,,,"qwen3.8-27b, Bild 2x",high,,"- Gottf., Milchhändler, Postgasse 27",Bern,
 1893-einwohner-224-056,1893,224,einwohner,56,56,person,,1,Maurer,1,,,Hch,,,,Sägenfeiler,,,1,,Anatomiegasse,7,,,"qwen3.8-27b, Bild 2x",high,,"- Hch., Sägenfeiler, (Waisenhausplatz 17) Anatomiegasse 7",Bern,
 1893-einwohner-224-057,1893,224,einwohner,57,57,person,,1,Maurer,1,,,Jak,,,,Schuhmacher,,,1,,Metzgerg,32,,,"qwen3.8-27b, Bild 2x",high,,"- Jak., Schuhmacher, Metzgerg. 32",Bern,
-1893-einwohner-224-058,1893,224,einwohner,58,58,person,,1,Maurer,1,,,Joh,,,,Bahnanangestellter,,,1,,"Mattenhof, Brunnhofweg",27,,,"qwen3.8-27b, Bild 2x",high,,"- Joh., Bahnanangestellter, Mattenhof, Brunnhofweg 27",Bern,
+1893-einwohner-224-058,1893,224,einwohner,58,58,person,,1,Maurer,1,,,Joh,,,,Bahnangestellter,,,1,,"Mattenhof, Brunnhofweg",27,,,"qwen3.8-27b, Bild 2x",high,,"- Joh., Bahnangestellter, Mattenhof, Brunnhofweg 27",Bern,korr_wort
 1893-einwohner-224-059,1893,224,einwohner,59,59,person,,1,Maurer,1,,,Joh,,,,Dachdecker,,,1,,Altenbergstr,32,,,"qwen3.8-27b, Bild 2x",high,,"- Joh., Dachdecker, Altenbergstr. 32",Bern,
 1893-einwohner-224-060,1893,224,einwohner,60,60,person,,1,Maurer,1,,,Joh,,,,Zimmermann,,,1,,Junkerng,50,,,"qwen3.8-27b, Bild 2x",high,,"- Joh., Zimmermann, Junkerng. 50",Bern,
 1893-einwohner-224-061,1893,224,einwohner,61,61,person,,1,Maurer,1,,,Joh. Gottf,,,,Nachtwächter im neuen Bundesrathaus,,,1,,"Matte, Schifflaube",42,,,"qwen3.8-27b, Bild 2x",high,,"- Joh. Gottf., Nachtwächter im neuen Bundesrathaus, Matte, Schifflaube 42",Bern,
@@ -8532,7 +8532,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1893-einwohner-249-050,1893,249,einwohner,50,50,firma,,1,Rollier,1,Kinkelin,,A,,,,Oberzoll-Inspektor,,,1,,Gesellschaftsstrasse,15,,,"qwen3.8-27b, Bild 2x",high,,"— -Kinkelin, A., Oberzoll-Inspektor, Länggasse, Gesellschaftsstrasse 15",Bern,
 1893-einwohner-249-051,1893,249,einwohner,51,51,person,,1,Rollier,1,Michel,,M,,Frau,,Pensionshalterin,,,1,,Wallgasse,4,,,"qwen3.8-27b, Bild 2x",high,,"— -Michel, M., Frau, Pensionshalterin, Wallgasse 4",Bern,
 1893-einwohner-249-052,1893,249,einwohner,52,52,person,,0,Romang,,,,Fr,,,,gew. Pfarrer,,,1,,Gurteng,6,,,"qwen3.8-27b, Bild 2x",high,,"Romang, Fr., gew. Pfarrer, Gurteng. 6",Bern,
-1893-einwohner-249-053,1893,249,einwohner,53,53,person,,0,Römer,,,,Emma,,,,Lehrerin,,,1,,Dalmalziw,67,,,"qwen3.8-27b, Bild 2x",medium,,"Römer, Emma, Lehrerin, Dalmalziw. 67",Bern,street_rare
+1893-einwohner-249-053,1893,249,einwohner,53,53,person,,0,Römer,,,,Emma,,,,Lehrerin,,,1,,Dalmaziw,67,,,"qwen3.8-27b, Bild 2x",medium,,"Römer, Emma, Lehrerin, Dalmaziw. 67",Bern,street_rare;korr_strasse
 1893-einwohner-249-054,1893,249,einwohner,54,54,person,,1,Römer,1,,,J,,,,Bundesweibel,,,1,,Dalmaziweg,67,,,"qwen3.8-27b, Bild 2x",high,,"— J., Bundesweibel, Dalmaziweg 67",Bern,
 1893-einwohner-249-055,1893,249,einwohner,55,55,person,,0,Romieux,,,,Hch,,,,Generalstabshauptmann,,,1,,Bundesgasse,36,,,"qwen3.8-27b, Bild 2x",high,,"Romieux, Hch., Generalstabshauptmann, Bundesgasse 36",Bern,
 1893-einwohner-249-056,1893,249,einwohner,56,56,person,,0,Römisch-kathol. Kapelle,,,,,,,,,,,1,,Gerechtigkg,64,,,"qwen3.8-27b, Bild 2x",medium,,"Römisch-kathol. Kapelle, Gerechtigkg. 64",Bern,hyphen
@@ -8856,7 +8856,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1893-einwohner-254-040,1893,254,einwohner,40,40,person,,1,Ryser,1,,,Ernst Herm,,,,Maler,,,1,,"Matte, Badg",6,,,"qwen3.8-27b, Bild 2x",high,,"— Ernst Herm., Maler, Matte, Badg. 6",Bern,
 1893-einwohner-254-041,1893,254,einwohner,41,41,person,,1,Ryser,1,,,F. L,,,,gew. Spezierer,,,1,,"Länggasse, Seidenweg",23,,,"qwen3.8-27b, Bild 2x",high,,"— F. L., gew. Spezierer, Länggasse, Seidenweg 23",Bern,
 1893-einwohner-254-042,1893,254,einwohner,42,42,person,,1,Ryser,1,,,Gottfr,,,,Abwart der Stadtpolizei,,,1,,Stalden,12,,,"qwen3.8-27b, Bild 2x",high,,"— Gottfr., Abwart der Stadtpolizei, Stalden 12",Bern,
-1893-einwohner-254-043,1893,254,einwohner,43,43,person,,1,Ryser,1,,,G,,,,Bahnanangestellter,,,1,,Neueng,3,,,"qwen3.8-27b, Bild 2x",high,,"— G., Bahnanangestellter, Neueng. 3",Bern,korr_strasse
+1893-einwohner-254-043,1893,254,einwohner,43,43,person,,1,Ryser,1,,,G,,,,Bahnangestellter,,,1,,Neueng,3,,,"qwen3.8-27b, Bild 2x",high,,"— G., Bahnangestellter, Neueng. 3",Bern,korr_strasse;korr_wort
 1893-einwohner-254-044,1893,254,einwohner,44,44,person,,1,Ryser,1,,,Jak. Rob,,,,Bildhauer,,,1,,"Lorr., Quartierhof",13,,,"qwen3.8-27b, Bild 2x",high,,"— Jak. Rob., Bildhauer, Lorr., Quartierhof 13",Bern,dehyphen
 1893-einwohner-254-045,1893,254,einwohner,45,45,person,,1,Ryser,1,,,Johann,,,,Gewehrschäfter,,,1,,"Lorraine, Schmiedweg",7,,,"qwen3.8-27b, Bild 2x",high,,"— Johann, Gewehrschäfter, Lorraine, Schmiedweg 7",Bern,
 1893-einwohner-254-046,1893,254,einwohner,46,46,person,,1,Ryser,1,,,Joh. E,,,,Pfarrer an der Heiliggeist- Kirche,,,1,,"Längg., Vereinsweg",10,,,"qwen3.8-27b, Bild 2x",high,,"— Joh. E., Pfarrer an der Heiliggeist- Kirche, Längg., Vereinsweg 10",Bern,

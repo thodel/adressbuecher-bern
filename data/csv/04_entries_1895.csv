@@ -877,7 +877,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-einwohner-147-002,1895,147,einwohner,2,2,person,,0,Bienz,,,,Elise,,Witwe,,Buchbinderei,,,1,,Brunngasse,60,,,"qwen3.8-27b, Bild 2x",high,,"Bienz, Elise, Witwe, Buchbinderei, Brunngasse 60",Bern,
 1895-einwohner-147-003,1895,147,einwohner,3,3,firma,,1,Bienz,1,Wüthrich,,J,,,,Prokur. d. Schweiz. Vereinsbank,,,1,,"Längg., Schanzeneckstrasse",7,,,"qwen3.8-27b, Bild 2x",medium,,"— -Wüthrich, J., Prokur. d. Schweiz. Vereinsbank, Längg., Schanzeneckstrasse 7",Bern,street_rare;korr_strasse
 1895-einwohner-147-005,1895,147,einwohner,5,5,person,,1,Bieri,1,,,Andr,,,,Schuhmacher,,,1,,"Mattenhof, Brunnhofweg",7,,,"qwen3.8-27b, Bild 2x",high,,"— Andr., Schuhmacher, Mattenhof, Brunnhofweg 7",Bern,
-1895-einwohner-147-006,1895,147,einwohner,6,6,person,,1,Bieri,1,,,B,,,,Bahnanangestellter,,,1,,Spitalgasse,33,,,"qwen3.8-27b, Bild 2x",high,,"— B., Bahnanangestellter, Spitalgasse 33",Bern,
+1895-einwohner-147-006,1895,147,einwohner,6,6,person,,1,Bieri,1,,,B,,,,Bahnangestellter,,,1,,Spitalgasse,33,,,"qwen3.8-27b, Bild 2x",high,,"— B., Bahnangestellter, Spitalgasse 33",Bern,korr_wort
 1895-einwohner-147-007,1895,147,einwohner,7,7,person,,1,Bieri,1,,,B,,,,Milch- u. Ankenhdl.,,,1,,Spitalg,33,,,"qwen3.8-27b, Bild 2x",high,,"— B., Milch- u. Ankenhdl., Spitalg. 33",Bern,
 1895-einwohner-147-008,1895,147,einwohner,8,8,person,,1,Bieri,1,,,Bernh. Ad,,,,Heizer,,,1,,Schanzenstr,22,,,"qwen3.8-27b, Bild 2x",high,,"— Bernh. Ad., Heizer, Schanzenstr. 22",Bern,
 1895-einwohner-147-009,1895,147,einwohner,9,9,person,,1,Bieri,1,,,Bernh,,,,Kostgeber,,,1,,Theaterplatz,13,,,"qwen3.8-27b, Bild 2x",high,,"— Bernh., Kostgeber, Theaterplatz 13",Bern,
@@ -4220,7 +4220,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-einwohner-198-067,1895,198,einwohner,67,67,person,,1,Hofer,1,,,Alex,,,,Mechaniker,,,1,,Hallerstrasse,32,,,"qwen3.8-27b, Bild 2x",high,,"— Alex., Mechaniker, Längg., Hallerstrasse 32",Bern,dehyphen
 1895-einwohner-198-068,1895,198,einwohner,68,68,person,,1,Hofer,1,,,Alex,,,,Wirt z. Klösterli,,,1,,Klösterlistutz,18,,,"qwen3.8-27b, Bild 2x",high,,"— Alex., Wirt z. Klösterli, Klösterlistutz 18",Bern,dehyphen
 1895-einwohner-198-069,1895,198,einwohner,69,69,person,,1,Hofer,1,,,A. D,,,,Spengler,,,1,,Marktgasse,48,,,"qwen3.8-27b, Bild 2x",high,,"— A. D., Spengler, Marktgasse 48",Bern,
-1895-einwohner-198-070,1895,198,einwohner,70,70,person,,1,Hofer,1,,,A. F,,,,Bahnanangestellt.,,,1,,Stationsweg,25 b,,,"qwen3.8-27b, Bild 2x",high,,"— A. F., Bahnanangestellt., Schosshalde, Stationsweg 25 b",Bern,
+1895-einwohner-198-070,1895,198,einwohner,70,70,person,,1,Hofer,1,,,A. F,,,,Bahnangestellt.,,,1,,Stationsweg,25 b,,,"qwen3.8-27b, Bild 2x",high,,"— A. F., Bahnangestellt., Schosshalde, Stationsweg 25 b",Bern,korr_wort
 1895-einwohner-198-071,1895,198,einwohner,71,71,firma,,1,Hofer,1,,,Bend,,,,Steinhauer,,,1,,Gesellschaftsstrasse,33,,,"qwen3.8-27b, Bild 2x",high,,"— Bend., Steinhauer, Längg., Gesellschaftsstrasse 33",Bern,dehyphen
 1895-einwohner-198-072,1895,198,einwohner,72,72,person,,1,Hofer,1,,,C,,,,Privatière,,,1,,Postg,47,,,"qwen3.8-27b, Bild 2x",high,,"— C., Privatière, Postg. 47",Bern,
 1895-einwohner-199-001,1895,199,einwohner,1,1,person,,0,Hofer,,,,Ernst,,,,Commis,,,1,,Spitalgasse,20,,,"qwen3.8-27b, Bild 2x",high,,"Hofer, Ernst, Commis, Spitalgasse 20",Bern,
@@ -6795,7 +6795,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-einwohner-236-050,1895,236,einwohner,50,50,person,,1,Meier,1,,,Domin,,,,Schreiner,,,1,,"Matte, Gerbergasse",13,,,"qwen3.8-27b, Bild 2x",high,,"— Domin., Schreiner, Matte, Gerbergasse 13",Bern,
 1895-einwohner-236-051,1895,236,einwohner,51,51,person,,1,Meier,1,,,Elise,,Frau,,Feinwasch.,,,1,,"Mattenh., Schwarzthorstrasse",25,,,"qwen3.8-27b, Bild 2x",high,,"— Elise, Frau, Feinwasch., Mattenh., Schwarzthorstrasse 25",Bern,
 1895-einwohner-236-052,1895,236,einwohner,52,52,person,,1,Meier,1,,,F,,,,Coiffeur,,,1,,Schauplatzgasse,19,,,"qwen3.8-27b, Bild 2x",high,,"— F., Coiffeur, Schauplatzgasse 19",Bern,
-1895-einwohner-236-053,1895,236,einwohner,53,53,person,,1,Meier,1,,,G. H. R,,,,Bahnanangestellter,,,1,,"Lorr., Jurastrasse",4,,,"qwen3.8-27b, Bild 2x",high,,"— G. H. R., Bahnanangestellter, Lorr., Jurastrasse 4",Bern,
+1895-einwohner-236-053,1895,236,einwohner,53,53,person,,1,Meier,1,,,G. H. R,,,,Bahnangestellter,,,1,,"Lorr., Jurastrasse",4,,,"qwen3.8-27b, Bild 2x",high,,"— G. H. R., Bahnangestellter, Lorr., Jurastrasse 4",Bern,korr_wort
 1895-einwohner-236-054,1895,236,einwohner,54,54,person,,1,Meier,1,,,J,,,,Spenglermstr.,,,1,,Inn. Bollw,10,,,"qwen3.8-27b, Bild 2x",high,,"— J., Spenglermstr., Inn. Bollw. 10",Bern,
 1895-einwohner-236-055,1895,236,einwohner,55,55,person,,1,Meier,1,,,J,,,,Sattler und Tapezierer,,,1,,Brunngasse,52,,,"qwen3.8-27b, Bild 2x",high,,"— J., Sattler und Tapezierer, Brunngasse 52",Bern,
 1895-einwohner-236-056,1895,236,einwohner,56,56,person,,1,Meier,1,,,Jak,,,,Postpaker,,,1,,Gerechtigkeitsgasse,67,,,"qwen3.8-27b, Bild 2x",high,,"— Jak., Postpaker, Gerechtigkeitsgasse 67",Bern,
@@ -8495,7 +8495,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-einwohner-261-029,1895,261,einwohner,29,29,firma,,1,Rollier,1,Kinkelin,,A,,,,Oberzoll-Inspektor,,,1,,"Länggasse, Gesellschaftsstrasse",15,,,"qwen3.8-27b, Bild 2x",high,,"— -Kinkelin, A., Oberzoll-Inspektor, Länggasse, Gesellschaftsstrasse 15",Bern,
 1895-einwohner-261-030,1895,261,einwohner,30,30,person,,1,Rollier,1,Michel,,M,,Frau,,Pensionshalterin,,,1,,Wallgasse,4,,,"qwen3.8-27b, Bild 2x",high,,"— -Michel, M., Frau, Pensionshalterin, Wallgasse 4",Bern,
 1895-einwohner-261-031,1895,261,einwohner,31,31,person,,0,Romang,,,,Fr,,,,gew. Pfarrer,,,1,,Gurteng,6,,,"qwen3.8-27b, Bild 2x",high,,"Romang, Fr., gew. Pfarrer, Gurteng. 6",Bern,
-1895-einwohner-261-032,1895,261,einwohner,32,32,person,,0,Römer,,,,Emma,,,,Lehrerin,,,1,,Dalmalziw,67,,,"qwen3.8-27b, Bild 2x",medium,,"Römer, Emma, Lehrerin, Dalmalziw. 67",Bern,street_rare
+1895-einwohner-261-032,1895,261,einwohner,32,32,person,,0,Römer,,,,Emma,,,,Lehrerin,,,1,,Dalmaziw,67,,,"qwen3.8-27b, Bild 2x",medium,,"Römer, Emma, Lehrerin, Dalmaziw. 67",Bern,street_rare;korr_strasse
 1895-einwohner-261-033,1895,261,einwohner,33,33,person,,1,Römer,1,,,J,,,,Bundesweibel,,,1,,Dalmaziweg,67,,,"qwen3.8-27b, Bild 2x",high,,"— J., Bundesweibel, Dalmaziweg 67",Bern,
 1895-einwohner-261-034,1895,261,einwohner,34,34,person,,0,Römisch-kathol. Kapelle,,,,,,,,,,,1,,Polizeigasse,3,,,"qwen3.8-27b, Bild 2x",medium,,"Römisch-kathol. Kapelle, Polizeigasse 3",Bern,hyphen
 1895-einwohner-261-035,1895,261,einwohner,35,35,firma,,0,Rommel & Comp.,,,,,,,,"Auswand.-Agentur in Basel; Vertreter: Hr. Sommer, Wirt z. Halbmond",,,1,,Inn. Bollwerk,12,,,"qwen3.8-27b, Bild 2x",high,,"Rommel & Comp., Auswand.-Agentur in Basel; Vertreter: Hr. Sommer, Wirt z. Halbmond, Inn. Bollwerk 12",Bern,
