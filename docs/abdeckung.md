@@ -138,9 +138,9 @@ wäre die Bevölkerung um rund 350 Personen grösser und die Quote um 0,1 Prozen
 | 1. Sektor | 118 | 363 | 32,5 % | 221 | 514 | 43,0 % |
 | 2. Sektor | 2 966 | 9 275 | 32,0 % | 5 156 | 13 143 | 39,2 % |
 | 3. Sektor | 3 502 | 9 286 | 37,7 % | 6 675 | 13 158 | 50,7 % |
-| Berufsregister: Einheiten | 3 855 | 6 151 | 62,7 % | 6 184 | 8 068 | 76,6 % |
+| Berufsregister: Einheiten | 3 855 | 6 151 | 62,7 % | 6 183 | 8 068 | 76,6 % |
 | Berufsregister: im Einwohnerverzeichnis wiedergefunden | 3 575 | 4 222 | 84,7 % | 6 260 | 7 087 | 88,3 % |
-| Berufsregister: mit gleicher Adresse wiedergefunden | 1 831 | 4 222 | 43,4 % | 2 860 | 7 087 | 40,4 % |
+| Berufsregister: mit gleicher Adresse wiedergefunden | 1 831 | 4 222 | 43,4 % | 2 861 | 7 087 | 40,4 % |
 | Ärzte (Beruf nennt «Arzt») | 21 | 82 | 25,8 % | 83 | 103 | 80,4 % |
 | Ärzte (dazu Titel «Dr. med.») | 51 | 82 | 62,6 % | 121 | 103 | 117,2 % |
 | Ärzte (dazu Titel «Dr. med.», gegen Ärztedichte) | 51 | 69 | 73,5 % | 121 | 92 | 131,4 % |
@@ -149,7 +149,7 @@ wäre die Bevölkerung um rund 350 Personen grösser und die Quote um 0,1 Prozen
 | Lehrer und Lehrerinnen (Primarschule genannt) | 33 | 102 | 32,2 % | 143 | 149 | 96,3 % |
 | Lehrer und Lehrerinnen (ohne Fach- und höhere Schulen) | 152 | 102 | 148,5 % | 219 | 149 | 147,4 % |
 | Lehrer und Lehrerinnen (alle) | 316 | – | – | 462 | – | – |
-| Spezereihandlungen (Rubrik im Berufsregister) | 119 | 167 | 71,1 % | 215 | 243 | 88,5 % |
+| Spezereihandlungen (Rubrik im Berufsregister) | 119 | 167 | 71,1 % | 214 | 243 | 88,1 % |
 | Spezereihandlungen (Einwohnerverzeichnis) | 61 | 167 | 36,4 % | 155 | 243 | 63,8 % |
 | Dienstboten | 16 | 5 061 | 0,3 % | 24 | 7 346 | 0,3 % |
 | Taglöhner und Handlanger | 44 | 2 794 | 1,6 % | 14 | 4 055 | 0,3 % |
@@ -177,7 +177,7 @@ Wachstum 1883 bis 1900:
 | erkannte Frauen | 1 617 | 3 211 | 1,99 | 4,12 % |
 | Firmen | 151 | 263 | 1,74 | 3,32 % |
 | Einträge im Berufsregister | 4 226 | 7 094 | 1,68 | 3,09 % |
-| Einheiten im Berufsregister | 3 855 | 6 184 | 1,6 | 2,82 % |
+| Einheiten im Berufsregister | 3 855 | 6 183 | 1,6 | 2,82 % |
 <!-- TABELLEN:ENDE -->
 
 Lesehilfe: «Buch» ist die Zahl der Einträge im Band, «Nenner» der Wert aus BERNHIST für das Bandjahr (siehe

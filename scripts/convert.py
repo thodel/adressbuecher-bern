@@ -91,13 +91,20 @@ SECTIONS = {
     "1903": [("einwohner", 145, 417), ("berufe", 421, 532)],  # am 16.12.2026 nachgelesen; Inseratenblätter 223–238, 351–366
     "1904": [("einwohner", 145, 423), ("berufe", 427, 540)],  # am 16.12.2026 nachgelesen; Inseratenblätter 209–216, 281–288, 353–360
     "1905": [("einwohner", 149, 425), ("berufe", 429, 551)],  # am 16.12.2026 nachgelesen; Inseratenblätter 225–232, 297–304, 369–376, 491–498
+    "1908": [("einwohner", 165, 402), ("berufe", 407, 536)],  # am 16.12.2026 nachgelesen
+    "1909": [("einwohner", 157, 436), ("berufe", 441, 582)],  # am 16.12.2026 nachgelesen
+    "1910": [("einwohner", 163, 433), ("berufe", 437, 580)],  # am 16.12.2026 nachgelesen
+    "1911": [("einwohner", 179, 478), ("berufe", 487, 637)],  # am 16.12.2026 nachgelesen
+    "1912": [("einwohner", 177, 491), ("berufe", 505, 648)],  # am 16.12.2026 nachgelesen
+    "1914": [("einwohner", 173, 511), ("berufe", 525, 672)],  # am 16.12.2026 nachgelesen
     "1883": [("einwohner", 83, 192), ("berufe", 193, 246)],
     "1900": [("einwohner", 142, 385), ("berufe", 386, 491)],
 }
 
 # Beilagen mit eigener Seitenzählung mitten im Verzeichnis, die mehr als MIN_ENTRIES Zeilen haben («Gesellschaft für
 # Arbeitersäle & Kaffeehallen»); am Bild geprüft
-SKIP_PAGES = {"1902": {229}, "1903": {231}, "1904": {214, 216}, "1905": {230}}
+SKIP_PAGES = {"1902": {229}, "1903": {231}, "1904": {214, 216}, "1905": {230},
+              "1908": {495, 497}, "1911": {309}, "1912": {603, 606}, "1914": {329, 629}}
 
 MIN_ENTRIES = 10  # weniger Einträge auf einer Seite: Inserat oder Zwischenseite
 MIN_ENTRIES_GEMINI = 3

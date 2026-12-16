@@ -44,9 +44,9 @@ band,jahr,gruppe,zaehler,zaehler_was,nenner,nenner_art,nenner_herleitung,quote_p
 1900,1900,1. Sektor,221,Personen nach erster Berufsangabe,514,geschätzt,geschätzte Erwerbstätige mal Anteil des 1. Sektors 1910,43.0,Nenner mit der Struktur von 1910
 1900,1900,2. Sektor,5156,Personen nach erster Berufsangabe,13143,geschätzt,geschätzte Erwerbstätige mal Anteil des 2. Sektors 1910,39.2,Nenner mit der Struktur von 1910
 1900,1900,3. Sektor,6675,Personen nach erster Berufsangabe,13158,geschätzt,geschätzte Erwerbstätige mal Anteil des 3. Sektors 1910,50.7,Nenner mit der Struktur von 1910
-1900,1900,Berufsregister: Einheiten,6184,verschiedene Namen mit Adresse im Berufsregister,8068,geschätzt,"Bevölkerung mal Anteil der Selbständigen, zwischen 1856 und 1930 interpoliert",76.6,eine Einheit kann in mehreren Rubriken stehen
+1900,1900,Berufsregister: Einheiten,6183,verschiedene Namen mit Adresse im Berufsregister,8068,geschätzt,"Bevölkerung mal Anteil der Selbständigen, zwischen 1856 und 1930 interpoliert",76.6,eine Einheit kann in mehreren Rubriken stehen
 1900,1900,Berufsregister: im Einwohnerverzeichnis wiedergefunden,6260,gleicher Name mit gleicher Adresse oder gleichem ersten Buchstaben des Vornamens,7087,direkt,Einträge im Berufsregister ohne Verweise,88.3,grosszügig: häufige Namen treffen auch Fremde
-1900,1900,Berufsregister: mit gleicher Adresse wiedergefunden,2860,"gleicher Name, gleiche Strasse und Hausnummer",7087,direkt,Einträge im Berufsregister ohne Verweise,40.4,streng: Geschäfts- und Wohnadresse weichen oft ab
+1900,1900,Berufsregister: mit gleicher Adresse wiedergefunden,2861,"gleicher Name, gleiche Strasse und Hausnummer",7087,direkt,Einträge im Berufsregister ohne Verweise,40.4,streng: Geschäfts- und Wohnadresse weichen oft ab
 1900,1900,Ärzte (Beruf nennt «Arzt»),83,"erste Berufsangabe mit «Arzt», ohne Zahn- und Tierärzte",103,interpoliert,"Zahl der Ärzte 1856 und 1910, linear",80.4,
 1900,1900,Ärzte (dazu Titel «Dr. med.»),121,"wie oben, dazu alle mit «med.» im Titel",103,interpoliert,"Zahl der Ärzte 1856 und 1910, linear",117.2,"mit Professoren, Beamten und Assistenten"
 1900,1900,"Ärzte (dazu Titel «Dr. med.», gegen Ärztedichte)",121,wie oben,92,geschätzt,"Bevölkerung mal Ärztedichte, zwischen 1856 und 1910 interpoliert",131.4,
@@ -55,7 +55,7 @@ band,jahr,gruppe,zaehler,zaehler_was,nenner,nenner_art,nenner_herleitung,quote_p
 1900,1900,Lehrer und Lehrerinnen (Primarschule genannt),143,"«Primarlehrer», «Oberlehrer» oder eine Primarschule der Stadt genannt",149,geschätzt,"Lehrer und Lehrerinnen 1895 (öffentliche Schulen, mehrheitlich Primarstufe), mit der Bevölkerung auf das Bandjahr umgerechnet",96.3,Untergrenze
 1900,1900,Lehrer und Lehrerinnen (ohne Fach- und höhere Schulen),219,dazu «Lehrer(in)» ohne nähere Angabe,149,geschätzt,"Lehrer und Lehrerinnen 1895 (öffentliche Schulen, mehrheitlich Primarstufe), mit der Bevölkerung auf das Bandjahr umgerechnet",147.4,enthält Privatschulen; Nenner meint nur die Primarschule
 1900,1900,Lehrer und Lehrerinnen (alle),462,jede Angabe mit «Lehrer(in)»,,,,,kein passender Nenner
-1900,1900,Spezereihandlungen (Rubrik im Berufsregister),215,Rubriken mit «Spezerei»,243,geschätzt,"Spezerei- und Kolonialwarengeschäfte 1901, mit der Bevölkerung auf das Bandjahr umgerechnet",88.5,
+1900,1900,Spezereihandlungen (Rubrik im Berufsregister),214,Rubriken mit «Spezerei»,243,geschätzt,"Spezerei- und Kolonialwarengeschäfte 1901, mit der Bevölkerung auf das Bandjahr umgerechnet",88.1,
 1900,1900,Spezereihandlungen (Einwohnerverzeichnis),155,"Angabe mit «Spezerei», «Spezierer», «Kolonial»",243,geschätzt,"Spezerei- und Kolonialwarengeschäfte 1901, mit der Bevölkerung auf das Bandjahr umgerechnet",63.8,
 1900,1900,Dienstboten,24,"Magd, Knecht, Köchin, Diener, Haushälterin",7346,geschätzt,Bevölkerung mal Anteil der Dienstboten 1856 (der Wert von 1910 ist anders abgegrenzt),0.3,
 1900,1900,Taglöhner und Handlanger,14,"«Taglöhner», «Handlanger»",4055,geschätzt,Bevölkerung mal Anteil der Taglöhner 1856 (kein späterer Wert),0.3,

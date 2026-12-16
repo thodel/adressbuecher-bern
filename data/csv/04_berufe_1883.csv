@@ -87,20 +87,20 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-194-045,1883,194,berufe,45,45,person,,0,Schmid,,,,R,,,,"Architekten, Baumeister und Bauunternehmer.",,,1,,"Matte, Gerberg",30,,"Architekten, Baumeister und Bauunternehmer.","qwen3.8-27b, Bild 2x",high,,"Schmid, R., Matte, Gerberg. 30",Bern,
 1883-berufe-194-046,1883,194,berufe,46,46,firma,,0,Schneider,,,,Friedr,,,,"Architekten, Baumeister und Bauunternehmer.",,,1,,Gesellschaftsstr,9,,"Architekten, Baumeister und Bauunternehmer.","qwen3.8-27b, Bild 2x",high,,"Schneider, Friedr., Gesellschaftsstr. 9",Bern,
 1883-berufe-194-047,1883,194,berufe,47,47,firma,,0,Schneider & Hodler,,,,,,,,Bauleitung d. Inselspitals,,,1,,Gesellschaftsstr,9,,"Architekten, Baumeister und Bauunternehmer.","qwen3.8-27b, Bild 2x",high,,"Schneider & Hodler, Bauleitung d. Inselspitals, Gesellschaftsstr. 9",Bern,dehyphen
-1883-berufe-194-048,1883,194,berufe,48,48,person,,0,Stämpfli,,,,C,,,,Bäcker.,,,1,,Metzgerg,47,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Stämpfli, C., Metzgerg. 47",Bern,
-1883-berufe-194-049,1883,194,berufe,49,49,person,,0,Stempowsky,,,,Fr,,,,Adjunkt d. Kantonsbaumeisters,,,1,,Lagerweg,3,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Stempowsky, Fr., Adjunkt d. Kantonsbaumeisters, Lagerweg 3",Bern,dehyphen
-1883-berufe-194-050,1883,194,berufe,50,50,person,,0,Stettler,,Fischer,,,,,,Bäcker.,,,1,,Amthausg,19/21,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Stettler-Fischer, Amthausg. 19/21",Bern,
-1883-berufe-194-051,1883,194,berufe,51,51,person,,0,Straub,,,,Steph,,,,Bäcker.,,,1,,Altenbergstr,120,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Straub, Steph., Altenbergstr. 120",Bern,
-1883-berufe-194-052,1883,194,berufe,52,52,person,,0,Streit,,,,G,,,,Bäcker.,,,1,,"Stadtbaustr., Zähringerstr",3,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Streit, G., Stadtbaustr., Zähringerstr. 3",Bern,
-1883-berufe-194-053,1883,194,berufe,53,53,person,,0,Strüver,,Perret,,Aug,,,,techn. Bureau,,,1,,Neueng,9,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Strüver-Perret, Aug., techn. Bureau, Neueng. 9",Bern,korr_strasse
-1883-berufe-194-054,1883,194,berufe,54,54,person,,0,Studer,,,,F,,,,Bäcker.,,,1,,Längg,22,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Studer, F., Längg. 22",Bern,
-1883-berufe-194-055,1883,194,berufe,55,55,person,,0,v. Stürler,,,,L,,,,Bäcker.,,,1,,Längg,14,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"v. Stürler, L., Längg. 14",Bern,
-1883-berufe-194-056,1883,194,berufe,56,56,person,,0,Tièche,,Frei,,Ad,,,,Bäcker.,,,1,,Effingerstr,49,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Tièche-Frei, Ad., Effingerstr. 49",Bern,
-1883-berufe-194-057,1883,194,berufe,57,57,person,,0,Ulmi,,,,K,,,,Bäcker.,,,1,,Inselg,4,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Ulmi, K., Inselg. 4",Bern,
-1883-berufe-194-058,1883,194,berufe,58,58,person,,0,Wäber,,,,Karl,,,,Bäcker.,,,1,,Laupenstr,8,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Wäber, Karl, Laupenstr. 8",Bern,
-1883-berufe-194-059,1883,194,berufe,59,59,person,,0,Wäber,,Klober,,Em,,,,Bäcker.,,,1,,"Längg., Hallerstr",5,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Wäber-Klober, Em., Längg., Hallerstr. 5",Bern,
-1883-berufe-194-060,1883,194,berufe,60,60,person,,0,Welti,,,,E. Paul,,,,Bäcker.,,,1,,Neueng,18,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Welti, E. Paul, Neueng. 18",Bern,korr_strasse
-1883-berufe-194-061,1883,194,berufe,61,61,person,,0,Wirth,,,,Joh. Jak,,,,Bäcker.,,,1,,Stadtbachstr,26,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Wirth, Joh. Jak., Stadtbachstr. 26",Bern,
+1883-berufe-194-048,1883,194,berufe,48,48,person,,0,Stämpfli,,,,C,,,,"Architekten, Baumeister und Bauunternehmer",,,1,,Metzgerg,47,,"Architekten, Baumeister und Bauunternehmer.","qwen3.8-27b, Bild 2x",high,,"Stämpfli, C., Metzgerg. 47",Bern,korr_rubrik
+1883-berufe-194-049,1883,194,berufe,49,49,person,,0,Stempowsky,,,,Fr,,,,Adjunkt d. Kantonsbaumeisters,,,1,,Lagerweg,3,,"Architekten, Baumeister und Bauunternehmer.","qwen3.8-27b, Bild 2x",high,,"Stempowsky, Fr., Adjunkt d. Kantonsbaumeisters, Lagerweg 3",Bern,dehyphen;korr_rubrik
+1883-berufe-194-050,1883,194,berufe,50,50,person,,0,Stettler,,Fischer,,,,,,"Architekten, Baumeister und Bauunternehmer",,,1,,Amthausg,19/21,,"Architekten, Baumeister und Bauunternehmer.","qwen3.8-27b, Bild 2x",high,,"Stettler-Fischer, Amthausg. 19/21",Bern,korr_rubrik
+1883-berufe-194-051,1883,194,berufe,51,51,person,,0,Straub,,,,Steph,,,,"Architekten, Baumeister und Bauunternehmer",,,1,,Altenbergstr,120,,"Architekten, Baumeister und Bauunternehmer.","qwen3.8-27b, Bild 2x",high,,"Straub, Steph., Altenbergstr. 120",Bern,korr_rubrik
+1883-berufe-194-052,1883,194,berufe,52,52,person,,0,Streit,,,,G,,,,"Architekten, Baumeister und Bauunternehmer",,,1,,"Stadtbaustr., Zähringerstr",3,,"Architekten, Baumeister und Bauunternehmer.","qwen3.8-27b, Bild 2x",high,,"Streit, G., Stadtbaustr., Zähringerstr. 3",Bern,korr_rubrik
+1883-berufe-194-053,1883,194,berufe,53,53,person,,0,Strüver,,Perret,,Aug,,,,techn. Bureau,,,1,,Neueng,9,,"Architekten, Baumeister und Bauunternehmer.","qwen3.8-27b, Bild 2x",high,,"Strüver-Perret, Aug., techn. Bureau, Neueng. 9",Bern,korr_strasse;korr_rubrik
+1883-berufe-194-054,1883,194,berufe,54,54,person,,0,Studer,,,,F,,,,"Architekten, Baumeister und Bauunternehmer",,,1,,Längg,22,,"Architekten, Baumeister und Bauunternehmer.","qwen3.8-27b, Bild 2x",high,,"Studer, F., Längg. 22",Bern,korr_rubrik
+1883-berufe-194-055,1883,194,berufe,55,55,person,,0,v. Stürler,,,,L,,,,"Architekten, Baumeister und Bauunternehmer",,,1,,Längg,14,,"Architekten, Baumeister und Bauunternehmer.","qwen3.8-27b, Bild 2x",high,,"v. Stürler, L., Längg. 14",Bern,korr_rubrik
+1883-berufe-194-056,1883,194,berufe,56,56,person,,0,Tièche,,Frei,,Ad,,,,"Architekten, Baumeister und Bauunternehmer",,,1,,Effingerstr,49,,"Architekten, Baumeister und Bauunternehmer.","qwen3.8-27b, Bild 2x",high,,"Tièche-Frei, Ad., Effingerstr. 49",Bern,korr_rubrik
+1883-berufe-194-057,1883,194,berufe,57,57,person,,0,Ulmi,,,,K,,,,"Architekten, Baumeister und Bauunternehmer",,,1,,Inselg,4,,"Architekten, Baumeister und Bauunternehmer.","qwen3.8-27b, Bild 2x",high,,"Ulmi, K., Inselg. 4",Bern,korr_rubrik
+1883-berufe-194-058,1883,194,berufe,58,58,person,,0,Wäber,,,,Karl,,,,"Architekten, Baumeister und Bauunternehmer",,,1,,Laupenstr,8,,"Architekten, Baumeister und Bauunternehmer.","qwen3.8-27b, Bild 2x",high,,"Wäber, Karl, Laupenstr. 8",Bern,korr_rubrik
+1883-berufe-194-059,1883,194,berufe,59,59,person,,0,Wäber,,Klober,,Em,,,,"Architekten, Baumeister und Bauunternehmer",,,1,,"Längg., Hallerstr",5,,"Architekten, Baumeister und Bauunternehmer.","qwen3.8-27b, Bild 2x",high,,"Wäber-Klober, Em., Längg., Hallerstr. 5",Bern,korr_rubrik
+1883-berufe-194-060,1883,194,berufe,60,60,person,,0,Welti,,,,E. Paul,,,,"Architekten, Baumeister und Bauunternehmer",,,1,,Neueng,18,,"Architekten, Baumeister und Bauunternehmer.","qwen3.8-27b, Bild 2x",high,,"Welti, E. Paul, Neueng. 18",Bern,korr_strasse;korr_rubrik
+1883-berufe-194-061,1883,194,berufe,61,61,person,,0,Wirth,,,,Joh. Jak,,,,"Architekten, Baumeister und Bauunternehmer",,,1,,Stadtbachstr,26,,"Architekten, Baumeister und Bauunternehmer.","qwen3.8-27b, Bild 2x",high,,"Wirth, Joh. Jak., Stadtbachstr. 26",Bern,korr_rubrik
 1883-berufe-194-062,1883,194,berufe,62,62,person,,0,Brägger,,,,Jos,,,,Asphaltleger.,,,1,,Neubrückstr,14,,Asphaltleger.,"qwen3.8-27b, Bild 2x",high,,"Brägger, Jos. (Nachf. v. Herm. Peyer), Neubrückstr. 14",Bern,
 1883-berufe-194-063,1883,194,berufe,63,63,person,,0,v. Gonten,,,,J,,,,Asphaltleger.,,,1,,Stalden,38,,Asphaltleger.,"qwen3.8-27b, Bild 2x",high,,"v. Gonten, J., Stalden 38",Bern,
 1883-berufe-194-064,1883,194,berufe,64,64,person,,0,v. Gonten,,,,S,,,,Asphaltleger.,,,1,,Stalden,18,,Asphaltleger.,"qwen3.8-27b, Bild 2x",high,,"v. Gonten, S., Stalden 18",Bern,
@@ -501,10 +501,10 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-200-028,1883,200,berufe,28,28,person,,0,Brunner,,,,,,Wittwe,,,,,1,,Aarziele,8,,Calandreuses.,"qwen3.8-27b, Bild 2x",high,,"Brunner, Wittwe, Aarziele 8",Bern,
 1883-berufe-200-029,1883,200,berufe,29,29,person,,0,Buri,,Stettler,,,,Frau,,,,,1,,Marktg,50,,Calandreuses.,"qwen3.8-27b, Bild 2x",medium,,"Buri-Stettler, Frau, Marktg. 50",Bern,surname_split
 1883-berufe-200-030,1883,200,berufe,30,30,person,,0,Geiser,,,,,,Frau,,,,,1,,Brunng,60,,Calandreuses.,"qwen3.8-27b, Bild 2x",high,,"Geiser, Frau, Brunng. 60",Bern,korr_leerzeichen
-1883-berufe-200-031,1883,200,berufe,31,31,person,,0,Lehmann,,,,,,Wittwe,,,,,1,,Aarbergerg,46,,Chirurgen.,"qwen3.8-27b, Bild 2x",high,,"Lehmann, Wittwe, Aarbergerg. 46",Bern,korr_leerzeichen
-1883-berufe-200-032,1883,200,berufe,32,32,person,,0,Steiger,,,,E,,Frau,,,,,1,,"Lgg., Muesmattstr",38,,Chirurgen.,"qwen3.8-27b, Bild 2x",high,,"Steiger, Frau E., Lgg., Muesmattstr. 38",Bern,
-1883-berufe-200-033,1883,200,berufe,33,33,person,,0,Tobler,,,,,,Wittwe,,,,,1,,Bubenbergsrain,7,,Chirurgen.,"qwen3.8-27b, Bild 2x",high,,"Tobler, Wittwe, Bubenbergsrain 7",Bern,
-1883-berufe-200-034,1883,200,berufe,34,34,person,,0,Wermuth,,,,,,Frau,,,,,1,,Muesmattstr,37,,Chirurgen.,"qwen3.8-27b, Bild 2x",high,,"Wermuth, Frau, Muesmattstr. 37",Bern,
+1883-berufe-200-031,1883,200,berufe,31,31,person,,0,Lehmann,,,,,,Wittwe,,,,,1,,Aarbergerg,46,,Calandreuses.,"qwen3.8-27b, Bild 2x",high,,"Lehmann, Wittwe, Aarbergerg. 46",Bern,korr_leerzeichen;korr_rubrik
+1883-berufe-200-032,1883,200,berufe,32,32,person,,0,Steiger,,,,E,,Frau,,,,,1,,"Lgg., Muesmattstr",38,,Calandreuses.,"qwen3.8-27b, Bild 2x",high,,"Steiger, Frau E., Lgg., Muesmattstr. 38",Bern,korr_rubrik
+1883-berufe-200-033,1883,200,berufe,33,33,person,,0,Tobler,,,,,,Wittwe,,,,,1,,Bubenbergsrain,7,,Calandreuses.,"qwen3.8-27b, Bild 2x",high,,"Tobler, Wittwe, Bubenbergsrain 7",Bern,korr_rubrik
+1883-berufe-200-034,1883,200,berufe,34,34,person,,0,Wermuth,,,,,,Frau,,,,,1,,Muesmattstr,37,,Calandreuses.,"qwen3.8-27b, Bild 2x",high,,"Wermuth, Frau, Muesmattstr. 37",Bern,korr_rubrik
 1883-berufe-200-035,1883,200,berufe,35,35,person,,0,Kraft,,Haller,,F,,,,,,,1,,Postg,14,,Cartonschachtelfabrikation.,"qwen3.8-27b, Bild 2x",medium,,"Kraft-Haller, F., Postg. 14",Bern,surname_split
 1883-berufe-200-036,1883,200,berufe,36,36,person,,0,Giobbe,,,,,,Wittwe,,,,,1,,Schauplatzg,25,,Carton-pierre-Ornamente.,"qwen3.8-27b, Bild 2x",high,,"Giobbe, Wittwe, Schauplatzg. 25",Bern,
 1883-berufe-200-037,1883,200,berufe,37,37,person,,0,Laurenti,,Kähr,,Anselm,,,,,,,1,,"Stadtbach, Kanonenweg",1,,Carton-pierre-Ornamente.,"qwen3.8-27b, Bild 2x",medium,,"Laurenti-Kähr, Anselm, Stadtbach, Kanonenweg 1",Bern,surname_split;korr_strasse
@@ -775,12 +775,12 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-204-024,1883,204,berufe,24,24,person,,0,Lauterburg,,,,G,,,,Spec.: Haus- u. Küchengeräthe,,,1,,Marktgasse,50,,Eisen- und Metallgusswaarenhändler.,"qwen3.8-27b, Bild 2x",high,,"Lauterburg, G., Marktgasse 50 (Spec.: Haus- u. Küchengeräthe)",Bern,
 1883-berufe-204-025,1883,204,berufe,25,25,person,,0,Meyer,,,,Joseph,,,,,,,1,,Marktgasse,34,,Eisen- und Metallgusswaarenhändler.,"qwen3.8-27b, Bild 2x",high,,"Meyer, Joseph, Marktgasse 34",Bern,
 1883-berufe-204-026,1883,204,berufe,26,26,firma,,0,Meyer,,,,,,,,,,,1,,Kramg,60,,Eisen- und Metallgusswaarenhändler.,"qwen3.8-27b, Bild 2x",high,,"Meyer & Tritschler (L. Meyer & Jos. Tritschler), Kramg. 60",Bern,
-1883-berufe-204-027,1883,204,berufe,27,27,firma,,0,Meyer,,,,,,,,,,,1,,Aarbergerg,56,,Farbwaarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Meyer & Widmer, Aarbergerg. 56",Bern,korr_leerzeichen
-1883-berufe-204-028,1883,204,berufe,28,28,firma,,0,Rogg,,,,,,,,,,,1,,Aarbergerg,32,,Farbwaarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Rogg & Sahli, Aarbergerg. 32",Bern,korr_leerzeichen
-1883-berufe-204-029,1883,204,berufe,29,29,firma,,0,Schmid,,,,,,,,,,,1,,Marktg,1,,Farbwaarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schmid, Beringer & Comp., Marktg. 1",Bern,
-1883-berufe-204-030,1883,204,berufe,30,30,firma,,0,Schürch,,,,,,,,"en gros, Spezialität f. Bauten, Gartenmöbel, Bettstellen, Oefen u. Kamine, Kochherde etc.",,,1,,Zeughausg,16,,Farbwaarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schürch & Bähler (en gros), Spezialität f. Bauten, Gartenmöbel, Bettstellen, Oefen u. Kamine, Kochherde etc., Zeughausg. 16",Bern,
-1883-berufe-204-031,1883,204,berufe,31,31,person,,0,Techn. Bureau u. Maschinenhandlung,,,,,,,,Façon- u. Handeisen,,,1,,am Stadtbach,,,Farbwaarenhandlungen.,"qwen3.8-27b, Bild 2x",medium,,"Techn. Bureau u. Maschinenhandlung, Façon- u. Handeisen, vorm. E. Pümpin & Comp., am Stadtbach",Bern,street_rare
-1883-berufe-204-032,1883,204,berufe,32,32,person,,0,Zbinden,,,,,,,,,,,1,,Marktgasse,65,,Farbwaarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Zbinden, Marktgasse 65",Bern,
+1883-berufe-204-027,1883,204,berufe,27,27,firma,,0,Meyer,,,,,,,,,,,1,,Aarbergerg,56,,Eisen- und Metallgusswaarenhändler.,"qwen3.8-27b, Bild 2x",high,,"Meyer & Widmer, Aarbergerg. 56",Bern,korr_leerzeichen;korr_rubrik
+1883-berufe-204-028,1883,204,berufe,28,28,firma,,0,Rogg,,,,,,,,,,,1,,Aarbergerg,32,,Eisen- und Metallgusswaarenhändler.,"qwen3.8-27b, Bild 2x",high,,"Rogg & Sahli, Aarbergerg. 32",Bern,korr_leerzeichen;korr_rubrik
+1883-berufe-204-029,1883,204,berufe,29,29,firma,,0,Schmid,,,,,,,,,,,1,,Marktg,1,,Eisen- und Metallgusswaarenhändler.,"qwen3.8-27b, Bild 2x",high,,"Schmid, Beringer & Comp., Marktg. 1",Bern,korr_rubrik
+1883-berufe-204-030,1883,204,berufe,30,30,firma,,0,Schürch,,,,,,,,Eisen- und Metallgusswaarenhändler,,,1,,Zeughausg,16,,Eisen- und Metallgusswaarenhändler.,"qwen3.8-27b, Bild 2x",high,,"Schürch & Bähler (en gros), Spezialität f. Bauten, Gartenmöbel, Bettstellen, Oefen u. Kamine, Kochherde etc., Zeughausg. 16",Bern,korr_rubrik
+1883-berufe-204-031,1883,204,berufe,31,31,person,,0,Techn. Bureau u. Maschinenhandlung,,,,,,,,Façon- u. Handeisen,,,1,,am Stadtbach,,,Eisen- und Metallgusswaarenhändler.,"qwen3.8-27b, Bild 2x",medium,,"Techn. Bureau u. Maschinenhandlung, Façon- u. Handeisen, vorm. E. Pümpin & Comp., am Stadtbach",Bern,street_rare;korr_rubrik
+1883-berufe-204-032,1883,204,berufe,32,32,person,,0,Zbinden,,,,,,,,,,,1,,Marktgasse,65,,Eisen- und Metallgusswaarenhändler.,"qwen3.8-27b, Bild 2x",high,,"Zbinden, Marktgasse 65",Bern,korr_rubrik
 1883-berufe-204-033,1883,204,berufe,33,33,person,,0,Blau,,,,,,,,,,,1,,Schauplatzg,5,,Eisenmöbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Blau, Schauplatzg. 5",Bern,
 1883-berufe-204-034,1883,204,berufe,34,34,person,,0,Christen,,,,A. G,,,,,,,1,,Marktg,30,,Eisenmöbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Christen, A. G., Marktg. 30",Bern,
 1883-berufe-204-035,1883,204,berufe,35,35,person,,0,Joho,,,,,,,,,,,1,,Zeughausg,20,,Eisenmöbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Joho, Zeughausg. 20",Bern,
@@ -881,20 +881,20 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-206-046,1883,206,berufe,46,46,person,,0,Sauberli,,,,F,,,,,,,1,,Zeughausg,6,,Gärtner.,"qwen3.8-27b, Bild 2x",high,,"Sauberli, F., Zeughausg. 6",Bern,
 1883-berufe-206-047,1883,206,berufe,47,47,person,,0,Schenk,,,,Friedr,,,,,,,1,,Schosshalde,44,,Gärtner.,"qwen3.8-27b, Bild 2x",high,,"Schenk, Friedr., Schosshalde 44",Bern,
 1883-berufe-206-048,1883,206,berufe,48,48,person,,0,Schindler,,,,Friedr,,,,,,,1,,"Breitenr., Turnw",7,,Gärtner.,"qwen3.8-27b, Bild 2x",high,,"Schindler, Friedr., Breitenr., Turnw. 7",Bern,
-1883-berufe-206-049,1883,206,berufe,49,49,person,,0,Severin,,,,A. F,,,,,,,1,,im botan. Garten,,,Gerber.,"qwen3.8-27b, Bild 2x",medium,,"Severin, A. F., im botan. Garten",Bern,street_rare
-1883-berufe-206-050,1883,206,berufe,50,50,person,,0,Stettler,,,,S,,,,,,,1,,Länggasse,87,,Gerber.,"qwen3.8-27b, Bild 2x",high,,"Stettler, S., Länggasse 87",Bern,
-1883-berufe-206-051,1883,206,berufe,51,51,person,,0,Studer,,,,G,,,,,,,1,,"Längg., Vereinsweg",40,,Gerber.,"qwen3.8-27b, Bild 2x",high,,"Studer, G., Längg., Vereinsweg 40",Bern,
-1883-berufe-206-052,1883,206,berufe,52,52,person,,0,Tanner,,,,Johann,,,,,,,1,,Herrengasse,23,,Gerber.,"qwen3.8-27b, Bild 2x",high,,"Tanner, Johann, Herrengasse 23",Bern,
-1883-berufe-206-053,1883,206,berufe,53,53,person,,0,Türler,,,,Arthur,,,,,,,1,,Monbijou,4 a und 18,,Gerber.,"qwen3.8-27b, Bild 2x",high,,"Türler, Arthur, Monbijou 4 a und 18",Bern,
-1883-berufe-206-054,1883,206,berufe,54,54,person,,0,Urlandt,,,,E,,,,,,,1,,Hochfeldweg,9,,Gerber.,"qwen3.8-27b, Bild 2x",high,,"Urlandt, E., Hochfeldweg 9",Bern,
-1883-berufe-206-055,1883,206,berufe,55,55,person,,0,Vivian,,,,Joh,,,,,,,1,,Brunnhofstr,16,,Gerber.,"qwen3.8-27b, Bild 2x",high,,"Vivian, Joh., Brunnhofstr. 16",Bern,
-1883-berufe-206-056,1883,206,berufe,56,56,person,,0,Wächter,,,,K,,,,,,,1,,"Stadtbach, Terrassenw",6,,Gerber.,"qwen3.8-27b, Bild 2x",high,,"Wächter, K., Stadtbach, Terrassenw. 6",Bern,
-1883-berufe-206-057,1883,206,berufe,57,57,person,,0,Wenger,,,,Peter,,,,,,,1,,Bierhübeliweg,13,,Gerber.,"qwen3.8-27b, Bild 2x",high,,"Wenger, Peter, Bierhübeliweg 13",Bern,
-1883-berufe-206-058,1883,206,berufe,58,58,person,,0,Wey,,,,"L., Sohn",,,,,,,1,,im alten botan. Garten,,,Gerber.,"qwen3.8-27b, Bild 2x",medium,,"Wey, L., Sohn, im alten botan. Garten",Bern,street_rare
-1883-berufe-206-059,1883,206,berufe,59,59,person,,0,Wiedmer,,,,,,,,,,,1,,"Holligen, Federgasse",6,,Gerber.,"qwen3.8-27b, Bild 2x",high,,"Wiedmer, Holligen, Federgasse 6",Bern,
-1883-berufe-206-060,1883,206,berufe,60,60,person,,0,Wirz,,,,J. J,,,,,,,1,,"Matte, Badg",25,,Gerber.,"qwen3.8-27b, Bild 2x",high,,"Wirz, J. J., Matte, Badg. 25",Bern,
-1883-berufe-206-061,1883,206,berufe,61,61,person,,0,Zimmermann,,,,Moritz,,,,,,,1,,Joliette,,,Gerber.,"qwen3.8-27b, Bild 2x",medium,,"Zimmermann, Moritz, Joliette",Bern,street_rare
-1883-berufe-206-062,1883,206,berufe,62,62,person,,0,Zimmermann,,,,Gottfr,,,,,,,1,,Breitenrainstr,16,,Gerber.,"qwen3.8-27b, Bild 2x",high,,"Zimmermann, Gottfr., Breitenrainstr. 16",Bern,
+1883-berufe-206-049,1883,206,berufe,49,49,person,,0,Severin,,,,A. F,,,,,,,1,,im botan. Garten,,,Gärtner.,"qwen3.8-27b, Bild 2x",medium,,"Severin, A. F., im botan. Garten",Bern,street_rare;korr_rubrik
+1883-berufe-206-050,1883,206,berufe,50,50,person,,0,Stettler,,,,S,,,,,,,1,,Länggasse,87,,Gärtner.,"qwen3.8-27b, Bild 2x",high,,"Stettler, S., Länggasse 87",Bern,korr_rubrik
+1883-berufe-206-051,1883,206,berufe,51,51,person,,0,Studer,,,,G,,,,,,,1,,"Längg., Vereinsweg",40,,Gärtner.,"qwen3.8-27b, Bild 2x",high,,"Studer, G., Längg., Vereinsweg 40",Bern,korr_rubrik
+1883-berufe-206-052,1883,206,berufe,52,52,person,,0,Tanner,,,,Johann,,,,,,,1,,Herrengasse,23,,Gärtner.,"qwen3.8-27b, Bild 2x",high,,"Tanner, Johann, Herrengasse 23",Bern,korr_rubrik
+1883-berufe-206-053,1883,206,berufe,53,53,person,,0,Türler,,,,Arthur,,,,,,,1,,Monbijou,4 a und 18,,Gärtner.,"qwen3.8-27b, Bild 2x",high,,"Türler, Arthur, Monbijou 4 a und 18",Bern,korr_rubrik
+1883-berufe-206-054,1883,206,berufe,54,54,person,,0,Urlandt,,,,E,,,,,,,1,,Hochfeldweg,9,,Gärtner.,"qwen3.8-27b, Bild 2x",high,,"Urlandt, E., Hochfeldweg 9",Bern,korr_rubrik
+1883-berufe-206-055,1883,206,berufe,55,55,person,,0,Vivian,,,,Joh,,,,,,,1,,Brunnhofstr,16,,Gärtner.,"qwen3.8-27b, Bild 2x",high,,"Vivian, Joh., Brunnhofstr. 16",Bern,korr_rubrik
+1883-berufe-206-056,1883,206,berufe,56,56,person,,0,Wächter,,,,K,,,,,,,1,,"Stadtbach, Terrassenw",6,,Gärtner.,"qwen3.8-27b, Bild 2x",high,,"Wächter, K., Stadtbach, Terrassenw. 6",Bern,korr_rubrik
+1883-berufe-206-057,1883,206,berufe,57,57,person,,0,Wenger,,,,Peter,,,,,,,1,,Bierhübeliweg,13,,Gärtner.,"qwen3.8-27b, Bild 2x",high,,"Wenger, Peter, Bierhübeliweg 13",Bern,korr_rubrik
+1883-berufe-206-058,1883,206,berufe,58,58,person,,0,Wey,,,,"L., Sohn",,,,,,,1,,im alten botan. Garten,,,Gärtner.,"qwen3.8-27b, Bild 2x",medium,,"Wey, L., Sohn, im alten botan. Garten",Bern,street_rare;korr_rubrik
+1883-berufe-206-059,1883,206,berufe,59,59,person,,0,Wiedmer,,,,,,,,,,,1,,"Holligen, Federgasse",6,,Gärtner.,"qwen3.8-27b, Bild 2x",high,,"Wiedmer, Holligen, Federgasse 6",Bern,korr_rubrik
+1883-berufe-206-060,1883,206,berufe,60,60,person,,0,Wirz,,,,J. J,,,,,,,1,,"Matte, Badg",25,,Gärtner.,"qwen3.8-27b, Bild 2x",high,,"Wirz, J. J., Matte, Badg. 25",Bern,korr_rubrik
+1883-berufe-206-061,1883,206,berufe,61,61,person,,0,Zimmermann,,,,Moritz,,,,,,,1,,Joliette,,,Gärtner.,"qwen3.8-27b, Bild 2x",medium,,"Zimmermann, Moritz, Joliette",Bern,street_rare;korr_rubrik
+1883-berufe-206-062,1883,206,berufe,62,62,person,,0,Zimmermann,,,,Gottfr,,,,,,,1,,Breitenrainstr,16,,Gärtner.,"qwen3.8-27b, Bild 2x",high,,"Zimmermann, Gottfr., Breitenrainstr. 16",Bern,korr_rubrik
 1883-berufe-206-063,1883,206,berufe,63,63,person,,0,Baumann,,Bondeli,,,,,,,,,1,,Geflügelmarkt an der Junkerngasse,,,Geflügelhandlungen.,"qwen3.8-27b, Bild 2x",medium,,"Baumann-Bondeli, Geflügelmarkt an der Junkerngasse",Bern,street_rare;korr_strasse
 1883-berufe-206-064,1883,206,berufe,64,64,person,,0,Ramseier,,,,Joh,,,,,,,1,,"Lorr., Jurastr",4,,Geflügelhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Ramseier, Joh., Lorr., Jurastr. 4",Bern,
 1883-berufe-206-065,1883,206,berufe,65,65,person,,0,Hermann,,,,,,,,,,,1,,Aarbergerg,45,,Gelbgiesser und Gürtler.,"qwen3.8-27b, Bild 2x",high,,"Hermann, Aarbergerg. 45",Bern,korr_strasse
@@ -1043,13 +1043,13 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-208-042,1883,208,berufe,42,42,person,,0,Gast,,,,Frz,,,,,,,1,,Spitalg,36,,"Goldschmiede, Gold- und Silberarbeiter.","qwen3.8-27b, Bild 2x",high,,"Gast, Frz., Spitalg. 36, gegen d. Garten",Bern,
 1883-berufe-208-043,1883,208,berufe,43,43,person,,0,Heller,,,,W. A,,Sohn,,,,,1,,Neuengasse,43,,"Goldschmiede, Gold- und Silberarbeiter.","qwen3.8-27b, Bild 2x",high,,"Heller, W. A., Sohn, Neuengasse 43",Bern,
 1883-berufe-208-044,1883,208,berufe,44,44,person,,0,Herzig,,,,A,,,,,,,1,,Waisenhauspl,17,,"Goldschmiede, Gold- und Silberarbeiter.","qwen3.8-27b, Bild 2x",high,,"Herzig, A., Waaghaus, Waisenhauspl. 17 (Wohnung: Aarbergerg. 35)",Bern,
-1883-berufe-208-045,1883,208,berufe,45,45,person,,0,Kohler,,,,Fr,,,,,,,1,,Kesslerg,15,,Gypser und Maler.,"qwen3.8-27b, Bild 2x",high,,"Kohler, Fr., Kesslerg. 15",Bern,
-1883-berufe-208-046,1883,208,berufe,46,46,person,,0,Pochon,,,,A,,,,,,,1,,Marktgasse,55,,Gypser und Maler.,"qwen3.8-27b, Bild 2x",high,,"Pochon, A., Marktgasse 55",Bern,
-1883-berufe-208-047,1883,208,berufe,47,47,person,,0,Petri,,,,Chr. Rud,,,,,,,1,,Spatlgasse,28,,Gypser und Maler.,"qwen3.8-27b, Bild 2x",medium,,"Petri, Chr. Rud., Spiatlgasse 28",Bern,street_rare
-1883-berufe-208-048,1883,208,berufe,48,48,person,,0,Röthlisberger,,,,J,,,,,,,1,,Waaghausg,8,,Gypser und Maler.,"qwen3.8-27b, Bild 2x",high,,"Röthlisberger, J., Waaghausg. 8",Bern,
-1883-berufe-208-049,1883,208,berufe,49,49,person,,0,Schmid,,,,Hrr,,,,,,,1,,Marktgasse,14,,Gypser und Maler.,"qwen3.8-27b, Bild 2x",high,,"Schmid, Hrr., Marktgasse 14",Bern,
-1883-berufe-208-050,1883,208,berufe,50,50,person,,0,Stöberl,,Furer,,A,,,,,,,1,,Bundesg,10,,Gypser und Maler.,"qwen3.8-27b, Bild 2x",high,,"Stöberl-Furer, A., Bundesg. 10",Bern,
-1883-berufe-208-051,1883,208,berufe,51,51,firma,,0,Widmer,,,,Jakob,,,,,,,1,,Magaz. : Eidg. Bank,,,Gypser und Maler.,"qwen3.8-27b, Bild 2x",medium,,"Widmer, Jakob (vorm. Rehfües), Magaz. : Eidg. Bank",Bern,street_rare
+1883-berufe-208-045,1883,208,berufe,45,45,person,,0,Kohler,,,,Fr,,,,,,,1,,Kesslerg,15,,"Goldschmiede, Gold- und Silberarbeiter.","qwen3.8-27b, Bild 2x",high,,"Kohler, Fr., Kesslerg. 15",Bern,korr_rubrik
+1883-berufe-208-046,1883,208,berufe,46,46,person,,0,Pochon,,,,A,,,,,,,1,,Marktgasse,55,,"Goldschmiede, Gold- und Silberarbeiter.","qwen3.8-27b, Bild 2x",high,,"Pochon, A., Marktgasse 55",Bern,korr_rubrik
+1883-berufe-208-047,1883,208,berufe,47,47,person,,0,Petri,,,,Chr. Rud,,,,,,,1,,Spatlgasse,28,,"Goldschmiede, Gold- und Silberarbeiter.","qwen3.8-27b, Bild 2x",medium,,"Petri, Chr. Rud., Spiatlgasse 28",Bern,street_rare;korr_rubrik
+1883-berufe-208-048,1883,208,berufe,48,48,person,,0,Röthlisberger,,,,J,,,,,,,1,,Waaghausg,8,,"Goldschmiede, Gold- und Silberarbeiter.","qwen3.8-27b, Bild 2x",high,,"Röthlisberger, J., Waaghausg. 8",Bern,korr_rubrik
+1883-berufe-208-049,1883,208,berufe,49,49,person,,0,Schmid,,,,Hrr,,,,,,,1,,Marktgasse,14,,"Goldschmiede, Gold- und Silberarbeiter.","qwen3.8-27b, Bild 2x",high,,"Schmid, Hrr., Marktgasse 14",Bern,korr_rubrik
+1883-berufe-208-050,1883,208,berufe,50,50,person,,0,Stöberl,,Furer,,A,,,,,,,1,,Bundesg,10,,"Goldschmiede, Gold- und Silberarbeiter.","qwen3.8-27b, Bild 2x",high,,"Stöberl-Furer, A., Bundesg. 10",Bern,korr_rubrik
+1883-berufe-208-051,1883,208,berufe,51,51,firma,,0,Widmer,,,,Jakob,,,,,,,1,,Magaz. : Eidg. Bank,,,"Goldschmiede, Gold- und Silberarbeiter.","qwen3.8-27b, Bild 2x",medium,,"Widmer, Jakob (vorm. Rehfües), Magaz. : Eidg. Bank",Bern,street_rare;korr_rubrik
 1883-berufe-208-053,1883,208,berufe,53,53,person,,0,Burger,,,,Ed,,,,,,,1,,Marktgasse,26,,Graveurs.,"qwen3.8-27b, Bild 2x",high,,"Burger, Ed., Marktgasse 26",Bern,
 1883-berufe-208-054,1883,208,berufe,54,54,person,,0,Durussel,,,,E,,,,für Medaillen,,,1,,Prägwerkstätte Sulgeneckstr,,,Graveurs.,"qwen3.8-27b, Bild 2x",medium,,"Durussel, E. (für Medaillen), Prägwerkstätte Sulgeneckstr.",Bern,street_rare
 1883-berufe-208-055,1883,208,berufe,55,55,person,,0,Flock,,,,Herm,,,,,,,1,,Marktg,37,,Graveurs.,"qwen3.8-27b, Bild 2x",high,,"Flock, Herm., Marktg. 37",Bern,
@@ -1197,7 +1197,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-210-047,1883,210,berufe,47,47,person,,0,Gertsch,,,,Ch,,,,,,,1,,Metzgerg,28,,"Hutmacher, Huthändler u. Hutriüster.","qwen3.8-27b, Bild 2x",high,,"Gertsch, Ch., Metzgerg. 28",Bern,
 1883-berufe-210-048,1883,210,berufe,48,48,firma,,0,Giger,,,,J. & Comp,,,,,,,1,,Spitalgasse,55,,"Hutmacher, Huthändler u. Hutriüster.","qwen3.8-27b, Bild 2x",high,,"Giger, J. & Comp., Spitalgasse 55",Bern,
 1883-berufe-210-049,1883,210,berufe,49,49,person,,0,Hachen,,Siegenthaler,,,,,,,,,1,,Waisenhauspl,4,,"Hutmacher, Huthändler u. Hutriüster.","qwen3.8-27b, Bild 2x",medium,,"Hachen-Siegenthaler, Waisenhauspl. 4",Bern,surname_split
-1883-berufe-210-050,1883,210,berufe,50,50,person,,0,Hofer,,,,J,,,,Hutriüster,,,1,,Altenberg,54,,"Hutmacher, Huthändler u. Hutriüster.","qwen3.8-27b, Bild 2x",high,,"Hofer, J., Hutriüster, Altenberg 54",Bern,
+1883-berufe-210-050,1883,210,berufe,50,50,person,,0,Hofer,,,,J,,,,Hutrüster,,,1,,Altenberg,54,,"Hutmacher, Huthändler u. Hutriüster.","qwen3.8-27b, Bild 2x",high,,"Hofer, J., Hutrüster, Altenberg 54",Bern,korr_wort
 1883-berufe-210-051,1883,210,berufe,51,51,person,,0,Jacquet,,,,,,,,,,,1,,Marktgasse,42,,"Hutmacher, Huthändler u. Hutriüster.","qwen3.8-27b, Bild 2x",high,,"Jacquet, Marktgasse 42",Bern,
 1883-berufe-210-052,1883,210,berufe,52,52,person,,0,Kindler,,,,El,,,,,,,1,,Aarbergerg,44,,"Hutmacher, Huthändler u. Hutriüster.","qwen3.8-27b, Bild 2x",high,,"Kindler, El., Aarbergerg. 44",Bern,
 1883-berufe-210-053,1883,210,berufe,53,53,firma,,0,Küpfer,,,,Karl,,,,Fabrik. v. Hüten,,,1,,Marktgasse,63,,"Hutmacher, Huthändler u. Hutriüster.","qwen3.8-27b, Bild 2x",high,,"Küpfer, Karl, Fabrik. v. Hüten, Marktgasse 63",Bern,dehyphen
@@ -1268,11 +1268,11 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-211-040,1883,211,berufe,40,40,person,,0,Studer,,,,Hans,,,,,,,1,,Länggasse,20,,Ingenieure.,"qwen3.8-27b, Bild 2x",high,,"Studer, Hans, Länggasse 20",Bern,
 1883-berufe-211-041,1883,211,berufe,41,41,person,,0,Stückelberger,,,,Emil,,,,,,,1,,"Länggasse, Zähringerstrasse",24,,Ingenieure.,"qwen3.8-27b, Bild 2x",high,,"Stückelberger, Emil, Länggasse, Zähringerstrasse 24",Bern,dehyphen
 1883-berufe-211-042,1883,211,berufe,42,42,person,,0,Thormann,,Wurstemberger,,G,,,,,,,1,,Schosshalde,30,,Ingenieure.,"qwen3.8-27b, Bild 2x",medium,,"Thormann-Wurstemberger, G., Schosshalde 30",Bern,dehyphen;surname_split
-1883-berufe-211-043,1883,211,berufe,43,43,person,,0,Tscharner,,,,Simeon,,,,,,,1,,Villette,41,,Kaminfeger.,"qwen3.8-27b, Bild 2x",high,,"Tscharner, Simeon, Villette 41",Bern,
-1883-berufe-211-044,1883,211,berufe,44,44,person,,0,Tschiemer,,,,Johann,,,,,,,1,,Hallerstr,22,,Kaminfeger.,"qwen3.8-27b, Bild 2x",high,,"Tschiemer, Johann, Hallerstr. 22",Bern,
-1883-berufe-211-045,1883,211,berufe,45,45,person,,0,Weiss,,,,Alb. Fr,,,,,,,1,,Kramg,35,,Kaminfeger.,"qwen3.8-27b, Bild 2x",high,,"Weiss, Alb. Fr., Kramg. 35",Bern,
-1883-berufe-211-046,1883,211,berufe,46,46,person,,0,Wurstemberger,,v. Tavel,,,,,,,,,1,,Aarzierlain,,,Kaminfeger.,"qwen3.8-27b, Bild 2x",medium,,"Wurstemberger-v. Tavel, Aarzierlain",Bern,street_rare;hyphen;surname_split
-1883-berufe-211-047,1883,211,berufe,47,47,person,,0,Wytenbach,,,,Arth,,,,,,,1,,Kramgasse,15,,Kaminfeger.,"qwen3.8-27b, Bild 2x",high,,"Wytenbach, Arth., Kramgasse 15",Bern,
+1883-berufe-211-043,1883,211,berufe,43,43,person,,0,Tscharner,,,,Simeon,,,,,,,1,,Villette,41,,Ingenieure.,"qwen3.8-27b, Bild 2x",high,,"Tscharner, Simeon, Villette 41",Bern,korr_rubrik
+1883-berufe-211-044,1883,211,berufe,44,44,person,,0,Tschiemer,,,,Johann,,,,,,,1,,Hallerstr,22,,Ingenieure.,"qwen3.8-27b, Bild 2x",high,,"Tschiemer, Johann, Hallerstr. 22",Bern,korr_rubrik
+1883-berufe-211-045,1883,211,berufe,45,45,person,,0,Weiss,,,,Alb. Fr,,,,,,,1,,Kramg,35,,Ingenieure.,"qwen3.8-27b, Bild 2x",high,,"Weiss, Alb. Fr., Kramg. 35",Bern,korr_rubrik
+1883-berufe-211-046,1883,211,berufe,46,46,person,,0,Wurstemberger,,v. Tavel,,,,,,,,,1,,Aarzierlain,,,Ingenieure.,"qwen3.8-27b, Bild 2x",medium,,"Wurstemberger-v. Tavel, Aarzierlain",Bern,street_rare;hyphen;surname_split;korr_rubrik
+1883-berufe-211-047,1883,211,berufe,47,47,person,,0,Wytenbach,,,,Arth,,,,,,,1,,Kramgasse,15,,Ingenieure.,"qwen3.8-27b, Bild 2x",high,,"Wytenbach, Arth., Kramgasse 15",Bern,korr_rubrik
 1883-berufe-211-048,1883,211,berufe,48,48,person,,0,Krompholz,,,,J. G. H,,,,,,,1,,Spitalg,40,,Instrumentenhandlung.,"qwen3.8-27b, Bild 2x",high,,"Krompholz, J. G. H., Spitalg. 40",Bern,
 1883-berufe-211-049,1883,211,berufe,49,49,person,,0,Bestgen,,,,,,,,,,,1,,Wabernstr,6,,Instrumentenmacher.,"qwen3.8-27b, Bild 2x",high,,"Bestgen, Wabernstr. 6",Bern,
 1883-berufe-211-050,1883,211,berufe,50,50,person,,0,Chevré,,,,E. A,,,,,,,1,,"Lorraine, Randweg",9,,Instrumentenmacher.,"qwen3.8-27b, Bild 2x",high,,"Chevré, E. A., Lorraine, Randweg 9",Bern,
@@ -1631,12 +1631,12 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-216-039,1883,216,berufe,39,39,person,,0,Kümmerli,,,,G,,,,,,,1,,Hallerstrasse,6,,Lithographische Anstalten.,"qwen3.8-27b, Bild 2x",high,,"Kümmerli, G., Hallerstrasse 6",Bern,
 1883-berufe-216-040,1883,216,berufe,40,40,person,,0,Lamarque,,,,A,,,,,,,1,,Marktg,28,,Lithographische Anstalten.,"qwen3.8-27b, Bild 2x",high,,"Lamarque, A., Marktg. 28",Bern,
 1883-berufe-216-041,1883,216,berufe,41,41,person,,0,Ley,,,,Georg,,,,,,,1,,Schauplatzgasse,28,,Lithographische Anstalten.,"qwen3.8-27b, Bild 2x",high,,"Ley, Georg, Schauplatzgasse 28",Bern,
-1883-berufe-216-042,1883,216,berufe,42,42,person,,0,Lips,,,,F,,,,,,,1,,Wallgasse,8,,Maler und Lackierer.,"qwen3.8-27b, Bild 2x",high,,"Lips, F., Wallgasse 8",Bern,
-1883-berufe-216-043,1883,216,berufe,43,43,person,,0,Meyer,,,,Friedr,,,,,,,1,,Metzgerg,26,,Maler und Lackierer.,"qwen3.8-27b, Bild 2x",high,,"Meyer, Friedr., Metzgerg. 26",Bern,
-1883-berufe-216-044,1883,216,berufe,44,44,person,,0,Ringier,,,,A,,,,,,,1,,Bärenpl,21,,Maler und Lackierer.,"qwen3.8-27b, Bild 2x",high,,"Ringier, A., Bärenpl. 21",Bern,
-1883-berufe-216-045,1883,216,berufe,45,45,person,,0,Selhofer,,,,,,Wittwe,,,,,1,,Aarbergerg,46/48,,Maler und Lackierer.,"qwen3.8-27b, Bild 2x",high,,"Selhofer, Wittwe, Aarbergerg. 46/48",Bern,
-1883-berufe-216-046,1883,216,berufe,46,46,person,,0,Wegmüller,,,,Joh,,,,,,,1,,Schauplatzg,5,,Maler und Lackierer.,"qwen3.8-27b, Bild 2x",high,,"Wegmüller, Joh., Schauplatzg. 5",Bern,
-1883-berufe-216-047,1883,216,berufe,47,47,person,,0,Wehrin,,,,Emil,,,,,,,1,,Spitalg,17,,Maler und Lackierer.,"qwen3.8-27b, Bild 2x",high,,"Wehrin, Emil, Spitalg. 17",Bern,
+1883-berufe-216-042,1883,216,berufe,42,42,person,,0,Lips,,,,F,,,,,,,1,,Wallgasse,8,,Lithographische Anstalten.,"qwen3.8-27b, Bild 2x",high,,"Lips, F., Wallgasse 8",Bern,korr_rubrik
+1883-berufe-216-043,1883,216,berufe,43,43,person,,0,Meyer,,,,Friedr,,,,,,,1,,Metzgerg,26,,Lithographische Anstalten.,"qwen3.8-27b, Bild 2x",high,,"Meyer, Friedr., Metzgerg. 26",Bern,korr_rubrik
+1883-berufe-216-044,1883,216,berufe,44,44,person,,0,Ringier,,,,A,,,,,,,1,,Bärenpl,21,,Lithographische Anstalten.,"qwen3.8-27b, Bild 2x",high,,"Ringier, A., Bärenpl. 21",Bern,korr_rubrik
+1883-berufe-216-045,1883,216,berufe,45,45,person,,0,Selhofer,,,,,,Wittwe,,,,,1,,Aarbergerg,46/48,,Lithographische Anstalten.,"qwen3.8-27b, Bild 2x",high,,"Selhofer, Wittwe, Aarbergerg. 46/48",Bern,korr_rubrik
+1883-berufe-216-046,1883,216,berufe,46,46,person,,0,Wegmüller,,,,Joh,,,,,,,1,,Schauplatzg,5,,Lithographische Anstalten.,"qwen3.8-27b, Bild 2x",high,,"Wegmüller, Joh., Schauplatzg. 5",Bern,korr_rubrik
+1883-berufe-216-047,1883,216,berufe,47,47,person,,0,Wehrin,,,,Emil,,,,,,,1,,Spitalg,17,,Lithographische Anstalten.,"qwen3.8-27b, Bild 2x",high,,"Wehrin, Emil, Spitalg. 17",Bern,korr_rubrik
 1883-berufe-216-048,1883,216,berufe,48,48,person,,0,Benteli,,Funk,,,,,,,,,1,,"Breitenr., Scheibenw",21,,Lohnkutscher.,"qwen3.8-27b, Bild 2x",high,,"Benteli-Funk, Breitenr., Scheibenw. 21",Bern,
 1883-berufe-216-049,1883,216,berufe,49,49,person,,0,Gaberel,,,,,,,,,,,1,,Felsenburg,,,Lohnkutscher.,"qwen3.8-27b, Bild 2x",high,,"Gaberel, Felsenburg",Bern,
 1883-berufe-216-050,1883,216,berufe,50,50,person,,0,Märki,,,,Jak,,,,,,,1,,Aarbergerg,51,,Lohnkutscher.,"qwen3.8-27b, Bild 2x",high,,"Märki, Jak., Aarbergerg. 51",Bern,
@@ -1713,50 +1713,50 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-217-036,1883,217,berufe,36,36,person,,0,Bernheim,,,,Emil,,,,,,,1,,Zeughausg,18,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Bernheim, Emil, Zeughausg. 18",Bern,
 1883-berufe-217-037,1883,217,berufe,37,37,person,,0,Beyeler,,Wüthrich,,,,Frau,,,,,1,,Aarbergerg,27,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Beyeler-Wüthrich, Frau, Aarbergerg. 27",Bern,korr_leerzeichen
 1883-berufe-217-038,1883,217,berufe,38,38,person,,0,Binggeli,,,,,,Wittwe,,,,,1,,Metzgerg,70,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Binggeli, Wittwe, Metzgerg. 70",Bern,korr_leerzeichen
-1883-berufe-217-039,1883,217,berufe,39,39,firma,,0,Ciolina,,,,J. B,,,,,,,1,,Marktg,60,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Ciolina & Comp., J. B., Marktg. 60 (Antheilhaber: Romeo u. Alf. Ciolina, Procurist: Oscar Ciolina)",Bern,dehyphen
-1883-berufe-217-040,1883,217,berufe,40,40,firma,,0,Ciolina,,,,,,,,,,,1,,Marktg,51,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Ciolina & Comp., Marktg. 51",Bern,
-1883-berufe-217-041,1883,217,berufe,41,41,person,,0,Dasen,,Wissler,,F,,,,,,,1,,Amthausg,28,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Dasen-Wissler, F., Marktg. 5 (Wohng.: Amthausg. 28)",Bern,
-1883-berufe-217-042,1883,217,berufe,42,42,person,,0,Dietiker,,Scherer,,,,Frau,,,,,1,,Mittelstr,22,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Dietiker-Scherer, Frau, Mittelstr. 22",Bern,
-1883-berufe-217-043,1883,217,berufe,43,43,firma,,0,Fischer,,,,J,,,,,,,1,,Marktg,8,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Fischer, J., & Sohn, Marktg. 8",Bern,
-1883-berufe-217-044,1883,217,berufe,44,44,firma,,0,Flückiger,,,,Elise,,,,,,,1,,Kramg,87,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Flückiger & Comp., Elise, Kramg. 87",Bern,
-1883-berufe-217-045,1883,217,berufe,45,45,person,,0,Geelhaar,,,,Ph,,,,,,,1,,Spitalgasse,40,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Geelhaar, Ph., Spitalgasse 40",Bern,
-1883-berufe-217-046,1883,217,berufe,46,46,person,,0,Gfeller,,,,,,Wittwe,,,,,1,,Kesslerg,40,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Gfeller, Wittwe, Kesslerg. 40",Bern,korr_leerzeichen
-1883-berufe-217-047,1883,217,berufe,47,47,person,,0,Girsberger,,,,J,,,,,,,1,,Marktgasse,28,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Girsberger, J., Marktgasse 28",Bern,
-1883-berufe-217-048,1883,217,berufe,48,48,person,,0,Gloor,,,,,,,,,,,1,,Marktg,8,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Gloor, Marktg. 8, I.",Bern,
-1883-berufe-217-049,1883,217,berufe,49,49,person,,0,Gygax,,,,,,geb. Sommer,,,,,1,,Kesslerg,9,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Gygax geb. Sommer, Kesslerg. 9",Bern,korr_leerzeichen
-1883-berufe-217-050,1883,217,berufe,50,50,person,,0,Hämmerli,,,,,,Schw.,,,,,1,,"Länggasse, Zähringerstrasse",22,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Hämmerli, Schw., Länggasse, Zähringerstrasse 22",Bern,dehyphen
-1883-berufe-217-051,1883,217,berufe,51,51,person,,0,Hefti,,Kubli,,,,Wittwe,,,,,1,,Kornhauspl,8,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Hefti-Kubli, Wittwe, Kornhauspl. 8",Bern,
-1883-berufe-217-052,1883,217,berufe,52,52,person,,0,Hubler,,Käsermann,,,,,,,,,1,,Marktg,21,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Hubler-Käsermann, Marktg. 21",Bern,
-1883-berufe-217-053,1883,217,berufe,53,53,person,,0,Imhof,,,,,,Wittwe,,,,,1,,Gerechtigkeitsg,47,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Imhof, Wittwe, Gerechtigkeitsg. 47",Bern,
-1883-berufe-217-054,1883,217,berufe,54,54,person,,0,Kienast,,,,Joh,,,,,,,1,,Kramg,36,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Kienast, Joh., Kramg. 36",Bern,
-1883-berufe-217-055,1883,217,berufe,55,55,person,,0,Knörr,,,,Karl,,,,,,,1,,Marktg,2,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Knörr, Karl, Marktg. 2",Bern,
-1883-berufe-217-056,1883,217,berufe,56,56,person,,0,Kunz,,,,Jak,,,,,,,1,,Kramg,59,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Kunz, Jak., Kramg. 59",Bern,
-1883-berufe-217-057,1883,217,berufe,57,57,person,,0,Kräuchi,,,,,,,,,,,1,,Brunnadernw,40,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Kräuchi, Brunnadernw. 40",Bern,
-1883-berufe-217-058,1883,217,berufe,58,58,person,,0,Lemp,,,,,,geb. Müller,,,,,1,,Spitalg,20,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Lemp geb. Müller, Spitalg. 20",Bern,
-1883-berufe-217-059,1883,217,berufe,59,59,person,,0,Meister,,,,Chr,,,,,,,1,,Waisenhauspl,4,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Meister, Chr., Waisenhauspl. 4",Bern,
-1883-berufe-217-060,1883,217,berufe,60,60,person,,0,Nobs,,,,Johann,,,,,,,1,,Spitalg,5,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Nobs, Johann, Spitalg. 5",Bern,
-1883-berufe-217-061,1883,217,berufe,61,61,person,,0,Nordmann,,,,Th,,,,,,,1,,Kramg,33,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Nordmann, Th., Kramg. 33",Bern,
-1883-berufe-217-062,1883,217,berufe,62,62,firma,,0,Oesterle,,,,,,,,,,,1,,Marktg,40,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Oesterle & Comp., Marktg. 40 (en gros)",Bern,
-1883-berufe-217-063,1883,217,berufe,63,63,person,,0,Oppenheim,,,,J,,,,,,,1,,Marktg,48,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Oppenheim, J., „Zur billigen Waarenhalle“, Marktg. 48",Bern,dehyphen
-1883-berufe-217-064,1883,217,berufe,64,64,person,,0,Rasi,,,,Friedr,,,,,,,1,,Marktg,37,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Rasi, Friedr., Marktg. 37",Bern,
-1883-berufe-217-065,1883,217,berufe,65,65,person,,0,Reinhard,,,,Alex,,,,,,,1,,Marktg,48,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Reinhard, Alex., Marktg. 48",Bern,
-1883-berufe-217-066,1883,217,berufe,66,66,person,,0,Rieder,,Spiegelberg,,,,,,,,,1,,Marktg,40,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Rieder-Spiegelberg, Marktg. 40",Bern,
-1883-berufe-217-067,1883,217,berufe,67,67,person,,0,Rohrer,,,,Marie,,,,,,,1,,Waisenhauspl,18,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Rohrer, Marie, Waisenhauspl. 18",Bern,
-1883-berufe-217-068,1883,217,berufe,68,68,person,,0,Röthlisberger,,,,Ferd,,,,,,,1,,Gerechtigkg,78,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Röthlisberger, Ferd., Gerechtigkg. 78",Bern,
-1883-berufe-217-069,1883,217,berufe,69,69,person,,0,Rüfenacht,,,,Christ,,,,,,,1,,Spitalg,21,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Rüfenacht, Christ., Spitalg. 21",Bern,
-1883-berufe-217-070,1883,217,berufe,70,70,firma,,0,Schmid,,,,G,,,,,,,1,,Zeughausg,18,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Schmid, G. & Comp., Zeughausg. 18",Bern,
-1883-berufe-217-071,1883,217,berufe,71,71,firma,,0,Schwob,,,,,,,,,,,1,,Christoffelpl,7,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Schwob, Gebr., Christoffelpl. 7 (en gros & en détail)",Bern,
-1883-berufe-217-072,1883,217,berufe,72,72,firma,,0,Spar- & Betriebsverein,,,,,,,,,,,1,,Bärenplatz,,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Spar- & Betriebsverein, Bärenplatz (Geschäftsführer: Kaspar Häderli)",Bern,dehyphen;korr_leerzeichen
-1883-berufe-217-073,1883,217,berufe,73,73,person,,0,Stäheli,,,,M,,,,,,,1,,Marktgasse,40,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Stäheli, M., Marktgasse 40",Bern,
-1883-berufe-217-074,1883,217,berufe,74,74,person,,0,Stalder,,,,Friedr,,,,,,,1,,Metzgerg,45,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Stalder, Friedr., Metzgerg. 45",Bern,korr_leerzeichen
-1883-berufe-217-075,1883,217,berufe,75,75,person,,0,Steiner,,,,Rosa,,,,,,,1,,Gerechtigkeitsg,41,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Steiner, Rosa, Gerechtigkeitsg. 41",Bern,
-1883-berufe-217-076,1883,217,berufe,76,76,person,,0,Trachsel,,,,Eman,,,,,,,1,,Gerechtigkg,65,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Trachsel, Eman., Gerechtigkg. 65",Bern,
-1883-berufe-217-077,1883,217,berufe,77,77,person,,0,Vogel,,,,Ch. A. P,,,,,,,1,,Spitalg,17,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Vogel, Ch. A. P., Spitalg. 17",Bern,
-1883-berufe-217-078,1883,217,berufe,78,78,firma,,0,Wagner,,,,,,,,,,,1,,Kramg,1,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Wagner & Sohn, Kramg. 1",Bern,
-1883-berufe-217-079,1883,217,berufe,79,79,person,,0,Wenger,,,,El,,Jgfr.,,,,,1,,Gerechtigkeitsg,68,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Wenger, Jgfr. El., Gerechtigkeitsg. 68",Bern,
-1883-berufe-217-080,1883,217,berufe,80,80,person,,0,Wixler,,,,A,,,,,,,1,,Kramg,66,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Wixler, A., Kramg. 66",Bern,
-1883-berufe-217-081,1883,217,berufe,81,81,person,,0,Willi,,,,E,,,,,,,1,,Gerechtigkeitsg,27,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Willi, E., Gerechtigkeitsg. 27",Bern,
-1883-berufe-217-082,1883,217,berufe,82,82,person,,0,Zürcher,,,,F,,,,,,,1,,Amthausg,26,,Marchands-Tailleurs.,"qwen3.8-27b, Bild 2x",high,,"Zürcher, F., (en gros), Amthausg. 26",Bern,
+1883-berufe-217-039,1883,217,berufe,39,39,firma,,0,Ciolina,,,,J. B,,,,,,,1,,Marktg,60,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Ciolina & Comp., J. B., Marktg. 60 (Antheilhaber: Romeo u. Alf. Ciolina, Procurist: Oscar Ciolina)",Bern,dehyphen;korr_rubrik
+1883-berufe-217-040,1883,217,berufe,40,40,firma,,0,Ciolina,,,,,,,,,,,1,,Marktg,51,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Ciolina & Comp., Marktg. 51",Bern,korr_rubrik
+1883-berufe-217-041,1883,217,berufe,41,41,person,,0,Dasen,,Wissler,,F,,,,,,,1,,Amthausg,28,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Dasen-Wissler, F., Marktg. 5 (Wohng.: Amthausg. 28)",Bern,korr_rubrik
+1883-berufe-217-042,1883,217,berufe,42,42,person,,0,Dietiker,,Scherer,,,,Frau,,,,,1,,Mittelstr,22,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Dietiker-Scherer, Frau, Mittelstr. 22",Bern,korr_rubrik
+1883-berufe-217-043,1883,217,berufe,43,43,firma,,0,Fischer,,,,J,,,,,,,1,,Marktg,8,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Fischer, J., & Sohn, Marktg. 8",Bern,korr_rubrik
+1883-berufe-217-044,1883,217,berufe,44,44,firma,,0,Flückiger,,,,Elise,,,,,,,1,,Kramg,87,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Flückiger & Comp., Elise, Kramg. 87",Bern,korr_rubrik
+1883-berufe-217-045,1883,217,berufe,45,45,person,,0,Geelhaar,,,,Ph,,,,,,,1,,Spitalgasse,40,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Geelhaar, Ph., Spitalgasse 40",Bern,korr_rubrik
+1883-berufe-217-046,1883,217,berufe,46,46,person,,0,Gfeller,,,,,,Wittwe,,,,,1,,Kesslerg,40,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Gfeller, Wittwe, Kesslerg. 40",Bern,korr_leerzeichen;korr_rubrik
+1883-berufe-217-047,1883,217,berufe,47,47,person,,0,Girsberger,,,,J,,,,,,,1,,Marktgasse,28,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Girsberger, J., Marktgasse 28",Bern,korr_rubrik
+1883-berufe-217-048,1883,217,berufe,48,48,person,,0,Gloor,,,,,,,,,,,1,,Marktg,8,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Gloor, Marktg. 8, I.",Bern,korr_rubrik
+1883-berufe-217-049,1883,217,berufe,49,49,person,,0,Gygax,,,,,,geb. Sommer,,,,,1,,Kesslerg,9,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Gygax geb. Sommer, Kesslerg. 9",Bern,korr_leerzeichen;korr_rubrik
+1883-berufe-217-050,1883,217,berufe,50,50,person,,0,Hämmerli,,,,,,Schw.,,,,,1,,"Länggasse, Zähringerstrasse",22,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Hämmerli, Schw., Länggasse, Zähringerstrasse 22",Bern,dehyphen;korr_rubrik
+1883-berufe-217-051,1883,217,berufe,51,51,person,,0,Hefti,,Kubli,,,,Wittwe,,,,,1,,Kornhauspl,8,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Hefti-Kubli, Wittwe, Kornhauspl. 8",Bern,korr_rubrik
+1883-berufe-217-052,1883,217,berufe,52,52,person,,0,Hubler,,Käsermann,,,,,,,,,1,,Marktg,21,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Hubler-Käsermann, Marktg. 21",Bern,korr_rubrik
+1883-berufe-217-053,1883,217,berufe,53,53,person,,0,Imhof,,,,,,Wittwe,,,,,1,,Gerechtigkeitsg,47,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Imhof, Wittwe, Gerechtigkeitsg. 47",Bern,korr_rubrik
+1883-berufe-217-054,1883,217,berufe,54,54,person,,0,Kienast,,,,Joh,,,,,,,1,,Kramg,36,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Kienast, Joh., Kramg. 36",Bern,korr_rubrik
+1883-berufe-217-055,1883,217,berufe,55,55,person,,0,Knörr,,,,Karl,,,,,,,1,,Marktg,2,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Knörr, Karl, Marktg. 2",Bern,korr_rubrik
+1883-berufe-217-056,1883,217,berufe,56,56,person,,0,Kunz,,,,Jak,,,,,,,1,,Kramg,59,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Kunz, Jak., Kramg. 59",Bern,korr_rubrik
+1883-berufe-217-057,1883,217,berufe,57,57,person,,0,Kräuchi,,,,,,,,,,,1,,Brunnadernw,40,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Kräuchi, Brunnadernw. 40",Bern,korr_rubrik
+1883-berufe-217-058,1883,217,berufe,58,58,person,,0,Lemp,,,,,,geb. Müller,,,,,1,,Spitalg,20,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Lemp geb. Müller, Spitalg. 20",Bern,korr_rubrik
+1883-berufe-217-059,1883,217,berufe,59,59,person,,0,Meister,,,,Chr,,,,,,,1,,Waisenhauspl,4,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Meister, Chr., Waisenhauspl. 4",Bern,korr_rubrik
+1883-berufe-217-060,1883,217,berufe,60,60,person,,0,Nobs,,,,Johann,,,,,,,1,,Spitalg,5,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Nobs, Johann, Spitalg. 5",Bern,korr_rubrik
+1883-berufe-217-061,1883,217,berufe,61,61,person,,0,Nordmann,,,,Th,,,,,,,1,,Kramg,33,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Nordmann, Th., Kramg. 33",Bern,korr_rubrik
+1883-berufe-217-062,1883,217,berufe,62,62,firma,,0,Oesterle,,,,,,,,,,,1,,Marktg,40,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Oesterle & Comp., Marktg. 40 (en gros)",Bern,korr_rubrik
+1883-berufe-217-063,1883,217,berufe,63,63,person,,0,Oppenheim,,,,J,,,,,,,1,,Marktg,48,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Oppenheim, J., „Zur billigen Waarenhalle“, Marktg. 48",Bern,dehyphen;korr_rubrik
+1883-berufe-217-064,1883,217,berufe,64,64,person,,0,Rasi,,,,Friedr,,,,,,,1,,Marktg,37,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Rasi, Friedr., Marktg. 37",Bern,korr_rubrik
+1883-berufe-217-065,1883,217,berufe,65,65,person,,0,Reinhard,,,,Alex,,,,,,,1,,Marktg,48,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Reinhard, Alex., Marktg. 48",Bern,korr_rubrik
+1883-berufe-217-066,1883,217,berufe,66,66,person,,0,Rieder,,Spiegelberg,,,,,,,,,1,,Marktg,40,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Rieder-Spiegelberg, Marktg. 40",Bern,korr_rubrik
+1883-berufe-217-067,1883,217,berufe,67,67,person,,0,Rohrer,,,,Marie,,,,,,,1,,Waisenhauspl,18,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Rohrer, Marie, Waisenhauspl. 18",Bern,korr_rubrik
+1883-berufe-217-068,1883,217,berufe,68,68,person,,0,Röthlisberger,,,,Ferd,,,,,,,1,,Gerechtigkg,78,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Röthlisberger, Ferd., Gerechtigkg. 78",Bern,korr_rubrik
+1883-berufe-217-069,1883,217,berufe,69,69,person,,0,Rüfenacht,,,,Christ,,,,,,,1,,Spitalg,21,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Rüfenacht, Christ., Spitalg. 21",Bern,korr_rubrik
+1883-berufe-217-070,1883,217,berufe,70,70,firma,,0,Schmid,,,,G,,,,,,,1,,Zeughausg,18,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Schmid, G. & Comp., Zeughausg. 18",Bern,korr_rubrik
+1883-berufe-217-071,1883,217,berufe,71,71,firma,,0,Schwob,,,,,,,,,,,1,,Christoffelpl,7,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Schwob, Gebr., Christoffelpl. 7 (en gros & en détail)",Bern,korr_rubrik
+1883-berufe-217-072,1883,217,berufe,72,72,firma,,0,Spar- & Betriebsverein,,,,,,,,,,,1,,Bärenplatz,,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Spar- & Betriebsverein, Bärenplatz (Geschäftsführer: Kaspar Häderli)",Bern,dehyphen;korr_leerzeichen;korr_rubrik
+1883-berufe-217-073,1883,217,berufe,73,73,person,,0,Stäheli,,,,M,,,,,,,1,,Marktgasse,40,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Stäheli, M., Marktgasse 40",Bern,korr_rubrik
+1883-berufe-217-074,1883,217,berufe,74,74,person,,0,Stalder,,,,Friedr,,,,,,,1,,Metzgerg,45,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Stalder, Friedr., Metzgerg. 45",Bern,korr_leerzeichen;korr_rubrik
+1883-berufe-217-075,1883,217,berufe,75,75,person,,0,Steiner,,,,Rosa,,,,,,,1,,Gerechtigkeitsg,41,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Steiner, Rosa, Gerechtigkeitsg. 41",Bern,korr_rubrik
+1883-berufe-217-076,1883,217,berufe,76,76,person,,0,Trachsel,,,,Eman,,,,,,,1,,Gerechtigkg,65,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Trachsel, Eman., Gerechtigkg. 65",Bern,korr_rubrik
+1883-berufe-217-077,1883,217,berufe,77,77,person,,0,Vogel,,,,Ch. A. P,,,,,,,1,,Spitalg,17,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Vogel, Ch. A. P., Spitalg. 17",Bern,korr_rubrik
+1883-berufe-217-078,1883,217,berufe,78,78,firma,,0,Wagner,,,,,,,,,,,1,,Kramg,1,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Wagner & Sohn, Kramg. 1",Bern,korr_rubrik
+1883-berufe-217-079,1883,217,berufe,79,79,person,,0,Wenger,,,,El,,Jgfr.,,,,,1,,Gerechtigkeitsg,68,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Wenger, Jgfr. El., Gerechtigkeitsg. 68",Bern,korr_rubrik
+1883-berufe-217-080,1883,217,berufe,80,80,person,,0,Wixler,,,,A,,,,,,,1,,Kramg,66,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Wixler, A., Kramg. 66",Bern,korr_rubrik
+1883-berufe-217-081,1883,217,berufe,81,81,person,,0,Willi,,,,E,,,,,,,1,,Gerechtigkeitsg,27,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Willi, E., Gerechtigkeitsg. 27",Bern,korr_rubrik
+1883-berufe-217-082,1883,217,berufe,82,82,person,,0,Zürcher,,,,F,,,,,,,1,,Amthausg,26,,Manufaktur- Seiden- u. Ellenwaaren.,"qwen3.8-27b, Bild 2x",high,,"Zürcher, F., (en gros), Amthausg. 26",Bern,korr_rubrik
 1883-berufe-217-083,1883,217,berufe,83,83,person,,0,Abyss,,,,C,,,,,,,1,,Spitalgasse,38,,Marmorplatten.,"qwen3.8-27b, Bild 2x",high,,"Abyss, C., Spitalgasse 38",Bern,
 1883-berufe-217-084,1883,217,berufe,84,84,firma,,0,Erhard,,,,H,,,,,,,1,,Marktg,7,,Marmorplatten.,"qwen3.8-27b, Bild 2x",high,,"Erhard, H., & Comp., Marktg. 7",Bern,
 1883-berufe-218-001,1883,218,berufe,1,1,person,,0,Bähler,,,,Gottlieb,,,,,,,1,,Aarziele,25,,Marmor- u. Grabsteinwerkstätten.,"qwen3.8-27b, Bild 2x",high,,"Bähler, Gottlieb, Aarziele 25",Bern,
@@ -1789,22 +1789,22 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-218-029,1883,218,berufe,29,29,person,,0,Fetscherin,,,,Paul,,,,,,,1,,Waisenhausplatz,17,,Mechaniker.,"qwen3.8-27b, Bild 2x",high,,"Fetscherin, Paul, Waisenhausplatz 17",Bern,
 1883-berufe-218-030,1883,218,berufe,30,30,person,,0,Fleury,,,,L. Jos,,,,,,,1,,Quartierhof,3,,Mechaniker.,"qwen3.8-27b, Bild 2x",high,,"Fleury, L. Jos., Quartierhof 3, Lorr.",Bern,
 1883-berufe-218-031,1883,218,berufe,31,31,firma,,0,Friedli,,,,A. & Comp,,,,,,,1,,Holligen,,,Mechaniker.,"qwen3.8-27b, Bild 2x",high,,"Friedli, A. & Comp., Holligen; Ablage bei Ed. Schweizer, Schlosser, Bärenplatz und Käfichgässchen",Bern,korr_strasse
-1883-berufe-218-032,1883,218,berufe,32,32,person,,0,Gaberel,,,,A,,,,Eichmeister,,,1,,Bärenpl,29,,Merceriewaaren.,"qwen3.8-27b, Bild 2x",high,,"Gaberel, A. (Eichmeister), Bärenpl. 29",Bern,
-1883-berufe-218-033,1883,218,berufe,33,33,person,,0,Gramann,,,,A,,,,,,,1,,Schauplatzg,,,Merceriewaaren.,"qwen3.8-27b, Bild 2x",high,,"Gramann, A., Schauplatzg. (Museum)",Bern,
-1883-berufe-218-034,1883,218,berufe,34,34,person,,0,Marcuard,,,,Ad,,,,,,,1,,Muesmatte,,,Merceriewaaren.,"qwen3.8-27b, Bild 2x",high,,"Marcuard, Ad., Muesmatte",Bern,
-1883-berufe-218-035,1883,218,berufe,35,35,person,,0,Märki,,,,Joh,,,,,,,1,,Aarbergerg,29,,Merceriewaaren.,"qwen3.8-27b, Bild 2x",high,,"Märki, Joh., Aarbergerg. 29",Bern,korr_leerzeichen
-1883-berufe-218-036,1883,218,berufe,36,36,person,,0,Minder,,,,Rud,,,,,,,1,,Postg,47,,Merceriewaaren.,"qwen3.8-27b, Bild 2x",high,,"Minder, Rud., Postg. 47",Bern,
-1883-berufe-218-037,1883,218,berufe,37,37,person,,0,Morgenthaler,,,,Joh,,,,,,,1,,"Matte, Gerberg",4,,Merceriewaaren.,"qwen3.8-27b, Bild 2x",high,,"Morgenthaler, Joh., Matte, Gerberg. 4",Bern,
-1883-berufe-218-038,1883,218,berufe,38,38,person,,0,Otz,,,,C,,,,,,,1,,Metzgerg,43,,Merceriewaaren.,"qwen3.8-27b, Bild 2x",high,,"Otz, C., Metzgerg. 43",Bern,
-1883-berufe-218-039,1883,218,berufe,39,39,person,,0,Pfister,,,,J. H,,,,,,,1,,Eckhaus der Bundes- u. Gurtengasse,,,Merceriewaaren.,"qwen3.8-27b, Bild 2x",medium,,"Pfister, J. H., Eckhaus der Bundes- u. Gurtengasse",Bern,street_rare
-1883-berufe-218-040,1883,218,berufe,40,40,person,,0,Rieder,,,,Ch,,,,,,,1,,Aarbergerg,47,,Merceriewaaren.,"qwen3.8-27b, Bild 2x",high,,"Rieder, Ch., Aarbergerg. 47",Bern,korr_leerzeichen
-1883-berufe-218-041,1883,218,berufe,41,41,firma,,0,Schärer,,,,& Sohn,,,,"Fabrikation v. Militärknöpfen, Storen, mechan. Glockenzügen etc.",,,1,,Terrassenweg,18,,Merceriewaaren.,"qwen3.8-27b, Bild 2x",high,,"Schärer & Sohn, Fabrikation v. Militärknöpfen, Storen, mechan. Glockenzügen etc., Terrassenweg 18",Bern,
-1883-berufe-218-042,1883,218,berufe,42,42,person,,0,Schenk,,,,Joh. Jak,,,,,,,1,,"Lorr., Jurastr",5,,Merceriewaaren.,"qwen3.8-27b, Bild 2x",high,,"Schenk, Joh. Jak., Lorr., Jurastr. 5",Bern,
-1883-berufe-218-043,1883,218,berufe,43,43,person,,0,Stauffer,,,,B,,,,,,,1,,Junkerng,61,,Merceriewaaren.,"qwen3.8-27b, Bild 2x",high,,"Stauffer, B., Junkerng. 61",Bern,korr_strasse
-1883-berufe-218-044,1883,218,berufe,44,44,person,,0,Steinemann,,,,F,,,,,,,1,,Zeughausg,9,,Merceriewaaren.,"qwen3.8-27b, Bild 2x",high,,"Steinemann, F., Zeughausg. 9",Bern,
-1883-berufe-218-045,1883,218,berufe,45,45,person,,0,Zbinden,,,,F,,,,,,,1,,Postg,66,,Merceriewaaren.,"qwen3.8-27b, Bild 2x",high,,"Zbinden, F., Postg. 66",Bern,
-1883-berufe-218-046,1883,218,berufe,46,46,person,,0,Zeender,,,,,,,,,,,1,,"Breitenrain, Wylerstr",,,Merceriewaaren.,"qwen3.8-27b, Bild 2x",high,,"Zeender, Breitenrain, Wylerstr.",Bern,
-1883-berufe-218-047,1883,218,berufe,47,47,person,,0,Zurbrügg,,,,A,,,,,,,1,,Amthausg,4,,Merceriewaaren.,"qwen3.8-27b, Bild 2x",high,,"Zurbrügg, A., Amthausg. 4",Bern,
+1883-berufe-218-032,1883,218,berufe,32,32,person,,0,Gaberel,,,,A,,,,Eichmeister,,,1,,Bärenpl,29,,Mechaniker.,"qwen3.8-27b, Bild 2x",high,,"Gaberel, A. (Eichmeister), Bärenpl. 29",Bern,korr_rubrik
+1883-berufe-218-033,1883,218,berufe,33,33,person,,0,Gramann,,,,A,,,,,,,1,,Schauplatzg,,,Mechaniker.,"qwen3.8-27b, Bild 2x",high,,"Gramann, A., Schauplatzg. (Museum)",Bern,korr_rubrik
+1883-berufe-218-034,1883,218,berufe,34,34,person,,0,Marcuard,,,,Ad,,,,,,,1,,Muesmatte,,,Mechaniker.,"qwen3.8-27b, Bild 2x",high,,"Marcuard, Ad., Muesmatte",Bern,korr_rubrik
+1883-berufe-218-035,1883,218,berufe,35,35,person,,0,Märki,,,,Joh,,,,,,,1,,Aarbergerg,29,,Mechaniker.,"qwen3.8-27b, Bild 2x",high,,"Märki, Joh., Aarbergerg. 29",Bern,korr_leerzeichen;korr_rubrik
+1883-berufe-218-036,1883,218,berufe,36,36,person,,0,Minder,,,,Rud,,,,,,,1,,Postg,47,,Mechaniker.,"qwen3.8-27b, Bild 2x",high,,"Minder, Rud., Postg. 47",Bern,korr_rubrik
+1883-berufe-218-037,1883,218,berufe,37,37,person,,0,Morgenthaler,,,,Joh,,,,,,,1,,"Matte, Gerberg",4,,Mechaniker.,"qwen3.8-27b, Bild 2x",high,,"Morgenthaler, Joh., Matte, Gerberg. 4",Bern,korr_rubrik
+1883-berufe-218-038,1883,218,berufe,38,38,person,,0,Otz,,,,C,,,,,,,1,,Metzgerg,43,,Mechaniker.,"qwen3.8-27b, Bild 2x",high,,"Otz, C., Metzgerg. 43",Bern,korr_rubrik
+1883-berufe-218-039,1883,218,berufe,39,39,person,,0,Pfister,,,,J. H,,,,,,,1,,Eckhaus der Bundes- u. Gurtengasse,,,Mechaniker.,"qwen3.8-27b, Bild 2x",medium,,"Pfister, J. H., Eckhaus der Bundes- u. Gurtengasse",Bern,street_rare;korr_rubrik
+1883-berufe-218-040,1883,218,berufe,40,40,person,,0,Rieder,,,,Ch,,,,,,,1,,Aarbergerg,47,,Mechaniker.,"qwen3.8-27b, Bild 2x",high,,"Rieder, Ch., Aarbergerg. 47",Bern,korr_leerzeichen;korr_rubrik
+1883-berufe-218-041,1883,218,berufe,41,41,firma,,0,Schärer,,,,& Sohn,,,,"Fabrikation v. Militärknöpfen, Storen, mechan. Glockenzügen etc.",,,1,,Terrassenweg,18,,Mechaniker.,"qwen3.8-27b, Bild 2x",high,,"Schärer & Sohn, Fabrikation v. Militärknöpfen, Storen, mechan. Glockenzügen etc., Terrassenweg 18",Bern,korr_rubrik
+1883-berufe-218-042,1883,218,berufe,42,42,person,,0,Schenk,,,,Joh. Jak,,,,,,,1,,"Lorr., Jurastr",5,,Mechaniker.,"qwen3.8-27b, Bild 2x",high,,"Schenk, Joh. Jak., Lorr., Jurastr. 5",Bern,korr_rubrik
+1883-berufe-218-043,1883,218,berufe,43,43,person,,0,Stauffer,,,,B,,,,,,,1,,Junkerng,61,,Mechaniker.,"qwen3.8-27b, Bild 2x",high,,"Stauffer, B., Junkerng. 61",Bern,korr_strasse;korr_rubrik
+1883-berufe-218-044,1883,218,berufe,44,44,person,,0,Steinemann,,,,F,,,,,,,1,,Zeughausg,9,,Mechaniker.,"qwen3.8-27b, Bild 2x",high,,"Steinemann, F., Zeughausg. 9",Bern,korr_rubrik
+1883-berufe-218-045,1883,218,berufe,45,45,person,,0,Zbinden,,,,F,,,,,,,1,,Postg,66,,Mechaniker.,"qwen3.8-27b, Bild 2x",high,,"Zbinden, F., Postg. 66",Bern,korr_rubrik
+1883-berufe-218-046,1883,218,berufe,46,46,person,,0,Zeender,,,,,,,,,,,1,,"Breitenrain, Wylerstr",,,Mechaniker.,"qwen3.8-27b, Bild 2x",high,,"Zeender, Breitenrain, Wylerstr.",Bern,korr_rubrik
+1883-berufe-218-047,1883,218,berufe,47,47,person,,0,Zurbrügg,,,,A,,,,,,,1,,Amthausg,4,,Mechaniker.,"qwen3.8-27b, Bild 2x",high,,"Zurbrügg, A., Amthausg. 4",Bern,korr_rubrik
 1883-berufe-218-048,1883,218,berufe,48,48,firma,,0,Friedli,,,,A. & Comp,,,,,,,1,,Holligenfabrik,,,Mechan. Konstruktionswerkstätten.,"qwen3.8-27b, Bild 2x",high,,"Friedli, A. & Comp., Holligenfabrik; Abl. bei Ed. Schweizer, Schlosser, Bärenplatz und Käfichgässchen",Bern,korr_strasse
 1883-berufe-218-049,1883,218,berufe,49,49,person,,0,Marcuard,,,,Ad,,,,,,,1,,Muesmatte,,,Mechan. Konstruktionswerkstätten.,"qwen3.8-27b, Bild 2x",high,,"Marcuard, Ad., Muesmatte",Bern,
 1883-berufe-218-050,1883,218,berufe,50,50,firma,,0,Ott,,,,G. & Comp,,,,,,,1,,"Brückenbau, Muesmatte, Fabrikstrasse",2,,Mechan. Konstruktionswerkstätten.,"qwen3.8-27b, Bild 2x",medium,,"Ott, G. & Comp., Brückenbau, Muesmatte, Fabrikstrasse 2",Bern,street_rare;korr_strasse
@@ -1962,24 +1962,24 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-220-035,1883,220,berufe,35,35,person,,0,Forster,,,,F,,,,Möbelhändler,,,1,,Neueng,5 und 7,,Möbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Forster, F., Neueng. 5 und 7",Bern,
 1883-berufe-220-036,1883,220,berufe,36,36,person,,0,Gössler,,,,K. F,,,,Möbelhändler,,,1,,Laupenstr,16,,Möbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Gössler, K. F., Laupenstr. 16",Bern,
 1883-berufe-220-037,1883,220,berufe,37,37,firma,,0,Grundmann & Comp.,,,,,,,,Möbelhändler,,,1,,"Falkenpl., Längg",1,,Möbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Grundmann & Comp., Spezialit.-Werkstätte, Falkenpl., Längg. 1",Bern,
-1883-berufe-220-038,1883,220,berufe,38,38,person,,0,Gugger,,,,Rud,,,,Modewaaren,,,1,,Kesslerg,18,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Gugger, Rud., Kesslerg. 18",Bern,korr_leerzeichen
-1883-berufe-220-039,1883,220,berufe,39,39,person,,0,Gurtner,,,,F,,,,Modewaaren,,,1,,Metzgerg,13,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Gurtner, F., Metzgerg. 13",Bern,korr_leerzeichen
-1883-berufe-220-040,1883,220,berufe,40,40,person,,0,Hug,,,,F,,,,Modewaaren,,,1,,Aarbergerg,14,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Hug, F., Aarbergerg. 14",Bern,korr_leerzeichen
-1883-berufe-220-041,1883,220,berufe,41,41,person,,0,Jacot,,,,Emil,,,,Modewaaren,,,1,,Spitalg,42,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Jacot, Emil, Spitalg. 42",Bern,
-1883-berufe-220-042,1883,220,berufe,42,42,person,,0,Kiener,,,,J,,,,Modewaaren,,,1,,Metzgerg,7,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Kiener, J., Metzgerg. 7",Bern,korr_leerzeichen
-1883-berufe-220-043,1883,220,berufe,43,43,person,,0,Kropfli,,,,Th,,,,Modewaaren,,,1,,Nydeckg,17,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Kropfli, Th., Nydeckg. 17",Bern,
-1883-berufe-220-044,1883,220,berufe,44,44,person,,0,Leuch,,Raaflaub,,Karl,,,,Modewaaren,,,1,,Belpstrasse,30,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Leuch-Raaflaub, Karl, Belpstrasse 30",Bern,korr_leerzeichen
-1883-berufe-220-045,1883,220,berufe,45,45,person,,0,Lüthi,,,,,,,,Modewaaren,,,1,,"Längg., Sodweg",13,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Lüthi, Längg., Sodweg 13",Bern,
-1883-berufe-220-046,1883,220,berufe,46,46,firma,,0,Marti,,,,Chr,,,,Modewaaren,,,1,,Gesellschaftsstr,30,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Marti, Chr., Gesellschaftsstr. 30",Bern,
-1883-berufe-220-047,1883,220,berufe,47,47,person,,0,Medina,,,,,,,,Modewaaren,,,1,,Spitalg,36 und 31,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Medina, Spitalg. 36 und 31",Bern,
-1883-berufe-220-048,1883,220,berufe,48,48,person,,0,Müller,,,,Rud,,,,Modewaaren,,,1,,Kesslerg,17,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Müller, Rud., Kesslerg. 17",Bern,korr_leerzeichen
-1883-berufe-220-049,1883,220,berufe,49,49,person,,0,Nüesch,,,,Karl Ed,,,,Modewaaren,,,1,,Kesslergasse,31,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Nüesch, Karl Ed., Kesslergasse 31",Bern,
-1883-berufe-220-050,1883,220,berufe,50,50,firma,,0,Ruch & Kuenzi,,,,,,,,Modewaaren,,,1,,Kirchg,12,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Ruch & Kuenzi, Kirchg. 12",Bern,korr_leerzeichen
-1883-berufe-220-051,1883,220,berufe,51,51,person,,0,Schweizer,,,,S,,,,Modewaaren,,,1,,Hotellaube,4,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Schweizer, S., Hotellaube 4",Bern,
-1883-berufe-220-052,1883,220,berufe,52,52,person,,0,Steinegger,,,,E,,,,Modewaaren,,,1,,Altenbergstr,16,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Steinegger, E., Altenbergstr. 16",Bern,
-1883-berufe-220-053,1883,220,berufe,53,53,person,,0,Weber,,,,Georg,,,,Modewaaren,,,1,,Metzgerg,42,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Weber, Georg, Metzgerg. 42",Bern,korr_leerzeichen
-1883-berufe-220-054,1883,220,berufe,54,54,person,,0,Wettli,,,,M. L,,,,Modewaaren,,,1,,Junkg,1,,Modewaaren.,"qwen3.8-27b, Bild 2x",medium,,"Wettli, M. L., Junkg. 1 u. Gerberg. 22",Bern,street_rare;korr_zwei_adressen
-1883-berufe-220-055,1883,220,berufe,55,55,person,,0,Zingg,,,,S,,,,Modewaaren,,,1,,Zeughausgasse,24,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Zingg, S., Zeughausgasse 24",Bern,
+1883-berufe-220-038,1883,220,berufe,38,38,person,,0,Gugger,,,,Rud,,,,Möbelhändler,,,1,,Kesslerg,18,,Möbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Gugger, Rud., Kesslerg. 18",Bern,korr_leerzeichen;korr_rubrik
+1883-berufe-220-039,1883,220,berufe,39,39,person,,0,Gurtner,,,,F,,,,Möbelhändler,,,1,,Metzgerg,13,,Möbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Gurtner, F., Metzgerg. 13",Bern,korr_leerzeichen;korr_rubrik
+1883-berufe-220-040,1883,220,berufe,40,40,person,,0,Hug,,,,F,,,,Möbelhändler,,,1,,Aarbergerg,14,,Möbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Hug, F., Aarbergerg. 14",Bern,korr_leerzeichen;korr_rubrik
+1883-berufe-220-041,1883,220,berufe,41,41,person,,0,Jacot,,,,Emil,,,,Möbelhändler,,,1,,Spitalg,42,,Möbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Jacot, Emil, Spitalg. 42",Bern,korr_rubrik
+1883-berufe-220-042,1883,220,berufe,42,42,person,,0,Kiener,,,,J,,,,Möbelhändler,,,1,,Metzgerg,7,,Möbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Kiener, J., Metzgerg. 7",Bern,korr_leerzeichen;korr_rubrik
+1883-berufe-220-043,1883,220,berufe,43,43,person,,0,Kropfli,,,,Th,,,,Möbelhändler,,,1,,Nydeckg,17,,Möbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Kropfli, Th., Nydeckg. 17",Bern,korr_rubrik
+1883-berufe-220-044,1883,220,berufe,44,44,person,,0,Leuch,,Raaflaub,,Karl,,,,Möbelhändler,,,1,,Belpstrasse,30,,Möbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Leuch-Raaflaub, Karl, Belpstrasse 30",Bern,korr_leerzeichen;korr_rubrik
+1883-berufe-220-045,1883,220,berufe,45,45,person,,0,Lüthi,,,,,,,,Möbelhändler,,,1,,"Längg., Sodweg",13,,Möbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Lüthi, Längg., Sodweg 13",Bern,korr_rubrik
+1883-berufe-220-046,1883,220,berufe,46,46,firma,,0,Marti,,,,Chr,,,,Möbelhändler,,,1,,Gesellschaftsstr,30,,Möbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Marti, Chr., Gesellschaftsstr. 30",Bern,korr_rubrik
+1883-berufe-220-047,1883,220,berufe,47,47,person,,0,Medina,,,,,,,,Möbelhändler,,,1,,Spitalg,36 und 31,,Möbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Medina, Spitalg. 36 und 31",Bern,korr_rubrik
+1883-berufe-220-048,1883,220,berufe,48,48,person,,0,Müller,,,,Rud,,,,Möbelhändler,,,1,,Kesslerg,17,,Möbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Müller, Rud., Kesslerg. 17",Bern,korr_leerzeichen;korr_rubrik
+1883-berufe-220-049,1883,220,berufe,49,49,person,,0,Nüesch,,,,Karl Ed,,,,Möbelhändler,,,1,,Kesslergasse,31,,Möbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Nüesch, Karl Ed., Kesslergasse 31",Bern,korr_rubrik
+1883-berufe-220-050,1883,220,berufe,50,50,firma,,0,Ruch & Kuenzi,,,,,,,,Möbelhändler,,,1,,Kirchg,12,,Möbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Ruch & Kuenzi, Kirchg. 12",Bern,korr_leerzeichen;korr_rubrik
+1883-berufe-220-051,1883,220,berufe,51,51,person,,0,Schweizer,,,,S,,,,Möbelhändler,,,1,,Hotellaube,4,,Möbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Schweizer, S., Hotellaube 4",Bern,korr_rubrik
+1883-berufe-220-052,1883,220,berufe,52,52,person,,0,Steinegger,,,,E,,,,Möbelhändler,,,1,,Altenbergstr,16,,Möbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Steinegger, E., Altenbergstr. 16",Bern,korr_rubrik
+1883-berufe-220-053,1883,220,berufe,53,53,person,,0,Weber,,,,Georg,,,,Möbelhändler,,,1,,Metzgerg,42,,Möbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Weber, Georg, Metzgerg. 42",Bern,korr_leerzeichen;korr_rubrik
+1883-berufe-220-054,1883,220,berufe,54,54,person,,0,Wettli,,,,M. L,,,,Möbelhändler,,,1,,Junkg,1,,Möbelhändler.,"qwen3.8-27b, Bild 2x",medium,,"Wettli, M. L., Junkg. 1 u. Gerberg. 22",Bern,street_rare;korr_zwei_adressen;korr_rubrik
+1883-berufe-220-055,1883,220,berufe,55,55,person,,0,Zingg,,,,S,,,,Möbelhändler,,,1,,Zeughausgasse,24,,Möbelhändler.,"qwen3.8-27b, Bild 2x",high,,"Zingg, S., Zeughausgasse 24",Bern,korr_rubrik
 1883-berufe-220-057,1883,220,berufe,57,57,person,,0,Koch,,,,Joh,,,,Modellstecher,,,1,,"Lorraine, Randweg",9,,Modellstecher.,"qwen3.8-27b, Bild 2x",high,,"Koch, Joh., Lorraine, Randweg 9",Bern,
 1883-berufe-220-058,1883,220,berufe,58,58,person,,0,Aby,,,,,,Wittwe,,Modewaaren,,,1,,Spitalg,38,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Aby, Wittwe, Spitalg. 38",Bern,
 1883-berufe-220-059,1883,220,berufe,59,59,person,,0,Au petit printemps,,,,,,,,Modewaaren,,,1,,Spitalgasse,31,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Au petit printemps, Spitalgasse 31",Bern,
@@ -2335,14 +2335,14 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-225-032,1883,225,berufe,32,32,person,,0,Feralli,,,,,,,,Quincailleriehandlung,,,1,,Bärenpl,4,,Quincailleriehandlungen.,"qwen3.8-27b, Bild 2x",high,,"Feralli, (Grand Bazar parisien), Bärenpl. 4",Bern,
 1883-berufe-225-033,1883,225,berufe,33,33,person,,0,Fetscherin,,,,Rud,,Witwe,,Quincailleriehandlung,,,1,,Kramg,35,,Quincailleriehandlungen.,"qwen3.8-27b, Bild 2x",high,,"Fetscherin, Rud. (Witwe), Kramg. 35",Bern,
 1883-berufe-225-034,1883,225,berufe,34,34,firma,,0,Imhof,,,,E,,,,Quincailleriehandlung,,,1,,Theaterplatz,9,,Quincailleriehandlungen.,"qwen3.8-27b, Bild 2x",high,,"Imhof & Comp., E., Theaterplatz 9 (en gros), Inhaber: J. R. Bratschi-Probst",Bern,
-1883-berufe-225-035,1883,225,berufe,35,35,person,,0,Lauterburg,,,,Alb,,,,Samenhandlung,,,1,,Zeughausg,9,,Samenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Lauterburg, Alb., Sohn, Zeughausg. 9 (en gros)",Bern,
-1883-berufe-225-036,1883,225,berufe,36,36,person,,0,Nissen,,Schneiter,,,,,,Samenhandlung,,,1,,Marktg,19,,Samenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Nissen-Schneiter, Marktg. 19",Bern,
-1883-berufe-225-037,1883,225,berufe,37,37,person,,0,Nordmann,,,,Isaak,,,,Samenhandlung,,,1,,Christoffelgasse,6 a,,Samenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Nordmann, Isaak, Christoffelgasse 6 a (en gros)",Bern,
-1883-berufe-225-038,1883,225,berufe,38,38,firma,,0,Rogg,,,,,,,,Samenhandlung,,,1,,Aarbergerg,32,,Samenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Rogg & Sahli, Aarbergerg. 32",Bern,korr_strasse
-1883-berufe-225-039,1883,225,berufe,39,39,person,,0,Rüegsegger,,,,C. E,,,,Samenhandlung,,,1,,Marktg,13,,Samenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Rüegsegger, C. E., zum Bazar bernois, Marktg. 13",Bern,
-1883-berufe-225-040,1883,225,berufe,40,40,person,,0,Schwarz,,,,J,,,,Samenhandlung,,,1,,Marktg,45,,Samenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schwarz, J., Marktg. 45",Bern,
-1883-berufe-225-041,1883,225,berufe,41,41,person,,0,Vogt,,Hänny,,,,,,Samenhandlung,,,1,,Mittelstr,8,,Samenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Vogt-Hänny, Längg., Mittelstr. 8",Bern,
-1883-berufe-225-042,1883,225,berufe,42,42,person,,0,Weber,,Vivis,,J,,,,Samenhandlung,,,1,,Kramg,10,,Samenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Weber-Vivis, J., Kramg. 10",Bern,
+1883-berufe-225-035,1883,225,berufe,35,35,person,,0,Lauterburg,,,,Alb,,,,Quincailleriehandlungen,,,1,,Zeughausg,9,,Quincailleriehandlungen.,"qwen3.8-27b, Bild 2x",high,,"Lauterburg, Alb., Sohn, Zeughausg. 9 (en gros)",Bern,korr_rubrik
+1883-berufe-225-036,1883,225,berufe,36,36,person,,0,Nissen,,Schneiter,,,,,,Quincailleriehandlungen,,,1,,Marktg,19,,Quincailleriehandlungen.,"qwen3.8-27b, Bild 2x",high,,"Nissen-Schneiter, Marktg. 19",Bern,korr_rubrik
+1883-berufe-225-037,1883,225,berufe,37,37,person,,0,Nordmann,,,,Isaak,,,,Quincailleriehandlungen,,,1,,Christoffelgasse,6 a,,Quincailleriehandlungen.,"qwen3.8-27b, Bild 2x",high,,"Nordmann, Isaak, Christoffelgasse 6 a (en gros)",Bern,korr_rubrik
+1883-berufe-225-038,1883,225,berufe,38,38,firma,,0,Rogg,,,,,,,,Quincailleriehandlungen,,,1,,Aarbergerg,32,,Quincailleriehandlungen.,"qwen3.8-27b, Bild 2x",high,,"Rogg & Sahli, Aarbergerg. 32",Bern,korr_strasse;korr_rubrik
+1883-berufe-225-039,1883,225,berufe,39,39,person,,0,Rüegsegger,,,,C. E,,,,Quincailleriehandlungen,,,1,,Marktg,13,,Quincailleriehandlungen.,"qwen3.8-27b, Bild 2x",high,,"Rüegsegger, C. E., zum Bazar bernois, Marktg. 13",Bern,korr_rubrik
+1883-berufe-225-040,1883,225,berufe,40,40,person,,0,Schwarz,,,,J,,,,Quincailleriehandlungen,,,1,,Marktg,45,,Quincailleriehandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schwarz, J., Marktg. 45",Bern,korr_rubrik
+1883-berufe-225-041,1883,225,berufe,41,41,person,,0,Vogt,,Hänny,,,,,,Quincailleriehandlungen,,,1,,Mittelstr,8,,Quincailleriehandlungen.,"qwen3.8-27b, Bild 2x",high,,"Vogt-Hänny, Längg., Mittelstr. 8",Bern,korr_rubrik
+1883-berufe-225-042,1883,225,berufe,42,42,person,,0,Weber,,Vivis,,J,,,,Quincailleriehandlungen,,,1,,Kramg,10,,Quincailleriehandlungen.,"qwen3.8-27b, Bild 2x",high,,"Weber-Vivis, J., Kramg. 10",Bern,korr_rubrik
 1883-berufe-225-043,1883,225,berufe,43,43,person,,0,Wehrli,,,,Joh,,,,Rechenmacher,,,1,,Jurastrasse,44,,Rechenmacher.,"qwen3.8-27b, Bild 2x",high,,"Wehrli, Joh., Jurastrasse 44",Bern,
 1883-berufe-225-045,1883,225,berufe,45,45,person,,0,Beck,,,,Ed,,,,Reliefs-Fabrikant,,,1,,Aarzielestr,6/8,,Reliefs-Fabrikant.,"qwen3.8-27b, Bild 2x",high,,"Beck, Ed., Aarzielestr. 6/8",Bern,
 1883-berufe-225-046,1883,225,berufe,46,46,person,,0,Forster,,,,F,,,,Reiseartikel,,,1,,Neueng,5 und 7,,Reiseartikel.,"qwen3.8-27b, Bild 2x",high,,"Forster, F., Neueng. 5 und 7",Bern,korr_strasse
@@ -3158,25 +3158,25 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-233-058,1883,233,berufe,58,58,person,,0,Welti,,,,D,,,,Schuhmacher,,,1,,Kramg,62,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Welti, D., Kramg. 62",Bern,
 1883-berufe-233-059,1883,233,berufe,59,59,person,,0,Wenger,,,,G,,,,Schuhmacher,,,1,,Münzgraben,5,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Wenger, G., Münzgraben 5",Bern,
 1883-berufe-233-060,1883,233,berufe,60,60,person,,0,Wermuth,,,,Chr,,,,Schuhmacher,,,1,,"Längg., Muesmattstr",37,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Wermuth, Chr., Längg., Muesmattstr. 37",Bern,
-1883-berufe-233-061,1883,233,berufe,61,61,person,,0,Wettach,,,,R. S,,,,Schweinemetzger,,,1,,Stalden,28,,Schweinemetzger.,"qwen3.8-27b, Bild 2x",high,,"Wettach, R. S., Stalden 28",Bern,
-1883-berufe-233-062,1883,233,berufe,62,62,person,,0,Wiedmer,,,,F,,,,Schweinemetzger,,,1,,Metzgerg,39,,Schweinemetzger.,"qwen3.8-27b, Bild 2x",high,,"Wiedmer, F., Metzgerg. 39",Bern,
-1883-berufe-233-063,1883,233,berufe,63,63,person,,0,Windler,,,,J,,,,Schweinemetzger,,,1,,Speicherg,7,,Schweinemetzger.,"qwen3.8-27b, Bild 2x",high,,"Windler, J., Speicherg. 7",Bern,
-1883-berufe-233-064,1883,233,berufe,64,64,person,,0,Woodli,,,,F,,,,Schweinemetzger,,,1,,Kirchg,12,,Schweinemetzger.,"qwen3.8-27b, Bild 2x",high,,"Woodli, F., Kirchg. 12",Bern,
-1883-berufe-233-065,1883,233,berufe,65,65,person,,0,Wittwer,,,,Karl,,,,Schweinemetzger,,,1,,Stalden,32,,Schweinemetzger.,"qwen3.8-27b, Bild 2x",high,,"Wittwer, Karl, Stalden 32",Bern,
-1883-berufe-233-066,1883,233,berufe,66,66,person,,0,Wüthrich,,,,Andr,,,,Schweinemetzger,,,1,,Aarbergerg,29,,Schweinemetzger.,"qwen3.8-27b, Bild 2x",high,,"Wüthrich, Andr., Aarbergerg. 29",Bern,
-1883-berufe-233-067,1883,233,berufe,67,67,person,,0,Wüthrich,,,,Fr,,,,Schweinemetzger,,,1,,Zeughausg,6,,Schweinemetzger.,"qwen3.8-27b, Bild 2x",high,,"Wüthrich, Fr., Zeughausg. 6",Bern,
-1883-berufe-233-068,1883,233,berufe,68,68,person,,0,Wüthrich,,,,Nath,,,,Schweinemetzger,,,1,,Aarbergerg,48,,Schweinemetzger.,"qwen3.8-27b, Bild 2x",high,,"Wüthrich, Nath., Aarbergerg. 48",Bern,
-1883-berufe-233-069,1883,233,berufe,69,69,person,,0,Wyder,,,,Joh,,,,Schweinemetzger,,,1,,"Lorr., Polygonweg",,,Schweinemetzger.,"qwen3.8-27b, Bild 2x",high,,"Wyder, Joh., Lorr., Polygonweg",Bern,
-1883-berufe-233-070,1883,233,berufe,70,70,person,,0,Wyss,,,,K,,,,Schweinemetzger,,,1,,Postgasse,40,,Schweinemetzger.,"qwen3.8-27b, Bild 2x",high,,"Wyss, K. Postgasse 40",Bern,
-1883-berufe-233-071,1883,233,berufe,71,71,person,,0,Zaugg,,,,Adolf,,,,Schweinemetzger,,,1,,Schönauweg,3a,,Schweinemetzger.,"qwen3.8-27b, Bild 2x",high,,"Zaugg, Adolf, Schönauweg 3a",Bern,
-1883-berufe-233-072,1883,233,berufe,72,72,person,,0,Zehnder,,,,Chr,,,,Schweinemetzger,,,1,,Neueng,20,,Schweinemetzger.,"qwen3.8-27b, Bild 2x",high,,"Zehnder, Chr., Neueng. 20",Bern,korr_strasse
-1883-berufe-233-073,1883,233,berufe,73,73,person,,0,Zumstein,,,,J. S,,,,Schweinemetzger,,,1,,Brunng,56,,Schweinemetzger.,"qwen3.8-27b, Bild 2x",high,,"Zumstein, J. S., Brunng. 56",Bern,korr_leerzeichen
-1883-berufe-233-074,1883,233,berufe,74,74,person,,0,Zumstein,,,,J. J,,,,Schweinemetzger,,,1,,Aarbergerg,27,,Schweinemetzger.,"qwen3.8-27b, Bild 2x",high,,"Zumstein, J. J., Aarbergerg. 27",Bern,
-1883-berufe-233-075,1883,233,berufe,75,75,person,,0,Zurbrügg,,,,J,,,,Schweinemetzger,,,1,,Brunng,58,,Schweinemetzger.,"qwen3.8-27b, Bild 2x",high,,"Zurbrügg, J., Brunng. 58",Bern,korr_leerzeichen
-1883-berufe-233-076,1883,233,berufe,76,76,person,,0,Zurbrügg,,,,P,,,,Schweinemetzger,,,1,,Brunng,36,,Schweinemetzger.,"qwen3.8-27b, Bild 2x",high,,"Zurbrügg, P., Brunng. 36",Bern,korr_leerzeichen
-1883-berufe-233-077,1883,233,berufe,77,77,person,,0,Zurbrügg,,,,S,,,,Schweinemetzger,,,1,,Brunng,17,,Schweinemetzger.,"qwen3.8-27b, Bild 2x",high,,"Zurbrügg, S., Brunng. 17",Bern,korr_leerzeichen
-1883-berufe-233-078,1883,233,berufe,78,78,person,,0,Zürcher,,,,J. M,,,,Schweinemetzger,,,1,,Schauplatzg,25b,,Schweinemetzger.,"qwen3.8-27b, Bild 2x",high,,"Zürcher, J. M., Schauplatzg. 25b",Bern,
-1883-berufe-233-079,1883,233,berufe,79,79,person,,0,Zysset,,,,,,,,Schweinemetzger,,,1,,Münzgraben,9,,Schweinemetzger.,"qwen3.8-27b, Bild 2x",high,,"Zysset, Münzgraben 9",Bern,
+1883-berufe-233-061,1883,233,berufe,61,61,person,,0,Wettach,,,,R. S,,,,Schuhmacher,,,1,,Stalden,28,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Wettach, R. S., Stalden 28",Bern,korr_rubrik
+1883-berufe-233-062,1883,233,berufe,62,62,person,,0,Wiedmer,,,,F,,,,Schuhmacher,,,1,,Metzgerg,39,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Wiedmer, F., Metzgerg. 39",Bern,korr_rubrik
+1883-berufe-233-063,1883,233,berufe,63,63,person,,0,Windler,,,,J,,,,Schuhmacher,,,1,,Speicherg,7,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Windler, J., Speicherg. 7",Bern,korr_rubrik
+1883-berufe-233-064,1883,233,berufe,64,64,person,,0,Woodli,,,,F,,,,Schuhmacher,,,1,,Kirchg,12,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Woodli, F., Kirchg. 12",Bern,korr_rubrik
+1883-berufe-233-065,1883,233,berufe,65,65,person,,0,Wittwer,,,,Karl,,,,Schuhmacher,,,1,,Stalden,32,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Wittwer, Karl, Stalden 32",Bern,korr_rubrik
+1883-berufe-233-066,1883,233,berufe,66,66,person,,0,Wüthrich,,,,Andr,,,,Schuhmacher,,,1,,Aarbergerg,29,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Wüthrich, Andr., Aarbergerg. 29",Bern,korr_rubrik
+1883-berufe-233-067,1883,233,berufe,67,67,person,,0,Wüthrich,,,,Fr,,,,Schuhmacher,,,1,,Zeughausg,6,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Wüthrich, Fr., Zeughausg. 6",Bern,korr_rubrik
+1883-berufe-233-068,1883,233,berufe,68,68,person,,0,Wüthrich,,,,Nath,,,,Schuhmacher,,,1,,Aarbergerg,48,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Wüthrich, Nath., Aarbergerg. 48",Bern,korr_rubrik
+1883-berufe-233-069,1883,233,berufe,69,69,person,,0,Wyder,,,,Joh,,,,Schuhmacher,,,1,,"Lorr., Polygonweg",,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Wyder, Joh., Lorr., Polygonweg",Bern,korr_rubrik
+1883-berufe-233-070,1883,233,berufe,70,70,person,,0,Wyss,,,,K,,,,Schuhmacher,,,1,,Postgasse,40,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Wyss, K. Postgasse 40",Bern,korr_rubrik
+1883-berufe-233-071,1883,233,berufe,71,71,person,,0,Zaugg,,,,Adolf,,,,Schuhmacher,,,1,,Schönauweg,3a,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Zaugg, Adolf, Schönauweg 3a",Bern,korr_rubrik
+1883-berufe-233-072,1883,233,berufe,72,72,person,,0,Zehnder,,,,Chr,,,,Schuhmacher,,,1,,Neueng,20,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Zehnder, Chr., Neueng. 20",Bern,korr_strasse;korr_rubrik
+1883-berufe-233-073,1883,233,berufe,73,73,person,,0,Zumstein,,,,J. S,,,,Schuhmacher,,,1,,Brunng,56,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Zumstein, J. S., Brunng. 56",Bern,korr_leerzeichen;korr_rubrik
+1883-berufe-233-074,1883,233,berufe,74,74,person,,0,Zumstein,,,,J. J,,,,Schuhmacher,,,1,,Aarbergerg,27,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Zumstein, J. J., Aarbergerg. 27",Bern,korr_rubrik
+1883-berufe-233-075,1883,233,berufe,75,75,person,,0,Zurbrügg,,,,J,,,,Schuhmacher,,,1,,Brunng,58,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Zurbrügg, J., Brunng. 58",Bern,korr_leerzeichen;korr_rubrik
+1883-berufe-233-076,1883,233,berufe,76,76,person,,0,Zurbrügg,,,,P,,,,Schuhmacher,,,1,,Brunng,36,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Zurbrügg, P., Brunng. 36",Bern,korr_leerzeichen;korr_rubrik
+1883-berufe-233-077,1883,233,berufe,77,77,person,,0,Zurbrügg,,,,S,,,,Schuhmacher,,,1,,Brunng,17,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Zurbrügg, S., Brunng. 17",Bern,korr_leerzeichen;korr_rubrik
+1883-berufe-233-078,1883,233,berufe,78,78,person,,0,Zürcher,,,,J. M,,,,Schuhmacher,,,1,,Schauplatzg,25b,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Zürcher, J. M., Schauplatzg. 25b",Bern,korr_rubrik
+1883-berufe-233-079,1883,233,berufe,79,79,person,,0,Zysset,,,,,,,,Schuhmacher,,,1,,Münzgraben,9,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Zysset, Münzgraben 9",Bern,korr_rubrik
 1883-berufe-233-080,1883,233,berufe,80,80,person,,0,Graf,,,,Adolf,,,,Schuhhandlungen,,,1,,Zeughausg,20,,Schuhhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Graf, Adolf (Au doc), Zeughausg. 20",Bern,
 1883-berufe-233-081,1883,233,berufe,81,81,person,,0,Hodler,,,,G,,,,Schuhhandlungen,,,1,,Schauplatzg,24,,Schuhhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Hodler, G., Schauplatzg. 24",Bern,
 1883-berufe-233-082,1883,233,berufe,82,82,person,,0,Hofer,,,,J,,,,Schuhhandlungen,,,1,,Gerechtigkeitsg,50,,Schuhhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Hofer, J., Gerechtigkeitsg. 50",Bern,
@@ -3629,14 +3629,14 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-239-044,1883,239,berufe,44,44,person,,0,Nussbaum,,,,J. A. A,,,,,,,1,,"Matte, Schiff l",12,,Uhrmacher und Uhrenhandlungen.,"qwen3.8-27b, Bild 2x",medium,,"Nussbaum, J. A. A., Matte, Schiff l. 12",Bern,street_rare
 1883-berufe-239-045,1883,239,berufe,45,45,firma,,0,Petitpierre,,,,U,,,,,,,1,,Bollwerk,15,,Uhrmacher und Uhrenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Petitpierre, U., Bollwerk 15",Bern,
 1883-berufe-239-046,1883,239,berufe,46,46,person,,0,Richard,,,,E. F. A,,,,,,,1,,Aarzielestr,8,,Uhrmacher und Uhrenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Richard, E. F. A., Aarzielestr. 8",Bern,
-1883-berufe-239-047,1883,239,berufe,47,47,person,,0,Roskopf,,,,,,,,Niederlage und Reparatur der achten Roskopfuhren,,,1,,Breitenrain Zaunweg,15,,Viehhändler,"qwen3.8-27b, Bild 2x",medium,,"Roskopf, Niederlage und Reparatur der achten Roskopfuhren, Breitenrain Zaunweg 15",Bern,street_rare
-1883-berufe-239-048,1883,239,berufe,48,48,person,,0,Santschi,,,,Ch,,,,,,,1,,Kesslerg,19,,Viehhändler,"qwen3.8-27b, Bild 2x",high,,"Santschi, Ch., Kesslerg. 19",Bern,
-1883-berufe-239-049,1883,239,berufe,49,49,person,,0,Schoch,,,,J. J,,,,,,,1,,Bundesg,16,,Viehhändler,"qwen3.8-27b, Bild 2x",high,,"Schoch, J. J., Bundesg. 16",Bern,
-1883-berufe-239-050,1883,239,berufe,50,50,person,,0,Stauffer,,,,E. S,,,,,,,1,,Brunng,64,,Viehhändler,"qwen3.8-27b, Bild 2x",high,,"Stauffer, E. S., Brunng. 64",Bern,korr_leerzeichen
-1883-berufe-239-051,1883,239,berufe,51,51,person,,0,Still,,,,"A., Sohn",,,,,,,1,,Marktg,10,,Viehhändler,"qwen3.8-27b, Bild 2x",high,,"Still, A., Sohn, Marktg. 10",Bern,
-1883-berufe-239-052,1883,239,berufe,52,52,person,,0,Uhlmann,,,,Fried,,,,,,,1,,"Breitenrain, Turnw",29,,Viehhändler,"qwen3.8-27b, Bild 2x",high,,"Uhlmann, Fried., Breitenrain, Turnw. 29",Bern,
-1883-berufe-239-053,1883,239,berufe,53,53,person,,0,Zaugg,,,,J,,,,,,,1,,Kramg,44,,Viehhändler,"qwen3.8-27b, Bild 2x",high,,"Zaugg, J., Kramg. 44 und Rathausplatz 4",Bern,
-1883-berufe-239-054,1883,239,berufe,54,54,person,,0,Zbinden,,,,,,,,,,,1,,Postg,66,,Viehhändler,"qwen3.8-27b, Bild 2x",high,,"Zbinden, Postg. 66",Bern,
+1883-berufe-239-047,1883,239,berufe,47,47,person,,0,Roskopf,,,,,,,,Niederlage und Reparatur der achten Roskopfuhren,,,1,,Breitenrain Zaunweg,15,,Uhrmacher und Uhrenhandlungen.,"qwen3.8-27b, Bild 2x",medium,,"Roskopf, Niederlage und Reparatur der achten Roskopfuhren, Breitenrain Zaunweg 15",Bern,street_rare;korr_rubrik
+1883-berufe-239-048,1883,239,berufe,48,48,person,,0,Santschi,,,,Ch,,,,,,,1,,Kesslerg,19,,Uhrmacher und Uhrenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Santschi, Ch., Kesslerg. 19",Bern,korr_rubrik
+1883-berufe-239-049,1883,239,berufe,49,49,person,,0,Schoch,,,,J. J,,,,,,,1,,Bundesg,16,,Uhrmacher und Uhrenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schoch, J. J., Bundesg. 16",Bern,korr_rubrik
+1883-berufe-239-050,1883,239,berufe,50,50,person,,0,Stauffer,,,,E. S,,,,,,,1,,Brunng,64,,Uhrmacher und Uhrenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Stauffer, E. S., Brunng. 64",Bern,korr_leerzeichen;korr_rubrik
+1883-berufe-239-051,1883,239,berufe,51,51,person,,0,Still,,,,"A., Sohn",,,,,,,1,,Marktg,10,,Uhrmacher und Uhrenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Still, A., Sohn, Marktg. 10",Bern,korr_rubrik
+1883-berufe-239-052,1883,239,berufe,52,52,person,,0,Uhlmann,,,,Fried,,,,,,,1,,"Breitenrain, Turnw",29,,Uhrmacher und Uhrenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Uhlmann, Fried., Breitenrain, Turnw. 29",Bern,korr_rubrik
+1883-berufe-239-053,1883,239,berufe,53,53,person,,0,Zaugg,,,,J,,,,,,,1,,Kramg,44,,Uhrmacher und Uhrenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Zaugg, J., Kramg. 44 und Rathausplatz 4",Bern,korr_rubrik
+1883-berufe-239-054,1883,239,berufe,54,54,person,,0,Zbinden,,,,,,,,,,,1,,Postg,66,,Uhrmacher und Uhrenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Zbinden, Postg. 66",Bern,korr_rubrik
 1883-berufe-239-057,1883,239,berufe,57,57,person,,0,Gehrke,,,,Rob,,,,,,,1,,"Waisenhauspl., Nägelig",6,,Vergolder.,"qwen3.8-27b, Bild 2x",high,,"Gehrke, Rob., Waisenhauspl., Nägelig. 6",Bern,
 1883-berufe-239-058,1883,239,berufe,58,58,person,,0,Henzi,,,,Ernst,,,,,,,1,,Marktg,37,,Vergolder.,"qwen3.8-27b, Bild 2x",high,,"Henzi, Ernst, Marktg. 37",Bern,
 1883-berufe-239-059,1883,239,berufe,59,59,person,,0,Kuentz,,,,Karl,,,,,,,1,,Ryffligässchen,,,Vergolder.,"qwen3.8-27b, Bild 2x",high,,"Kuentz, Karl, Ryffligässchen",Bern,
@@ -3782,10 +3782,10 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-241-045,1883,241,berufe,45,45,person,,0,Baumgartner,,,,G,,,,,,,1,,Aarbergerg,60,,Waschmangenfabrikant.,"qwen3.8-27b, Bild 2x",high,,"Baumgartner, G., Aarbergerg. 60",Bern,korr_leerzeichen
 1883-berufe-241-046,1883,241,berufe,46,46,person,,0,Berger,,,,G,,,,,,,1,,Marktg,20,,Wassereinrichtungen.,"qwen3.8-27b, Bild 2x",high,,"Berger, G., Marktg. 20",Bern,
 1883-berufe-241-047,1883,241,berufe,47,47,firma,,0,Brunnschw yler & Herzog,,,,,,,,,,,1,,Anatomiegässchen,9,,Wassereinrichtungen.,"qwen3.8-27b, Bild 2x",high,,"Brunnschw yler & Herzog, Anatomiegässchen 9",Bern,dehyphen
-1883-berufe-241-048,1883,241,berufe,48,48,person,,0,Hänsler,,,,H,,,,,,,1,,Postg,66,,Weinhändler.,"qwen3.8-27b, Bild 2x",high,,"Hänsler, H., Postg. 66",Bern,
-1883-berufe-241-049,1883,241,berufe,49,49,person,,0,Pfeifer,,,,H,,,,,,,1,,Waaghausg,20,,Weinhändler.,"qwen3.8-27b, Bild 2x",high,,"Pfeifer, H., Waaghausg. 20",Bern,
-1883-berufe-241-050,1883,241,berufe,50,50,person,,0,Strolz,,,,Max,,,,,,,1,,Könizstr,63,,Weinhändler.,"qwen3.8-27b, Bild 2x",high,,"Strolz, Max, Könizstr. 63",Bern,
-1883-berufe-241-051,1883,241,berufe,51,51,person,,0,Weber,,,,Joh,,,,,,,1,,Schauplatzg,38,,Weinhändler.,"qwen3.8-27b, Bild 2x",high,,"Weber, Joh., Schauplatzg. 38",Bern,
+1883-berufe-241-048,1883,241,berufe,48,48,person,,0,Hänsler,,,,H,,,,,,,1,,Postg,66,,Wassereinrichtungen.,"qwen3.8-27b, Bild 2x",high,,"Hänsler, H., Postg. 66",Bern,korr_rubrik
+1883-berufe-241-049,1883,241,berufe,49,49,person,,0,Pfeifer,,,,H,,,,,,,1,,Waaghausg,20,,Wassereinrichtungen.,"qwen3.8-27b, Bild 2x",high,,"Pfeifer, H., Waaghausg. 20",Bern,korr_rubrik
+1883-berufe-241-050,1883,241,berufe,50,50,person,,0,Strolz,,,,Max,,,,,,,1,,Könizstr,63,,Wassereinrichtungen.,"qwen3.8-27b, Bild 2x",high,,"Strolz, Max, Könizstr. 63",Bern,korr_rubrik
+1883-berufe-241-051,1883,241,berufe,51,51,person,,0,Weber,,,,Joh,,,,,,,1,,Schauplatzg,38,,Wassereinrichtungen.,"qwen3.8-27b, Bild 2x",high,,"Weber, Joh., Schauplatzg. 38",Bern,korr_rubrik
 1883-berufe-241-052,1883,241,berufe,52,52,person,,0,Billetter,,,,H,,,,,,,1,,Holligenstr,17,,Wattenfabrikant.,"qwen3.8-27b, Bild 2x",high,,"Billetter, H., Holligenstr. 17",Bern,
 1883-berufe-241-053,1883,241,berufe,53,53,person,,0,Garraux,,,,Karl,,,,,,,1,,Aarstrasse,106,,Weinbrandfabrikant.,"qwen3.8-27b, Bild 2x",high,,"Garraux, Karl, Aarstrasse 106",Bern,
 1883-berufe-241-054,1883,241,berufe,54,54,firma,,0,Rollé,,,,E,,,,Halbleinfabrik,,,1,,"Matte, Badgasse",49,,Weber.,"qwen3.8-27b, Bild 2x",high,,"Rollé, E., Halbleinfabrik, Matte, Badgasse 49 (Frickbad)",Bern,dehyphen

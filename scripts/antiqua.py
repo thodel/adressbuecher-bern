@@ -20,6 +20,7 @@ ist auch dort eines, wo ein Leerzeichen darin steht.
 from __future__ import annotations
 
 import re
+from itertools import groupby
 from collections import Counter, defaultdict
 
 FIELDS = ("text", "surname", "alliance_name", "forename", "occupation", "civil_status", "street", "heading")
@@ -79,7 +80,7 @@ JOBS = [(re.compile(p), good) for p, good in (
     (r"\bZimmermrstr", "Zimmermstr"), (r"\bWasherin", "Wascherin"), (r"\bWirtshaft", "Wirtschaft"),
     (r"\bBandirektion", "Baudirektion"), (r"\bVorstehrer", "Vorsteher"), (r"\bArmeindirektion", "Armendirektion"),
     (r"\bParkerterie", "Parketterie"), (r"\bNegoziant", "Negotiant"), (r"\bLadentöchter", "Ladentochter"),
-    (r"\bPrivatierre", "Privatiere"), (r"\bQuincailer", "Quincailler"), (r"\bStickerien", "Stickereien"),
+    (r"\bPrivat(?:ierre|eiere)", "Privatiere"), (r"\bQuincailer", "Quincailler"), (r"\bStickerien", "Stickereien"),
     (r"\bTierarzney(?=schul)", "Tierarznei"), (r"\bInelspital", "Inselspital"), (r"\bBrunschwycler", "Brunschwyler"))]
 # Schreibweise der Zeit, vom Modell modernisiert: bis zu diesem Jahr steht im Druck immer die Form rechts
 UNTIL = [(1891, re.compile(r"\bKäfig(?=g)"), "Käfich"), (1901, re.compile(r"(?i)(geh)ilf(?=e|in)"), r"\1ülf")]
@@ -312,9 +313,19 @@ NO_RUBRIC = re.compile(r"^\(.*\)\W*$|Tele(?:ph|f)on |Teleph\.|empfiehlt|BERN\b| 
                        r"(?:gasse|strasse|platz|str\.|g\.)\s+\d|\b\d+[a-z]? [A-ZÄÖÜ]\w+(?:gasse|strasse|platz)", re.S)
 
 
-# Inserate und Fussnoten ohne Adresse, 1904 und 1905 als Rubrik gelesen (am Bild geprüft)
-AD_RUBRIC = re.compile(r"Gutsmolkerei H[oa]fwyl|^Otto Blunier|^EMIL BRAND|praktiziert nicht|^Installations-Geschäft$|"
-                       r"^Architektur- und Baubureau$")
+# Inserate und Fussnoten ohne Adresse, 1904–1914 als Rubrik gelesen
+AD_RUBRIC = re.compile(
+    r"Gutsmolkerei H[oa]fwyl|^Otto Blunier|^EMIL BRAND|praktiziert nicht|^Installations-Geschäft$|^Architektur- und Baubureau$|"
+    r"^\*? ?(?:Fr\. Probst|H\. Bodmer-Bühl|A\. Willimann|Baugesellschaft Holli|Bern$|Blumengeschäft A|Buchbinderei E|Buchdruckerei H|"
+    r"C\. Siegerist|Centralbadanstalt Bains|Charles Muheim|Chemisches Laboratorium Dr|E\. (?:Körner|Girard)-|Etude de Ma|Felix Schenk|"
+    r"Frau L\. Host|G\. Münch, N|G\. Spring-|Gediegenste|Generaldepot|Gerold Seiler|Gipser- und Malergenossen|H\. & M\. Leuen|"
+    r"Hoteliers, Wirte|Importation de|Inseraten-Agentur .Lux|J\. Döbeli|Jb\. Stettler|Kaiser & Co|Kaspar Märki|Märki Söhne|"
+    r"Kleiderfärberei u\. Chem.* Häberli|Krügers Kurbad|L\. A\. Berthoud|Leçons de|Maurer, Emil|Mech\. Schreinerei und Fensterfabrik Fritz|"
+    r"Motordroschken Häf|Möbelschreinerei Gebr|Möbelwerkstätten$|Rud\. Riesen|Rupf & Schn|Sanitätsgeschäft Gebr|Schweiz\. Reinigungs|"
+    r"Siegenthaler & Hug|Spezialfabrik für|Spezialgeschäft |Spezialwerkst|Velo(?:fabrik|handlung) .Cosmos|Von Werdt-P|Walther Eichenb|"
+    r"Gesellschaft zur Herstellung alkoholfr|Drogerie z\. Ryff)", re.I)
+# Inserat an den Titel angehängt (1910 Bild 512)
+AD_TAIL = re.compile(r"^(Mechaniker u\. mech\. Konstruktionswerkstätte) Gebr\. Bisch.*", re.S)
 
 
 def is_rubric(h: str) -> bool:
@@ -327,7 +338,15 @@ def rubrics(rows: list[dict]) -> list[dict]:
     out, last = [], ""
     for r in rows:
         r = dict(r)
-        h = r["heading"]
+        h = AD_TAIL.sub(r"\1n.", r["heading"]).replace("Spezerewaren", "Spezereiwaren")
+        if year(r) >= 1908:                                      # 1912 und 1914 gedruckt «Wirtschaften» (am Bild geprüft)
+            h = h.replace("irthschaft", "irtschaft")
+        if h != r["heading"]:
+            if r["occupation"] and r["occupation"] not in r["text"]:
+                r["occupation"] = r["occupation"].replace("Spezerewaren", "Spezereiwaren").replace("irthschaft", "irtschaft") \
+                    if year(r) >= 1908 else r["occupation"]
+            r["heading"] = h
+            flag(r, "korr_rubrik")
         carried = "heading_carried" in r["qa_flags"]
         if "praktiziert nicht" in h and "otare" not in last:
             # die Fussnote steht nur bei Notaren und Fürsprechern (1900 und 1901 ist deren Titel nicht gelesen)
@@ -340,11 +359,57 @@ def rubrics(rows: list[dict]) -> list[dict]:
             r["heading"] = last
             flag(r, "korr_rubrik")
             carried = True
-        job = r["occupation"].strip(" .")
-        if carried and job and job not in r["text"]:
-            r["occupation"] = re.sub(r"\s*\(.*", "", r["heading"]).strip(" .")
+        if carried:
+            job_from_heading(r)
         out.append(r)
-    return out
+    return running_heads(out)
+
+
+def job_from_heading(r: dict) -> None:
+    job = r["occupation"].strip(" .")
+    if job and job not in r["text"]:
+        r["occupation"] = re.sub(r"\s*\(.*", "", r["heading"]).strip(" .")
+
+
+ABC = str.maketrans("ÄÖÜÉÈÆŒ", "AOUEEAO")
+
+
+def abc(r: dict) -> str:
+    """Schlüssel für die Alphabetfolge: die ersten vier Buchstaben des Familiennamens, ohne «v.»."""
+    name = re.sub(r"^\W+|^(?:v|von|de)\.? ", "", r["surname"] or r["text"]).upper().translate(ABC)
+    return re.sub(r"[^A-Z]", "", name)[:4]
+
+
+def running_heads(rows: list[dict]) -> list[dict]:
+    """Der Kolumnentitel nennt die letzte Rubrik der Seite. Das Modell hat ihn oft schon am Anfang einer Spalte als
+    Rubrik gesetzt, wo noch die vorige weiterläuft («Spenglermeister.» Arn, Bader | «Spiegelhandlungen.» Beck … Zoss |
+    «Spiegelhandlungen.» Barfuss). Erkannt wird das an der Alphabetfolge:
+    - die Zeilen schliessen an die vorige Rubrik an, und die letzte Rubrik der Seite beginnt danach neu bei A;
+    - eine Überschrift zwischen zwei gleichen Rubriken bei durchlaufendem Alphabet ist ein Inserat.
+    Solche Zeilen erhalten die vorige Rubrik (qa_flags «korr_rubrik»)."""
+    same = lambda a, b: re.sub(r"\W", "", a).lower() == re.sub(r"\W", "", b).lower()
+    runs = [(p, h, list(g)) for (p, h), g in groupby(rows, key=lambda r: (r["page"], r["heading"]))]
+    last_of = {p: i for i, (p, _, _) in enumerate(runs)}
+    for i in range(1, len(runs)):
+        page, head, g = runs[i]
+        before = runs[i - 1][2]
+        ks, prev = [abc(r) for r in g], before[-1]["heading"]    # die schon berichtigte Rubrik
+        if not ks[0] or not abc(before[-1]) or ks[0] < abc(before[-1]) or same(prev, head) or not prev.strip() \
+                or "heading_carried" in g[0]["qa_flags"] or g[0]["text"].lstrip().startswith("("):   # «(Siehe auch …)» gehört zum Titel
+            continue
+        n, end = 0, runs[last_of[page]]
+        if i < last_of[page] and same(end[1], head) and abc(end[2][0]) < ks[-1]:
+            n = len(g)                                           # der Titel steht weiter unten nochmals
+        elif i == last_of[page]:                                 # der Titel folgt ohne neue Überschrift
+            drops = [j for j in range(1, len(ks)) if ks[j - 1][:1] >= "M" and "A" <= ks[j][:1] <= "D"]
+            n = drops[0] if len(drops) == 1 and drops[0] > 1 and len(ks) - drops[0] > 1 else 0
+        if not n and i < last_of[page] and same(runs[i + 1][1], prev) and ks[-1] <= abc(runs[i + 1][2][0]):
+            n = len(g)                                           # Inserat mitten in der Rubrik
+        for r in g[:n]:
+            r["heading"] = prev
+            flag(r, "korr_rubrik")
+            job_from_heading(r)
+    return rows
 
 
 def reference(r: dict) -> bool:

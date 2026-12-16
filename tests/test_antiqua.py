@@ -9,7 +9,7 @@ import antiqua  # noqa: E402
 
 def row(text, volume="bern1897", **kw):
     return {"volume": volume, "text": text, "surname": "", "alliance_name": "", "forename": "", "occupation": "", "civil_status": "",
-            "street": "", "building_no": "", "heading": "", "phone": "", "qa_flags": "", "dash_prefix": "", **kw}
+            "street": "", "building_no": "", "heading": "", "page": "1", "phone": "", "qa_flags": "", "dash_prefix": "", **kw}
 
 
 VOC = antiqua.Vocabulary([
@@ -179,8 +179,48 @@ class Rubriken(unittest.TestCase):
                 row("C", heading="Gebr. Gysi 6 Theaterplatz — Telephon 3261"), row("D", heading="7. Lebensversicherung.")]
         self.assertEqual([r["heading"] for r in antiqua.rubrics(rows)], ["Schneider.", "Schneider.", "Schneider.", "7. Lebensversicherung."])
 
+    def test_inserate_ohne_adresse(self):
+        for h in ("BAUGESELLSCHAFT HOLLIGEN A.-G.", "Generaldepot", "Frau L. Hostettler", "Bern", "* Fr. Probst"):
+            self.assertFalse(antiqua.is_rubric(h), h)
+        for h in ("Buchbindereien.", "Baugesellschaften.", "Buchdruckereien.", "Velohandlungen.", "Möbelschreinereien."):
+            self.assertTrue(antiqua.is_rubric(h), h)
+
+    def test_schreibweise_der_rubrik(self):
+        h = lambda v, x: antiqua.rubrics([row("Aebi", volume=v, heading=x)])[0]["heading"]
+        self.assertEqual(h("bern1912", "Wirthschaften u. Café-Restaurants."), "Wirtschaften u. Café-Restaurants.")
+        self.assertEqual(h("bern1886", "Wirthschaften."), "Wirthschaften.")         # damals so gedruckt
+        self.assertEqual(h("bern1910", "Kolonial- und Spezerewarenhandlungen."), "Kolonial- und Spezereiwarenhandlungen.")
+
     def test_siehe_auch_bleibt(self):
         self.assertTrue(antiqua.is_rubric("Möbelhandlungen. (Siehe auch Trödler.)"))
+
+    @staticmethod
+    def seite(*folge):
+        """(Rubrik, «Name Name …») auf einer Seite; liefert die berichtigten Rubriken je Name."""
+        rows = [row(n, surname=n, heading=h) for h, namen in folge for n in namen.split()]
+        return [(r["surname"], r["heading"]) for r in antiqua.rubrics(rows)]
+
+    def test_kolumnentitel_vor_der_rubrik(self):
+        # 1903 Bild 509: der Kolumnentitel steht schon über den letzten Spenglern
+        got = dict(self.seite(("Spengler.", "Arn Bader"), ("Spiegel.", "Beck Zoss"), ("Spinner.", "Moser"), ("Spiegel.", "Aebi Barfuss")))
+        self.assertEqual((got["Beck"], got["Zoss"], got["Moser"], got["Aebi"]), ("Spengler.", "Spengler.", "Spinner.", "Spiegel."))
+
+    def test_kolumnentitel_ohne_neue_ueberschrift(self):
+        got = dict(self.seite(("Schuhhandlungen.", "Bischoff Bolliger"), ("Schuhmacher.", "Büchler Zwahlen Aegerter Aichberger")))
+        self.assertEqual((got["Büchler"], got["Zwahlen"], got["Aegerter"]), ("Schuhhandlungen.", "Schuhhandlungen.", "Schuhmacher."))
+
+    def test_verweis_gehoert_zum_titel(self):
+        rows = [row("Moser, A.", surname="Moser", heading="Schröpfer."), row("(Siehe auch Trödler.)", heading="Schuhhandlungen."),
+                row("Aebi, B.", surname="Aebi", heading="Schuhhandlungen.")]
+        self.assertEqual([r["heading"] for r in antiqua.rubrics(rows)], ["Schröpfer.", "Schuhhandlungen.", "Schuhhandlungen."])
+
+    def test_inserat_zwischen_gleichen_rubriken(self):
+        got = dict(self.seite(("Schreiner.", "Aebi"), ("BAUGESELLSCHAFT X A.-G.", "Danz Frey"), ("Schreiner.", "Gerber")))
+        self.assertEqual(set(got.values()), {"Schreiner."})
+
+    def test_echte_rubriken_bleiben(self):
+        folge = (("Glaser.", "Aebi Moser"), ("Goldschmiede.", "Nägeli Zoss"), ("Graveure.", "Aebi Homberg"))
+        self.assertEqual(self.seite(*folge), [(n, h) for h, namen in folge for n in namen.split()])
 
     def test_querverweis(self):
         self.assertTrue(antiqua.reference(row("Reinle, s. auch Reindli")))
