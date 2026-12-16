@@ -11,7 +11,7 @@ getrennt) und der Grund. Geprüft wird gegen den HLS-Artikel (Beruf, Ort, Jahre,
 - falsch     → Stufe «verworfen»: bleibt stehen, damit 82_normdaten.py den Kandidaten nicht wieder vorschlägt
 
 Lebensdaten, QID und GND kommen aus der Personenliste von Vernetzte Schweiz (data/ref/wikidata_persons.csv.gz); wer dort
-fehlt, erhält die Lebensdaten aus 32_hls_check.csv und nur die HLS-Nummer. Die Datei 10 hat die gleichen Spalten wie in den übrigen Städten; Vernetzte Schweiz übernimmt sie am Pin.
+fehlt, erhält Lebensdaten, QID und GND aus 32_hls_check.csv (dort von Wikidata über die HLS-Nummer, P902). Die Datei 10 hat die gleichen Spalten wie in den übrigen Städten; Vernetzte Schweiz übernimmt sie am Pin.
 """
 from __future__ import annotations
 
@@ -35,8 +35,8 @@ def build(checks: list[dict], entries: dict[str, dict], persons: dict[str, dict]
     for c in checks:
         tier = TIER[c["verdict"]]
         p = persons.get(c["hls_id"] or c["qid"])
-        if not p:  # die Liste beginnt mit den Personen, die um 1880 noch lebten; ältere (Bundesrat Stämpfli) nur mit HLS-Nummer
-            p = {"qid": "", "label": c["name"], "birth": c["birth"], "death": c["death"], "gnd": "", "occupations": ""}
+        if not p:  # die Liste beginnt mit den Personen, die um 1880 noch lebten; ältere (Bundesrat Stämpfli) aus der Prüftabelle
+            p = {"qid": c["qid"], "label": c["name"], "birth": c["birth"], "death": c["death"], "gnd": c.get("gnd", ""), "occupations": ""}
         for eid in c["entry_ids"].split():
             e = entries[eid]  # unbekannte entry_id: abbrechen, nicht stillschweigend auslassen
             if tier != "verworfen" and taken.setdefault(eid, c["name"]) != c["name"]:

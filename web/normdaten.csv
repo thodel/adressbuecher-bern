@@ -1,7 +1,7 @@
 entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
-1861-berufe-146-031,geprüft,Eduard Stettler,1803–1879,019939,,,,hls,bestätigt: Architekt in Bern
-1861-berufe-146-037,geprüft,Theodor Zeerleder,1820–1868,049078,,,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
-1861-berufe-150-050,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1861-berufe-146-031,geprüft,Eduard Stettler,1803–1879,019939,Q94829421,1047114747,,hls,bestätigt: Architekt in Bern
+1861-berufe-146-037,geprüft,Theodor Zeerleder,1820–1868,049078,Q23000785,132350963,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
+1861-berufe-150-050,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
 1861-berufe-161-011,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
 1861-berufe-167-046,möglich,Carl Durheim,1810–1890,029478,Q1037524,120617641,Künste und Literaturen|Fotograf,wikidata,
 1861-berufe-177-028,möglich,Heinrich Rieter,1814–1889,003678,Q50954027,119254158,Politik|Wirtschaft und Beruf|personnalité politique,wikidata,
@@ -10,24 +10,24 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1861-einwohner-081-026,möglich,Adolph Francis Alphonse Bandelier,1840–1914,041253,Q115793,119431033,Bildung und Wissenschaft|Schriftsteller,wikidata,mehrere Personen möglich
 1861-einwohner-089-019,möglich,Louis Curchod,1826–1889,031826,Q6686949,1068159669,Wirtschaft und Beruf|Ingenieur,wikidata,
 1861-einwohner-089-054,geprüft,Rudolf Demme,1836–1892,014336,Q2172527,1055362266,Kinderarzt|pédiatre|professeur d'université|Hochschullehrer|médecin|Arzt,hls,"bestätigt: Arzt des Kinderspitals, Professor für Kinderheilkunde"
-1861-einwohner-093-025,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,,,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
+1861-einwohner-093-025,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,Q24188548,101309104,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
 1861-einwohner-093-052,geprüft,Gottlieb Wilhelm Fetscherin,1818–1883,042500,Q96364066,1089754108,théologien ou théologienne|Theologe,hls,"bestätigt: Lehrer in Bern, Ehefrau Lichtenhahn"
 1861-einwohner-094-057,möglich,Constant Fornerod,1819–1899,004321,Q116978,104143754,Rechtsanwalt,wikidata,
-1861-einwohner-095-021,geprüft,Jakob Frey,1824–1875,011797,,,,hls,"bestätigt: Redaktor, 1861 Berner Zeitung, 1875 Sonntagsblatt des Bund"
+1861-einwohner-095-021,geprüft,Jakob Frey,1824–1875,011797,Q118935,131405330,,hls,"bestätigt: Redaktor, 1861 Berner Zeitung, 1875 Sonntagsblatt des Bund"
 1861-einwohner-095-022,geprüft,August Frey,1831–1890,031828,Q96364287,1068161124,,hls,"bestätigt: Ehefrau Droz, Telegrapheninspektor, Adjunkt, Direktor"
-1861-einwohner-096-006,geprüft,Alfred Ganguillet,1810–1879,013327,,,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
+1861-einwohner-096-006,geprüft,Alfred Ganguillet,1810–1879,013327,Q78061764,1052248217,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
 1861-einwohner-099-023,wahrscheinlich,Eduard Güder,1817–1882,010651,Q1288550,141578815,Bildung und Wissenschaft|Religion|curé,wikidata,
 1861-einwohner-101-011,möglich,Gustav Adolf Hasler,1830–1900,029572,Q55851447,137537514,Wirtschaft und Beruf|Unternehmer,wikidata,
 1861-einwohner-104-049,geprüft,Christian Heinrich Hugendubel,1803–1897,042507,Q55901417,100747884,Pädagoge|pédagogue|enseignant ou enseignante|Lehrer|écrivain ou écrivaine|Schrif,hls,"bestätigt: Realschule Bern, Vornamen Christian Heinrich"
 1861-einwohner-105-031,geprüft,Albert Jahn,1811–1900,027075,Q2638224,117064211,Altertumsforscher|antiquaire|philologue classique|Klassischer Philologe|Archäolo,hls,"bestätigt: Ehefrauen Wurstemberger und Odemann, Bundesarchiv und Departement des Innern"
-1861-einwohner-107-058,geprüft,Johann Jakob Karlen,1819–1873,004560,,,,hls,bestätigt: Regierungsrat 1857–1871
+1861-einwohner-107-058,geprüft,Johann Jakob Karlen,1819–1873,004560,Q18757299,1052301592,,hls,bestätigt: Regierungsrat 1857–1871
 1861-einwohner-108-059,geprüft,Johann Rudolf Koch,1832–1891,032034,Q96322144,1046079204,Mathematiker|mathématicien ou mathématicienne,hls,bestätigt: Mathematiklehrer an Realschule und Gymnasium Bern
 1861-einwohner-112-038,geprüft,Samuel Lehmann,1808–1896,004583,Q1697834,1052362583,personnalité politique|Politiker,hls,"bestätigt: Regierungsrat, dann alt Regierungsrat, 1895 Dr. med.; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1861-einwohner-117-007,geprüft,Johann Karl Meyer,1819–1885,024056,Q136637806,1068604921,,hls,"bestätigt: Oberzollsekretär, 1864–1872 Oberzolldirektor; Direktor der Bern-Luzern-Bahn und Oberst, Bundesgasse 226"
-1861-einwohner-117-042,geprüft,Paul Migy,1814–1879,004610,,,,hls,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879"
+1861-einwohner-117-042,geprüft,Paul Migy,1814–1879,004610,Q2061299,1052423884,,hls,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879"
 1861-einwohner-118-042,geprüft,Egbert Friedrich von Mülinen,1817–1887,027089,Q20181084,101397593,Privatgelehrter|chercheur indépendant|historien ou historienne|Historiker,hls,"bestätigt: Ehefrau von Mutach, Privatgelehrter, Gerechtigkeitsgasse"
 1861-einwohner-118-053,geprüft,Christian Müller,1816–1881,043664,Q41731961,119551403,pharmacien ou pharmacienne|Apotheker,hls,bestätigt: Apotheker in Bern bis 1881; gleiche Adresse und Beruf wie in den übrigen Einträgen
-1861-einwohner-121-025,geprüft,Johann Christian Ott,1818–1878,012194,,,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
+1861-einwohner-121-025,geprüft,Johann Christian Ott,1818–1878,012194,Q78067815,1020598778,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
 1861-einwohner-124-016,möglich,Heinrich Rieter,1814–1889,003678,Q50954027,119254158,Politik|Wirtschaft und Beruf|personnalité politique,wikidata,
 1861-einwohner-124-057,geprüft,Johann Jakob Romang,1831–1884,012220,Q55131154,119493136,écrivain ou écrivaine|Schriftsteller,hls,"bestätigt: Obergerichtsschreiber 1859–1864, dann Fürsprecher"
 1861-einwohner-126-025,geprüft,Christian Sahli,1825–1897,004677,Q16832422,1052444539,personnalité politique|Politiker|avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Alt Regierungsrat, Fürsprecher, Ständerat; Adressen Altenberg und Waisenhausplatz"
@@ -37,9 +37,9 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1861-einwohner-128-024,möglich,Ludwig Schläfli,1814–1895,028934,Q669576,118795082,Bildung und Wissenschaft|Mathematiker,wikidata,
 1861-einwohner-129-003,möglich,Josef Leonz Schmid senior,1810–1880,004401,Q21033396,105416780X,personnalité politique,wikidata,
 1861-einwohner-129-021,geprüft,Johann Rudolf Schneider,1804–1880,004692,Q683926,115800484,pharmacien ou pharmacienne|Apotheker|personnalité politique|Politiker|médecin|Ar,hls,"bestätigt: J. R. Schneider, Nationalrat 1861–1866 in Bern; gleiche Adresse und Beruf wie in den übrigen Einträgen"
-1861-einwohner-131-010,geprüft,Robert James Shuttleworth,1810–1874,032099,,,,hls,"bestätigt: Seltener Name, lebte als Rentner in Bern"
+1861-einwohner-131-010,geprüft,Robert James Shuttleworth,1810–1874,032099,Q2337389,117462144,,hls,"bestätigt: Seltener Name, lebte als Rentner in Bern"
 1861-einwohner-131-011,geprüft,Georg Joseph Sidler,1831–1907,032100,Q22920755,117337870,Mathematiker|mathématicien ou mathématicienne|Astronom|astronome,hls,"bestätigt: Mathematiklehrer und Professor, Christoffelgasse"
-1861-einwohner-132-039,geprüft,Jakob Stämpfli,1820–1879,004635,,,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
+1861-einwohner-132-039,geprüft,Jakob Stämpfli,1820–1879,004635,Q662344,117202827,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
 1861-einwohner-133-020,möglich,Albert Steck,1843–1899,013294,Q1562529,1062524365,Politik|Soziale Bewegungen|Wirtschaft und Beruf|Politiker,wikidata,
 1861-einwohner-133-054,geprüft,Samuel Steiner,1818–1882,032840,Q99305381,1052619541,Politiker|personnalité politique,hls,"bestätigt: Müller und Gemeinderat, Matte 32"
 1861-einwohner-135-026,möglich,Gottlieb Ludwig Studer,1801–1889,010868,Q1539821,117354058,Bildung und Wissenschaft|Religion|Historiker,wikidata,
@@ -53,27 +53,27 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1861-einwohner-139-004,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
 1861-einwohner-139-043,geprüft,Bernhard Friedrich von Wattenwyl,1801–1881,049138,Q78074711,1052642411,avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Ehefrau de Portes, gestorben 1881"
 1861-einwohner-139-050,geprüft,Eduard von Wattenwyl,1815–1890,010903,Q98555067,1105506800,Kleriker|clerc|théologien ou théologienne|Theologe|vicaire|Vikar,hls,"bestätigt: Ehefrau Wild, Prediger und V.D.M., Junkerngasse 199"
-1861-einwohner-140-033,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
-1861-einwohner-142-042,geprüft,Rudolf Emanuel von Wurstemberger,1808–1876,024448,,,,hls,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials
-1861-einwohner-144-007,geprüft,Theodor Zeerleder,1820–1868,049078,,,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
-1862-berufe-158-038,geprüft,Theodor Zeerleder,1820–1868,049078,,,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
-1862-berufe-162-068,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1861-einwohner-140-033,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1861-einwohner-142-042,geprüft,Rudolf Emanuel von Wurstemberger,1808–1876,024448,Q110576388,1023517167,,hls,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials
+1861-einwohner-144-007,geprüft,Theodor Zeerleder,1820–1868,049078,Q23000785,132350963,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
+1862-berufe-158-038,geprüft,Theodor Zeerleder,1820–1868,049078,Q23000785,132350963,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
+1862-berufe-162-068,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
 1862-berufe-174-019,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
 1862-berufe-180-028,geprüft,Samuel Steiner,1818–1882,032840,Q99305381,1052619541,Politiker|personnalité politique,hls,"bestätigt: Müller und Gemeinderat, Matte 32"
 1862-berufe-182-013,möglich,Carl Durheim,1810–1890,029478,Q1037524,120617641,Künste und Literaturen|Fotograf,wikidata,
 1862-einwohner-088-015,geprüft,Johann [Juan Alemann] Allemann,1826–1893,022723,Q96344501,1113412585,,hls,"bestätigt: Sekretär der Kantonsverwaltung, dann Redaktor und Buchdruckereibesitzer in Bern"
 1862-einwohner-088-026,möglich,Johann Amstutz,1819–1884,023254,Q78056907,1076338747,Politik,wikidata,
 1862-einwohner-089-028,möglich,Adolph Francis Alphonse Bandelier,1840–1914,041253,Q115793,119431033,Bildung und Wissenschaft|Schriftsteller,wikidata,mehrere Personen möglich
-1862-einwohner-093-009,geprüft,Eduard Blösch,1807–1866,004422,,,,hls,bestätigt: Alt-Regierungsrat und Fürsprecher bis 1865
+1862-einwohner-093-009,geprüft,Eduard Blösch,1807–1866,004422,Q125268,116203927,,hls,bestätigt: Alt-Regierungsrat und Fürsprecher bis 1865
 1862-einwohner-097-051,möglich,Louis Curchod,1826–1889,031826,Q6686949,1068159669,Wirtschaft und Beruf|Ingenieur,wikidata,
 1862-einwohner-098-032,geprüft,Rudolf Demme,1836–1892,014336,Q2172527,1055362266,Kinderarzt|pédiatre|professeur d'université|Hochschullehrer|médecin|Arzt,hls,"bestätigt: Arzt des Kinderspitals, Professor für Kinderheilkunde"
-1862-einwohner-101-048,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,,,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
-1862-einwohner-101-050,geprüft,Emmanuel Ludwig von Fellenberg,1811–1878,010985,,,,hls,"bestätigt: Ehefrau Wild, gewesener Zuchthausprediger"
+1862-einwohner-101-048,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,Q24188548,101309104,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
+1862-einwohner-101-050,geprüft,Emmanuel Ludwig von Fellenberg,1811–1878,010985,Q96364075,1051905567,,hls,"bestätigt: Ehefrau Wild, gewesener Zuchthausprediger"
 1862-einwohner-102-024,geprüft,Gottlieb Wilhelm Fetscherin,1818–1883,042500,Q96364066,1089754108,théologien ou théologienne|Theologe,hls,"bestätigt: Lehrer in Bern, Ehefrau Lichtenhahn"
 1862-einwohner-102-028,geprüft,Rudolf Friedrich Fetscherin,1829–1892,042545,Q96364064,1047609096,médecin|Arzt,hls,bestätigt: Sekundararzt in der Waldau 1859–1875
 1862-einwohner-103-047,möglich,Constant Fornerod,1819–1899,004321,Q116978,104143754,Rechtsanwalt,wikidata,
 1862-einwohner-104-007,geprüft,August Frey,1831–1890,031828,Q96364287,1068161124,,hls,"bestätigt: Ehefrau Droz, Telegrapheninspektor, Adjunkt, Direktor"
-1862-einwohner-104-046,geprüft,Alfred Ganguillet,1810–1879,013327,,,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
+1862-einwohner-104-046,geprüft,Alfred Ganguillet,1810–1879,013327,Q78061764,1052248217,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
 1862-einwohner-108-016,wahrscheinlich,Eduard Güder,1817–1882,010651,Q1288550,141578815,Bildung und Wissenschaft|Religion|curé,wikidata,
 1862-einwohner-110-013,möglich,Gustav Adolf Hasler,1830–1900,029572,Q55851447,137537514,Wirtschaft und Beruf|Unternehmer,wikidata,
 1862-einwohner-112-044,geprüft,Edmund Höhn,1838–1899,031817,Q113681502,1068162503,,hls,"plausibel: Sekretär, Marziele 29 b; spätere Adresse ebenfalls Marzili"
@@ -81,7 +81,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1862-einwohner-114-007,geprüft,Christian Heinrich Hugendubel,1803–1897,042507,Q55901417,100747884,Pädagoge|pédagogue|enseignant ou enseignante|Lehrer|écrivain ou écrivaine|Schrif,hls,"bestätigt: Realschule Bern, Vornamen Christian Heinrich"
 1862-einwohner-114-060,geprüft,Albert Jahn,1811–1900,027075,Q2638224,117064211,Altertumsforscher|antiquaire|philologue classique|Klassischer Philologe|Archäolo,hls,"bestätigt: Ehefrauen Wurstemberger und Odemann, Bundesarchiv und Departement des Innern"
 1862-einwohner-116-068,geprüft,Jakob Kaiser,1833–1918,031750,Q131296411,,,hls,bestätigt: Eidgenössischer Archivar
-1862-einwohner-117-014,geprüft,Johann Jakob Karlen,1819–1873,004560,,,,hls,bestätigt: Regierungsrat 1857–1871
+1862-einwohner-117-014,geprüft,Johann Jakob Karlen,1819–1873,004560,Q18757299,1052301592,,hls,bestätigt: Regierungsrat 1857–1871
 1862-einwohner-118-020,geprüft,Johann Rudolf Koch,1832–1891,032034,Q96322144,1046079204,Mathematiker|mathématicien ou mathématicienne,hls,bestätigt: Mathematiklehrer an Realschule und Gymnasium Bern
 1862-einwohner-121-003,möglich,Wilhelm Rudolf Kutter,1818–1888,031491,Q100435,102794626,Wirtschaft und Beruf|Ingenieur,wikidata,
 1862-einwohner-121-028,geprüft,Ernst Friedrich Langhans,1829–1880,010726,Q124212,136299857,théologien protestant|evangelischer Theologe|Hochschullehrer|professeur d'univer,hls,"bestätigt: Pfarrer in der Waldau, dann Professor der Theologie"
@@ -89,7 +89,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1862-einwohner-123-014,geprüft,Rudolf Leuenberger,1830–1908,004592,Q96337452,1052420621,Politiker|juriste|Jurist|personnalité politique,hls,"bestätigt: Bezirksprokurator, Fürsprecher, Oberrichter, Obergerichtspräsident nach Artikel; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1862-einwohner-127-026,geprüft,Johann Karl Meyer,1819–1885,024056,Q136637806,1068604921,,hls,"bestätigt: Oberzollsekretär, 1864–1872 Oberzolldirektor; Direktor der Bern-Luzern-Bahn und Oberst, Bundesgasse 226"
 1862-einwohner-127-034,geprüft,Albert Meyer [-Brunner],1830–1907,011375,Q96484555,1068604883,,hls,"bestätigt: Zollsekretär, Oberzollrevisor, Oberzolldirektor; Ehefrau Brunner"
-1862-einwohner-127-059,geprüft,Paul Migy,1814–1879,004610,,,,hls,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879"
+1862-einwohner-127-059,geprüft,Paul Migy,1814–1879,004610,Q2061299,1052423884,,hls,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879"
 1862-einwohner-129-008,geprüft,Christian Müller,1816–1881,043664,Q41731961,119551403,pharmacien ou pharmacienne|Apotheker,hls,bestätigt: Apotheker in Bern bis 1881; gleiche Adresse und Beruf wie in den übrigen Einträgen
 1862-einwohner-135-035,geprüft,Johann Jakob Romang,1831–1884,012220,Q55131154,119493136,écrivain ou écrivaine|Schriftsteller,hls,"bestätigt: Obergerichtsschreiber 1859–1864, dann Fürsprecher"
 1862-einwohner-137-019,geprüft,Christian Sahli,1825–1897,004677,Q16832422,1052444539,personnalité politique|Politiker|avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Alt Regierungsrat, Fürsprecher, Ständerat; Adressen Altenberg und Waisenhausplatz"
@@ -100,9 +100,9 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1862-einwohner-140-026,möglich,Peter Schneider,1826–1900,008626,Q91227853,1069168351,Politik,wikidata,
 1862-einwohner-140-027,geprüft,Johann Rudolf Schneider,1804–1880,004692,Q683926,115800484,pharmacien ou pharmacienne|Apotheker|personnalité politique|Politiker|médecin|Ar,hls,"bestätigt: J. R. Schneider, Nationalrat 1861–1866 in Bern; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1862-einwohner-140-046,möglich,Johannes Schnell,1812–1889,015838,Q23060103,116840048,Bildung und Wissenschaft|Politik|juge,wikidata,
-1862-einwohner-142-027,geprüft,Robert James Shuttleworth,1810–1874,032099,,,,hls,"bestätigt: Seltener Name, lebte als Rentner in Bern"
+1862-einwohner-142-027,geprüft,Robert James Shuttleworth,1810–1874,032099,Q2337389,117462144,,hls,"bestätigt: Seltener Name, lebte als Rentner in Bern"
 1862-einwohner-142-028,geprüft,Georg Joseph Sidler,1831–1907,032100,Q22920755,117337870,Mathematiker|mathématicien ou mathématicienne|Astronom|astronome,hls,"bestätigt: Mathematiklehrer und Professor, Christoffelgasse"
-1862-einwohner-144-005,geprüft,Jakob Stämpfli,1820–1879,004635,,,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
+1862-einwohner-144-005,geprüft,Jakob Stämpfli,1820–1879,004635,Q662344,117202827,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
 1862-einwohner-145-032,geprüft,Samuel Steiner,1818–1882,032840,Q99305381,1052619541,Politiker|personnalité politique,hls,"bestätigt: Müller und Gemeinderat, Matte 32"
 1862-einwohner-147-027,möglich,Gottlieb Ludwig Studer,1801–1889,010868,Q1539821,117354058,Bildung und Wissenschaft|Religion|Historiker,wikidata,
 1862-einwohner-147-046,geprüft,Moritz Stürler,1807–1882,027115,Q15835658,12236810X,Archivar|archiviste|Historiker|historien ou historienne,hls,"bestätigt: Staatsschreiber und Staatsarchivar, Junkerngasse 188"
@@ -117,11 +117,11 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1862-einwohner-151-004,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
 1862-einwohner-151-042,geprüft,Bernhard Friedrich von Wattenwyl,1801–1881,049138,Q78074711,1052642411,avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Ehefrau de Portes, gestorben 1881"
 1862-einwohner-151-049,geprüft,Eduard von Wattenwyl,1815–1890,010903,Q98555067,1105506800,Kleriker|clerc|théologien ou théologienne|Theologe|vicaire|Vikar,hls,"bestätigt: Ehefrau Wild, Prediger und V.D.M., Junkerngasse 199"
-1862-einwohner-152-034,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
-1862-einwohner-154-049,geprüft,Rudolf Emanuel von Wurstemberger,1808–1876,024448,,,,hls,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials
-1862-einwohner-156-024,geprüft,Theodor Zeerleder,1820–1868,049078,,,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
-1863-berufe-157-035,geprüft,Theodor Zeerleder,1820–1868,049078,,,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
-1863-berufe-162-008,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1862-einwohner-152-034,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1862-einwohner-154-049,geprüft,Rudolf Emanuel von Wurstemberger,1808–1876,024448,Q110576388,1023517167,,hls,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials
+1862-einwohner-156-024,geprüft,Theodor Zeerleder,1820–1868,049078,Q23000785,132350963,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
+1863-berufe-157-035,geprüft,Theodor Zeerleder,1820–1868,049078,Q23000785,132350963,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
+1863-berufe-162-008,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
 1863-berufe-164-028,wahrscheinlich,Eduard Fueter,1845–1901,,Q94795243,136123139,Architekt,wikidata,
 1863-berufe-173-049,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
 1863-berufe-179-064,geprüft,Samuel Steiner,1818–1882,032840,Q99305381,1052619541,Politiker|personnalité politique,hls,"bestätigt: Müller und Gemeinderat, Matte 32"
@@ -129,16 +129,16 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1863-einwohner-086-013,geprüft,Johann [Juan Alemann] Allemann,1826–1893,022723,Q96344501,1113412585,,hls,"bestätigt: Sekretär der Kantonsverwaltung, dann Redaktor und Buchdruckereibesitzer in Bern"
 1863-einwohner-086-023,möglich,Johann Amstutz,1819–1884,023254,Q78056907,1076338747,Politik,wikidata,
 1863-einwohner-087-020,möglich,Adolph Francis Alphonse Bandelier,1840–1914,041253,Q115793,119431033,Bildung und Wissenschaft|Schriftsteller,wikidata,mehrere Personen möglich
-1863-einwohner-090-050,geprüft,Eduard Blösch,1807–1866,004422,,,,hls,bestätigt: Alt-Regierungsrat und Fürsprecher bis 1865
+1863-einwohner-090-050,geprüft,Eduard Blösch,1807–1866,004422,Q125268,116203927,,hls,bestätigt: Alt-Regierungsrat und Fürsprecher bis 1865
 1863-einwohner-095-025,möglich,Louis Curchod,1826–1889,031826,Q6686949,1068159669,Wirtschaft und Beruf|Ingenieur,wikidata,
 1863-einwohner-096-008,geprüft,Rudolf Demme,1836–1892,014336,Q2172527,1055362266,Kinderarzt|pédiatre|professeur d'université|Hochschullehrer|médecin|Arzt,hls,"bestätigt: Arzt des Kinderspitals, Professor für Kinderheilkunde"
-1863-einwohner-099-034,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,,,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
-1863-einwohner-099-036,geprüft,Emmanuel Ludwig von Fellenberg,1811–1878,010985,,,,hls,"bestätigt: Ehefrau Wild, gewesener Zuchthausprediger"
+1863-einwohner-099-034,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,Q24188548,101309104,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
+1863-einwohner-099-036,geprüft,Emmanuel Ludwig von Fellenberg,1811–1878,010985,Q96364075,1051905567,,hls,"bestätigt: Ehefrau Wild, gewesener Zuchthausprediger"
 1863-einwohner-100-005,geprüft,Gottlieb Wilhelm Fetscherin,1818–1883,042500,Q96364066,1089754108,théologien ou théologienne|Theologe,hls,"bestätigt: Lehrer in Bern, Ehefrau Lichtenhahn"
 1863-einwohner-100-007,geprüft,Rudolf Friedrich Fetscherin,1829–1892,042545,Q96364064,1047609096,médecin|Arzt,hls,bestätigt: Sekundararzt in der Waldau 1859–1875
 1863-einwohner-101-029,möglich,Constant Fornerod,1819–1899,004321,Q116978,104143754,Rechtsanwalt,wikidata,
 1863-einwohner-101-051,geprüft,August Frey,1831–1890,031828,Q96364287,1068161124,,hls,"bestätigt: Ehefrau Droz, Telegrapheninspektor, Adjunkt, Direktor"
-1863-einwohner-102-033,geprüft,Alfred Ganguillet,1810–1879,013327,,,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
+1863-einwohner-102-033,geprüft,Alfred Ganguillet,1810–1879,013327,Q78061764,1052248217,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
 1863-einwohner-103-026,geprüft,Friedrich Gerber,1828–1905,010630,Q80448827,1049997956,Theologe|théologien ou théologienne|pédagogue|vicaire|Vikar|Lehrer|enseignant ou,hls,"bestätigt: Pfarrer Nydegg, Direktor des Evangelischen Seminars Muristalden"
 1863-einwohner-108-021,möglich,Gustav Adolf Hasler,1830–1900,029572,Q55851447,137537514,Wirtschaft und Beruf|Unternehmer,wikidata,
 1863-einwohner-108-044,möglich,Carl Hebler,1821–1898,,Q1038632,116555947,Hochschullehrer,wikidata,
@@ -147,7 +147,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1863-einwohner-112-019,geprüft,Christian Heinrich Hugendubel,1803–1897,042507,Q55901417,100747884,Pädagoge|pédagogue|enseignant ou enseignante|Lehrer|écrivain ou écrivaine|Schrif,hls,"bestätigt: Realschule Bern, Vornamen Christian Heinrich"
 1863-einwohner-113-009,geprüft,Albert Jahn,1811–1900,027075,Q2638224,117064211,Altertumsforscher|antiquaire|philologue classique|Klassischer Philologe|Archäolo,hls,"bestätigt: Ehefrauen Wurstemberger und Odemann, Bundesarchiv und Departement des Innern"
 1863-einwohner-115-007,geprüft,Jakob Kaiser,1833–1918,031750,Q131296411,,,hls,bestätigt: Eidgenössischer Archivar
-1863-einwohner-115-023,geprüft,Johann Jakob Karlen,1819–1873,004560,,,,hls,bestätigt: Regierungsrat 1857–1871
+1863-einwohner-115-023,geprüft,Johann Jakob Karlen,1819–1873,004560,Q18757299,1052301592,,hls,bestätigt: Regierungsrat 1857–1871
 1863-einwohner-116-031,geprüft,Johann Rudolf Koch,1832–1891,032034,Q96322144,1046079204,Mathematiker|mathématicien ou mathématicienne,hls,bestätigt: Mathematiklehrer an Realschule und Gymnasium Bern
 1863-einwohner-118-059,geprüft,Johann Jakob Kummer,1828–1913,005660,Q2193822,116609907,statisticien ou statisticienne|Statistiker|Pädagoge|pédagogue|Politiker|personna,hls,"bestätigt: Regierungsrat, dann Direktor des Eidgenössischen Statistischen Bureaus"
 1863-einwohner-119-012,geprüft,Ludwig Friedrich Kurz,1819–1882,005659,Q94904391,1052361145,personnalité politique|Politiker,hls,"bestätigt: Regierungsrat und Ratsschreiber, Postgasse 49"
@@ -157,22 +157,22 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1863-einwohner-121-033,geprüft,Rudolf Leuenberger,1830–1908,004592,Q96337452,1052420621,Politiker|juriste|Jurist|personnalité politique,hls,"bestätigt: Bezirksprokurator, Fürsprecher, Oberrichter, Obergerichtspräsident nach Artikel; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1863-einwohner-126-002,geprüft,Johann Karl Meyer,1819–1885,024056,Q136637806,1068604921,,hls,"bestätigt: Oberzollsekretär, 1864–1872 Oberzolldirektor; Direktor der Bern-Luzern-Bahn und Oberst, Bundesgasse 226"
 1863-einwohner-126-008,geprüft,Albert Meyer [-Brunner],1830–1907,011375,Q96484555,1068604883,,hls,"bestätigt: Zollsekretär, Oberzollrevisor, Oberzolldirektor; Ehefrau Brunner"
-1863-einwohner-126-033,geprüft,Paul Migy,1814–1879,004610,,,,hls,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879"
+1863-einwohner-126-033,geprüft,Paul Migy,1814–1879,004610,Q2061299,1052423884,,hls,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879"
 1863-einwohner-127-034,geprüft,Egbert Friedrich von Mülinen,1817–1887,027089,Q20181084,101397593,Privatgelehrter|chercheur indépendant|historien ou historienne|Historiker,hls,"bestätigt: Ehefrau von Mutach, Privatgelehrter, Gerechtigkeitsgasse"
 1863-einwohner-127-045,geprüft,Christian Müller,1816–1881,043664,Q41731961,119551403,pharmacien ou pharmacienne|Apotheker,hls,bestätigt: Apotheker in Bern bis 1881; gleiche Adresse und Beruf wie in den übrigen Einträgen
 1863-einwohner-129-022,möglich,Rudolf Niggeler,1845–1887,004632,Q78076916,135902010,Politik|Wirtschaft und Beruf|Politiker,wikidata,
-1863-einwohner-130-032,geprüft,Johann Christian Ott,1818–1878,012194,,,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
+1863-einwohner-130-032,geprüft,Johann Christian Ott,1818–1878,012194,Q78067815,1020598778,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
 1863-einwohner-134-019,geprüft,Johann Jakob Romang,1831–1884,012220,Q55131154,119493136,écrivain ou écrivaine|Schriftsteller,hls,"bestätigt: Obergerichtsschreiber 1859–1864, dann Fürsprecher"
 1863-einwohner-136-004,geprüft,Christian Sahli,1825–1897,004677,Q16832422,1052444539,personnalité politique|Politiker|avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Alt Regierungsrat, Fürsprecher, Ständerat; Adressen Altenberg und Waisenhausplatz"
 1863-einwohner-136-040,wahrscheinlich,Rudolf Schärer,1823–1890,,Q2173794,1117146367,Lehrer,wikidata,
 1863-einwohner-137-026,möglich,Jakob Scherz,1818–1889,004682,Q2618262,1052445063,Politik|Rechtsanwalt,wikidata,
 1863-einwohner-137-038,geprüft,Johann Ulrich Schiess,1813–1883,004158,Q685189,117230510,personnalité politique|Politiker|Archivar|archiviste|Kanzler|chancelier|Richter|,hls,bestätigt: Bundeskanzler 1848–1881
-1863-einwohner-137-044,geprüft,Joseph Schild,1824–1866,032147,,,,hls,bestätigt: Lehrer an der Kantonsschule Bern
+1863-einwohner-137-044,geprüft,Joseph Schild,1824–1866,032147,Q94902838,117265187,,hls,bestätigt: Lehrer an der Kantonsschule Bern
 1863-einwohner-138-001,möglich,Ludwig Schläfli,1814–1895,028934,Q669576,118795082,Bildung und Wissenschaft|Mathematiker,wikidata,
 1863-einwohner-139-004,geprüft,Johann Rudolf Schneider,1804–1880,004692,Q683926,115800484,pharmacien ou pharmacienne|Apotheker|personnalité politique|Politiker|médecin|Ar,hls,"bestätigt: J. R. Schneider, Nationalrat 1861–1866 in Bern; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1863-einwohner-140-057,geprüft,Georg Joseph Sidler,1831–1907,032100,Q22920755,117337870,Mathematiker|mathématicien ou mathématicienne|Astronom|astronome,hls,"bestätigt: Mathematiklehrer und Professor, Christoffelgasse"
 1863-einwohner-141-031,geprüft,Johann Rudolf von Sinner,1830–1901,024257,Q24192133,1079250131,Militär|militaire,hls,"bestätigt: Ehefrau von Mutach, Oberst und Präsident des Burgerrats; gleiche Adresse und Beruf wie in den übrigen Einträgen"
-1863-einwohner-142-032,geprüft,Jakob Stämpfli,1820–1879,004635,,,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
+1863-einwohner-142-032,geprüft,Jakob Stämpfli,1820–1879,004635,Q662344,117202827,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
 1863-einwohner-143-055,geprüft,Samuel Steiner,1818–1882,032840,Q99305381,1052619541,Politiker|personnalité politique,hls,"bestätigt: Müller und Gemeinderat, Matte 32"
 1863-einwohner-145-056,möglich,Gottlieb Ludwig Studer,1801–1889,010868,Q1539821,117354058,Bildung und Wissenschaft|Religion|Historiker,wikidata,
 1863-einwohner-146-013,geprüft,Moritz Stürler,1807–1882,027115,Q15835658,12236810X,Archivar|archiviste|Historiker|historien ou historienne,hls,"bestätigt: Staatsschreiber und Staatsarchivar, Junkerngasse 188"
@@ -187,13 +187,13 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1863-einwohner-149-029,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
 1863-einwohner-150-012,geprüft,Bernhard Friedrich von Wattenwyl,1801–1881,049138,Q78074711,1052642411,avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Ehefrau de Portes, gestorben 1881"
 1863-einwohner-150-019,geprüft,Eduard von Wattenwyl,1815–1890,010903,Q98555067,1105506800,Kleriker|clerc|théologien ou théologienne|Theologe|vicaire|Vikar,hls,"bestätigt: Ehefrau Wild, Prediger und V.D.M., Junkerngasse 199"
-1863-einwohner-150-026,geprüft,Eduard von Wattenwyl,1820–1874,013316,,,,hls,"bestätigt: Grossrat, Gutsbesitzer in Diessbach"
-1863-einwohner-151-015,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
-1863-einwohner-153-036,geprüft,Rudolf Emanuel von Wurstemberger,1808–1876,024448,,,,hls,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials
-1863-einwohner-155-017,geprüft,Theodor Zeerleder,1820–1868,049078,,,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
-1864-berufe-166-040,geprüft,Theodor Zeerleder,1820–1868,049078,,,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
+1863-einwohner-150-026,geprüft,Eduard von Wattenwyl,1820–1874,013316,Q1290713,117151459,,hls,"bestätigt: Grossrat, Gutsbesitzer in Diessbach"
+1863-einwohner-151-015,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1863-einwohner-153-036,geprüft,Rudolf Emanuel von Wurstemberger,1808–1876,024448,Q110576388,1023517167,,hls,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials
+1863-einwohner-155-017,geprüft,Theodor Zeerleder,1820–1868,049078,Q23000785,132350963,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
+1864-berufe-166-040,geprüft,Theodor Zeerleder,1820–1868,049078,Q23000785,132350963,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
 1864-berufe-168-005,geprüft,Karl Wilhelm von Grafenried,1834–1909,004512,Q55850714,137644434,entrepreneur ou entrepreneuse|Unternehmer|personnalité politique|Politiker,hls,"bestätigt: Ehefrau Marcuard, Bankier, Eidgenössische Bank"
-1864-berufe-171-018,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1864-berufe-171-018,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
 1864-berufe-173-046,wahrscheinlich,Eduard Fueter,1845–1901,,Q94795243,136123139,Architekt,wikidata,
 1864-berufe-178-005,geprüft,Rudolf Leuzinger,1826–1896,031190,Q37116568,101865236,lithographe|Lithograf|cartographe|Kartograf,hls,"bestätigt: Topographischer Zeichner, Graveur und Kartograph, Länggasse"
 1864-berufe-184-003,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
@@ -201,16 +201,16 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1864-berufe-192-045,möglich,Carl Durheim,1810–1890,029478,Q1037524,120617641,Künste und Literaturen|Fotograf,wikidata,
 1864-einwohner-092-014,geprüft,Johann [Juan Alemann] Allemann,1826–1893,022723,Q96344501,1113412585,,hls,"bestätigt: Sekretär der Kantonsverwaltung, dann Redaktor und Buchdruckereibesitzer in Bern"
 1864-einwohner-092-026,möglich,Johann Amstutz,1819–1884,023254,Q78056907,1076338747,Politik,wikidata,
-1864-einwohner-097-014,geprüft,Eduard Blösch,1807–1866,004422,,,,hls,bestätigt: Alt-Regierungsrat und Fürsprecher bis 1865
+1864-einwohner-097-014,geprüft,Eduard Blösch,1807–1866,004422,Q125268,116203927,,hls,bestätigt: Alt-Regierungsrat und Fürsprecher bis 1865
 1864-einwohner-102-010,möglich,Louis Curchod,1826–1889,031826,Q6686949,1068159669,Wirtschaft und Beruf|Ingenieur,wikidata,
 1864-einwohner-102-044,geprüft,Rudolf Demme,1836–1892,014336,Q2172527,1055362266,Kinderarzt|pédiatre|professeur d'université|Hochschullehrer|médecin|Arzt,hls,"bestätigt: Arzt des Kinderspitals, Professor für Kinderheilkunde"
-1864-einwohner-106-035,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,,,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
-1864-einwohner-106-039,geprüft,Emmanuel Ludwig von Fellenberg,1811–1878,010985,,,,hls,"bestätigt: Ehefrau Wild, gewesener Zuchthausprediger"
+1864-einwohner-106-035,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,Q24188548,101309104,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
+1864-einwohner-106-039,geprüft,Emmanuel Ludwig von Fellenberg,1811–1878,010985,Q96364075,1051905567,,hls,"bestätigt: Ehefrau Wild, gewesener Zuchthausprediger"
 1864-einwohner-107-006,geprüft,Gottlieb Wilhelm Fetscherin,1818–1883,042500,Q96364066,1089754108,théologien ou théologienne|Theologe,hls,"bestätigt: Lehrer in Bern, Ehefrau Lichtenhahn"
 1864-einwohner-107-008,geprüft,Rudolf Friedrich Fetscherin,1829–1892,042545,Q96364064,1047609096,médecin|Arzt,hls,bestätigt: Sekundararzt in der Waldau 1859–1875
 1864-einwohner-108-029,möglich,Constant Fornerod,1819–1899,004321,Q116978,104143754,Rechtsanwalt,wikidata,
 1864-einwohner-108-051,geprüft,August Frey,1831–1890,031828,Q96364287,1068161124,,hls,"bestätigt: Ehefrau Droz, Telegrapheninspektor, Adjunkt, Direktor"
-1864-einwohner-109-035,geprüft,Alfred Ganguillet,1810–1879,013327,,,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
+1864-einwohner-109-035,geprüft,Alfred Ganguillet,1810–1879,013327,Q78061764,1052248217,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
 1864-einwohner-110-021,möglich,Florian Gengel,1834–1905,003569,Q1429671,1050781163,Rechtsanwalt,wikidata,
 1864-einwohner-110-027,geprüft,Friedrich Gerber,1828–1905,010630,Q80448827,1049997956,Theologe|théologien ou théologienne|pédagogue|vicaire|Vikar|Lehrer|enseignant ou,hls,"bestätigt: Pfarrer Nydegg, Direktor des Evangelischen Seminars Muristalden"
 1864-einwohner-112-021,geprüft,Karl Wilhelm von Grafenried,1834–1909,004512,Q55850714,137644434,entrepreneur ou entrepreneuse|Unternehmer|personnalité politique|Politiker,hls,"bestätigt: Ehefrau Marcuard, Bankier, Eidgenössische Bank"
@@ -223,7 +223,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1864-einwohner-119-047,geprüft,Christian Heinrich Hugendubel,1803–1897,042507,Q55901417,100747884,Pädagoge|pédagogue|enseignant ou enseignante|Lehrer|écrivain ou écrivaine|Schrif,hls,"bestätigt: Realschule Bern, Vornamen Christian Heinrich"
 1864-einwohner-120-037,geprüft,Albert Jahn,1811–1900,027075,Q2638224,117064211,Altertumsforscher|antiquaire|philologue classique|Klassischer Philologe|Archäolo,hls,"bestätigt: Ehefrauen Wurstemberger und Odemann, Bundesarchiv und Departement des Innern"
 1864-einwohner-122-049,geprüft,Jakob Kaiser,1833–1918,031750,Q131296411,,,hls,bestätigt: Eidgenössischer Archivar
-1864-einwohner-123-007,geprüft,Johann Jakob Karlen,1819–1873,004560,,,,hls,bestätigt: Regierungsrat 1857–1871
+1864-einwohner-123-007,geprüft,Johann Jakob Karlen,1819–1873,004560,Q18757299,1052301592,,hls,bestätigt: Regierungsrat 1857–1871
 1864-einwohner-124-018,geprüft,Johann Rudolf Koch,1832–1891,032034,Q96322144,1046079204,Mathematiker|mathématicien ou mathématicienne,hls,bestätigt: Mathematiklehrer an Realschule und Gymnasium Bern
 1864-einwohner-126-054,geprüft,Johann Jakob Kummer,1828–1913,005660,Q2193822,116609907,statisticien ou statisticienne|Statistiker|Pädagoge|pédagogue|Politiker|personna,hls,"plausibel: Gleiche Initialen 1864, aber andere Adresse und kein Amt"
 1864-einwohner-127-001,möglich,Arnold Künzli,1832–1908,003776,Q695664,138320128,Politiker,wikidata,
@@ -235,22 +235,22 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1864-einwohner-129-032,geprüft,Rudolf Leuzinger,1826–1896,031190,Q37116568,101865236,lithographe|Lithograf|cartographe|Kartograf,hls,"bestätigt: Topographischer Zeichner, Graveur und Kartograph, Länggasse"
 1864-einwohner-133-056,geprüft,Johann Karl Meyer,1819–1885,024056,Q136637806,1068604921,,hls,"bestätigt: Oberzollsekretär, 1864–1872 Oberzolldirektor; Direktor der Bern-Luzern-Bahn und Oberst, Bundesgasse 226"
 1864-einwohner-134-002,geprüft,Albert Meyer [-Brunner],1830–1907,011375,Q96484555,1068604883,,hls,"bestätigt: Zollsekretär, Oberzollrevisor, Oberzolldirektor; Ehefrau Brunner"
-1864-einwohner-134-032,geprüft,Paul Migy,1814–1879,004610,,,,hls,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879"
+1864-einwohner-134-032,geprüft,Paul Migy,1814–1879,004610,Q2061299,1052423884,,hls,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879"
 1864-einwohner-135-034,geprüft,Egbert Friedrich von Mülinen,1817–1887,027089,Q20181084,101397593,Privatgelehrter|chercheur indépendant|historien ou historienne|Historiker,hls,"bestätigt: Ehefrau von Mutach, Privatgelehrter, Gerechtigkeitsgasse"
 1864-einwohner-135-044,geprüft,Christian Müller,1816–1881,043664,Q41731961,119551403,pharmacien ou pharmacienne|Apotheker,hls,bestätigt: Apotheker in Bern bis 1881; gleiche Adresse und Beruf wie in den übrigen Einträgen
 1864-einwohner-137-025,möglich,Johannes Niggeler,1816–1887,016337,Q19759028,142064750,Bildung und Wissenschaft|Sport|Wirtschaft und Beruf|éducateur ou éducatrice,wikidata,
-1864-einwohner-138-030,geprüft,Johann Christian Ott,1818–1878,012194,,,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
+1864-einwohner-138-030,geprüft,Johann Christian Ott,1818–1878,012194,Q78067815,1020598778,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
 1864-einwohner-142-019,geprüft,Johann Jakob Romang,1831–1884,012220,Q55131154,119493136,écrivain ou écrivaine|Schriftsteller,hls,"bestätigt: Obergerichtsschreiber 1859–1864, dann Fürsprecher"
 1864-einwohner-144-013,geprüft,Christian Sahli,1825–1897,004677,Q16832422,1052444539,personnalité politique|Politiker|avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Alt Regierungsrat, Fürsprecher, Ständerat; Adressen Altenberg und Waisenhausplatz"
 1864-einwohner-144-054,wahrscheinlich,Rudolf Schärer,1823–1890,,Q2173794,1117146367,Lehrer,wikidata,
 1864-einwohner-145-046,möglich,Jakob Scherz,1818–1889,004682,Q2618262,1052445063,Politik|Rechtsanwalt,wikidata,
 1864-einwohner-146-001,geprüft,Johann Ulrich Schiess,1813–1883,004158,Q685189,117230510,personnalité politique|Politiker|Archivar|archiviste|Kanzler|chancelier|Richter|,hls,bestätigt: Bundeskanzler 1848–1881
-1864-einwohner-146-008,geprüft,Joseph Schild,1824–1866,032147,,,,hls,bestätigt: Lehrer an der Kantonsschule Bern
+1864-einwohner-146-008,geprüft,Joseph Schild,1824–1866,032147,Q94902838,117265187,,hls,bestätigt: Lehrer an der Kantonsschule Bern
 1864-einwohner-146-021,möglich,Ludwig Schläfli,1814–1895,028934,Q669576,118795082,Bildung und Wissenschaft|Mathematiker,wikidata,
 1864-einwohner-147-028,geprüft,Johann Rudolf Schneider,1804–1880,004692,Q683926,115800484,pharmacien ou pharmacienne|Apotheker|personnalité politique|Politiker|médecin|Ar,hls,"bestätigt: J. R. Schneider, Nationalrat 1861–1866 in Bern; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1864-einwohner-149-036,geprüft,Georg Joseph Sidler,1831–1907,032100,Q22920755,117337870,Mathematiker|mathématicien ou mathématicienne|Astronom|astronome,hls,"bestätigt: Mathematiklehrer und Professor, Christoffelgasse"
 1864-einwohner-150-012,geprüft,Johann Rudolf von Sinner,1830–1901,024257,Q24192133,1079250131,Militär|militaire,hls,"bestätigt: Ehefrau von Mutach, Oberst und Präsident des Burgerrats; gleiche Adresse und Beruf wie in den übrigen Einträgen"
-1864-einwohner-151-018,geprüft,Jakob Stämpfli,1820–1879,004635,,,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
+1864-einwohner-151-018,geprüft,Jakob Stämpfli,1820–1879,004635,Q662344,117202827,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
 1864-einwohner-152-040,geprüft,Samuel Steiner,1818–1882,032840,Q99305381,1052619541,Politiker|personnalité politique,hls,"bestätigt: Müller und Gemeinderat, Matte 32"
 1864-einwohner-154-041,möglich,Gottlieb Ludwig Studer,1801–1889,010868,Q1539821,117354058,Bildung und Wissenschaft|Religion|Historiker,wikidata,
 1864-einwohner-154-057,geprüft,Moritz Stürler,1807–1882,027115,Q15835658,12236810X,Archivar|archiviste|Historiker|historien ou historienne,hls,"bestätigt: Staatsschreiber und Staatsarchivar, Junkerngasse 188"
@@ -264,15 +264,15 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1864-einwohner-157-038,geprüft,Paul Volmar,1832–1906,022687,Q52155121,1072172704,professeur d'université|Hochschullehrer|artiste peintre|Maler,hls,"bestätigt: Zeichenlehrer, Kunstgeschichte, Literat; Ostermundigen"
 1864-einwohner-158-020,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
 1864-einwohner-158-061,geprüft,Bernhard Friedrich von Wattenwyl,1801–1881,049138,Q78074711,1052642411,avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Ehefrau de Portes, gestorben 1881"
-1864-einwohner-159-003,geprüft,Eduard von Wattenwyl,1820–1874,013316,,,,hls,"bestätigt: Grossrat, Gutsbesitzer in Diessbach"
+1864-einwohner-159-003,geprüft,Eduard von Wattenwyl,1820–1874,013316,Q1290713,117151459,,hls,"bestätigt: Grossrat, Gutsbesitzer in Diessbach"
 1864-einwohner-159-010,geprüft,Eduard von Wattenwyl,1815–1890,010903,Q98555067,1105506800,Kleriker|clerc|théologien ou théologienne|Theologe|vicaire|Vikar,hls,"bestätigt: Ehefrau Wild, Prediger und V.D.M., Junkerngasse 199"
 1864-einwohner-159-023,geprüft,Robert Weber,1824–1896,012385,Q122564,117170755,éditeur associé|Redakteur|Pfarrer|curé|Lehrer|écrivain ou écrivaine|enseignant o,hls,"plausibel: V. D. M. und Lehrer alter Sprachen, passt zum Studium"
-1864-einwohner-160-009,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
-1864-einwohner-162-028,geprüft,Rudolf Emanuel von Wurstemberger,1808–1876,024448,,,,hls,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials
-1864-einwohner-164-011,geprüft,Theodor Zeerleder,1820–1868,049078,,,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
-1865-berufe-170-043,geprüft,Theodor Zeerleder,1820–1868,049078,,,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
+1864-einwohner-160-009,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1864-einwohner-162-028,geprüft,Rudolf Emanuel von Wurstemberger,1808–1876,024448,Q110576388,1023517167,,hls,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials
+1864-einwohner-164-011,geprüft,Theodor Zeerleder,1820–1868,049078,Q23000785,132350963,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
+1865-berufe-170-043,geprüft,Theodor Zeerleder,1820–1868,049078,Q23000785,132350963,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
 1865-berufe-172-011,geprüft,Karl Wilhelm von Grafenried,1834–1909,004512,Q55850714,137644434,entrepreneur ou entrepreneuse|Unternehmer|personnalité politique|Politiker,hls,"bestätigt: Ehefrau Marcuard, Bankier, Eidgenössische Bank"
-1865-berufe-175-039,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1865-berufe-175-039,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
 1865-berufe-182-031,geprüft,Rudolf Leuzinger,1826–1896,031190,Q37116568,101865236,lithographe|Lithograf|cartographe|Kartograf,hls,"bestätigt: Topographischer Zeichner, Graveur und Kartograph, Länggasse"
 1865-berufe-188-033,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
 1865-berufe-195-005,geprüft,Samuel Steiner,1818–1882,032840,Q99305381,1052619541,Politiker|personnalité politique,hls,"bestätigt: Müller und Gemeinderat, Matte 32"
@@ -280,15 +280,15 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1865-berufe-197-033,möglich,Carl Durheim,1810–1890,029478,Q1037524,120617641,Künste und Literaturen|Fotograf,wikidata,
 1865-einwohner-095-016,geprüft,Johann [Juan Alemann] Allemann,1826–1893,022723,Q96344501,1113412585,,hls,"bestätigt: Sekretär der Kantonsverwaltung, dann Redaktor und Buchdruckereibesitzer in Bern"
 1865-einwohner-095-026,möglich,Johann Amstutz,1819–1884,023254,Q78056907,1076338747,Politik,wikidata,
-1865-einwohner-100-008,geprüft,Eduard Blösch,1807–1866,004422,,,,hls,bestätigt: Alt-Regierungsrat und Fürsprecher bis 1865
+1865-einwohner-100-008,geprüft,Eduard Blösch,1807–1866,004422,Q125268,116203927,,hls,bestätigt: Alt-Regierungsrat und Fürsprecher bis 1865
 1865-einwohner-105-019,möglich,Louis Curchod,1826–1889,031826,Q6686949,1068159669,Wirtschaft und Beruf|Ingenieur,wikidata,
 1865-einwohner-106-002,geprüft,Rudolf Demme,1836–1892,014336,Q2172527,1055362266,Kinderarzt|pédiatre|professeur d'université|Hochschullehrer|médecin|Arzt,hls,"bestätigt: Arzt des Kinderspitals, Professor für Kinderheilkunde"
 1865-einwohner-107-023,möglich,Carl Durheim,1810–1890,029478,Q1037524,120617641,Künste und Literaturen|Fotograf,wikidata,
-1865-einwohner-109-047,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,,,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
+1865-einwohner-109-047,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,Q24188548,101309104,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
 1865-einwohner-110-020,geprüft,Gottlieb Wilhelm Fetscherin,1818–1883,042500,Q96364066,1089754108,théologien ou théologienne|Theologe,hls,"bestätigt: Lehrer in Bern, Ehefrau Lichtenhahn"
 1865-einwohner-110-022,geprüft,Rudolf Friedrich Fetscherin,1829–1892,042545,Q96364064,1047609096,médecin|Arzt,hls,bestätigt: Sekundararzt in der Waldau 1859–1875
 1865-einwohner-112-003,geprüft,August Frey,1831–1890,031828,Q96364287,1068161124,,hls,"bestätigt: Ehefrau Droz, Telegrapheninspektor, Adjunkt, Direktor"
-1865-einwohner-112-044,geprüft,Alfred Ganguillet,1810–1879,013327,,,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
+1865-einwohner-112-044,geprüft,Alfred Ganguillet,1810–1879,013327,Q78061764,1052248217,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
 1865-einwohner-113-035,möglich,Florian Gengel,1834–1905,003569,Q1429671,1050781163,Rechtsanwalt,wikidata,
 1865-einwohner-113-042,geprüft,Friedrich Gerber,1828–1905,010630,Q80448827,1049997956,Theologe|théologien ou théologienne|pédagogue|vicaire|Vikar|Lehrer|enseignant ou,hls,"bestätigt: Pfarrer Nydegg, Direktor des Evangelischen Seminars Muristalden"
 1865-einwohner-115-036,geprüft,Karl Wilhelm von Grafenried,1834–1909,004512,Q55850714,137644434,entrepreneur ou entrepreneuse|Unternehmer|personnalité politique|Politiker,hls,"bestätigt: Ehefrau Marcuard, Bankier, Eidgenössische Bank"
@@ -301,7 +301,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1865-einwohner-123-007,geprüft,Christian Heinrich Hugendubel,1803–1897,042507,Q55901417,100747884,Pädagoge|pédagogue|enseignant ou enseignante|Lehrer|écrivain ou écrivaine|Schrif,hls,"bestätigt: Realschule Bern, Vornamen Christian Heinrich"
 1865-einwohner-123-055,geprüft,Albert Jahn,1811–1900,027075,Q2638224,117064211,Altertumsforscher|antiquaire|philologue classique|Klassischer Philologe|Archäolo,hls,"bestätigt: Ehefrauen Wurstemberger und Odemann, Bundesarchiv und Departement des Innern"
 1865-einwohner-126-005,geprüft,Jakob Kaiser,1833–1918,031750,Q131296411,,,hls,bestätigt: Eidgenössischer Archivar
-1865-einwohner-126-023,geprüft,Johann Jakob Karlen,1819–1873,004560,,,,hls,bestätigt: Regierungsrat 1857–1871
+1865-einwohner-126-023,geprüft,Johann Jakob Karlen,1819–1873,004560,Q18757299,1052301592,,hls,bestätigt: Regierungsrat 1857–1871
 1865-einwohner-127-033,geprüft,Johann Rudolf Koch,1832–1891,032034,Q96322144,1046079204,Mathematiker|mathématicien ou mathématicienne,hls,bestätigt: Mathematiklehrer an Realschule und Gymnasium Bern
 1865-einwohner-130-014,geprüft,Johann Jakob Kummer,1828–1913,005660,Q2193822,116609907,statisticien ou statisticienne|Statistiker|Pädagoge|pédagogue|Politiker|personna,hls,"bestätigt: Regierungsrat, dann Direktor des Eidgenössischen Statistischen Bureaus"
 1865-einwohner-130-023,möglich,Arnold Künzli,1832–1908,003776,Q695664,138320128,Politiker,wikidata,
@@ -313,21 +313,21 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1865-einwohner-132-053,geprüft,Rudolf Leuzinger,1826–1896,031190,Q37116568,101865236,lithographe|Lithograf|cartographe|Kartograf,hls,"bestätigt: Topographischer Zeichner, Graveur und Kartograph, Länggasse"
 1865-einwohner-137-020,geprüft,Johann Karl Meyer,1819–1885,024056,Q136637806,1068604921,,hls,"bestätigt: Oberzollsekretär, 1864–1872 Oberzolldirektor; Direktor der Bern-Luzern-Bahn und Oberst, Bundesgasse 226"
 1865-einwohner-137-030,geprüft,Albert Meyer [-Brunner],1830–1907,011375,Q96484555,1068604883,,hls,"bestätigt: Zollsekretär, Oberzollrevisor, Oberzolldirektor; Ehefrau Brunner"
-1865-einwohner-137-056,geprüft,Paul Migy,1814–1879,004610,,,,hls,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879"
+1865-einwohner-137-056,geprüft,Paul Migy,1814–1879,004610,Q2061299,1052423884,,hls,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879"
 1865-einwohner-139-001,geprüft,Egbert Friedrich von Mülinen,1817–1887,027089,Q20181084,101397593,Privatgelehrter|chercheur indépendant|historien ou historienne|Historiker,hls,"bestätigt: Ehefrau von Mutach, Privatgelehrter, Gerechtigkeitsgasse"
 1865-einwohner-139-012,geprüft,Christian Müller,1816–1881,043664,Q41731961,119551403,pharmacien ou pharmacienne|Apotheker,hls,bestätigt: Apotheker in Bern bis 1881; gleiche Adresse und Beruf wie in den übrigen Einträgen
 1865-einwohner-140-053,möglich,Johannes Niggeler,1816–1887,016337,Q19759028,142064750,Bildung und Wissenschaft|Sport|Wirtschaft und Beruf|éducateur ou éducatrice,wikidata,
-1865-einwohner-142-004,geprüft,Johann Christian Ott,1818–1878,012194,,,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
+1865-einwohner-142-004,geprüft,Johann Christian Ott,1818–1878,012194,Q78067815,1020598778,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
 1865-einwohner-146-011,geprüft,Johann Jakob Romang,1831–1884,012220,Q55131154,119493136,écrivain ou écrivaine|Schriftsteller,hls,"bestätigt: Obergerichtsschreiber 1859–1864, dann Fürsprecher"
 1865-einwohner-148-005,geprüft,Christian Sahli,1825–1897,004677,Q16832422,1052444539,personnalité politique|Politiker|avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Alt Regierungsrat, Fürsprecher, Ständerat; Adressen Altenberg und Waisenhausplatz"
 1865-einwohner-148-047,wahrscheinlich,Rudolf Schärer,1823–1890,,Q2173794,1117146367,Lehrer,wikidata,
 1865-einwohner-149-041,möglich,Jakob Scherz,1818–1889,004682,Q2618262,1052445063,Politik|Rechtsanwalt,wikidata,
 1865-einwohner-149-053,geprüft,Johann Ulrich Schiess,1813–1883,004158,Q685189,117230510,personnalité politique|Politiker|Archivar|archiviste|Kanzler|chancelier|Richter|,hls,bestätigt: Bundeskanzler 1848–1881
-1865-einwohner-150-003,geprüft,Joseph Schild,1824–1866,032147,,,,hls,bestätigt: Lehrer an der Kantonsschule Bern
+1865-einwohner-150-003,geprüft,Joseph Schild,1824–1866,032147,Q94902838,117265187,,hls,bestätigt: Lehrer an der Kantonsschule Bern
 1865-einwohner-150-015,möglich,Ludwig Schläfli,1814–1895,028934,Q669576,118795082,Bildung und Wissenschaft|Mathematiker,wikidata,
 1865-einwohner-151-016,geprüft,Johann Rudolf Schneider,1804–1880,004692,Q683926,115800484,pharmacien ou pharmacienne|Apotheker|personnalité politique|Politiker|médecin|Ar,hls,"bestätigt: J. R. Schneider, Nationalrat 1861–1866 in Bern; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1865-einwohner-153-026,geprüft,Georg Joseph Sidler,1831–1907,032100,Q22920755,117337870,Mathematiker|mathématicien ou mathématicienne|Astronom|astronome,hls,"bestätigt: Mathematiklehrer und Professor, Christoffelgasse"
-1865-einwohner-155-006,geprüft,Jakob Stämpfli,1820–1879,004635,,,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
+1865-einwohner-155-006,geprüft,Jakob Stämpfli,1820–1879,004635,Q662344,117202827,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
 1865-einwohner-156-031,geprüft,Samuel Steiner,1818–1882,032840,Q99305381,1052619541,Politiker|personnalité politique,hls,"bestätigt: Müller und Gemeinderat, Matte 32"
 1865-einwohner-158-029,möglich,Gottlieb Ludwig Studer,1801–1889,010868,Q1539821,117354058,Bildung und Wissenschaft|Religion|Historiker,wikidata,
 1865-einwohner-158-043,geprüft,Moritz Stürler,1807–1882,027115,Q15835658,12236810X,Archivar|archiviste|Historiker|historien ou historienne,hls,"bestätigt: Staatsschreiber und Staatsarchivar, Junkerngasse 188"
@@ -342,16 +342,16 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1865-einwohner-162-018,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
 1865-einwohner-162-051,möglich,Georg Wander,1841–1897,029843,Q15436870,130093483,Wirtschaft und Beruf|Unternehmer,wikidata,
 1865-einwohner-162-059,geprüft,Bernhard Friedrich von Wattenwyl,1801–1881,049138,Q78074711,1052642411,avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Ehefrau de Portes, gestorben 1881"
-1865-einwohner-163-003,geprüft,Eduard von Wattenwyl,1820–1874,013316,,,,hls,"bestätigt: Grossrat, Gutsbesitzer in Diessbach"
+1865-einwohner-163-003,geprüft,Eduard von Wattenwyl,1820–1874,013316,Q1290713,117151459,,hls,"bestätigt: Grossrat, Gutsbesitzer in Diessbach"
 1865-einwohner-163-008,geprüft,Eduard von Wattenwyl,1815–1890,010903,Q98555067,1105506800,Kleriker|clerc|théologien ou théologienne|Theologe|vicaire|Vikar,hls,"bestätigt: Ehefrau Wild, Prediger und V.D.M., Junkerngasse 199"
 1865-einwohner-163-019,geprüft,Robert Weber,1824–1896,012385,Q122564,117170755,éditeur associé|Redakteur|Pfarrer|curé|Lehrer|écrivain ou écrivaine|enseignant o,hls,"plausibel: V. D. M. und Lehrer alter Sprachen, passt zum Studium"
-1865-einwohner-164-005,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1865-einwohner-164-005,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
 1865-einwohner-165-046,geprüft,Max Wirth,1822–1900,031846,Q96582,117412252,statisticien ou statisticienne|Statistiker|Journalist|journaliste|Volkswirt|écon,hls,bestätigt: Direktor des Eidg. Statistischen Bureaus ab 1864
-1865-einwohner-166-031,geprüft,Rudolf Emanuel von Wurstemberger,1808–1876,024448,,,,hls,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials
-1865-einwohner-168-012,geprüft,Theodor Zeerleder,1820–1868,049078,,,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
-1866-berufe-187-048,geprüft,Theodor Zeerleder,1820–1868,049078,,,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
+1865-einwohner-166-031,geprüft,Rudolf Emanuel von Wurstemberger,1808–1876,024448,Q110576388,1023517167,,hls,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials
+1865-einwohner-168-012,geprüft,Theodor Zeerleder,1820–1868,049078,Q23000785,132350963,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
+1866-berufe-187-048,geprüft,Theodor Zeerleder,1820–1868,049078,Q23000785,132350963,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
 1866-berufe-189-018,geprüft,Karl Wilhelm von Grafenried,1834–1909,004512,Q55850714,137644434,entrepreneur ou entrepreneuse|Unternehmer|personnalité politique|Politiker,hls,"bestätigt: Ehefrau Marcuard, Bankier, Eidgenössische Bank"
-1866-berufe-193-006,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1866-berufe-193-006,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
 1866-berufe-200-016,geprüft,Rudolf Leuzinger,1826–1896,031190,Q37116568,101865236,lithographe|Lithograf|cartographe|Kartograf,hls,"bestätigt: Topographischer Zeichner, Graveur und Kartograph, Länggasse"
 1866-berufe-202-054,geprüft,Albrecht Benteli,1843–1917,043582,Q55847398,126035970,directeur ou directrice d'école|Schulleiter|mathématicien ou mathématicienne|Mat,hls,"bestätigt: Ingenieur, Mathematiklehrer, Rektor der Real- und Handelsschule"
 1866-berufe-206-064,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
@@ -368,13 +368,13 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1866-einwohner-114-034,möglich,Louis Curchod,1826–1889,031826,Q6686949,1068159669,Wirtschaft und Beruf|Ingenieur,wikidata,
 1866-einwohner-115-022,geprüft,Rudolf Demme,1836–1892,014336,Q2172527,1055362266,Kinderarzt|pédiatre|professeur d'université|Hochschullehrer|médecin|Arzt,hls,"bestätigt: Arzt des Kinderspitals, Professor für Kinderheilkunde"
 1866-einwohner-116-049,möglich,Carl Durheim,1810–1890,029478,Q1037524,120617641,Künste und Literaturen|Fotograf,wikidata,
-1866-einwohner-119-027,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,,,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
-1866-einwohner-119-028,geprüft,Emmanuel Ludwig von Fellenberg,1811–1878,010985,,,,hls,"bestätigt: Ehefrau Wild, gewesener Zuchthausprediger"
+1866-einwohner-119-027,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,Q24188548,101309104,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
+1866-einwohner-119-028,geprüft,Emmanuel Ludwig von Fellenberg,1811–1878,010985,Q96364075,1051905567,,hls,"bestätigt: Ehefrau Wild, gewesener Zuchthausprediger"
 1866-einwohner-119-057,geprüft,Gottlieb Wilhelm Fetscherin,1818–1883,042500,Q96364066,1089754108,théologien ou théologienne|Theologe,hls,"bestätigt: Lehrer in Bern, Ehefrau Lichtenhahn"
 1866-einwohner-120-002,geprüft,Rudolf Friedrich Fetscherin,1829–1892,042545,Q96364064,1047609096,médecin|Arzt,hls,bestätigt: Sekundararzt in der Waldau 1859–1875
 1866-einwohner-121-021,möglich,Constant Fornerod,1819–1899,004321,Q116978,104143754,Rechtsanwalt,wikidata,
 1866-einwohner-121-045,geprüft,August Frey,1831–1890,031828,Q96364287,1068161124,,hls,"bestätigt: Ehefrau Droz, Telegrapheninspektor, Adjunkt, Direktor"
-1866-einwohner-122-042,geprüft,Alfred Ganguillet,1810–1879,013327,,,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
+1866-einwohner-122-042,geprüft,Alfred Ganguillet,1810–1879,013327,Q78061764,1052248217,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
 1866-einwohner-123-046,geprüft,Friedrich Gerber,1828–1905,010630,Q80448827,1049997956,Theologe|théologien ou théologienne|pédagogue|vicaire|Vikar|Lehrer|enseignant ou,hls,"bestätigt: Pfarrer Nydegg, Direktor des Evangelischen Seminars Muristalden"
 1866-einwohner-126-002,geprüft,Karl Wilhelm von Grafenried,1834–1909,004512,Q55850714,137644434,entrepreneur ou entrepreneuse|Unternehmer|personnalité politique|Politiker,hls,"bestätigt: Ehefrau Marcuard, Bankier, Eidgenössische Bank"
 1866-einwohner-127-009,wahrscheinlich,Eduard Güder,1817–1882,010651,Q1288550,141578815,Bildung und Wissenschaft|Religion|curé,wikidata,
@@ -385,7 +385,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1866-einwohner-134-035,geprüft,Christian Heinrich Hugendubel,1803–1897,042507,Q55901417,100747884,Pädagoge|pédagogue|enseignant ou enseignante|Lehrer|écrivain ou écrivaine|Schrif,hls,"bestätigt: Realschule Bern, Vornamen Christian Heinrich"
 1866-einwohner-135-026,geprüft,Albert Jahn,1811–1900,027075,Q2638224,117064211,Altertumsforscher|antiquaire|philologue classique|Klassischer Philologe|Archäolo,hls,"bestätigt: Ehefrauen Wurstemberger und Odemann, Bundesarchiv und Departement des Innern"
 1866-einwohner-137-064,geprüft,Jakob Kaiser,1833–1918,031750,Q131296411,,,hls,bestätigt: Eidgenössischer Archivar
-1866-einwohner-138-016,geprüft,Johann Jakob Karlen,1819–1873,004560,,,,hls,bestätigt: Regierungsrat 1857–1871
+1866-einwohner-138-016,geprüft,Johann Jakob Karlen,1819–1873,004560,Q18757299,1052301592,,hls,bestätigt: Regierungsrat 1857–1871
 1866-einwohner-142-018,geprüft,Johann Jakob Kummer,1828–1913,005660,Q2193822,116609907,statisticien ou statisticienne|Statistiker|Pädagoge|pédagogue|Politiker|personna,hls,"bestätigt: Regierungsrat, dann Direktor des Eidgenössischen Statistischen Bureaus"
 1866-einwohner-142-035,möglich,Arnold Künzli,1832–1908,003776,Q695664,138320128,Politiker,wikidata,
 1866-einwohner-142-054,geprüft,Ludwig Friedrich Kurz,1819–1882,005659,Q94904391,1052361145,personnalité politique|Politiker,hls,"bestätigt: Regierungsrat und Ratsschreiber, Postgasse 49"
@@ -396,11 +396,11 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1866-einwohner-145-044,geprüft,Rudolf Leuzinger,1826–1896,031190,Q37116568,101865236,lithographe|Lithograf|cartographe|Kartograf,hls,"bestätigt: Topographischer Zeichner, Graveur und Kartograph, Länggasse"
 1866-einwohner-150-038,geprüft,Johann Karl Meyer,1819–1885,024056,Q136637806,1068604921,,hls,"bestätigt: Oberzollsekretär, 1864–1872 Oberzolldirektor; Direktor der Bern-Luzern-Bahn und Oberst, Bundesgasse 226"
 1866-einwohner-150-048,geprüft,Albert Meyer [-Brunner],1830–1907,011375,Q96484555,1068604883,,hls,"bestätigt: Zollsekretär, Oberzollrevisor, Oberzolldirektor; Ehefrau Brunner"
-1866-einwohner-151-019,geprüft,Paul Migy,1814–1879,004610,,,,hls,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879"
+1866-einwohner-151-019,geprüft,Paul Migy,1814–1879,004610,Q2061299,1052423884,,hls,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879"
 1866-einwohner-152-041,geprüft,Egbert Friedrich von Mülinen,1817–1887,027089,Q20181084,101397593,Privatgelehrter|chercheur indépendant|historien ou historienne|Historiker,hls,"bestätigt: Ehefrau von Mutach, Privatgelehrter, Gerechtigkeitsgasse"
 1866-einwohner-152-052,geprüft,Christian Müller,1816–1881,043664,Q41731961,119551403,pharmacien ou pharmacienne|Apotheker,hls,bestätigt: Apotheker in Bern bis 1881; gleiche Adresse und Beruf wie in den übrigen Einträgen
 1866-einwohner-155-005,möglich,Johannes Niggeler,1816–1887,016337,Q19759028,142064750,Bildung und Wissenschaft|Sport|Wirtschaft und Beruf|éducateur ou éducatrice,wikidata,
-1866-einwohner-156-026,geprüft,Johann Christian Ott,1818–1878,012194,,,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
+1866-einwohner-156-026,geprüft,Johann Christian Ott,1818–1878,012194,Q78067815,1020598778,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
 1866-einwohner-157-017,möglich,Jakob Pfenninger,1841–1891,003674,Q2202317,1051815908,avocat ou avocate,wikidata,
 1866-einwohner-160-002,möglich,Heinrich Rieter,1814–1889,003678,Q50954027,119254158,Politik|Wirtschaft und Beruf|personnalité politique,wikidata,
 1866-einwohner-163-005,geprüft,Christian Sahli,1825–1897,004677,Q16832422,1052444539,personnalité politique|Politiker|avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Alt Regierungsrat, Fürsprecher, Ständerat; Adressen Altenberg und Waisenhausplatz"
@@ -411,7 +411,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1866-einwohner-166-044,geprüft,Johann Rudolf Schneider,1804–1880,004692,Q683926,115800484,pharmacien ou pharmacienne|Apotheker|personnalité politique|Politiker|médecin|Ar,hls,"bestätigt: J. R. Schneider, Nationalrat 1861–1866 in Bern; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1866-einwohner-169-010,geprüft,Georg Joseph Sidler,1831–1907,032100,Q22920755,117337870,Mathematiker|mathématicien ou mathématicienne|Astronom|astronome,hls,"bestätigt: Mathematiklehrer und Professor, Christoffelgasse"
 1866-einwohner-169-045,geprüft,Johann Rudolf von Sinner,1830–1901,024257,Q24192133,1079250131,Militär|militaire,hls,"bestätigt: Ehefrau von Mutach, Oberst und Präsident des Burgerrats; gleiche Adresse und Beruf wie in den übrigen Einträgen"
-1866-einwohner-170-055,geprüft,Jakob Stämpfli,1820–1879,004635,,,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
+1866-einwohner-170-055,geprüft,Jakob Stämpfli,1820–1879,004635,Q662344,117202827,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
 1866-einwohner-172-031,geprüft,Samuel Steiner,1818–1882,032840,Q99305381,1052619541,Politiker|personnalité politique,hls,"bestätigt: Müller und Gemeinderat, Matte 32"
 1866-einwohner-174-039,möglich,Gottlieb Ludwig Studer,1801–1889,010868,Q1539821,117354058,Bildung und Wissenschaft|Religion|Historiker,wikidata,
 1866-einwohner-174-054,geprüft,Moritz Stürler,1807–1882,027115,Q15835658,12236810X,Archivar|archiviste|Historiker|historien ou historienne,hls,"bestätigt: Staatsschreiber und Staatsarchivar, Junkerngasse 188"
@@ -427,15 +427,15 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1866-einwohner-178-039,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
 1866-einwohner-179-020,möglich,Georg Wander,1841–1897,029843,Q15436870,130093483,Wirtschaft und Beruf|Unternehmer,wikidata,
 1866-einwohner-179-034,geprüft,Bernhard Friedrich von Wattenwyl,1801–1881,049138,Q78074711,1052642411,avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Ehefrau de Portes, gestorben 1881"
-1866-einwohner-179-036,geprüft,Eduard von Wattenwyl,1820–1874,013316,,,,hls,"bestätigt: Grossrat, Gutsbesitzer in Diessbach"
+1866-einwohner-179-036,geprüft,Eduard von Wattenwyl,1820–1874,013316,Q1290713,117151459,,hls,"bestätigt: Grossrat, Gutsbesitzer in Diessbach"
 1866-einwohner-179-041,geprüft,Eduard von Wattenwyl,1815–1890,010903,Q98555067,1105506800,Kleriker|clerc|théologien ou théologienne|Theologe|vicaire|Vikar,hls,"bestätigt: Ehefrau Wild, Prediger und V.D.M., Junkerngasse 199"
 1866-einwohner-180-003,geprüft,Robert Weber,1824–1896,012385,Q122564,117170755,éditeur associé|Redakteur|Pfarrer|curé|Lehrer|écrivain ou écrivaine|enseignant o,hls,"plausibel: V. D. M. und Lehrer alter Sprachen, passt zum Studium"
-1866-einwohner-180-046,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1866-einwohner-180-046,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
 1866-einwohner-182-040,geprüft,Max Wirth,1822–1900,031846,Q96582,117412252,statisticien ou statisticienne|Statistiker|Journalist|journaliste|Volkswirt|écon,hls,bestätigt: Direktor des Eidg. Statistischen Bureaus ab 1864
-1866-einwohner-183-035,geprüft,Rudolf Emanuel von Wurstemberger,1808–1876,024448,,,,hls,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials
-1866-einwohner-185-022,geprüft,Theodor Zeerleder,1820–1868,049078,,,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
-1867-berufe-202-002,geprüft,Theodor Zeerleder,1820–1868,049078,,,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
-1867-berufe-207-029,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1866-einwohner-183-035,geprüft,Rudolf Emanuel von Wurstemberger,1808–1876,024448,Q110576388,1023517167,,hls,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials
+1866-einwohner-185-022,geprüft,Theodor Zeerleder,1820–1868,049078,Q23000785,132350963,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
+1867-berufe-202-002,geprüft,Theodor Zeerleder,1820–1868,049078,Q23000785,132350963,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
+1867-berufe-207-029,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
 1867-berufe-215-017,geprüft,Rudolf Leuzinger,1826–1896,031190,Q37116568,101865236,lithographe|Lithograf|cartographe|Kartograf,hls,"bestätigt: Topographischer Zeichner, Graveur und Kartograph, Länggasse"
 1867-berufe-218-001,geprüft,Albrecht Benteli,1843–1917,043582,Q55847398,126035970,directeur ou directrice d'école|Schulleiter|mathématicien ou mathématicienne|Mat,hls,"bestätigt: Ingenieur, Mathematiklehrer, Rektor der Real- und Handelsschule"
 1867-berufe-222-013,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
@@ -450,13 +450,13 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1867-einwohner-118-038,geprüft,Friedrich Bürgi,1838–1909,004445,Q96270233,1052039308,maitre d'œuvre|Generalunternehmer|personnalité politique|Politiker,hls,"bestätigt: Baumeister und Nationalrat, Länggasse, Sennweg und Erlachstrasse; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1867-einwohner-121-024,möglich,Louis Curchod,1826–1889,031826,Q6686949,1068159669,Wirtschaft und Beruf|Ingenieur,wikidata,
 1867-einwohner-122-012,geprüft,Rudolf Demme,1836–1892,014336,Q2172527,1055362266,Kinderarzt|pédiatre|professeur d'université|Hochschullehrer|médecin|Arzt,hls,"bestätigt: Arzt des Kinderspitals, Professor für Kinderheilkunde"
-1867-einwohner-126-042,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,,,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
-1867-einwohner-126-044,geprüft,Emmanuel Ludwig von Fellenberg,1811–1878,010985,,,,hls,"bestätigt: Ehefrau Wild, gewesener Zuchthausprediger"
+1867-einwohner-126-042,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,Q24188548,101309104,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
+1867-einwohner-126-044,geprüft,Emmanuel Ludwig von Fellenberg,1811–1878,010985,Q96364075,1051905567,,hls,"bestätigt: Ehefrau Wild, gewesener Zuchthausprediger"
 1867-einwohner-127-012,geprüft,Gottlieb Wilhelm Fetscherin,1818–1883,042500,Q96364066,1089754108,théologien ou théologienne|Theologe,hls,"bestätigt: Lehrer in Bern, Ehefrau Lichtenhahn"
 1867-einwohner-127-014,geprüft,Rudolf Friedrich Fetscherin,1829–1892,042545,Q96364064,1047609096,médecin|Arzt,hls,bestätigt: Sekundararzt in der Waldau 1859–1875
 1867-einwohner-128-033,möglich,Constant Fornerod,1819–1899,004321,Q116978,104143754,Rechtsanwalt,wikidata,
 1867-einwohner-129-006,geprüft,August Frey,1831–1890,031828,Q96364287,1068161124,,hls,"bestätigt: Ehefrau Droz, Telegrapheninspektor, Adjunkt, Direktor"
-1867-einwohner-130-016,geprüft,Alfred Ganguillet,1810–1879,013327,,,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
+1867-einwohner-130-016,geprüft,Alfred Ganguillet,1810–1879,013327,Q78061764,1052248217,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
 1867-einwohner-131-013,möglich,Florian Gengel,1834–1905,003569,Q1429671,1050781163,Rechtsanwalt,wikidata,
 1867-einwohner-131-020,geprüft,Friedrich Gerber,1828–1905,010630,Q80448827,1049997956,Theologe|théologien ou théologienne|pédagogue|vicaire|Vikar|Lehrer|enseignant ou,hls,"bestätigt: Pfarrer Nydegg, Direktor des Evangelischen Seminars Muristalden"
 1867-einwohner-131-021,möglich,Friedrich Gerber,1828–1905,010630,Q80448827,1049997956,Bildung und Wissenschaft|Religion|Pädagoge,wikidata,
@@ -474,7 +474,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1867-einwohner-144-018,möglich,Johann Matthias Hungerbühler,1805–1884,003997,Q16832447,1031121242,Rechtsanwalt,wikidata,
 1867-einwohner-145-011,geprüft,Albert Jahn,1811–1900,027075,Q2638224,117064211,Altertumsforscher|antiquaire|philologue classique|Klassischer Philologe|Archäolo,hls,"bestätigt: Ehefrauen Wurstemberger und Odemann, Bundesarchiv und Departement des Innern"
 1867-einwohner-148-006,geprüft,Jakob Kaiser,1833–1918,031750,Q131296411,,,hls,bestätigt: Eidgenössischer Archivar
-1867-einwohner-148-013,geprüft,Johann Jakob Karlen,1819–1873,004560,,,,hls,bestätigt: Regierungsrat 1857–1871
+1867-einwohner-148-013,geprüft,Johann Jakob Karlen,1819–1873,004560,Q18757299,1052301592,,hls,bestätigt: Regierungsrat 1857–1871
 1867-einwohner-150-014,geprüft,Johann Rudolf Koch,1832–1891,032034,Q96322144,1046079204,Mathematiker|mathématicien ou mathématicienne,hls,bestätigt: Mathematiklehrer an Realschule und Gymnasium Bern
 1867-einwohner-152-045,geprüft,Johann Jakob Kummer,1828–1913,005660,Q2193822,116609907,statisticien ou statisticienne|Statistiker|Pädagoge|pédagogue|Politiker|personna,hls,"bestätigt: Regierungsrat, dann Direktor des Eidgenössischen Statistischen Bureaus"
 1867-einwohner-153-010,möglich,Arnold Künzli,1832–1908,003776,Q695664,138320128,Politiker,wikidata,
@@ -486,10 +486,10 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1867-einwohner-156-030,geprüft,Rudolf Leuzinger,1826–1896,031190,Q37116568,101865236,lithographe|Lithograf|cartographe|Kartograf,hls,"bestätigt: Topographischer Zeichner, Graveur und Kartograph, Länggasse"
 1867-einwohner-162-013,geprüft,Johann Karl Meyer,1819–1885,024056,Q136637806,1068604921,,hls,"bestätigt: Oberzollsekretär, 1864–1872 Oberzolldirektor; Direktor der Bern-Luzern-Bahn und Oberst, Bundesgasse 226"
 1867-einwohner-162-019,geprüft,Albert Meyer [-Brunner],1830–1907,011375,Q96484555,1068604883,,hls,"bestätigt: Zollsekretär, Oberzollrevisor, Oberzolldirektor; Ehefrau Brunner"
-1867-einwohner-162-052,geprüft,Paul Migy,1814–1879,004610,,,,hls,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879"
+1867-einwohner-162-052,geprüft,Paul Migy,1814–1879,004610,Q2061299,1052423884,,hls,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879"
 1867-einwohner-164-016,geprüft,Egbert Friedrich von Mülinen,1817–1887,027089,Q20181084,101397593,Privatgelehrter|chercheur indépendant|historien ou historienne|Historiker,hls,"bestätigt: Ehefrau von Mutach, Privatgelehrter, Gerechtigkeitsgasse"
 1867-einwohner-164-028,geprüft,Christian Müller,1816–1881,043664,Q41731961,119551403,pharmacien ou pharmacienne|Apotheker,hls,bestätigt: Apotheker in Bern bis 1881; gleiche Adresse und Beruf wie in den übrigen Einträgen
-1867-einwohner-168-010,geprüft,Johann Christian Ott,1818–1878,012194,,,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
+1867-einwohner-168-010,geprüft,Johann Christian Ott,1818–1878,012194,Q78067815,1020598778,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
 1867-einwohner-169-009,möglich,Jakob Pfenninger,1841–1891,003674,Q2202317,1051815908,avocat ou avocate,wikidata,
 1867-einwohner-172-009,möglich,Heinrich Rieter,1814–1889,003678,Q50954027,119254158,Politik|Wirtschaft und Beruf|personnalité politique,wikidata,
 1867-einwohner-175-023,geprüft,Christian Sahli,1825–1897,004677,Q16832422,1052444539,personnalité politique|Politiker|avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Alt Regierungsrat, Fürsprecher, Ständerat; Adressen Altenberg und Waisenhausplatz"
@@ -499,10 +499,10 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1867-einwohner-177-055,möglich,Ludwig Schläfli,1814–1895,028934,Q669576,118795082,Bildung und Wissenschaft|Mathematiker,wikidata,
 1867-einwohner-179-018,geprüft,Johann Rudolf Schneider,1804–1880,004692,Q683926,115800484,pharmacien ou pharmacienne|Apotheker|personnalité politique|Politiker|médecin|Ar,hls,"bestätigt: J. R. Schneider, Nationalrat 1861–1866 in Bern; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1867-einwohner-181-039,geprüft,Friedrich Seiler,1808–1883,004700,Q18611617,1052616526,propriétaire d'hôtel|Hotelbesitzer|directeur ou directrice d'hôtel|Hotelmanager|,hls,"bestätigt: Nationalrat 1863–1883, Aarbergergasse 46"
-1867-einwohner-181-050,geprüft,Robert James Shuttleworth,1810–1874,032099,,,,hls,"bestätigt: Seltener Name, lebte als Rentner in Bern"
+1867-einwohner-181-050,geprüft,Robert James Shuttleworth,1810–1874,032099,Q2337389,117462144,,hls,"bestätigt: Seltener Name, lebte als Rentner in Bern"
 1867-einwohner-181-051,geprüft,Georg Joseph Sidler,1831–1907,032100,Q22920755,117337870,Mathematiker|mathématicien ou mathématicienne|Astronom|astronome,hls,"bestätigt: Mathematiklehrer und Professor, Christoffelgasse"
 1867-einwohner-182-038,geprüft,Johann Rudolf von Sinner,1830–1901,024257,Q24192133,1079250131,Militär|militaire,hls,"bestätigt: Ehefrau von Mutach, Oberst und Präsident des Burgerrats; gleiche Adresse und Beruf wie in den übrigen Einträgen"
-1867-einwohner-183-051,geprüft,Jakob Stämpfli,1820–1879,004635,,,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
+1867-einwohner-183-051,geprüft,Jakob Stämpfli,1820–1879,004635,Q662344,117202827,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
 1867-einwohner-185-032,geprüft,Samuel Steiner,1818–1882,032840,Q99305381,1052619541,Politiker|personnalité politique,hls,"bestätigt: Müller und Gemeinderat, Matte 32"
 1867-einwohner-187-043,möglich,Gottlieb Ludwig Studer,1801–1889,010868,Q1539821,117354058,Bildung und Wissenschaft|Religion|Historiker,wikidata,
 1867-einwohner-188-003,geprüft,Moritz Stürler,1807–1882,027115,Q15835658,12236810X,Archivar|archiviste|Historiker|historien ou historienne,hls,"bestätigt: Staatsschreiber und Staatsarchivar, Junkerngasse 188"
@@ -517,14 +517,14 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1867-einwohner-191-032,geprüft,Paul Volmar,1832–1906,022687,Q52155121,1072172704,professeur d'université|Hochschullehrer|artiste peintre|Maler,hls,"bestätigt: Zeichenlehrer, Kunstgeschichte, Literat; Ostermundigen"
 1867-einwohner-192-021,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
 1867-einwohner-192-057,möglich,Georg Wander,1841–1897,029843,Q15436870,130093483,Wirtschaft und Beruf|Unternehmer,wikidata,
-1867-einwohner-194-038,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1867-einwohner-194-038,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
 1867-einwohner-194-054,geprüft,Emil Welti,1825–1899,003813,Q116957,118766767,Autor|auteur ou autrice|juriste|Jurist|Politiker|personnalité politique|Richter|,hls,"bestätigt: Bundesrat, später alt Bundesrat, gleiche Adressen"
 1867-einwohner-196-038,geprüft,Max Wirth,1822–1900,031846,Q96582,117412252,statisticien ou statisticienne|Statistiker|Journalist|journaliste|Volkswirt|écon,hls,bestätigt: Direktor des Eidg. Statistischen Bureaus ab 1864
-1867-einwohner-197-037,geprüft,Rudolf Emanuel von Wurstemberger,1808–1876,024448,,,,hls,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials
-1867-einwohner-199-008,geprüft,Theodor Zeerleder,1820–1868,049078,,,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
+1867-einwohner-197-037,geprüft,Rudolf Emanuel von Wurstemberger,1808–1876,024448,Q110576388,1023517167,,hls,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials
+1867-einwohner-199-008,geprüft,Theodor Zeerleder,1820–1868,049078,Q23000785,132350963,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
 1867-einwohner-199-014,möglich,Albert von Fellenberg,1819–1902,042499,Q96364070,1055103287,Landwirt,wikidata,
 1868-berufe-217-033,geprüft,Eugen von Büren von Salis,1845–1923,029819,Q55021833,127437371,Entomologe|entomologiste,hls,"bestätigt: Ehefrau von Salis, Bank von Büren, Käfiggässchen"
-1868-berufe-222-032,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1868-berufe-222-032,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
 1868-berufe-223-018,möglich,Georg Wander,1841–1897,029843,Q15436870,130093483,Wirtschaft und Beruf|Unternehmer,wikidata,
 1868-berufe-230-058,geprüft,Rudolf Leuzinger,1826–1896,031190,Q37116568,101865236,lithographe|Lithograf|cartographe|Kartograf,hls,"bestätigt: Topographischer Zeichner, Graveur und Kartograph, Länggasse"
 1868-berufe-237-060,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
@@ -538,14 +538,14 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1868-einwohner-117-050,wahrscheinlich,Franz Xaver Beck,1827–1894,004170,Q1449565,1063321700,Politiker,wikidata,
 1868-einwohner-125-012,geprüft,Rudolf Brunner,1827–1894,004437,Q16060072,1052037119,personnalité politique|Politiker,hls,"bestätigt: Fürsprech und Nationalrat, Adressen Marktgasse und Bundesgasse"
 1868-einwohner-126-021,geprüft,Friedrich Bürgi,1838–1909,004445,Q96270233,1052039308,maitre d'œuvre|Generalunternehmer|personnalité politique|Politiker,hls,"bestätigt: Baumeister und Nationalrat, Länggasse, Sennweg und Erlachstrasse; gleiche Adresse und Beruf wie in den übrigen Einträgen"
-1868-einwohner-127-047,geprüft,Edouard Carlin,1817–1870,004455,,,,hls,bestätigt: Professor an der Universität Bern ab 1868
+1868-einwohner-127-047,geprüft,Edouard Carlin,1817–1870,004455,Q19312201,141909595,,hls,bestätigt: Professor an der Universität Bern ab 1868
 1868-einwohner-129-010,möglich,Louis Curchod,1826–1889,031826,Q6686949,1068159669,Wirtschaft und Beruf|Ingenieur,wikidata,
 1868-einwohner-130-001,geprüft,Rudolf Demme,1836–1892,014336,Q2172527,1055362266,Kinderarzt|pédiatre|professeur d'université|Hochschullehrer|médecin|Arzt,hls,"bestätigt: Arzt des Kinderspitals, Professor für Kinderheilkunde"
 1868-einwohner-131-019,geprüft,Élie Ducommun,1833–1906,018834,Q122368,124283314,Journalist|journaliste|Wirtschaftswissenschaftler|économiste|militant pour la pa,hls,"bestätigt: Übersetzer des Nationalrats, Generalsekretär der Bahn, Friedensbureau"
 1868-einwohner-135-025,geprüft,Gottlieb Wilhelm Fetscherin,1818–1883,042500,Q96364066,1089754108,théologien ou théologienne|Theologe,hls,"bestätigt: Lehrer in Bern, Ehefrau Lichtenhahn"
 1868-einwohner-135-027,geprüft,Rudolf Friedrich Fetscherin,1829–1892,042545,Q96364064,1047609096,médecin|Arzt,hls,bestätigt: Sekundararzt in der Waldau 1859–1875
 1868-einwohner-137-022,geprüft,August Frey,1831–1890,031828,Q96364287,1068161124,,hls,"bestätigt: Ehefrau Droz, Telegrapheninspektor, Adjunkt, Direktor"
-1868-einwohner-138-034,geprüft,Alfred Ganguillet,1810–1879,013327,,,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
+1868-einwohner-138-034,geprüft,Alfred Ganguillet,1810–1879,013327,Q78061764,1052248217,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
 1868-einwohner-139-030,geprüft,Friedrich Gerber,1828–1905,010630,Q80448827,1049997956,Theologe|théologien ou théologienne|pédagogue|vicaire|Vikar|Lehrer|enseignant ou,hls,"bestätigt: Pfarrer Nydegg, Direktor des Evangelischen Seminars Muristalden"
 1868-einwohner-139-031,möglich,Friedrich Gerber,1828–1905,010630,Q80448827,1049997956,Bildung und Wissenschaft|Religion|Pädagoge,wikidata,
 1868-einwohner-140-020,geprüft,Johann Sebastian Gerster,1833–1918,046770,Q78062191,116594330,publiciste|Publizist|cartographe|Kartograf|géographe|Geograph,hls,bestätigt: Kantonsschullehrer in Bern 1868
@@ -558,7 +558,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1868-einwohner-153-004,möglich,Johann Matthias Hungerbühler,1805–1884,003997,Q16832447,1031121242,Rechtsanwalt,wikidata,
 1868-einwohner-154-002,geprüft,Albert Jahn,1811–1900,027075,Q2638224,117064211,Altertumsforscher|antiquaire|philologue classique|Klassischer Philologe|Archäolo,hls,"bestätigt: Ehefrauen Wurstemberger und Odemann, Bundesarchiv und Departement des Innern"
 1868-einwohner-156-061,geprüft,Jakob Kaiser,1833–1918,031750,Q131296411,,,hls,bestätigt: Eidgenössischer Archivar
-1868-einwohner-157-007,geprüft,Johann Jakob Karlen,1819–1873,004560,,,,hls,bestätigt: Regierungsrat 1857–1871
+1868-einwohner-157-007,geprüft,Johann Jakob Karlen,1819–1873,004560,Q18757299,1052301592,,hls,bestätigt: Regierungsrat 1857–1871
 1868-einwohner-159-024,geprüft,Johann Rudolf Koch,1832–1891,032034,Q96322144,1046079204,Mathematiker|mathématicien ou mathématicienne,hls,bestätigt: Mathematiklehrer an Realschule und Gymnasium Bern
 1868-einwohner-160-015,geprüft,Wilhelm König,1834–1891,012034,Q94882820,111870348,écrivain écrivant en dialecte|Mundartschriftsteller|Beamter|fonctionnaire|auteur,hls,"bestätigt: Journalist, Literat, Kanzlist im eidg. Justizdepartement"
 1868-einwohner-160-021,geprüft,Karl Gustav König,1828–1892,032772,Q1731349,136164188,professeur d'université|Hochschullehrer|juriste|Jurist|Politiker|personnalité po,hls,"bestätigt: Professor Dr. jur., Gerechtigkeitsgasse 131 und 29; gleiche Adresse und Beruf wie in den übrigen Einträgen"
@@ -573,10 +573,10 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1868-einwohner-170-014,möglich,Emma Matthys,1844–1890,,Q63485573,1229401725,Schriftsteller,wikidata,
 1868-einwohner-172-013,geprüft,Johann Karl Meyer,1819–1885,024056,Q136637806,1068604921,,hls,"bestätigt: Oberzollsekretär, 1864–1872 Oberzolldirektor; Direktor der Bern-Luzern-Bahn und Oberst, Bundesgasse 226"
 1868-einwohner-172-019,geprüft,Albert Meyer [-Brunner],1830–1907,011375,Q96484555,1068604883,,hls,"bestätigt: Zollsekretär, Oberzollrevisor, Oberzolldirektor; Ehefrau Brunner"
-1868-einwohner-172-052,geprüft,Paul Migy,1814–1879,004610,,,,hls,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879"
+1868-einwohner-172-052,geprüft,Paul Migy,1814–1879,004610,Q2061299,1052423884,,hls,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879"
 1868-einwohner-174-026,geprüft,Egbert Friedrich von Mülinen,1817–1887,027089,Q20181084,101397593,Privatgelehrter|chercheur indépendant|historien ou historienne|Historiker,hls,"bestätigt: Ehefrau von Mutach, Privatgelehrter, Gerechtigkeitsgasse"
 1868-einwohner-174-036,geprüft,Christian Müller,1816–1881,043664,Q41731961,119551403,pharmacien ou pharmacienne|Apotheker,hls,bestätigt: Apotheker in Bern bis 1881; gleiche Adresse und Beruf wie in den übrigen Einträgen
-1868-einwohner-178-043,geprüft,Johann Christian Ott,1818–1878,012194,,,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
+1868-einwohner-178-043,geprüft,Johann Christian Ott,1818–1878,012194,Q78067815,1020598778,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
 1868-einwohner-179-044,möglich,Jakob Pfenninger,1841–1891,003674,Q2202317,1051815908,avocat ou avocate,wikidata,
 1868-einwohner-183-016,möglich,Heinrich Rieter,1814–1889,003678,Q50954027,119254158,Politik|Wirtschaft und Beruf|personnalité politique,wikidata,
 1868-einwohner-183-027,geprüft,Friedrich Ris [-Schnell],1841–1904,031915,Q96489780,1055141650,,hls,"bestätigt: Lehrer, Ehefrau Schnell, Direktor der Eidgenössischen Eichstätte"
@@ -588,10 +588,10 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1868-einwohner-190-050,geprüft,Johann Rudolf Schneider,1804–1880,004692,Q683926,115800484,pharmacien ou pharmacienne|Apotheker|personnalité politique|Politiker|médecin|Ar,hls,"bestätigt: J. R. Schneider, Nationalrat 1861–1866 in Bern; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1868-einwohner-192-012,geprüft,Arnold Schumacher,1840–1905,024293,Q78070936,1079249346,,hls,"bestätigt: Artillerie-Instruktor, Waffenchef der Artillerie, Grade und Adressen passen"
 1868-einwohner-193-025,geprüft,Friedrich Seiler,1808–1883,004700,Q18611617,1052616526,propriétaire d'hôtel|Hotelbesitzer|directeur ou directrice d'hôtel|Hotelmanager|,hls,"bestätigt: Nationalrat 1863–1883, Aarbergergasse 46"
-1868-einwohner-193-034,geprüft,Robert James Shuttleworth,1810–1874,032099,,,,hls,"bestätigt: Seltener Name, lebte als Rentner in Bern"
+1868-einwohner-193-034,geprüft,Robert James Shuttleworth,1810–1874,032099,Q2337389,117462144,,hls,"bestätigt: Seltener Name, lebte als Rentner in Bern"
 1868-einwohner-193-035,geprüft,Georg Joseph Sidler,1831–1907,032100,Q22920755,117337870,Mathematiker|mathématicien ou mathématicienne|Astronom|astronome,hls,"bestätigt: Mathematiklehrer und Professor, Christoffelgasse"
 1868-einwohner-194-027,geprüft,Johann Rudolf von Sinner,1830–1901,024257,Q24192133,1079250131,Militär|militaire,hls,"bestätigt: Ehefrau von Mutach, Oberst und Präsident des Burgerrats; gleiche Adresse und Beruf wie in den übrigen Einträgen"
-1868-einwohner-195-044,geprüft,Jakob Stämpfli,1820–1879,004635,,,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
+1868-einwohner-195-044,geprüft,Jakob Stämpfli,1820–1879,004635,Q662344,117202827,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
 1868-einwohner-195-052,geprüft,Karl Stämpfli,1844–1894,004742,Q1733122,1052618944,Buchdrucker|entrepreneur ou entrepreneuse|Unternehmer|personnalité politique|Pol,hls,"bestätigt: Buchdrucker, Ehefrau Studer, Druckerei an der Hallerstrasse"
 1868-einwohner-197-035,geprüft,Samuel Steiner,1818–1882,032840,Q99305381,1052619541,Politiker|personnalité politique,hls,"bestätigt: Müller und Gemeinderat, Matte 32"
 1868-einwohner-200-003,möglich,Gottlieb Ludwig Studer,1801–1889,010868,Q1539821,117354058,Bildung und Wissenschaft|Religion|Historiker,wikidata,
@@ -607,13 +607,13 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1868-einwohner-204-022,wahrscheinlich,Adolf Wäber,1841–1913,,Q96758102,128024143,Lehrer,wikidata,
 1868-einwohner-205-009,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
 1868-einwohner-205-049,möglich,Georg Wander,1841–1897,029843,Q15436870,130093483,Wirtschaft und Beruf|Unternehmer,wikidata,
-1868-einwohner-206-007,geprüft,Eduard von Wattenwyl,1820–1874,013316,,,,hls,"bestätigt: Grossrat, Gutsbesitzer in Diessbach"
+1868-einwohner-206-007,geprüft,Eduard von Wattenwyl,1820–1874,013316,Q1290713,117151459,,hls,"bestätigt: Grossrat, Gutsbesitzer in Diessbach"
 1868-einwohner-206-013,geprüft,Eduard von Wattenwyl,1815–1890,010903,Q98555067,1105506800,Kleriker|clerc|théologien ou théologienne|Theologe|vicaire|Vikar,hls,"bestätigt: Ehefrau Wild, Prediger und V.D.M., Junkerngasse 199"
-1868-einwohner-207-036,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1868-einwohner-207-036,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
 1868-einwohner-207-052,geprüft,Emil Welti,1825–1899,003813,Q116957,118766767,Autor|auteur ou autrice|juriste|Jurist|Politiker|personnalité politique|Richter|,hls,"bestätigt: Bundesrat, später alt Bundesrat, gleiche Adressen"
 1868-einwohner-209-047,geprüft,Max Wirth,1822–1900,031846,Q96582,117412252,statisticien ou statisticienne|Statistiker|Journalist|journaliste|Volkswirt|écon,hls,bestätigt: Direktor des Eidg. Statistischen Bureaus ab 1864
 1870-berufe-239-032,geprüft,Eugen von Büren von Salis,1845–1923,029819,Q55021833,127437371,Entomologe|entomologiste,hls,"bestätigt: Ehefrau von Salis, Bank von Büren, Käfiggässchen"
-1870-berufe-244-045,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1870-berufe-244-045,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
 1870-berufe-245-024,möglich,Georg Wander,1841–1897,029843,Q15436870,130093483,Wirtschaft und Beruf|Unternehmer,wikidata,
 1870-berufe-253-019,geprüft,Rudolf Leuzinger,1826–1896,031190,Q37116568,101865236,lithographe|Lithograf|cartographe|Kartograf,hls,"bestätigt: Topographischer Zeichner, Graveur und Kartograph, Länggasse"
 1870-berufe-260-011,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
@@ -632,16 +632,16 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1870-einwohner-131-030,geprüft,Rudolf Brunner,1827–1894,004437,Q16060072,1052037119,personnalité politique|Politiker,hls,"bestätigt: Fürsprech und Nationalrat, Adressen Marktgasse und Bundesgasse"
 1870-einwohner-132-049,geprüft,Friedrich Bürgi,1838–1909,004445,Q96270233,1052039308,maitre d'œuvre|Generalunternehmer|personnalité politique|Politiker,hls,"bestätigt: Baumeister und Nationalrat, Länggasse, Sennweg und Erlachstrasse; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1870-einwohner-134-032,möglich,Jules Calame,1852–1912,004454,Q1711665,1051912237,Politiker,wikidata,
-1870-einwohner-134-038,geprüft,Edouard Carlin,1817–1870,004455,,,,hls,bestätigt: Professor an der Universität Bern ab 1868
+1870-einwohner-134-038,geprüft,Edouard Carlin,1817–1870,004455,Q19312201,141909595,,hls,bestätigt: Professor an der Universität Bern ab 1868
 1870-einwohner-137-020,geprüft,Rudolf Demme,1836–1892,014336,Q2172527,1055362266,Kinderarzt|pédiatre|professeur d'université|Hochschullehrer|médecin|Arzt,hls,"bestätigt: Arzt des Kinderspitals, Professor für Kinderheilkunde"
 1870-einwohner-137-025,geprüft,Louis Denzler,1806–1880,004467,Q1875308,1052024262,personnalité politique|Politiker,hls,"plausibel: Oberst Ludwig (Louis) Denzler, Amt im Artikelausschnitt nicht genannt"
 1870-einwohner-139-005,geprüft,Élie Ducommun,1833–1906,018834,Q122368,124283314,Journalist|journaliste|Wirtschaftswissenschaftler|économiste|militant pour la pa,hls,"bestätigt: Übersetzer des Nationalrats, Generalsekretär der Bahn, Friedensbureau"
 1870-einwohner-139-025,geprüft,Carl Durheim,1810–1890,029478,Q1037524,120617641,lithographe|Lithograf|photographe|Fotograf,hls,"bestätigt: Fotograf, immer Laupenstrasse (Sommerleist)"
 1870-einwohner-142-036,geprüft,Alexandre Favrot,1828–1897,013608,Q96318881,105887795X,Sekundarlehrer|enseignant ou enseignante du secondaire|personnalité politique|Po,hls,bestätigt: Kantonsschullehrer in Bern 1867–1879
 1870-einwohner-142-045,geprüft,Joachim Feiss,1831–1895,023676,Q16649215,127730508,Schriftsteller|écrivain ou écrivaine,hls,"bestätigt: Sekretär des Militärdepartements, dann Waffenchef der Infanterie"
-1870-einwohner-143-002,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,,,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
+1870-einwohner-143-002,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,Q24188548,101309104,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
 1870-einwohner-146-001,geprüft,August Frey,1831–1890,031828,Q96364287,1068161124,,hls,"bestätigt: Ehefrau Droz, Telegrapheninspektor, Adjunkt, Direktor"
-1870-einwohner-147-028,geprüft,Alfred Ganguillet,1810–1879,013327,,,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
+1870-einwohner-147-028,geprüft,Alfred Ganguillet,1810–1879,013327,Q78061764,1052248217,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
 1870-einwohner-148-032,geprüft,Friedrich Gerber,1828–1905,010630,Q80448827,1049997956,Theologe|théologien ou théologienne|pédagogue|vicaire|Vikar|Lehrer|enseignant ou,hls,"bestätigt: Pfarrer Nydegg, Direktor des Evangelischen Seminars Muristalden"
 1870-einwohner-148-044,möglich,Friedrich Gerber,1828–1905,010630,Q80448827,1049997956,Bildung und Wissenschaft|Religion|Pädagoge,wikidata,
 1870-einwohner-150-021,geprüft,Wilhelm Gisi,1843–1893,027059,Q1975558,116648368,historien ou historienne|Archivar|archiviste|professeur d'université|Hochschulle,hls,bestätigt: Unterarchivar des Bundesarchivs ab 1868
@@ -650,12 +650,12 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1870-einwohner-156-021,wahrscheinlich,Franz Josef Hänggi,1846–1908,003069,Q30303207,1048595773,Politiker,wikidata,
 1870-einwohner-157-009,möglich,Gustav Adolf Hasler,1830–1900,029572,Q55851447,137537514,Wirtschaft und Beruf|Unternehmer,wikidata,
 1870-einwohner-157-047,möglich,Carl Hebler,1821–1898,,Q1038632,116555947,Hochschullehrer,wikidata,
-1870-einwohner-163-037,geprüft,Samuel Gottlieb Hünerwadel,1808–1877,013231,,,,hls,bestätigt: Alt Staatsschreiber G. Hünerwadel
+1870-einwohner-163-037,geprüft,Samuel Gottlieb Hünerwadel,1808–1877,013231,Q94900826,137590164,,hls,bestätigt: Alt Staatsschreiber G. Hünerwadel
 1870-einwohner-163-049,geprüft,Christian Heinrich Hugendubel,1803–1897,042507,Q55901417,100747884,Pädagoge|pédagogue|enseignant ou enseignante|Lehrer|écrivain ou écrivaine|Schrif,hls,"bestätigt: Realschule Bern, Vornamen Christian Heinrich"
 1870-einwohner-164-009,möglich,Johann Matthias Hungerbühler,1805–1884,003997,Q16832447,1031121242,Rechtsanwalt,wikidata,
 1870-einwohner-165-004,geprüft,Albert Jahn,1811–1900,027075,Q2638224,117064211,Altertumsforscher|antiquaire|philologue classique|Klassischer Philologe|Archäolo,hls,"bestätigt: Ehefrauen Wurstemberger und Odemann, Bundesarchiv und Departement des Innern"
 1870-einwohner-168-034,geprüft,Jakob Kaiser,1833–1918,031750,Q131296411,,,hls,bestätigt: Eidgenössischer Archivar
-1870-einwohner-168-046,geprüft,Johann Jakob Karlen,1819–1873,004560,,,,hls,bestätigt: Regierungsrat 1857–1871
+1870-einwohner-168-046,geprüft,Johann Jakob Karlen,1819–1873,004560,Q18757299,1052301592,,hls,bestätigt: Regierungsrat 1857–1871
 1870-einwohner-171-018,geprüft,Johann Rudolf Koch,1832–1891,032034,Q96322144,1046079204,Mathematiker|mathématicien ou mathématicienne,hls,bestätigt: Mathematiklehrer an Realschule und Gymnasium Bern
 1870-einwohner-172-002,möglich,Clemens Kohlrusch,1818–1892,047951,Q94876011,116307730,Künste und Literaturen,wikidata,
 1870-einwohner-172-013,geprüft,Wilhelm König,1834–1891,012034,Q94882820,111870348,écrivain écrivant en dialecte|Mundartschriftsteller|Beamter|fonctionnaire|auteur,hls,"bestätigt: Journalist, Literat, Kanzlist im eidg. Justizdepartement"
@@ -672,14 +672,14 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1870-einwohner-183-052,möglich,Emma Matthys,1844–1890,,Q63485573,1229401725,Schriftsteller,wikidata,
 1870-einwohner-186-019,geprüft,Johann Karl Meyer,1819–1885,024056,Q136637806,1068604921,,hls,"bestätigt: Oberzollsekretär, 1864–1872 Oberzolldirektor; Direktor der Bern-Luzern-Bahn und Oberst, Bundesgasse 226"
 1870-einwohner-186-024,geprüft,Albert Meyer [-Brunner],1830–1907,011375,Q96484555,1068604883,,hls,"bestätigt: Zollsekretär, Oberzollrevisor, Oberzolldirektor; Ehefrau Brunner"
-1870-einwohner-187-013,geprüft,Paul Migy,1814–1879,004610,,,,hls,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879"
+1870-einwohner-187-013,geprüft,Paul Migy,1814–1879,004610,Q2061299,1052423884,,hls,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879"
 1870-einwohner-189-022,geprüft,Christian Müller,1816–1881,043664,Q41731961,119551403,pharmacien ou pharmacienne|Apotheker,hls,bestätigt: Apotheker in Bern bis 1881; gleiche Adresse und Beruf wie in den übrigen Einträgen
-1870-einwohner-194-003,geprüft,Johann Christian Ott,1818–1878,012194,,,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
+1870-einwohner-194-003,geprüft,Johann Christian Ott,1818–1878,012194,Q78067815,1020598778,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
 1870-einwohner-195-016,möglich,Jakob Pfenninger,1841–1891,003674,Q2202317,1051815908,avocat ou avocate,wikidata,
 1870-einwohner-196-011,möglich,Moritz Probst,1838–1916,031604,Q108491912,1063182034,Politik|Wirtschaft und Beruf|Ingenieur,wikidata,
 1870-einwohner-199-020,möglich,Heinrich Rieter,1814–1889,003678,Q50954027,119254158,Politik|Wirtschaft und Beruf|personnalité politique,wikidata,
 1870-einwohner-199-031,geprüft,Friedrich Ris [-Schnell],1841–1904,031915,Q96489780,1055141650,,hls,"bestätigt: Lehrer, Ehefrau Schnell, Direktor der Eidgenössischen Eichstätte"
-1870-einwohner-203-001,geprüft,Victor Ruffy,1823–1869,004364,,,,hls,"bestätigt: Bundesrat, gestorben Dezember 1869 in Bern"
+1870-einwohner-203-001,geprüft,Victor Ruffy,1823–1869,004364,Q678568,1046592378,,hls,"bestätigt: Bundesrat, gestorben Dezember 1869 in Bern"
 1870-einwohner-203-037,geprüft,Christian Sahli,1825–1897,004677,Q16832422,1052444539,personnalité politique|Politiker|avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Alt Regierungsrat, Fürsprecher, Ständerat; Adressen Altenberg und Waisenhausplatz"
 1870-einwohner-205-023,wahrscheinlich,Rudolf Schärer,1823–1890,,Q2173794,1117146367,Lehrer,wikidata,
 1870-einwohner-206-003,geprüft,Jakob Scheidegger,1845–1925,004680,Q78070792,1052445020,personnalité politique|Politiker,hls,"bestätigt: Schuhfabrikant, Ehefrau Dietiker, Präsident Gewerbeverband; gleiche Adresse und Beruf wie in den übrigen Einträgen"
@@ -687,10 +687,10 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1870-einwohner-207-005,möglich,Ludwig Schläfli,1814–1895,028934,Q669576,118795082,Bildung und Wissenschaft|Mathematiker,wikidata,
 1870-einwohner-208-048,geprüft,Johann Rudolf Schneider,1804–1880,004692,Q683926,115800484,pharmacien ou pharmacienne|Apotheker|personnalité politique|Politiker|médecin|Ar,hls,"bestätigt: J. R. Schneider, Nationalrat 1861–1866 in Bern; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1870-einwohner-210-021,geprüft,Arnold Schumacher,1840–1905,024293,Q78070936,1079249346,,hls,"bestätigt: Artillerie-Instruktor, Waffenchef der Artillerie, Grade und Adressen passen"
-1870-einwohner-212-004,geprüft,Robert James Shuttleworth,1810–1874,032099,,,,hls,"bestätigt: Seltener Name, lebte als Rentner in Bern"
+1870-einwohner-212-004,geprüft,Robert James Shuttleworth,1810–1874,032099,Q2337389,117462144,,hls,"bestätigt: Seltener Name, lebte als Rentner in Bern"
 1870-einwohner-212-006,geprüft,Georg Joseph Sidler,1831–1907,032100,Q22920755,117337870,Mathematiker|mathématicien ou mathématicienne|Astronom|astronome,hls,"bestätigt: Mathematiklehrer und Professor, Christoffelgasse"
 1870-einwohner-213-007,geprüft,Johann Rudolf von Sinner,1830–1901,024257,Q24192133,1079250131,Militär|militaire,hls,"bestätigt: Ehefrau von Mutach, Oberst und Präsident des Burgerrats; gleiche Adresse und Beruf wie in den übrigen Einträgen"
-1870-einwohner-214-040,geprüft,Jakob Stämpfli,1820–1879,004635,,,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
+1870-einwohner-214-040,geprüft,Jakob Stämpfli,1820–1879,004635,Q662344,117202827,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
 1870-einwohner-214-048,geprüft,Karl Stämpfli,1844–1894,004742,Q1733122,1052618944,Buchdrucker|entrepreneur ou entrepreneuse|Unternehmer|personnalité politique|Pol,hls,"bestätigt: Buchdrucker, Ehefrau Studer, Druckerei an der Hallerstrasse"
 1870-einwohner-216-041,geprüft,Samuel Steiner,1818–1882,032840,Q99305381,1052619541,Politiker|personnalité politique,hls,"bestätigt: Müller und Gemeinderat, Matte 32"
 1870-einwohner-218-008,geprüft,Eugen Stettler,1840–1913,019938,Q15453753,122067304,Architekt|architecte,hls,"bestätigt: Ehefrau von Fischer, Architekt und Stadtbauinspektor; gleiche Adresse und Beruf wie in den übrigen Einträgen"
@@ -708,14 +708,14 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1870-einwohner-225-031,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
 1870-einwohner-226-029,möglich,Georg Wander,1841–1897,029843,Q15436870,130093483,Wirtschaft und Beruf|Unternehmer,wikidata,
 1870-einwohner-226-046,geprüft,Bernhard Friedrich von Wattenwyl,1801–1881,049138,Q78074711,1052642411,avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Ehefrau de Portes, gestorben 1881"
-1870-einwohner-226-048,geprüft,Eduard von Wattenwyl,1820–1874,013316,,,,hls,"bestätigt: Grossrat, Gutsbesitzer in Diessbach"
+1870-einwohner-226-048,geprüft,Eduard von Wattenwyl,1820–1874,013316,Q1290713,117151459,,hls,"bestätigt: Grossrat, Gutsbesitzer in Diessbach"
 1870-einwohner-227-008,geprüft,Eduard von Wattenwyl,1815–1890,010903,Q98555067,1105506800,Kleriker|clerc|théologien ou théologienne|Theologe|vicaire|Vikar,hls,"bestätigt: Ehefrau Wild, Prediger und V.D.M., Junkerngasse 199"
-1870-einwohner-228-031,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1870-einwohner-228-031,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
 1870-einwohner-228-047,geprüft,Emil Welti,1825–1899,003813,Q116957,118766767,Autor|auteur ou autrice|juriste|Jurist|Politiker|personnalité politique|Richter|,hls,"bestätigt: Bundesrat, später alt Bundesrat, gleiche Adressen"
 1870-einwohner-230-048,geprüft,Max Wirth,1822–1900,031846,Q96582,117412252,statisticien ou statisticienne|Statistiker|Journalist|journaliste|Volkswirt|écon,hls,bestätigt: Direktor des Eidg. Statistischen Bureaus ab 1864
-1870-einwohner-232-003,geprüft,Rudolf Emanuel von Wurstemberger,1808–1876,024448,,,,hls,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials
+1870-einwohner-232-003,geprüft,Rudolf Emanuel von Wurstemberger,1808–1876,024448,Q110576388,1023517167,,hls,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials
 1871-berufe-245-033,geprüft,Eugen von Büren von Salis,1845–1923,029819,Q55021833,127437371,Entomologe|entomologiste,hls,"bestätigt: Ehefrau von Salis, Bank von Büren, Käfiggässchen"
-1871-berufe-250-043,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1871-berufe-250-043,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
 1871-berufe-251-018,möglich,Georg Wander,1841–1897,029843,Q15436870,130093483,Wirtschaft und Beruf|Unternehmer,wikidata,
 1871-berufe-259-004,geprüft,Rudolf Leuzinger,1826–1896,031190,Q37116568,101865236,lithographe|Lithograf|cartographe|Kartograf,hls,"bestätigt: Topographischer Zeichner, Graveur und Kartograph, Länggasse"
 1871-berufe-265-057,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
@@ -743,12 +743,12 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1871-einwohner-145-009,geprüft,Carl Durheim,1810–1890,029478,Q1037524,120617641,lithographe|Lithograf|photographe|Fotograf,hls,"bestätigt: Fotograf, immer Laupenstrasse (Sommerleist)"
 1871-einwohner-148-011,geprüft,Alexandre Favrot,1828–1897,013608,Q96318881,105887795X,Sekundarlehrer|enseignant ou enseignante du secondaire|personnalité politique|Po,hls,bestätigt: Kantonsschullehrer in Bern 1867–1879
 1871-einwohner-148-021,geprüft,Joachim Feiss,1831–1895,023676,Q16649215,127730508,Schriftsteller|écrivain ou écrivaine,hls,"bestätigt: Sekretär des Militärdepartements, dann Waffenchef der Infanterie"
-1871-einwohner-148-024,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,,,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
-1871-einwohner-148-026,geprüft,Emmanuel Ludwig von Fellenberg,1811–1878,010985,,,,hls,"bestätigt: Ehefrau Wild, gewesener Zuchthausprediger"
+1871-einwohner-148-024,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,Q24188548,101309104,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
+1871-einwohner-148-026,geprüft,Emmanuel Ludwig von Fellenberg,1811–1878,010985,Q96364075,1051905567,,hls,"bestätigt: Ehefrau Wild, gewesener Zuchthausprediger"
 1871-einwohner-148-051,geprüft,Gottlieb Wilhelm Fetscherin,1818–1883,042500,Q96364066,1089754108,théologien ou théologienne|Theologe,hls,"bestätigt: Lehrer in Bern, Ehefrau Lichtenhahn"
 1871-einwohner-149-002,geprüft,Rudolf Friedrich Fetscherin,1829–1892,042545,Q96364064,1047609096,médecin|Arzt,hls,bestätigt: Sekundararzt in der Waldau 1859–1875
 1871-einwohner-151-015,geprüft,August Frey,1831–1890,031828,Q96364287,1068161124,,hls,"bestätigt: Ehefrau Droz, Telegrapheninspektor, Adjunkt, Direktor"
-1871-einwohner-152-048,geprüft,Alfred Ganguillet,1810–1879,013327,,,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
+1871-einwohner-152-048,geprüft,Alfred Ganguillet,1810–1879,013327,Q78061764,1052248217,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
 1871-einwohner-154-006,geprüft,Friedrich Gerber,1828–1905,010630,Q80448827,1049997956,Theologe|théologien ou théologienne|pédagogue|vicaire|Vikar|Lehrer|enseignant ou,hls,"bestätigt: Pfarrer Nydegg, Direktor des Evangelischen Seminars Muristalden"
 1871-einwohner-154-017,möglich,Friedrich Gerber,1828–1905,010630,Q80448827,1049997956,Bildung und Wissenschaft|Religion|Pädagoge,wikidata,
 1871-einwohner-155-047,geprüft,Wilhelm Gisi,1843–1893,027059,Q1975558,116648368,historien ou historienne|Archivar|archiviste|professeur d'université|Hochschulle,hls,bestätigt: Unterarchivar des Bundesarchivs ab 1868
@@ -761,7 +761,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1871-einwohner-162-044,möglich,Gustav Adolf Hasler,1830–1900,029572,Q55851447,137537514,Wirtschaft und Beruf|Unternehmer,wikidata,
 1871-einwohner-163-030,möglich,Carl Hebler,1821–1898,,Q1038632,116555947,Hochschullehrer,wikidata,
 1871-einwohner-169-044,geprüft,Christian Heinrich Hugendubel,1803–1897,042507,Q55901417,100747884,Pädagoge|pédagogue|enseignant ou enseignante|Lehrer|écrivain ou écrivaine|Schrif,hls,"bestätigt: Realschule Bern, Vornamen Christian Heinrich"
-1871-einwohner-170-002,geprüft,Samuel Gottlieb Hünerwadel,1808–1877,013231,,,,hls,bestätigt: Alt Staatsschreiber G. Hünerwadel
+1871-einwohner-170-002,geprüft,Samuel Gottlieb Hünerwadel,1808–1877,013231,Q94900826,137590164,,hls,bestätigt: Alt Staatsschreiber G. Hünerwadel
 1871-einwohner-170-003,möglich,Johann Matthias Hungerbühler,1805–1884,003997,Q16832447,1031121242,Rechtsanwalt,wikidata,
 1871-einwohner-170-054,geprüft,Albert Jahn,1811–1900,027075,Q2638224,117064211,Altertumsforscher|antiquaire|philologue classique|Klassischer Philologe|Archäolo,hls,"bestätigt: Ehefrauen Wurstemberger und Odemann, Bundesarchiv und Departement des Innern"
 1871-einwohner-174-025,geprüft,Jakob Kaiser,1833–1918,031750,Q131296411,,,hls,bestätigt: Eidgenössischer Archivar
@@ -782,7 +782,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1871-einwohner-192-008,geprüft,Albert Meyer [-Brunner],1830–1907,011375,Q96484555,1068604883,,hls,"bestätigt: Zollsekretär, Oberzollrevisor, Oberzolldirektor; Ehefrau Brunner"
 1871-einwohner-198-008,geprüft,David von Niederhäusern,1847–1882,046100,Q78076911,1016949731,vétérinaire|Tierarzt,hls,"bestätigt: Prosektor, dann Direktor der Tierarzneischule"
 1871-einwohner-198-014,möglich,Rudolf Niggeler,1845–1887,004632,Q78076916,135902010,Politik|Wirtschaft und Beruf|Politiker,wikidata,
-1871-einwohner-200-001,geprüft,Johann Christian Ott,1818–1878,012194,,,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
+1871-einwohner-200-001,geprüft,Johann Christian Ott,1818–1878,012194,Q78067815,1020598778,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
 1871-einwohner-201-015,möglich,Jakob Pfenninger,1841–1891,003674,Q2202317,1051815908,avocat ou avocate,wikidata,
 1871-einwohner-202-014,möglich,Moritz Probst,1838–1916,031604,Q108491912,1063182034,Politik|Wirtschaft und Beruf|Ingenieur,wikidata,
 1871-einwohner-205-033,möglich,Heinrich Rieter,1814–1889,003678,Q50954027,119254158,Politik|Wirtschaft und Beruf|personnalité politique,wikidata,
@@ -796,10 +796,10 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1871-einwohner-215-051,geprüft,Jules Schnyder,1843–1928,004693,Q78070828,1050014901,personnalité politique|Politiker,hls,bestätigt: Oberförster des Berner Mittellandes ab 1869
 1871-einwohner-216-034,geprüft,Arnold Schumacher,1840–1905,024293,Q78070936,1079249346,,hls,"bestätigt: Artillerie-Instruktor, Waffenchef der Artillerie, Grade und Adressen passen"
 1871-einwohner-218-002,geprüft,Édouard Secretan,1848–1917,004365,Q3580032,121534472,Journalist|journaliste|juriste|Jurist|personnalité politique|Politiker,hls,bestätigt: Sekretär des Eidg. Politischen Departements 1871–1874
-1871-einwohner-218-022,geprüft,Robert James Shuttleworth,1810–1874,032099,,,,hls,"bestätigt: Seltener Name, lebte als Rentner in Bern"
+1871-einwohner-218-022,geprüft,Robert James Shuttleworth,1810–1874,032099,Q2337389,117462144,,hls,"bestätigt: Seltener Name, lebte als Rentner in Bern"
 1871-einwohner-218-025,geprüft,Georg Joseph Sidler,1831–1907,032100,Q22920755,117337870,Mathematiker|mathématicien ou mathématicienne|Astronom|astronome,hls,"bestätigt: Mathematiklehrer und Professor, Christoffelgasse"
 1871-einwohner-219-028,geprüft,Johann Rudolf von Sinner,1830–1901,024257,Q24192133,1079250131,Militär|militaire,hls,"bestätigt: Ehefrau von Mutach, Oberst und Präsident des Burgerrats; gleiche Adresse und Beruf wie in den übrigen Einträgen"
-1871-einwohner-221-006,geprüft,Jakob Stämpfli,1820–1879,004635,,,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
+1871-einwohner-221-006,geprüft,Jakob Stämpfli,1820–1879,004635,Q662344,117202827,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
 1871-einwohner-221-014,geprüft,Karl Stämpfli,1844–1894,004742,Q1733122,1052618944,Buchdrucker|entrepreneur ou entrepreneuse|Unternehmer|personnalité politique|Pol,hls,"bestätigt: Buchdrucker, Ehefrau Studer, Druckerei an der Hallerstrasse"
 1871-einwohner-223-016,geprüft,Samuel Steiner,1818–1882,032840,Q99305381,1052619541,Politiker|personnalité politique,hls,"bestätigt: Müller und Gemeinderat, Matte 32"
 1871-einwohner-224-035,geprüft,Eugen Stettler,1840–1913,019938,Q15453753,122067304,Architekt|architecte,hls,"bestätigt: Ehefrau von Fischer, Architekt und Stadtbauinspektor; gleiche Adresse und Beruf wie in den übrigen Einträgen"
@@ -815,14 +815,14 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1871-einwohner-231-013,wahrscheinlich,Adolf Wäber,1841–1913,,Q96758102,128024143,Lehrer,wikidata,
 1871-einwohner-232-004,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
 1871-einwohner-232-048,möglich,Georg Wander,1841–1897,029843,Q15436870,130093483,Wirtschaft und Beruf|Unternehmer,wikidata,
-1871-einwohner-233-015,geprüft,Eduard von Wattenwyl,1820–1874,013316,,,,hls,"bestätigt: Grossrat, Gutsbesitzer in Diessbach"
+1871-einwohner-233-015,geprüft,Eduard von Wattenwyl,1820–1874,013316,Q1290713,117151459,,hls,"bestätigt: Grossrat, Gutsbesitzer in Diessbach"
 1871-einwohner-233-025,geprüft,Eduard von Wattenwyl,1815–1890,010903,Q98555067,1105506800,Kleriker|clerc|théologien ou théologienne|Theologe|vicaire|Vikar,hls,"bestätigt: Ehefrau Wild, Prediger und V.D.M., Junkerngasse 199"
-1871-einwohner-235-001,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1871-einwohner-235-001,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
 1871-einwohner-235-015,geprüft,Emil Welti,1825–1899,003813,Q116957,118766767,Autor|auteur ou autrice|juriste|Jurist|Politiker|personnalité politique|Richter|,hls,"bestätigt: Bundesrat, später alt Bundesrat, gleiche Adressen"
 1871-einwohner-237-017,geprüft,Max Wirth,1822–1900,031846,Q96582,117412252,statisticien ou statisticienne|Statistiker|Journalist|journaliste|Volkswirt|écon,hls,bestätigt: Direktor des Eidg. Statistischen Bureaus ab 1864
-1871-einwohner-238-018,geprüft,Rudolf Emanuel von Wurstemberger,1808–1876,024448,,,,hls,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials
+1871-einwohner-238-018,geprüft,Rudolf Emanuel von Wurstemberger,1808–1876,024448,Q110576388,1023517167,,hls,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials
 1873-berufe-252-026,geprüft,Eugen von Büren von Salis,1845–1923,029819,Q55021833,127437371,Entomologe|entomologiste,hls,"bestätigt: Ehefrau von Salis, Bank von Büren, Käfiggässchen"
-1873-berufe-257-019,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1873-berufe-257-019,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
 1873-berufe-269-003,geprüft,Ernest Dapples,1836–1895,026211,Q55682943,106100628X,ingénieur ou ingénieure|Ingenieur,hls,"bestätigt: Oberingenieur Bern-Luzern-Bahn, technischer Inspektor, Weissenbühlweg 12"
 1873-berufe-269-005,geprüft,Arnold Flückiger,1845–1920,031834,Q96364157,1068161094,,hls,"bestätigt: Ehefrau Walker, Oberbauinspektorat, eidgenössischer Baudirektor"
 1873-berufe-269-009,geprüft,Gottlieb Koller,1823–1900,026188,Q135258530,123970016,ingénieur ferroviaire|Eisenbahningenieur|Verwaltungsbeamter|fonctionnaire|ingéni,hls,"bestätigt: Ehefrau Stauder, Eisenbahningenieur, Gryphenhübeli 11"
@@ -853,12 +853,12 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1873-einwohner-152-040,geprüft,Carl Durheim,1810–1890,029478,Q1037524,120617641,lithographe|Lithograf|photographe|Fotograf,hls,"bestätigt: Fotograf, immer Laupenstrasse (Sommerleist)"
 1873-einwohner-155-038,geprüft,Alexandre Favrot,1828–1897,013608,Q96318881,105887795X,Sekundarlehrer|enseignant ou enseignante du secondaire|personnalité politique|Po,hls,"plausibel: Seltener Name, 1873 ohne Beruf, Zeit passt"
 1873-einwohner-156-003,geprüft,Joachim Feiss,1831–1895,023676,Q16649215,127730508,Schriftsteller|écrivain ou écrivaine,hls,"bestätigt: Sekretär des Militärdepartements, dann Waffenchef der Infanterie"
-1873-einwohner-156-006,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,,,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
-1873-einwohner-156-008,geprüft,Emmanuel Ludwig von Fellenberg,1811–1878,010985,,,,hls,"bestätigt: Ehefrau Wild, gewesener Zuchthausprediger"
+1873-einwohner-156-006,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,Q24188548,101309104,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
+1873-einwohner-156-008,geprüft,Emmanuel Ludwig von Fellenberg,1811–1878,010985,Q96364075,1051905567,,hls,"bestätigt: Ehefrau Wild, gewesener Zuchthausprediger"
 1873-einwohner-156-030,geprüft,Gottlieb Wilhelm Fetscherin,1818–1883,042500,Q96364066,1089754108,théologien ou théologienne|Theologe,hls,"bestätigt: Lehrer in Bern, Ehefrau Lichtenhahn"
 1873-einwohner-156-033,geprüft,Rudolf Friedrich Fetscherin,1829–1892,042545,Q96364064,1047609096,médecin|Arzt,hls,bestätigt: Sekundararzt in der Waldau 1859–1875
 1873-einwohner-158-036,geprüft,August Frey,1831–1890,031828,Q96364287,1068161124,,hls,"bestätigt: Ehefrau Droz, Telegrapheninspektor, Adjunkt, Direktor"
-1873-einwohner-160-021,geprüft,Alfred Ganguillet,1810–1879,013327,,,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
+1873-einwohner-160-021,geprüft,Alfred Ganguillet,1810–1879,013327,Q78061764,1052248217,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
 1873-einwohner-161-028,geprüft,Friedrich Gerber,1828–1905,010630,Q80448827,1049997956,Theologe|théologien ou théologienne|pédagogue|vicaire|Vikar|Lehrer|enseignant ou,hls,"bestätigt: Pfarrer Nydegg, Direktor des Evangelischen Seminars Muristalden"
 1873-einwohner-166-020,geprüft,Eduard Güder,1817–1882,010651,Q1288550,141578815,professeur d'université|Hochschullehrer|théologien ou théologienne|Theologe|Pfar,hls,bestätigt: Pfarrer an der Nydeggkirche 1855–1882
 1873-einwohner-167-039,möglich,Friedrich Haag,1846–1914,008237,Q46309893,117640522,Bildung und Wissenschaft|Hochschullehrer,wikidata,
@@ -868,7 +868,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1873-einwohner-170-042,möglich,Carl Hebler,1821–1898,,Q1038632,116555947,Hochschullehrer,wikidata,
 1873-einwohner-174-039,geprüft,Johann Friedrich Hofer,1832–1894,004532,Q96322011,1052912745,Notar|notaire|personnalité politique|Politiker,hls,"bestätigt: Fürsprecher und Notar, ab 1872 in Bern; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1873-einwohner-176-044,geprüft,Christian Heinrich Hugendubel,1803–1897,042507,Q55901417,100747884,Pädagoge|pédagogue|enseignant ou enseignante|Lehrer|écrivain ou écrivaine|Schrif,hls,"bestätigt: Realschule Bern, Vornamen Christian Heinrich"
-1873-einwohner-177-009,geprüft,Samuel Gottlieb Hünerwadel,1808–1877,013231,,,,hls,bestätigt: Alt Staatsschreiber G. Hünerwadel
+1873-einwohner-177-009,geprüft,Samuel Gottlieb Hünerwadel,1808–1877,013231,Q94900826,137590164,,hls,bestätigt: Alt Staatsschreiber G. Hünerwadel
 1873-einwohner-177-010,möglich,Johann Matthias Hungerbühler,1805–1884,003997,Q16832447,1031121242,Rechtsanwalt,wikidata,
 1873-einwohner-178-008,geprüft,Albert Jahn,1811–1900,027075,Q2638224,117064211,Altertumsforscher|antiquaire|philologue classique|Klassischer Philologe|Archäolo,hls,"bestätigt: Ehefrauen Wurstemberger und Odemann, Bundesarchiv und Departement des Innern"
 1873-einwohner-181-035,geprüft,Jakob Kaiser,1833–1918,031750,Q131296411,,,hls,bestätigt: Eidgenössischer Archivar
@@ -895,7 +895,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1873-einwohner-205-017,geprüft,David von Niederhäusern,1847–1882,046100,Q78076911,1016949731,vétérinaire|Tierarzt,hls,"bestätigt: Prosektor, dann Direktor der Tierarzneischule"
 1873-einwohner-205-026,möglich,Johannes Niggeler,1816–1887,016337,Q19759028,142064750,Bildung und Wissenschaft|Sport|Wirtschaft und Beruf|éducateur ou éducatrice,wikidata,
 1873-einwohner-205-030,geprüft,Friedrich Wilhelm Franz Nippold,1838–1918,010771,Q95286,117022012,théologien protestant|evangelischer Theologe|Theologe|Hochschullehrer|historien ,hls,"plausibel: Seltener Name, Jahre passen zur Berner Professur 1871–1884"
-1873-einwohner-207-010,geprüft,Johann Christian Ott,1818–1878,012194,,,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
+1873-einwohner-207-010,geprüft,Johann Christian Ott,1818–1878,012194,Q78067815,1020598778,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
 1873-einwohner-208-024,möglich,Jakob Pfenninger,1841–1891,003674,Q2202317,1051815908,avocat ou avocate,wikidata,
 1873-einwohner-209-024,möglich,Moritz Probst,1838–1916,031604,Q108491912,1063182034,Politik|Wirtschaft und Beruf|Ingenieur,wikidata,
 1873-einwohner-212-041,möglich,Heinrich Rieter,1814–1889,003678,Q50954027,119254158,Politik|Wirtschaft und Beruf|personnalité politique,wikidata,
@@ -911,7 +911,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1873-einwohner-223-034,geprüft,Arnold Schumacher,1840–1905,024293,Q78070936,1079249346,,hls,"bestätigt: Artillerie-Instruktor, Waffenchef der Artillerie, Grade und Adressen passen"
 1873-einwohner-225-008,geprüft,Édouard Secretan,1848–1917,004365,Q3580032,121534472,Journalist|journaliste|juriste|Jurist|personnalité politique|Politiker,hls,bestätigt: Sekretär des Eidg. Politischen Departements 1871–1874
 1873-einwohner-225-026,geprüft,Georg Joseph Sidler,1831–1907,032100,Q22920755,117337870,Mathematiker|mathématicien ou mathématicienne|Astronom|astronome,hls,"bestätigt: Mathematiklehrer und Professor, Christoffelgasse"
-1873-einwohner-228-006,geprüft,Jakob Stämpfli,1820–1879,004635,,,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
+1873-einwohner-228-006,geprüft,Jakob Stämpfli,1820–1879,004635,Q662344,117202827,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
 1873-einwohner-228-014,geprüft,Karl Stämpfli,1844–1894,004742,Q1733122,1052618944,Buchdrucker|entrepreneur ou entrepreneuse|Unternehmer|personnalité politique|Pol,hls,"bestätigt: Buchdrucker, Ehefrau Studer, Druckerei an der Hallerstrasse"
 1873-einwohner-230-012,geprüft,Samuel Steiner,1818–1882,032840,Q99305381,1052619541,Politiker|personnalité politique,hls,"bestätigt: Müller und Gemeinderat, Matte 32"
 1873-einwohner-231-030,geprüft,Eugen Stettler,1840–1913,019938,Q15453753,122067304,Architekt|architecte,hls,"bestätigt: Ehefrau von Fischer, Architekt und Stadtbauinspektor; gleiche Adresse und Beruf wie in den übrigen Einträgen"
@@ -926,15 +926,15 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1873-einwohner-237-047,geprüft,Emil Vogt,1820–1883,015786,Q96419811,104927492X,juriste|Jurist,hls,"bestätigt: Dr. jur., Fürsprech, ab 1869 Professor in Bern"
 1873-einwohner-237-048,geprüft,Adolf Vogt,1823–1907,048320,Q57356825,117467197,personnalité politique locale|Kommunalpolitiker|Hochschullehrer|professeur d'uni,hls,"bestätigt: Arzt und Professor, Marktgasse, Spitalgasse, Falkenplatz 14"
 1873-einwohner-239-004,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
-1873-einwohner-240-009,geprüft,Eduard von Wattenwyl,1820–1874,013316,,,,hls,"bestätigt: Grossrat, Gutsbesitzer in Diessbach"
+1873-einwohner-240-009,geprüft,Eduard von Wattenwyl,1820–1874,013316,Q1290713,117151459,,hls,"bestätigt: Grossrat, Gutsbesitzer in Diessbach"
 1873-einwohner-240-016,geprüft,Eduard von Wattenwyl,1815–1890,010903,Q98555067,1105506800,Kleriker|clerc|théologien ou théologienne|Theologe|vicaire|Vikar,hls,"bestätigt: Ehefrau Wild, Prediger und V.D.M., Junkerngasse 199"
-1873-einwohner-241-012,geprüft,Johann Weber,1828–1878,004769,,,,hls,"plausibel: Alt Regierungsrat, Amt bis 1872; Oberrichter im Artikel nicht genannt"
-1873-einwohner-241-036,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1873-einwohner-241-012,geprüft,Johann Weber,1828–1878,004769,Q2242622,1050014944,,hls,"plausibel: Alt Regierungsrat, Amt bis 1872; Oberrichter im Artikel nicht genannt"
+1873-einwohner-241-036,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
 1873-einwohner-242-002,geprüft,Emil Welti,1825–1899,003813,Q116957,118766767,Autor|auteur ou autrice|juriste|Jurist|Politiker|personnalité politique|Richter|,hls,"bestätigt: Bundesrat, später alt Bundesrat, gleiche Adressen"
-1873-einwohner-245-008,geprüft,Rudolf Emanuel von Wurstemberger,1808–1876,024448,,,,hls,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials
+1873-einwohner-245-008,geprüft,Rudolf Emanuel von Wurstemberger,1808–1876,024448,Q110576388,1023517167,,hls,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials
 1875-berufe-279-015,möglich,Georges-Frédéric Roskopf,1813–1889,030304,Q129807,1046529382,Wirtschaft und Beruf|horloger,hls,
 1875-berufe-282-006,geprüft,Eugen von Büren von Salis,1845–1923,029819,Q55021833,127437371,Entomologe|entomologiste,hls,"bestätigt: Ehefrau von Salis, Bank von Büren, Käfiggässchen"
-1875-berufe-287-017,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1875-berufe-287-017,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
 1875-berufe-295-029,geprüft,Constant Dinichert,1832–1916,003921,Q96317533,1054285985,Politiker|personnalité politique,hls,"plausibel: Ehefrau Kinkelin, Initiale C, Geschäft an gleicher Adresse Marktgasse 38"
 1875-berufe-300-026,geprüft,Ernest Dapples,1836–1895,026211,Q55682943,106100628X,ingénieur ou ingénieure|Ingenieur,hls,"bestätigt: Oberingenieur Bern-Luzern-Bahn, technischer Inspektor, Weissenbühlweg 12"
 1875-berufe-300-028,geprüft,Arnold Flückiger,1845–1920,031834,Q96364157,1068161094,,hls,"bestätigt: Ehefrau Walker, Oberbauinspektorat, eidgenössischer Baudirektor"
@@ -966,14 +966,14 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1875-einwohner-171-005,geprüft,Franz Fankhauser,1849–1932,041643,Q107044240,1058768808,Förster|forestier ou forestière,hls,"bestätigt: Adjunkt, dann eidg. Forstinspektor; anfangs als Sohn bezeichnet; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1875-einwohner-171-025,geprüft,Alexandre Favrot,1828–1897,013608,Q96318881,105887795X,Sekundarlehrer|enseignant ou enseignante du secondaire|personnalité politique|Po,hls,bestätigt: Kantonsschullehrer in Bern 1867–1879
 1875-einwohner-171-034,geprüft,Joachim Feiss,1831–1895,023676,Q16649215,127730508,Schriftsteller|écrivain ou écrivaine,hls,"bestätigt: Sekretär des Militärdepartements, dann Waffenchef der Infanterie"
-1875-einwohner-171-037,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,,,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
-1875-einwohner-171-039,geprüft,Emmanuel Ludwig von Fellenberg,1811–1878,010985,,,,hls,"bestätigt: Ehefrau Wild, gewesener Zuchthausprediger"
+1875-einwohner-171-037,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,Q24188548,101309104,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
+1875-einwohner-171-039,geprüft,Emmanuel Ludwig von Fellenberg,1811–1878,010985,Q96364075,1051905567,,hls,"bestätigt: Ehefrau Wild, gewesener Zuchthausprediger"
 1875-einwohner-172-013,geprüft,Gottlieb Wilhelm Fetscherin,1818–1883,042500,Q96364066,1089754108,théologien ou théologienne|Theologe,hls,"bestätigt: Lehrer in Bern, Ehefrau Lichtenhahn"
 1875-einwohner-172-016,geprüft,Rudolf Friedrich Fetscherin,1829–1892,042545,Q96364064,1047609096,médecin|Arzt,hls,bestätigt: Sekundararzt in der Waldau 1859–1875
 1875-einwohner-173-032,geprüft,Arnold Flückiger,1845–1920,031834,Q96364157,1068161094,,hls,"bestätigt: Ehefrau Walker, Oberbauinspektorat, eidgenössischer Baudirektor"
 1875-einwohner-174-029,geprüft,August Frey,1831–1890,031828,Q96364287,1068161124,,hls,"bestätigt: Ehefrau Droz, Telegrapheninspektor, Adjunkt, Direktor"
-1875-einwohner-174-038,geprüft,Jakob Frey,1824–1875,011797,,,,hls,"bestätigt: Redaktor, 1861 Berner Zeitung, 1875 Sonntagsblatt des Bund"
-1875-einwohner-176-009,geprüft,Alfred Ganguillet,1810–1879,013327,,,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
+1875-einwohner-174-038,geprüft,Jakob Frey,1824–1875,011797,Q118935,131405330,,hls,"bestätigt: Redaktor, 1861 Berner Zeitung, 1875 Sonntagsblatt des Bund"
+1875-einwohner-176-009,geprüft,Alfred Ganguillet,1810–1879,013327,Q78061764,1052248217,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
 1875-einwohner-176-010,möglich,Emile Oscar Ganguillet,1818–1894,031351,Q55916506,102702861,Bildung und Wissenschaft|Wirtschaft und Beruf|Wasserbauingenieur,hls,
 1875-einwohner-177-027,geprüft,Friedrich Gerber,1828–1905,010630,Q80448827,1049997956,Theologe|théologien ou théologienne|pédagogue|vicaire|Vikar|Lehrer|enseignant ou,hls,"bestätigt: Pfarrer Nydegg, Direktor des Evangelischen Seminars Muristalden"
 1875-einwohner-180-024,möglich,Johann Graf,1852–1918,032080,Q37732739,116815078,Bildung und Wissenschaft|Wirtschaft und Beruf|Mathematiker,wikidata,
@@ -987,7 +987,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1875-einwohner-192-025,geprüft,Johann Friedrich Hofer,1832–1894,004532,Q96322011,1052912745,Notar|notaire|personnalité politique|Politiker,hls,"bestätigt: Fürsprecher und Notar, ab 1872 in Bern; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1875-einwohner-193-024,geprüft,Edmund Höhn,1838–1899,031817,Q113681502,1068162503,,hls,"bestätigt: Oberpostsekretär, Oberpostdirektor, Direktor des Weltpostbureaus"
 1875-einwohner-195-010,geprüft,Christian Heinrich Hugendubel,1803–1897,042507,Q55901417,100747884,Pädagoge|pédagogue|enseignant ou enseignante|Lehrer|écrivain ou écrivaine|Schrif,hls,"bestätigt: Realschule Bern, Vornamen Christian Heinrich"
-1875-einwohner-195-027,geprüft,Samuel Gottlieb Hünerwadel,1808–1877,013231,,,,hls,bestätigt: Alt Staatsschreiber G. Hünerwadel
+1875-einwohner-195-027,geprüft,Samuel Gottlieb Hünerwadel,1808–1877,013231,Q94900826,137590164,,hls,bestätigt: Alt Staatsschreiber G. Hünerwadel
 1875-einwohner-196-032,möglich,Albert Jahn,1811–1900,027075,Q2638224,117064211,Bildung und Wissenschaft|Politik|historien ou historienne,hls,
 1875-einwohner-198-038,möglich,Albert Heinrich Immer,1804–1884,010689,Q122604,1045801526,Religion|Theologe,hls,
 1875-einwohner-200-044,geprüft,Jakob Kaiser,1833–1918,031750,Q131296411,,,hls,bestätigt: Eidgenössischer Archivar
@@ -1013,7 +1013,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1875-einwohner-227-008,geprüft,David von Niederhäusern,1847–1882,046100,Q78076911,1016949731,vétérinaire|Tierarzt,hls,"bestätigt: Prosektor, dann Direktor der Tierarzneischule"
 1875-einwohner-227-015,möglich,Johannes Niggeler,1816–1887,016337,Q19759028,142064750,Bildung und Wissenschaft|Sport|Wirtschaft und Beruf|éducateur ou éducatrice,hls,
 1875-einwohner-227-022,geprüft,Friedrich Wilhelm Franz Nippold,1838–1918,010771,Q95286,117022012,théologien protestant|evangelischer Theologe|Theologe|Hochschullehrer|historien ,hls,"plausibel: Seltener Name, Jahre passen zur Berner Professur 1871–1884"
-1875-einwohner-229-018,geprüft,Johann Christian Ott,1818–1878,012194,,,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
+1875-einwohner-229-018,geprüft,Johann Christian Ott,1818–1878,012194,Q78067815,1020598778,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
 1875-einwohner-230-013,möglich,Paul Perrenoud,1846–1889,042557,Q96366980,1064720250,Bildung und Wissenschaft|Wirtschaft und Beruf,hls,
 1875-einwohner-230-047,möglich,Jakob Pfenninger,1841–1891,003674,Q2202317,1051815908,avocat ou avocate,wikidata,
 1875-einwohner-232-015,möglich,Moritz Probst,1838–1916,031604,Q108491912,1063182034,Politik|Wirtschaft und Beruf|Ingenieur,hls,
@@ -1041,7 +1041,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1875-einwohner-250-026,geprüft,Georg Joseph Sidler,1831–1907,032100,Q22920755,117337870,Mathematiker|mathématicien ou mathématicienne|Astronom|astronome,hls,"bestätigt: Mathematiklehrer und Professor, Christoffelgasse"
 1875-einwohner-251-027,geprüft,Johann Rudolf von Sinner,1830–1901,024257,Q24192133,1079250131,Militär|militaire,hls,"bestätigt: Ehefrau von Mutach, Oberst und Präsident des Burgerrats; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1875-einwohner-253-001,geprüft,Johann Anton Stäger,1850–1942,031819,Q96403678,1082548359,,hls,"bestätigt: Postbeamter in Bern, Kursinspektor, Stellvertreter des Oberpostdirektors, Effingerstrasse 46"
-1875-einwohner-253-020,geprüft,Jakob Stämpfli,1820–1879,004635,,,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
+1875-einwohner-253-020,geprüft,Jakob Stämpfli,1820–1879,004635,Q662344,117202827,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
 1875-einwohner-253-027,geprüft,Karl Stämpfli,1844–1894,004742,Q1733122,1052618944,Buchdrucker|entrepreneur ou entrepreneuse|Unternehmer|personnalité politique|Pol,hls,"bestätigt: Buchdrucker, Ehefrau Studer, Druckerei an der Hallerstrasse"
 1875-einwohner-254-038,geprüft,Albert Steck,1843–1899,013294,Q1562529,1062524365,personnalité politique|Politiker,hls,"bestätigt: Fürsprecher, Redaktor und Literat Albert Steck"
 1875-einwohner-255-033,geprüft,Samuel Steiner,1818–1882,032840,Q99305381,1052619541,Politiker|personnalité politique,hls,"bestätigt: Müller und Gemeinderat, Matte 32"
@@ -1058,18 +1058,18 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1875-einwohner-264-001,geprüft,Adolf Vogt,1823–1907,048320,Q57356825,117467197,personnalité politique locale|Kommunalpolitiker|Hochschullehrer|professeur d'uni,hls,"bestätigt: Arzt und Professor, Marktgasse, Spitalgasse, Falkenplatz 14"
 1875-einwohner-265-017,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
 1875-einwohner-266-041,geprüft,Eduard von Wattenwyl,1815–1890,010903,Q98555067,1105506800,Kleriker|clerc|théologien ou théologienne|Theologe|vicaire|Vikar,hls,"bestätigt: Ehefrau Wild, Prediger und V.D.M., Junkerngasse 199"
-1875-einwohner-267-029,geprüft,Johann Weber,1828–1878,004769,,,,hls,"plausibel: Alt Regierungsrat, Amt bis 1872; Oberrichter im Artikel nicht genannt"
+1875-einwohner-267-029,geprüft,Johann Weber,1828–1878,004769,Q2242622,1050014944,,hls,"plausibel: Alt Regierungsrat, Amt bis 1872; Oberrichter im Artikel nicht genannt"
 1875-einwohner-268-043,geprüft,Emil Welti,1825–1899,003813,Q116957,118766767,Autor|auteur ou autrice|juriste|Jurist|Politiker|personnalité politique|Richter|,hls,"bestätigt: Bundesrat, später alt Bundesrat, gleiche Adressen"
 1875-einwohner-271-015,geprüft,Philipp Willi,1828–1892,017069,Q78075300,1069181307,juriste|Jurist,hls,bestätigt: eidgenössischer Handelssekretär ab 1875
-1875-einwohner-273-008,geprüft,Rudolf Emanuel von Wurstemberger,1808–1876,024448,,,,hls,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials
+1875-einwohner-273-008,geprüft,Rudolf Emanuel von Wurstemberger,1808–1876,024448,Q110576388,1023517167,,hls,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials
 1875-einwohner-273-036,wahrscheinlich,Johannes Wynistorf,1830–1896,005662,Q78075639,1052650848,Politik,hls,
 1877-berufe-284-018,möglich,Georges-Frédéric Roskopf,1813–1889,030304,Q129807,1046529382,Wirtschaft und Beruf|horloger,hls,
 1877-berufe-285-003,wahrscheinlich,Albert Blau,1858–1931,,Q130373710,,Maler,wikidata,
 1877-berufe-285-010,geprüft,Horace Edouard Davinet,1839–1922,027594,Q1273647,126181217,architecte|Architekt,hls,"bestätigt: Architekt, Waisenhausstrasse 12, seltener Name"
 1877-berufe-287-005,wahrscheinlich,Felix Schenk,1850–,,Q94806351,139559337,Arzt,wikidata,
 1877-berufe-287-026,geprüft,Eugen von Büren von Salis,1845–1923,029819,Q55021833,127437371,Entomologe|entomologiste,hls,"bestätigt: Ehefrau von Salis, Bank von Büren, Käfiggässchen"
-1877-berufe-293-007,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
-1877-berufe-293-022,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1877-berufe-293-007,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1877-berufe-293-022,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
 1877-berufe-302-025,geprüft,Constant Dinichert,1832–1916,003921,Q96317533,1054285985,Politiker|personnalité politique,hls,"plausibel: Ehefrau Kinkelin, Initiale C, Geschäft an gleicher Adresse Marktgasse 38"
 1877-berufe-304-016,geprüft,Rudolf Leuzinger,1826–1896,031190,Q37116568,101865236,lithographe|Lithograf|cartographe|Kartograf,hls,"bestätigt: Topographischer Zeichner, Graveur und Kartograph, Länggasse"
 1877-berufe-307-032,geprüft,Ernest Dapples,1836–1895,026211,Q55682943,106100628X,ingénieur ou ingénieure|Ingenieur,hls,"bestätigt: Oberingenieur Bern-Luzern-Bahn, technischer Inspektor, Weissenbühlweg 12"
@@ -1111,14 +1111,14 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1877-einwohner-166-001,geprüft,Johann Fankhauser,1847–1893,031977,Q78061690,1045648590,Botaniker|botaniste|enseignant ou enseignante|Lehrer,hls,"bestätigt: Kantonsschullehrer, dann Gymnasiallehrer und Privatdozent"
 1877-einwohner-166-017,geprüft,Alexandre Favrot,1828–1897,013608,Q96318881,105887795X,Sekundarlehrer|enseignant ou enseignante du secondaire|personnalité politique|Po,hls,bestätigt: Kantonsschullehrer in Bern 1867–1879
 1877-einwohner-166-027,geprüft,Joachim Feiss,1831–1895,023676,Q16649215,127730508,Schriftsteller|écrivain ou écrivaine,hls,"bestätigt: Sekretär des Militärdepartements, dann Waffenchef der Infanterie"
-1877-einwohner-166-030,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,,,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
-1877-einwohner-166-032,geprüft,Emmanuel Ludwig von Fellenberg,1811–1878,010985,,,,hls,"bestätigt: Ehefrau Wild, gewesener Zuchthausprediger"
+1877-einwohner-166-030,geprüft,Ludwig Rudolf von Fellenberg,1809–1878,042498,Q24188548,101309104,,hls,"bestätigt: Ehefrau Rivier, gewesener Professor, Rosenbühl"
+1877-einwohner-166-032,geprüft,Emmanuel Ludwig von Fellenberg,1811–1878,010985,Q96364075,1051905567,,hls,"bestätigt: Ehefrau Wild, gewesener Zuchthausprediger"
 1877-einwohner-166-033,geprüft,Albert von Fellenberg,1819–1902,042499,Q96364070,1055103287,agriculteur ou agricultrice|Landwirt,hls,"bestätigt: Ehefrau Ziegler, Privatier"
 1877-einwohner-167-012,geprüft,Gottlieb Wilhelm Fetscherin,1818–1883,042500,Q96364066,1089754108,théologien ou théologienne|Theologe,hls,"bestätigt: Lehrer in Bern, Ehefrau Lichtenhahn"
 1877-einwohner-168-026,geprüft,Arnold Flückiger,1845–1920,031834,Q96364157,1068161094,,hls,"bestätigt: Ehefrau Walker, Oberbauinspektorat, eidgenössischer Baudirektor"
 1877-einwohner-169-022,geprüft,Eduard von Freudenreich,1851–1906,045908,Q55842779,136009212,bactériologiste|Bakteriologe|Beamter|fonctionnaire|Wissenschaftler|scientifique,hls,"plausibel: Bis 1879 im Politischen Departement, Beruf nicht verzeichnet"
 1877-einwohner-169-026,geprüft,August Frey,1831–1890,031828,Q96364287,1068161124,,hls,"bestätigt: Ehefrau Droz, Telegrapheninspektor, Adjunkt, Direktor"
-1877-einwohner-171-008,geprüft,Alfred Ganguillet,1810–1879,013327,,,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
+1877-einwohner-171-008,geprüft,Alfred Ganguillet,1810–1879,013327,Q78061764,1052248217,,hls,"bestätigt: Negoziant und Gemeinderat in Bern, gleiche Adresse Kramgasse 148"
 1877-einwohner-171-009,möglich,Emile Oscar Ganguillet,1818–1894,031351,Q55916506,102702861,Bildung und Wissenschaft|Wirtschaft und Beruf|Wasserbauingenieur,hls,
 1877-einwohner-172-030,geprüft,Friedrich Gerber,1828–1905,010630,Q80448827,1049997956,Theologe|théologien ou théologienne|pédagogue|vicaire|Vikar|Lehrer|enseignant ou,hls,"bestätigt: Pfarrer Nydegg, Direktor des Evangelischen Seminars Muristalden"
 1877-einwohner-174-027,möglich,Ami Girard,1819–1900,004503,Q2843184,1052025544,Rechtsanwalt,wikidata,
@@ -1131,7 +1131,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1877-einwohner-182-009,geprüft,Bernhard Hammer,1822–1907,003070,Q662005,117494100,Diplomat|diplomate|Notar|notaire|Jurist|juriste|personnalité politique|Politiker,hls,"bestätigt: Bundesrat, in diesen Jahren im Amt in Bern"
 1877-einwohner-182-040,wahrscheinlich,Franz Josef Hänggi,1846–1908,003069,Q30303207,1048595773,Politiker,wikidata,
 1877-einwohner-184-008,möglich,Carl Hebler,1821–1898,,Q1038632,116555947,Hochschullehrer,wikidata,
-1877-einwohner-184-009,geprüft,Joachim Heer,1825–1879,004525,,,,hls,"bestätigt: Bundesrat, 1877 im Hotel"
+1877-einwohner-184-009,geprüft,Joachim Heer,1825–1879,004525,Q729017,132987635,,hls,"bestätigt: Bundesrat, 1877 im Hotel"
 1877-einwohner-186-045,geprüft,Eduard Herzog,1841–1924,010669,Q123311,116762152,théologien ou théologienne catholique|katholischer Theologe|katholischer Prieste,hls,bestätigt: Christkatholischer Bischof und Professor in Bern
 1877-einwohner-186-048,geprüft,Hans Herzog,1846–1913,045964,Q112918939,107060013X,ingénieur ferroviaire|Eisenbahningenieur|ingénieur civil|Bauingenieur,hls,bestätigt: Ingenieurbüro für Wasserversorgungen in Bern ab 1877
 1877-einwohner-187-015,möglich,Basilius Hidber,1817–1901,027071,Q810164,11679657X,Bildung und Wissenschaft|Historiker,hls,
@@ -1165,7 +1165,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1877-einwohner-220-002,geprüft,Albert Meyer [-Brunner],1830–1907,011375,Q96484555,1068604883,,hls,"bestätigt: Zollsekretär, Oberzollrevisor, Oberzolldirektor; Ehefrau Brunner"
 1877-einwohner-220-041,geprüft,Auguste Meylan,1840–1897,028694,Q85100312,142732753,Karikaturist|caricaturiste|dessinateur ou dessinatrice|Zeichner,hls,"bestätigt: Journalist und Literat, gestorben 1897 in Bern"
 1877-einwohner-221-002,geprüft,Eugène Michaud,1839–1917,027554,Q23806382,101562071,katholischer Priester|prêtre catholique|Theologe|théologien ou théologienne,hls,bestätigt: Professor der katholisch-theologischen Fakultät
-1877-einwohner-221-015,geprüft,Paul Migy,1814–1879,004610,,,,hls,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879"
+1877-einwohner-221-015,geprüft,Paul Migy,1814–1879,004610,Q2061299,1052423884,,hls,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879"
 1877-einwohner-222-025,geprüft,Albert von Morlot,1846–1931,027792,Q78067051,1068610972,fonctionnaire|Beamter|ingénieur civil|Bauingenieur,hls,"bestätigt: Ingenieur, dann eidgenössischer Oberbauinspektor, Junkerngasse 32"
 1877-einwohner-223-036,geprüft,Egbert Friedrich von Mülinen,1817–1887,027089,Q20181084,101397593,Privatgelehrter|chercheur indépendant|historien ou historienne|Historiker,hls,"bestätigt: Ehefrau von Mutach, Privatgelehrter, Gerechtigkeitsgasse"
 1877-einwohner-223-039,möglich,Eduard Müller,1853–1923,043935,Q5999350,117171700,Bildung und Wissenschaft|indianiste,hls,mehrere Personen möglich
@@ -1175,7 +1175,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1877-einwohner-227-022,geprüft,David von Niederhäusern,1847–1882,046100,Q78076911,1016949731,vétérinaire|Tierarzt,hls,"bestätigt: Prosektor, dann Direktor der Tierarzneischule"
 1877-einwohner-227-030,möglich,Johannes Niggeler,1816–1887,016337,Q19759028,142064750,Bildung und Wissenschaft|Sport|Wirtschaft und Beruf|éducateur ou éducatrice,hls,
 1877-einwohner-227-037,geprüft,Friedrich Wilhelm Franz Nippold,1838–1918,010771,Q95286,117022012,théologien protestant|evangelischer Theologe|Theologe|Hochschullehrer|historien ,hls,"plausibel: Seltener Name, Jahre passen zur Berner Professur 1871–1884"
-1877-einwohner-229-035,geprüft,Johann Christian Ott,1818–1878,012194,,,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
+1877-einwohner-229-035,geprüft,Johann Christian Ott,1818–1878,012194,Q78067815,1020598778,,hls,"bestätigt: Materialverwalter der Staatsbahn, gleiche Adresse Neuengasse 113a"
 1877-einwohner-230-028,möglich,Paul Perrenoud,1846–1889,042557,Q96366980,1064720250,Bildung und Wissenschaft|Wirtschaft und Beruf,hls,
 1877-einwohner-230-036,möglich,Bendicht Peter,1842–1887,011747,Q78068286,1068612827,Politik|Offizier,hls,
 1877-einwohner-231-023,möglich,Jakob Pfenninger,1841–1891,003674,Q2202317,1051815908,avocat ou avocate,wikidata,
@@ -1206,7 +1206,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1877-einwohner-253-016,geprüft,Georg Joseph Sidler,1831–1907,032100,Q22920755,117337870,Mathematiker|mathématicien ou mathématicienne|Astronom|astronome,hls,"bestätigt: Mathematiklehrer und Professor, Christoffelgasse"
 1877-einwohner-255-040,geprüft,Johann Anton Stäger,1850–1942,031819,Q96403678,1082548359,,hls,"bestätigt: Postbeamter in Bern, Kursinspektor, Stellvertreter des Oberpostdirektors, Effingerstrasse 46"
 1877-einwohner-256-014,geprüft,Jakob Stammler,1840–1925,003016,Q1520142,126979014,katholischer Bischof|évêque catholique|prêtre catholique|katholischer Priester,hls,"bestätigt: römisch-katholischer Pfarrer in Bern 1876–1906, Adresse Taubenstrasse 4"
-1877-einwohner-256-017,geprüft,Jakob Stämpfli,1820–1879,004635,,,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
+1877-einwohner-256-017,geprüft,Jakob Stämpfli,1820–1879,004635,Q662344,117202827,,hls,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank"
 1877-einwohner-256-024,geprüft,Karl Stämpfli,1844–1894,004742,Q1733122,1052618944,Buchdrucker|entrepreneur ou entrepreneuse|Unternehmer|personnalité politique|Pol,hls,"bestätigt: Buchdrucker, Ehefrau Studer, Druckerei an der Hallerstrasse"
 1877-einwohner-258-001,geprüft,Albert Steck,1843–1899,013294,Q1562529,1062524365,personnalité politique|Politiker,hls,"bestätigt: Fürsprecher, Redaktor und Literat Albert Steck"
 1877-einwohner-259-001,geprüft,Samuel Steiner,1818–1882,032840,Q99305381,1052619541,Politiker|personnalité politique,hls,"bestätigt: Müller und Gemeinderat, Matte 32"
@@ -1230,7 +1230,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1877-einwohner-269-024,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
 1877-einwohner-271-001,geprüft,Bernhard Friedrich von Wattenwyl,1801–1881,049138,Q78074711,1052642411,avocat ou avocate|Rechtsanwalt,hls,"bestätigt: Ehefrau de Portes, gestorben 1881"
 1877-einwohner-271-006,geprüft,Eduard von Wattenwyl,1815–1890,010903,Q98555067,1105506800,Kleriker|clerc|théologien ou théologienne|Theologe|vicaire|Vikar,hls,"bestätigt: Ehefrau Wild, Prediger und V.D.M., Junkerngasse 199"
-1877-einwohner-273-003,geprüft,Johann August Weingart,1797–1878,004789,,,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
+1877-einwohner-273-003,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
 1877-einwohner-273-017,geprüft,Emil Welti,1825–1899,003813,Q116957,118766767,Autor|auteur ou autrice|juriste|Jurist|Politiker|personnalité politique|Richter|,hls,"bestätigt: Bundesrat, später alt Bundesrat, gleiche Adressen"
 1877-einwohner-276-004,geprüft,Philipp Willi,1828–1892,017069,Q78075300,1069181307,juriste|Jurist,hls,bestätigt: eidgenössischer Handelssekretär ab 1875
 1877-einwohner-278-023,wahrscheinlich,Johannes Wynistorf,1830–1896,005662,Q78075639,1052650848,Politik,hls,
@@ -1305,7 +1305,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1879-einwohner-168-028,geprüft,Arnold Flückiger,1845–1920,031834,Q96364157,1068161094,,hls,"bestätigt: Ehefrau Walker, Oberbauinspektorat, eidgenössischer Baudirektor"
 1879-einwohner-169-024,geprüft,Eduard von Freudenreich,1851–1906,045908,Q55842779,136009212,bactériologiste|Bakteriologe|Beamter|fonctionnaire|Wissenschaftler|scientifique,hls,"plausibel: Bis 1879 im Politischen Departement, Beruf nicht verzeichnet"
 1879-einwohner-169-026,geprüft,August Frey,1831–1890,031828,Q96364287,1068161124,,hls,"bestätigt: Ehefrau Droz, Telegrapheninspektor, Adjunkt, Direktor"
-1879-einwohner-171-010,geprüft,Alfred Ganguillet,1810–1879,013327,,,,hls,"plausibel: seltener Name, Todesjahr 1879, neue Adresse, Beruf abweichend"
+1879-einwohner-171-010,geprüft,Alfred Ganguillet,1810–1879,013327,Q78061764,1052248217,,hls,"plausibel: seltener Name, Todesjahr 1879, neue Adresse, Beruf abweichend"
 1879-einwohner-171-011,möglich,Emile Oscar Ganguillet,1818–1894,031351,Q55916506,102702861,Bildung und Wissenschaft|Wirtschaft und Beruf|Wasserbauingenieur,hls,
 1879-einwohner-172-035,geprüft,Friedrich Gerber,1828–1905,010630,Q80448827,1049997956,Theologe|théologien ou théologienne|pédagogue|vicaire|Vikar|Lehrer|enseignant ou,hls,"bestätigt: Pfarrer Nydegg, Direktor des Evangelischen Seminars Muristalden"
 1879-einwohner-174-033,möglich,Ami Girard,1819–1900,004503,Q2843184,1052025544,Rechtsanwalt,wikidata,
