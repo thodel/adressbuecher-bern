@@ -1,4 +1,4 @@
-# Adressbücher der Stadt Bern 1861–1904
+# Adressbücher der Stadt Bern 1861–1903
 
 Einträge der Berner Adressbücher, maschinell gelesen. Quelle für
 [Vernetzte Schweiz 1860–1914](https://thodel.github.io/vernetzte-schweiz/), wo sie mit den
