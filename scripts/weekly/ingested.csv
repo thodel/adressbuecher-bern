@@ -24,3 +24,5 @@ volume,date,commit,entries,berufe,sample,note
 1897,2026-12-15,f660ef2,14225,5964,64/80,"qwen3.8, scripts/antiqua.py; Telefonzeichen und zweite Adresse getrennt vermerkt, nicht gezählt"
 1901,2026-12-15,f660ef2,15573,7265,64/80,"qwen3.8, scripts/antiqua.py; Telefonzeichen und zweite Adresse getrennt vermerkt, nicht gezählt"
 1899,2026-12-16,1700bb1,13379,6114,62/80,"qwen3.8, scripts/antiqua.py; unter der Schwelle (erste Stichprobe 61/80), übernommen auf Entscheid von Tobias; Telefonzeichen und zweite Adresse getrennt vermerkt, nicht gezählt; offen: Issue #4"
+1902,2026-12-16,418b92d,14713,7357,70/80,"qwen3.8, scripts/antiqua.py; am 16.12.2026 nachgelesen (be_nachlese.py); zweite Adresse getrennt vermerkt, nicht gezählt; Fehler: Familienname 5, Allianzname 1, Strasse 2, Rubrik 1, Vorname 1; Vernetzte Schweiz steht aus"
+1903,2026-12-16,418b92d,15483,7171,72/80,"qwen3.8, scripts/antiqua.py; am 16.12.2026 nachgelesen (be_nachlese.py); zweite Adresse getrennt vermerkt, nicht gezählt; Fehler: Strasse 4, Beruf 2, Vorname 1, Familienname 1; Vernetzte Schweiz steht aus"
