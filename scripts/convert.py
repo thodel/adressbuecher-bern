@@ -4,8 +4,7 @@ adressbuecher-aarau. Der Leser steht je Band in parse_method (READER).
     python scripts/convert.py
 
 Schreibt je Band data/csv/04_entries_<Band>.csv (Einwohner) und 04_berufe_<Band>.csv (Berufsregister),
-dazu 03_sections.csv (welche Seiten in welchen Teil gehen) und 10_authority_links.csv (leer: Normdaten verknüpft
-«Vernetzte Schweiz» über die Einheiten, nicht dieses Repo).
+dazu 03_sections.csv (welche Seiten in welchen Teil gehen). 10_authority_links.csv kommt aus scripts/83_geprueft.py.
 
 Übernommen werden nur das Einwohnerverzeichnis und das Berufsregister der Stadt; Inserate (Seiten mit
 weniger als zehn Einträgen), Vorspann, Behörden, Häuserverzeichnisse und Querverweise nicht.
@@ -32,11 +31,6 @@ FIELDS = [
     "civil_status", "relation", "occupation_raw", "origin_raw", "origin_canton", "address_seq",
     "address_role", "street_raw", "building_no", "phone_flag", "heading", "parse_method",
     "parse_confidence", "residual", "text", "municipality", "qa_flags",
-]
-AUTH_FIELDS = [
-    "entry_id", "kind", "volume", "surname", "forename", "occupation", "origin", "qid", "label", "birth",
-    "death", "hls_id", "gnd", "wd_description", "wd_occupations", "evidence", "score", "n_candidates",
-    "tier", "hls_origins", "hls_head", "hls_check",
 ]
 METHOD = {  # Leser → parse_method
     "qwen": "qwen3.8-27b, Bild 2x",  # Strom A und 1883, 1900 (PDF)
@@ -346,7 +340,6 @@ def main() -> None:
         sections += [{"volume": volume, "section": n, "page_from": a, "page_to": b} for n, a, b in SECTIONS[volume]]
         print(volume, dict(sorted(stats.items())))
     write(CSV / "03_sections.csv", sections, ["volume", "section", "page_from", "page_to"])
-    write(CSV / "10_authority_links.csv", [], AUTH_FIELDS)
 
 if __name__ == "__main__":
     main()

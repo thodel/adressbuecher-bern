@@ -141,7 +141,7 @@ LABELS = {"entry_id": "ID", "volume": "Band", "page": "Seite", "surname": "Name"
           "origin_raw": "Zusatz", "street_raw": "Strasse", "building_no": "Nr.", "phone_flag": "Tel.",
           "entry_type": "Typ", "parse_confidence": "Konfidenz", "qa_flags": "Hinweise", "heading": "Rubrik",
           "text": "Gelesene Zeile", "telefon": "Telefonbuch",
-          "other_volume": "Anderer Band", "authority": "Normdaten (ungeprüft)", "zeitreise": "Karte damals",
+          "other_volume": "Anderer Band", "authority": "Normdaten", "zeitreise": "Karte damals",
           **SH.t("labels")}
 
 QA = {"street_rare": "Strasse nur einmal im Band",
@@ -490,7 +490,7 @@ __CITYBAR__
         <h2>Verknüpfungen</h2>
         <ul>
           <li><b>Anderer Band:</b> __NOTHER__ Einträge sind automatisch mit derselben Person im anderen Band verbunden (gleicher Familienname, passender Vorname, dazu Beruf, Strasse, Allianzname); mehrdeutige Fälle bleiben offen.</li>
-          <li><b>Normdaten:</b> __NAUTH__ Einträge haben einen <b>ungeprüften</b> Kandidaten aus dem HLS bzw. Wikidata (Person mit Bezug zur Gemeinde, lebte im Jahr des Bandes, Name und Vorname passen, Beruf passt zum Feld oder der Name ist selten).</li>
+          <li><b>Normdaten:</b> __NAUTHOK__ Einträge sind mit einer Person des HLS verknüpft und am Artikel <b>geprüft</b> (Ehefrau, Beruf, Ort, Jahre); __NAUTH__ weitere haben einen <b>ungeprüften</b> Kandidaten aus dem HLS bzw. Wikidata (Person mit Bezug zur Gemeinde, lebte im Jahr des Bandes, Name und Vorname passen, Beruf passt zum Feld oder der Name ist selten).</li>
           <li>__ABOUTHOUSES__</li>
           <li>__ABOUTHAUS1882__</li>
           <li><b>Karte damals:</b> Link auf die Siegfriedkarte des Jahres (swisstopo Zeitreise) an der Strasse (Lage nach der Hausnummerierung 1882 bzw. OpenStreetMap), sonst an der Stadtmitte. Dazu die <a href="karte.html">Karte</a> aller Einträge.</li>
@@ -586,7 +586,7 @@ function cell(col, v, r) {
     const links = [hls ? `<a href="https://hls-dhs-dss.ch/de/articles/${esc(hls)}/" target="_blank" rel="noopener">HLS</a>` : '',
       qid ? `<a href="https://www.wikidata.org/wiki/${esc(qid)}" target="_blank" rel="noopener">Wikidata</a>` : '',
       gnd ? `<a href="https://d-nb.info/gnd/${esc(gnd)}" target="_blank" rel="noopener">GND</a>` : ''].filter(Boolean).join(' · ');
-    return `<td class="wide" title="${esc(field + (note ? ' · ' + note : ''))}">${esc(label)} <small>${esc(life)}</small> · ${links} <span class="pill ${tier === 'wahrscheinlich' ? 'high' : 'medium'}" title="ungeprüfter Kandidat">${esc(tier)}</span></td>`;
+    return `<td class="wide" title="${esc([field, note].filter(Boolean).join(' · '))}">${esc(label)} <small>${esc(life)}</small> · ${links} <span class="pill ${tier === 'geprüft' ? 'high' : 'medium'}" title="${tier === 'geprüft' ? 'am HLS-Artikel geprüft' : 'ungeprüfter Kandidat'}">${tier === 'geprüft' ? (note.startsWith('plausibel') ? 'geprüft: plausibel' : 'geprüft') : esc(tier) + ', ungeprüft'}</span></td>`;
   }
   if (col === 'haus') {
     if (!v) return '<td></td>';
@@ -756,7 +756,8 @@ def main() -> None:
             .replace("__HX__", json.dumps({k: SH.t(k) for k in ("match", "old", "early", "early_tip", "house_tip", "zeit_house")}
                                           | {"frueh": SH.FRUEH_URL}, ensure_ascii=False))
             .replace("__NOTHER__", f"{len(OTHER):,}".replace(",", "\u202f"))
-            .replace("__NAUTH__", f"{len(AUTH):,}".replace(",", "\u202f"))
+            .replace("__NAUTHOK__", f"{(n_ok := sum(v.startswith('geprüft|') for v in AUTH.values())):,}".replace(",", "\u202f"))
+            .replace("__NAUTH__", f"{len(AUTH) - n_ok:,}".replace(",", "\u202f"))
             .replace("__REASONS__", json.dumps(REASONS, ensure_ascii=False))
             .replace("__REPORTED__", json.dumps(reported, ensure_ascii=False))
             .replace("__BANDS__", band_items(n, readers, probe))
