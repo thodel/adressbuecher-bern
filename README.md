@@ -71,7 +71,7 @@ https://thodel.github.io/adressbuecher-bern/korrektur/
     sonst Verknüpfung von Vernetzte Schweiz), mit Link auf die Person und das Seitenbild; Commit in `telefon_source.txt`.
   - `baende/<Band>.csv.gz` (`scripts/81_baende.py` schreibt `web/baende.csv`, nicht im Repo; `90_seite.py` teilt sie je
     Band und packt sie, seit 27.11.2026): dieselbe Person im anderen Band.
-  - `normdaten.csv` (`scripts/82_normdaten.py --vs …`): ungeprüfte Kandidaten aus HLS und Wikidata.
+  - `normdaten.csv` (`scripts/82_normdaten.py --vs …`): am HLS-Artikel geprüfte Personen (Stufe «geprüft») und ungeprüfte Kandidaten aus HLS und Wikidata.
   - `geo/` (`scripts/10_geo.py`): Strassen nach der Hausnummerierung 1882 (aus adressbuecher-bern-frueh) und OpenStreetMap (Nominatim, Cache in `geo/nominatim_cache.json`).
   - Je Zeile ausserdem ein Link auf die Siegfriedkarte des Jahres (swisstopo Zeitreise).
 - Abdeckung: `python scripts/93_abdeckung.py --out _site/abdeckung.html` (Unterseite aus `data/abdeckung/`).
@@ -114,7 +114,7 @@ Schema wie [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau),
 - `data/csv/00_volumes.csv`: die Bände; Seite, Karte und Skripte nehmen die Bandliste von hier
   (`scripts/baende.py`). Kennungen sind Zeichenketten (Supplemente `1893s`, `1896s`).
 - `data/csv/03_sections.csv`: Seitenbereiche je Band.
-- `data/csv/10_authority_links.csv`: leer; Normdaten verknüpft «Vernetzte Schweiz» über die Personen.
+- `data/csv/10_authority_links.csv` (`scripts/83_geprueft.py`): am HLS-Artikel geprüfte Personen je Eintrag; «Vernetzte Schweiz» übernimmt sie.
 - `data/qwen/<Band>/`, `data/gemini/<Band>/`: die Lesung, wie sie vom Modell kam (qwen3.8 bzw. Gemini).
 - `data/review/weekly_<Band>.csv`: Stichprobe der Bände ab 1861 (20 Einträge, am Seitenbild geprüft).
 
