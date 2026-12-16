@@ -1595,12 +1595,12 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1886-einwohner-108-015,1886,108,einwohner,15,15,person,,0,Eberle,,,,,,Wwe.,,,,,1,,Kramgasse,23,,E.,"qwen3.8-27b, Bild 2x",high,,"Eberle, Wwe., Kramgasse 23",Bern,
 1886-einwohner-108-017,1886,108,einwohner,17,17,person,,1,Ebersold,1,,,Ad,,,,Schreiner u. Drechsler,,,1,,"Lorr., Quartierg",21,,E.,"qwen3.8-27b, Bild 2x",high,,"— Ad., Schreiner u. Drechsler, Lorr., Quartierg. 21",Bern,
 1886-einwohner-108-018,1886,108,einwohner,18,18,person,,0,Ebinger,,,,Aug,,,,Eisenwaarenhandlung,,,1,,Gerechtigkeitsgasse,45,,E.,"qwen3.8-27b, Bild 2x",high,,"Ebinger, Aug., Eisenwaarenhandlung, Gerechtigkeitsgasse 45",Bern,korr_strasse
-1886-einwohner-108-019,1886,108,einwohner,19,19,person,,0,Ecaubert,,,,Ad,,,,Schreiner m.,,,1,,Postg,31,,E.,"qwen3.8-27b, Bild 2x",high,,"Ecaubert, Ad., Schreiner m. (Kramg. 32), Postg. 31",Bern,
+1886-einwohner-108-019,1886,108,einwohner,19,19,person,,0,Ecaubert,,,,Ad,,,,Schreinerm.,,,1,,Postg,31,,E.,"qwen3.8-27b, Bild 2x",high,,"Ecaubert, Ad., Schreinerm. (Kramg. 32), Postg. 31",Bern,korr_leerzeichen
 1886-einwohner-108-020,1886,108,einwohner,20,20,person,,1,Ecaubert,1,,,Marie,,,,Lehrerin,,,1,,Kramgasse,32,,E.,"qwen3.8-27b, Bild 2x",high,,"— Marie, Lehrerin, Kramgasse 32",Bern,
 1886-einwohner-108-021,1886,108,einwohner,21,21,person,,0,Echs,,,,J,,,,Dienstm.,,,1,,"Längg., Zähringerstrasse",36,,E.,"qwen3.8-27b, Bild 2x",high,,"Echs, J., Dienstm., Längg., Zähringerstrasse 36",Bern,
 1886-einwohner-108-022,1886,108,einwohner,22,22,person,,0,Eckart,,Meyer,,F. G,,,,Privat.,,,1,,Gryphenhübeliweg,8 (Grünegg),,E.,"qwen3.8-27b, Bild 2x",medium,,"Eckart-Meyer, F. G., Privat., Gryphenhübeliweg 8 (Grünegg)",Bern,surname_split
 1886-einwohner-108-023,1886,108,einwohner,23,23,person,,0,Eckert,,,,Alfr,,,,Commis,,,1,,Kramg,59,,E.,"qwen3.8-27b, Bild 2x",high,,"Eckert, Alfr., Commis, Kramg. 59",Bern,
-1886-einwohner-108-024,1886,108,einwohner,24,24,person,,1,Eckert,1,,,Ed,,,,Schuhmacher m.,,,1,,Kramg,(59) 9,,E.,"qwen3.8-27b, Bild 2x",high,,"— Ed., Schuhmacher m., Kramg. (59) 9",Bern,
+1886-einwohner-108-024,1886,108,einwohner,24,24,person,,1,Eckert,1,,,Ed,,,,Schuhmacherm.,,,1,,Kramg,(59) 9,,E.,"qwen3.8-27b, Bild 2x",high,,"— Ed., Schuhmacherm., Kramg. (59) 9",Bern,korr_leerzeichen
 1886-einwohner-108-025,1886,108,einwohner,25,25,person,,1,Eckert,1,,,H. F,,,,Coiffeur,,,1,,Aarbergerg,66,,E.,"qwen3.8-27b, Bild 2x",high,,"— H. F., Coiffeur, Aarbergerg. 66",Bern,korr_leerzeichen
 1886-einwohner-108-026,1886,108,einwohner,26,26,person,,1,Eckert,1,,,Joh,,,,Postbeamter,,,1,,Kramg,59,,E.,"qwen3.8-27b, Bild 2x",high,,"— Joh., Postbeamter, Kramg. 59",Bern,
 1886-einwohner-108-027,1886,108,einwohner,27,27,person,,1,Eckert,1,,,Joséphine,,,,Modiste,,,1,,Kramg,59,,E.,"qwen3.8-27b, Bild 2x",high,,"— Joséphine, Modiste, Kramg. 59",Bern,

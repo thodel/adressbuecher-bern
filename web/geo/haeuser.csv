@@ -7362,6 +7362,7 @@ entry_id,street_1882,no,match,how,lat,lon,precision,old,frueh,frueh_ids
 1900-einwohner-142-021,Junkerngasse,14,haus,genau,46.948093,7.455115,genau,weiss 146 d,14,1836-p049-L043;1836-p121-L043;1839-p490-L039;1839-p490-L041;1839-p492-L024
 1900-einwohner-142-022,Marktgasse,42,haus_ohne_punkt,genau,46.948000,7.445760,Mittelpunkt der Strasse,gelb 40 a,5,1822-p024-L015;1836-p109-L038;1836-p110-L005;1836-p117-L034;1839-p490-L036
 1900-einwohner-142-023,Metzgergasse,28,haus,genau,46.948591,7.450233,zwischen Nachbarnummern,grün 91,4,1836-p084-L009;1848-p059-L022;1848-p107-L020;1848-p150-L034
+1900-einwohner-142-026,Neuengasse,16,haus,abkuerzung,46.948926,7.443125,zwischen Nachbarnummern,rot 93,10,1822-p044-L020;1836-p059-L044;1836-p098-L058;1836-p110-L034;1839-p472-L005
 1900-einwohner-142-028,Bubenbergsrain,,strasse,abkuerzung,46.946512,7.452721,Mittelpunkt der Strasse,,,
 1900-einwohner-142-029,Seftigenstrasse,57,haus,genau,46.936135,7.433623,zwischen Nachbarnummern,Aarziele-Drittel 64 o,1,1836-p122-L016
 1900-einwohner-142-030,Forstweg,,strasse,abkuerzung,46.955436,7.423768,Mittelpunkt der Strasse,,,
@@ -9409,7 +9410,7 @@ entry_id,street_1882,no,match,how,lat,lon,precision,old,frueh,frueh_ids
 1900-einwohner-183-056,Neubrückstrasse,95,haus,genau,46.958333,7.436144,genau,Länggass-Drittel 243 a,,
 1900-einwohner-183-058,Marktgasse,28,haus,genau,46.948396,7.446155,nach alten Nachbarnummern im Quartier,gelb 47,9,1810-p111-L017;1822-p070-L011;1836-p067-L044;1836-p409-L044;1839-p470-L015
 1900-einwohner-184-001,Bundesgasse,32,haus,genau,46.946174,7.438695,genau,rot 187 a,1,1848-p089-L003
-1900-einwohner-184-003,Lorrainestrasse,,strasse,abkuerzung,46.957858,7.444753,Mittelpunkt der Strasse,,,
+1900-einwohner-184-003,Lorrainestrasse,,strasse,genau,46.957858,7.444753,Mittelpunkt der Strasse,,,
 1900-einwohner-184-004,Bundesgasse,32,haus,genau,46.946174,7.438695,genau,rot 187 a,1,1848-p089-L003
 1900-einwohner-184-006,Weissenbühlweg,29,haus,abkuerzung,46.937796,7.435265,genau,Aarziele-Drittel 53 q,,
 1900-einwohner-184-007,Weissensteinstrasse,,strasse,genau,46.940416,7.420342,Mittelpunkt der Strasse,,,
@@ -12030,7 +12031,7 @@ entry_id,street_1882,no,match,how,lat,lon,precision,old,frueh,frueh_ids
 1900-einwohner-238-006,Seidenweg,,strasse,genau,46.954948,7.432706,Mittelpunkt der Strasse,,,
 1900-einwohner-238-007,Spitalgasse,41,haus,genau,46.947735,7.441477,zwischen Nachbarnummern,rot 169,3,1836-p061-L047;1836-p104-L029;1848-p153-L021
 1900-einwohner-238-010,Marktgasse,17,haus,genau,46.947366,7.446455,nach alten Nachbarnummern im Quartier,gelb 70 a,8,1810-p095-L020;1810-p114-L021;1822-p019-L029;1822-p024-L004;1822-p024-L022
-1900-einwohner-238-011,Lorrainestrasse,,strasse,abkuerzung,46.957858,7.444753,Mittelpunkt der Strasse,,,
+1900-einwohner-238-011,Lorrainestrasse,,strasse,genau,46.957858,7.444753,Mittelpunkt der Strasse,,,
 1900-einwohner-238-012,Effingerstrasse,,strasse,genau,46.945773,7.430349,Mittelpunkt der Strasse,,,
 1900-einwohner-238-013,Hochfeldweg,,strasse,genau,46.956018,7.428830,Mittelpunkt der Strasse,,,
 1900-einwohner-238-014,Schwanengasse,4,haus,genau,46.946892,7.438698,genau,rot 190 d,5,1836-p101-L021;1836-p114-L044;1836-p122-L053;1848-p071-L008;1848-p120-L005
@@ -15917,7 +15918,7 @@ entry_id,street_1882,no,match,how,lat,lon,precision,old,frueh,frueh_ids
 1900-einwohner-317-041,Breitenrainstrasse,,strasse,genau,46.957464,7.450564,Mittelpunkt der Strasse,,,
 1900-einwohner-317-042,Amthausgasse,14,haus,genau,46.947377,7.446363,genau,gelb 118,3,1810-p083-L020;1822-p010-L015;1822-p033-L006
 1900-einwohner-317-043,Schermenweg,10,haus,genau,46.960087,7.476967,nächste Nummer derselben Seite,Schosshalden-Drittel 108 a,1,1836-p085-L020
-1900-einwohner-317-044,Dählhölzliweg,,strasse,abkuerzung,46.940660,7.454834,Mittelpunkt der Strasse,,,
+1900-einwohner-317-044,Dählhölzliweg,,strasse,genau,46.940660,7.454834,Mittelpunkt der Strasse,,,
 1900-einwohner-317-045,Lorrainestrasse,,strasse,genau,46.957858,7.444753,Mittelpunkt der Strasse,,,
 1900-einwohner-317-046,Bühlstrasse,,strasse,genau,46.950068,7.418653,Mittelpunkt der Strasse,,,
 1900-einwohner-317-047,Militärstrasse,,strasse,genau,46.958766,7.457101,Mittelpunkt der Strasse,,,

@@ -46,7 +46,7 @@ band,jahr,gruppe,zaehler,zaehler_was,nenner,nenner_art,nenner_herleitung,quote_p
 1900,1900,3. Sektor,6675,Personen nach erster Berufsangabe,13158,geschätzt,geschätzte Erwerbstätige mal Anteil des 3. Sektors 1910,50.7,Nenner mit der Struktur von 1910
 1900,1900,Berufsregister: Einheiten,6184,verschiedene Namen mit Adresse im Berufsregister,8068,geschätzt,"Bevölkerung mal Anteil der Selbständigen, zwischen 1856 und 1930 interpoliert",76.6,eine Einheit kann in mehreren Rubriken stehen
 1900,1900,Berufsregister: im Einwohnerverzeichnis wiedergefunden,6260,gleicher Name mit gleicher Adresse oder gleichem ersten Buchstaben des Vornamens,7087,direkt,Einträge im Berufsregister ohne Verweise,88.3,grosszügig: häufige Namen treffen auch Fremde
-1900,1900,Berufsregister: mit gleicher Adresse wiedergefunden,2859,"gleicher Name, gleiche Strasse und Hausnummer",7087,direkt,Einträge im Berufsregister ohne Verweise,40.3,streng: Geschäfts- und Wohnadresse weichen oft ab
+1900,1900,Berufsregister: mit gleicher Adresse wiedergefunden,2860,"gleicher Name, gleiche Strasse und Hausnummer",7087,direkt,Einträge im Berufsregister ohne Verweise,40.4,streng: Geschäfts- und Wohnadresse weichen oft ab
 1900,1900,Ärzte (Beruf nennt «Arzt»),83,"erste Berufsangabe mit «Arzt», ohne Zahn- und Tierärzte",103,interpoliert,"Zahl der Ärzte 1856 und 1910, linear",80.4,
 1900,1900,Ärzte (dazu Titel «Dr. med.»),121,"wie oben, dazu alle mit «med.» im Titel",103,interpoliert,"Zahl der Ärzte 1856 und 1910, linear",117.2,"mit Professoren, Beamten und Assistenten"
 1900,1900,"Ärzte (dazu Titel «Dr. med.», gegen Ärztedichte)",121,wie oben,92,geschätzt,"Bevölkerung mal Ärztedichte, zwischen 1856 und 1910 interpoliert",131.4,

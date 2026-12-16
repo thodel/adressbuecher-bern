@@ -936,7 +936,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-einwohner-091-002,1881,91,einwohner,2,2,person,,1,Boss,1,,,Chr,,,,Steinhauer,,,1,,Schosshalde,106 r,,,"qwen3.8-27b, Bild 2x",high,,"— Chr., Steinhauer, Schosshalde 106 r",Bern,
 1881-einwohner-091-003,1881,91,einwohner,3,3,person,,1,Boss,1,,,Ed,,,,Schweinmetzger,,,1,,Metzgerg,133,,,"qwen3.8-27b, Bild 2x",high,,"— Ed., Schweinmetzger, Metzgerg. 133",Bern,
 1881-einwohner-091-004,1881,91,einwohner,4,4,person,,1,Boss,1,,,Emil,,,,Gerber,,,1,,Matte,117 d,,,"qwen3.8-27b, Bild 2x",high,,"— Emil, Gerber, Matte 117 d",Bern,
-1881-einwohner-091-005,1881,91,einwohner,5,5,person,,1,Boss,1,,,J,,,,gew. Schreiner m.,,,1,,Brunng,24 u. 31,,,"qwen3.8-27b, Bild 2x",high,,"— J., gew. Schreiner m., Brunng. 24 u. 31",Bern,korr_leerzeichen
+1881-einwohner-091-005,1881,91,einwohner,5,5,person,,1,Boss,1,,,J,,,,gew. Schreinerm.,,,1,,Brunng,24 u. 31,,,"qwen3.8-27b, Bild 2x",high,,"— J., gew. Schreinerm., Brunng. 24 u. 31",Bern,korr_leerzeichen
 1881-einwohner-091-006,1881,91,einwohner,6,6,person,,1,Boss,1,Fankhauser,,A,,,,Schreinermeister,,,1,,Brunngasse,24 und 34,,,"qwen3.8-27b, Bild 2x",high,,"— -Fankhauser, A., Schreinermeister, Brunngasse 24 und 34",Bern,alliance_from_forename
 1881-einwohner-091-007,1881,91,einwohner,7,7,person,,1,Boss,1,Stauffer,,Marie,,,,Lehrerin d. Postgasschule,,,1,,Postgasse,46,,,"qwen3.8-27b, Bild 2x",medium,,"— -Stauffer, Marie, Lehrerin d. Postgasschule, Postgasse 46",Bern,street_rare;triple;alliance_from_forename;korr_strasse
 1881-einwohner-091-008,1881,91,einwohner,8,8,person,,1,Boss,1,,,J. G,,,,Bureauchef der J.-B.-L.-B.,,,1,,Stadtbach,177 a,,,"qwen3.8-27b, Bild 2x",high,,"— J. G., Bureauchef der J.-B.-L.-B., Stadtbach 177 a",Bern,
@@ -2795,7 +2795,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-einwohner-114-027,1881,114,einwohner,27,27,person,,1,Günthner,1,,,,,Frau,,Damenschneid.,,,1,,Herreng,309,,,"qwen3.8-27b, Bild 2x",high,,"— Frau, Damenschneid., Herreng. 309",Bern,
 1881-einwohner-114-028,1881,114,einwohner,28,28,person,,1,Günthner,1,,,G,,,,Drechsler,,,1,,Holligen,140,,,"qwen3.8-27b, Bild 2x",high,,"— G., Drechsler, Holligen 140",Bern,
 1881-einwohner-114-029,1881,114,einwohner,29,29,person,,0,Güntlisberger,,,,Alb. Sam,,,,Handelsagent,,,1,,Aarbergerg,65,,,"qwen3.8-27b, Bild 2x",high,,"Güntlisberger, Alb. Sam., Handelsagent, Aarbergerg. 65 u. Waisenhauspl. 248",Bern,korr_leerzeichen
-1881-einwohner-114-030,1881,114,einwohner,30,30,person,,0,Gürtler,,,,H,,,,Schuhmacher m.,,,1,,Aarbg,23,,,"qwen3.8-27b, Bild 2x",high,,"Gürtler, H., Schuhmacher m., Aarbg. 23",Bern,
+1881-einwohner-114-030,1881,114,einwohner,30,30,person,,0,Gürtler,,,,H,,,,Schuhmacherm.,,,1,,Aarbg,23,,,"qwen3.8-27b, Bild 2x",high,,"Gürtler, H., Schuhmacherm., Aarbg. 23",Bern,korr_leerzeichen
 1881-einwohner-114-031,1881,114,einwohner,31,31,person,,0,Gurtner,,,,Joh,,,,Zimmermann,,,1,,Längg,282,,,"qwen3.8-27b, Bild 2x",high,,"Gurtner, Joh., Zimmermann, Längg. 282",Bern,
 1881-einwohner-114-032,1881,114,einwohner,32,32,person,,1,Gurtner,1,,,Chr,,,,Schuhmacher,,,1,,Metzgerg,60,,,"qwen3.8-27b, Bild 2x",high,,"— Chr., Schuhmacher, Metzgerg. 60",Bern,
 1881-einwohner-114-033,1881,114,einwohner,33,33,person,,1,Gurtner,1,,,F,,,,"Schreiner, Glaser u. Möbelhdl.",,,1,,Metzgergasse,100,,,"qwen3.8-27b, Bild 2x",high,,"— F., Schreiner, Glaser u. Möbelhdl., Metzgergasse 100",Bern,
@@ -3933,7 +3933,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-einwohner-128-010,1881,128,einwohner,10,10,person,,0,v. Känel,,,,A. Alb,,,,Schrifts.,,,1,,Brunng,24,,,"qwen3.8-27b, Bild 2x",high,,"v. Känel, A. Alb., Schrifts., Brunng. 24",Bern,korr_leerzeichen
 1881-einwohner-128-011,1881,128,einwohner,11,11,person,,1,v. Känel,1,,,A. Luise,,,,Rentière,,,1,,Gerechtigkg,90,,,"qwen3.8-27b, Bild 2x",high,,"— A. Luise, Rentière, Gerechtigkg. 90",Bern,
 1881-einwohner-128-012,1881,128,einwohner,12,12,person,,1,v. Känel,1,,,Christ,,,,Postkondukteur,,,1,,Länggasse,376 b,,,"qwen3.8-27b, Bild 2x",high,,"— Christ., Postkondukteur, Länggasse 376 b",Bern,
-1881-einwohner-128-013,1881,128,einwohner,13,13,person,,1,v. Känel,1,,,Christ,,,,Spengleremstr.,,,1,,Spitalg,151,,,"qwen3.8-27b, Bild 2x",high,,"— Christ., Spengleremstr., Spitalg. 151",Bern,
+1881-einwohner-128-013,1881,128,einwohner,13,13,person,,1,v. Känel,1,,,Christ,,,,Spenglermstr.,,,1,,Spitalg,151,,,"qwen3.8-27b, Bild 2x",high,,"— Christ., Spenglermstr., Spitalg. 151",Bern,korr_wort
 1881-einwohner-128-014,1881,128,einwohner,14,14,person,,1,v. Känel,1,,,,,"Frau, geb. Wahlen",,Kleinbäckerin,,,1,,Waisenhauspl,245,,,"qwen3.8-27b, Bild 2x",high,,"— Frau, geb. Wahlen, Kleinbäckerin, Waisenhauspl. 245",Bern,
 1881-einwohner-128-015,1881,128,einwohner,15,15,person,,1,v. Känel,1,,,Joh,,,,Postkond.,,,1,,Zähringerstr,367,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Postkond., Zähringerstr. 367",Bern,
 1881-einwohner-128-016,1881,128,einwohner,16,16,person,,1,v. Känel,1,,,Joh,,,,Architekt,,,1,,Länggasse,211 f,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Architekt, Länggasse 211 f",Bern,
@@ -5066,7 +5066,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-einwohner-142-015,1881,142,einwohner,15,15,person,,0,Margot,,,,L,,,,Buchbinder,,,1,,Metzgerg,92,,,"qwen3.8-27b, Bild 2x",high,,"Margot, L., Buchbinder, Metzgerg. 92",Bern,
 1881-einwohner-142-016,1881,142,einwohner,16,16,person,,0,Maring,,,,Emil,,,,,,,1,,Mattenhof,303 b,,,"qwen3.8-27b, Bild 2x",high,,"Maring, Emil, Mattenhof 303 b",Bern,
 1881-einwohner-142-017,1881,142,einwohner,17,17,person,,1,Maring,1,,,U. E,,,,Schreinermeister,,,1,,Holligen,324,,,"qwen3.8-27b, Bild 2x",high,,"— U. E., Schreinermeister, Holligen 324",Bern,
-1881-einwohner-142-018,1881,142,einwohner,18,18,person,,0,Märki,,,,J. J,,,,Schreiner m.,,,1,,Matte,57 b u. 58,,,"qwen3.8-27b, Bild 2x",high,,"Märki, J. J., Schreiner m., Matte 57 b u. 58",Bern,
+1881-einwohner-142-018,1881,142,einwohner,18,18,person,,0,Märki,,,,J. J,,,,Schreinerm.,,,1,,Matte,57 b u. 58,,,"qwen3.8-27b, Bild 2x",high,,"Märki, J. J., Schreinerm., Matte 57 b u. 58",Bern,korr_leerzeichen
 1881-einwohner-142-019,1881,142,einwohner,19,19,person,,1,Märki,1,,,K,,,,"Schreiner, Werkführer",,,1,,Matte,102,,,"qwen3.8-27b, Bild 2x",high,,"— K., Schreiner, Werkführer, Matte 102",Bern,
 1881-einwohner-142-020,1881,142,einwohner,20,20,person,,1,Märki,1,Gribi,,,,Frau,,Lohnwasch.,,,1,,Matte,102,,,"qwen3.8-27b, Bild 2x",high,,"— - Gribi, Frau, Lohnwasch., Matte 102",Bern,
 1881-einwohner-142-021,1881,142,einwohner,21,21,person,,1,Märki,1,,,Jakob,,,,Kutscher,,,1,,Spitalgasse,172,,,"qwen3.8-27b, Bild 2x",high,,"— Jakob, Kutscher, Spitalgasse 172",Bern,
@@ -5804,7 +5804,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-einwohner-151-010,1881,151,einwohner,10,10,firma,,0,Nordschweizerische Consumgesellschaft,,,,,,,,,,,1,,Aarbergerg,37,,Nobs.,"qwen3.8-27b, Bild 2x",high,,"Nordschweizerische Consumgesellschaft (Frau Hänsler), Aarbergerg. 37",Bern,korr_leerzeichen
 1881-einwohner-151-011,1881,151,einwohner,11,11,person,,0,Noth,,,,,,Wwe.,,,,,1,,Marktg,62,,Nobs.,"qwen3.8-27b, Bild 2x",high,,"Noth, Wwe., Marktg. 62, Eing. Gerbernl.",Bern,
 1881-einwohner-151-012,1881,151,einwohner,12,12,person,,1,Noth,1,Beringer,,,,,,Gypser,,,1,,Marktg,62,,Nobs.,"qwen3.8-27b, Bild 2x",high,,"- Beringer, Gypser, Marktg. 62",Bern,korr_wort
-1881-einwohner-151-013,1881,151,einwohner,13,13,person,,0,Nöth,,,,Mich,,,,Schuhmacher m.,,,1,,Linde,184 f,,Nobs.,"qwen3.8-27b, Bild 2x",high,,"Nöth, Mich., Schuhmacher m., Linde 184 f",Bern,
+1881-einwohner-151-013,1881,151,einwohner,13,13,person,,0,Nöth,,,,Mich,,,,Schuhmacherm.,,,1,,Linde,184 f,,Nobs.,"qwen3.8-27b, Bild 2x",high,,"Nöth, Mich., Schuhmacherm., Linde 184 f",Bern,korr_leerzeichen
 1881-einwohner-151-014,1881,151,einwohner,14,14,person,,0,Nöthinger,,,,F. W,,,,Quartieraufseher des III. Bez.,,,1,,Gerechtigkeitsg,107,,Nobs.,"qwen3.8-27b, Bild 2x",high,,"Nöthinger, F. W., Quartieraufseher des III. Bez., Gerechtigkeitsg. 107",Bern,
 1881-einwohner-151-015,1881,151,einwohner,15,15,person,,0,Notter,,,,L,,,,Schneiderin,,,1,,Aarbergerg,60,,Nobs.,"qwen3.8-27b, Bild 2x",high,,"Notter, L., Schneiderin, Aarbergerg. 60",Bern,korr_leerzeichen
 1881-einwohner-151-016,1881,151,einwohner,16,16,person,,0,Notz,,,,F,,,,Eisenbahngest.,,,1,,Zeughausgasse,9,,Nobs.,"qwen3.8-27b, Bild 2x",medium,,"Notz, F., Eisenbahngest., Zeughausgasse 9",Bern,hyphen;korr_trennstrich

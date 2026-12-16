@@ -37,10 +37,48 @@ class Grenzen(unittest.TestCase):
         for job, want in (("Schreinerstr.", "Schreinermstr."), ("Schreinermstr.", "Schreinermstr."), ("Handlang.", "Handlang.")):
             self.assertEqual(antiqua.fix(row(f"Meier, A., {job}", occupation=job), voc)["occupation"], want)
 
+    def test_gedruckte_formen_bleiben(self):
+        """Am Bild geprüft (16.12.2026): mit 1904 und 1905 wurde daraus «Kolonialwaren» und «Aarbgg»."""
+        voc = antiqua.Vocabulary([[row("Meier, A., Kolonialwaren", occupation="Kolonialwaren")] * 200
+                                  + [row("Meier, B., Kolonialwaaren", occupation="Kolonialwaaren")]
+                                  + [row("Meier, C., Aarbgg. 4", street="Aarbgg.")] * 200 + [row("Meier, D., Aaregg", street="Aaregg")]])
+        self.assertEqual(antiqua.fix(row("Meier, B., Kolonialwaaren", occupation="Kolonialwaaren"), voc)["occupation"], "Kolonialwaaren")
+        self.assertIn("Aaregg", antiqua.fix(row("Moser, Christ., Schärlochweg 7 (Aaregg, Enge)", street="Schärlochweg"), voc)["text"])
+
+    def test_verlesene_berufe_ab_1904(self):
+        for got, want in (("Privatierre", "Privatiere"), ("Quincailerie", "Quincaillerie"), ("Stickerien", "Stickereien"),
+                          ("Tierarzneyschule", "Tierarzneischule"), ("Privatier e", "Privatiere"), ("Schreiner m.", "Schreinerm.")):
+            self.assertEqual(antiqua.fix(row(f"X, {got}", occupation=got), VOC)["occupation"], want)
+
+    def test_initiale_ist_kein_allianzname(self):
+        r = antiqua.fix(row("- E., Frau, Glätterin", surname="Wiesmann", alliance_name="E.", forename="E.", dash_prefix="1"), VOC)
+        self.assertEqual((r["alliance_name"], r["forename"]), ("", "E."))
+
+    def test_geerbter_genitiv(self):
+        for dash, want in (("1", "Stämpfli"), ("0", "Stämpfli's")):
+            self.assertEqual(antiqua.fix(row("- N., Lieferant", surname="Stämpfli's", dash_prefix=dash), VOC)["surname"], want)
+
+    def test_inserat_ist_keine_rubrik(self):
+        for h in ("☎ Gutsmolkerei Hafwyl", "EMIL BRAND, Notar", "§ praktiziert nicht.", "Otto Blunier"):
+            self.assertFalse(antiqua.is_rubric(h), h)
+        self.assertTrue(antiqua.is_rubric("Molkereien."))
+
+    def test_fussnote_praktiziert_nicht(self):
+        for before, want in (("Notare.", "Notare."), ("Förster u. Forsttaxatoren.", "Fürsprecher.")):
+            rows = antiqua.rubrics([row("A, B.", heading=before), row("C, D.", heading="§ praktiziert nicht."),
+                                    row("E, F.", heading="(siehe Seite 49).")])
+            self.assertEqual([r["heading"] for r in rows], [before, want, want])
+
+    def test_abgetrennter_buchstabe_verschiebt_den_text_nicht(self):
+        r = antiqua.fix(row("X, A., Schreiner m., Sarglager u. Möbelhdl.", occupation="Schreiner m., Sarglager u. Möbelhdl."), VOC)
+        self.assertEqual(r["text"], "X, A., Schreinerm., Sarglager u. Möbelhdl.")
+
     def test_feste_liste_statt_haeufigkeit(self):
         """Verlesungen, die mit 1902 und 1903 über die Grenze für «selten» kamen."""
         for got, want in (("Erachstr.", "Erlachstr."), ("Felsenastrasse", "Felsenaustrasse"), ("Alpenackstr.", "Alpeneckstr."),
-                          ("Grezerzweg", "Greyerzweg"), ("Aargauerstalten", "Aargauerstalden"), ("Wagnhausgasse", "Waghausgasse")):
+                          ("Grezerzweg", "Greyerzweg"), ("Aargauerstalten", "Aargauerstalden"), ("Wagnhausgasse", "Waghausgasse"),
+                          ("Rabentalstrasse", "Rabbentalstrasse"), ("Aussenholligen", "Ausserholligen"), ("Wyderrein", "Wyderrain"),
+                          ("Schöneeggweg", "Schöneggweg"), ("Greverzweg", "Greyerzweg"), ("Bubenberglpl.", "Bubenbergpl.")):
             self.assertEqual(antiqua.fix(row(f"X, {got} 4", street=got), VOC)["street"], want)
 
 

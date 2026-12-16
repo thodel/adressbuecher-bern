@@ -824,7 +824,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-093-062,1883,93,einwohner,62,62,person,,1,Boss,1,,,Ed,,,,Schweinmetzger,,,1,,Metzgerg,63,,,"qwen3.8-27b, Bild 2x",high,,"— Ed., Schweinmetzger, Metzgerg. 63",Bern,
 1883-einwohner-093-063,1883,93,einwohner,63,63,person,,1,Boss,1,,,F,,,,Postcommis,,,1,,"Sulgenb., Giessereiweg",16,,,"qwen3.8-27b, Bild 2x",high,,"— F., Postcommis, Sulgenb., Giessereiweg 16",Bern,
 1883-einwohner-093-064,1883,93,einwohner,64,64,person,,1,Boss,1,,,Em,,,,Damenschneiderin,,,1,,"Matte, Gerbergasse",9,,,"qwen3.8-27b, Bild 2x",high,,"— Em., Damenschneiderin, Matte, Gerbergasse 9",Bern,
-1883-einwohner-093-065,1883,93,einwohner,65,65,person,,1,Boss,1,,,J,,,,gew. Schreiner m.,,,1,,Brunghalde,69,,,"qwen3.8-27b, Bild 2x",medium,,"— J., gew. Schreiner m., Brunghalde 69",Bern,street_rare;korr_leerzeichen;korr_feld
+1883-einwohner-093-065,1883,93,einwohner,65,65,person,,1,Boss,1,,,J,,,,gew. Schreinerm.,,,1,,Brunghalde,69,,,"qwen3.8-27b, Bild 2x",medium,,"— J., gew. Schreinerm., Brunghalde 69",Bern,street_rare;korr_leerzeichen;korr_feld
 1883-einwohner-093-066,1883,93,einwohner,66,66,person,,1,Boss,1,-Fankhauser,,A,,,,Schreinermeister,,,1,,"Längg., Mittelstr",4,,,"qwen3.8-27b, Bild 2x",medium,,"— -Fankhauser, A., Schreinermeister, Längg., Mittelstr. 4, Brunngasse 60 und Grabenpromenade 9",Bern,street_rare;korr_strasse;korr_zwei_adressen
 1883-einwohner-093-067,1883,93,einwohner,67,67,person,,1,Boss,1,-Staufer,,Marie,,,,,,,1,,Postg,66,,,"qwen3.8-27b, Bild 2x",high,,"— -Staufer, Marie, Postg. 66",Bern,
 1883-einwohner-093-068,1883,93,einwohner,68,68,person,,1,Boss,1,,,J. G,,,,Controlgehülfe d. J.-B.-L.-B.,,,1,,Giessereiweg,16,,,"qwen3.8-27b, Bild 2x",high,,"— J. G., Controlgehülfe d. J.-B.-L.-B., Giessereiweg 16",Bern,korr_strasse;korr_wort
@@ -6136,7 +6136,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-164-065,1883,164,einwohner,65,65,person,,1,Schar,1,,,Fr,,,,Wegmeister,,,1,,Stadtwerkhof,,,,"qwen3.8-27b, Bild 2x",high,,"— Fr., Wegmeister, Stadtwerkhof",Bern,
 1883-einwohner-164-066,1883,164,einwohner,66,66,person,,1,Schar,1,,,J. J,,,,Eisengiesser,,,1,,Giessereiweg,22,,,"qwen3.8-27b, Bild 2x",high,,"— J. J., Eisengiesser, Giessereiweg 22",Bern,
 1883-einwohner-164-067,1883,164,einwohner,67,67,person,,1,Schar,1,,,Jak,,,,Bahnwärter,,,1,,"Länggasse, Zähringerstr",51,,,"qwen3.8-27b, Bild 2x",high,,"— Jak., Bahnwärter, Länggasse, Zähringerstr. 51",Bern,
-1883-einwohner-164-068,1883,164,einwohner,68,68,person,,1,Schar,1,,,Jak,,,,Bäcker m.,,,1,,"Längg., Mittelstr",20,,,"qwen3.8-27b, Bild 2x",high,,"— Jak., Bäcker m., Längg., Mittelstr. 20",Bern,
+1883-einwohner-164-068,1883,164,einwohner,68,68,person,,1,Schar,1,,,Jak,,,,Bäckerm.,,,1,,"Längg., Mittelstr",20,,,"qwen3.8-27b, Bild 2x",high,,"— Jak., Bäckerm., Längg., Mittelstr. 20",Bern,korr_leerzeichen
 1883-einwohner-164-069,1883,164,einwohner,69,69,person,,1,Schar,1,,,,,Frau,,Schneiderin,,,1,,Neueng,18,,,"qwen3.8-27b, Bild 2x",high,,"— Frau, Schneiderin, Neueng. 18",Bern,korr_strasse
 1883-einwohner-164-070,1883,164,einwohner,70,70,person,,1,Schar,1,,,Joh,,,,Schriftsetzer,,,1,,Mattenhofstr,23,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Schriftsetzer, Mattenhofstr. 23",Bern,
 1883-einwohner-164-071,1883,164,einwohner,71,71,person,,1,Schar,1,,,Joh,,,,Schreiber,,,1,,"Längg., Schreinerweg",2,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Schreiber, Längg., Schreinerweg 2",Bern,
@@ -7508,7 +7508,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-183-037,1883,183,einwohner,37,37,person,,1,Wahli,1,,,J,,,,Zaunmacher,,,1,,"Lorraine, Polygonweg",23,,,"qwen3.8-27b, Bild 2x",high,,"— J., Zaunmacher, Lorraine, Polygonweg 23",Bern,dehyphen
 1883-einwohner-183-038,1883,183,einwohner,38,38,person,,0,Waiblinger,,,,A,,,,gew. Bäckermstr.,,,1,,Kornhausplatz,10,,,"qwen3.8-27b, Bild 2x",high,,"Waiblinger, A., gew. Bäckermstr., Kornhausplatz 10",Bern,dehyphen
 1883-einwohner-183-039,1883,183,einwohner,39,39,person,,0,Waisenhaus,,,,,,,,,,,1,,Waisenhauspl,32,,,"qwen3.8-27b, Bild 2x",high,,"Waisenhaus, Waisenhauspl. 32",Bern,
-1883-einwohner-183-040,1883,183,einwohner,40,40,person,,0,Wälchli,,,,Andr,,,,Schreiner m.,,,1,,Stalden,32,,,"qwen3.8-27b, Bild 2x",high,,"Wälchli, Andr., Schreiner m., Stalden 32",Bern,
+1883-einwohner-183-040,1883,183,einwohner,40,40,person,,0,Wälchli,,,,Andr,,,,Schreinerm.,,,1,,Stalden,32,,,"qwen3.8-27b, Bild 2x",high,,"Wälchli, Andr., Schreinerm., Stalden 32",Bern,korr_leerzeichen
 1883-einwohner-183-041,1883,183,einwohner,41,41,person,,1,Wälchli,1,,,J,,,,gew. Schuhmacher,,,1,,Spitalg,27,,,"qwen3.8-27b, Bild 2x",high,,"— J., gew. Schuhmacher, Spitalg. 27",Bern,
 1883-einwohner-183-042,1883,183,einwohner,42,42,person,,1,Wälchli,1,Bögli,,Jak,,,,Commis u. Buchhalter,,,1,,"Matte, Müllerplatz",2,,,"qwen3.8-27b, Bild 2x",medium,,"— -Bögli, Jak., Commis u. Buchhalter, Matte, Müllerplatz 2",Bern,street_rare
 1883-einwohner-183-043,1883,183,einwohner,43,43,firma,,1,Wälchli,1,,,,,,,Frucht- u. Samenhandlg.,,,1,,Predigerg. (Frz. Kirche),,,,"qwen3.8-27b, Bild 2x",medium,,"— & Comp., Frucht- u. Samenhandlg., Predigerg. (Frz. Kirche)",Bern,street_rare

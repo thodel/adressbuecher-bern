@@ -63,7 +63,10 @@ STREETS = [(re.compile(p), good) for p, good in (
     (r"\bInseispital", "Inselspital"), (r"\bPostgashalde", "Postgasshalde"), (r"\bAmtsausg", "Amthausg"),
     # ebenso mit 1902 und 1903 (zu oft oder zu nah an der Grenze für die Häufigkeit)
     (r"\bErachstr", "Erlachstr"), (r"\bFelsenastr", "Felsenaustr"), (r"\bAlpenackstr", "Alpeneckstr"),
-    (r"\bGrezerzweg", "Greyerzweg"), (r"\bAargauerstalten", "Aargauerstalden"), (r"\bWagnhaus(?=g\.|gasse)", "Waghaus"))]
+    (r"\bGrezerzweg", "Greyerzweg"), (r"\bAargauerstalten", "Aargauerstalden"), (r"\bWagnhaus(?=g\.|gasse)", "Waghaus"),
+    # ebenso mit 1904 und 1905, am Bild geprüft
+    (r"\bRabentalstr", "Rabbentalstr"), (r"\bAussenholligen", "Ausserholligen"), (r"\bWyderrein", "Wyderrain"),
+    (r"\bSchöneegg", "Schönegg"), (r"\bGreverzweg", "Greyerzweg"), (r"\bBubenberg[lg]pl", "Bubenbergpl"))]
 JOBS = [(re.compile(p), good) for p, good in (
     (r"\bPferdehy(?=[aäd])", "Pferdeh"), (r"\bPferdedwärter", "Pferdewärter"), (r"\bMilch[wk]ändler", "Milchhändler"),
     (r"\bMehländler", "Mehlhändler"), (r"\bDroschenhalter", "Droschkenhalter"), (r"\bPrivat(?:ère|iére)\b", "Privatière"),
@@ -75,14 +78,16 @@ JOBS = [(re.compile(p), good) for p, good in (
      r"Dachdecker|Gypser|Gipser|Kaminfeger|Buchbinder|Küfer)str\.", r"\1mstr."),
     (r"\bZimmermrstr", "Zimmermstr"), (r"\bWasherin", "Wascherin"), (r"\bWirtshaft", "Wirtschaft"),
     (r"\bBandirektion", "Baudirektion"), (r"\bVorstehrer", "Vorsteher"), (r"\bArmeindirektion", "Armendirektion"),
-    (r"\bParkerterie", "Parketterie"), (r"\bNegoziant", "Negotiant"), (r"\bLadentöchter", "Ladentochter"))]
+    (r"\bParkerterie", "Parketterie"), (r"\bNegoziant", "Negotiant"), (r"\bLadentöchter", "Ladentochter"),
+    (r"\bPrivatierre", "Privatiere"), (r"\bQuincailer", "Quincailler"), (r"\bStickerien", "Stickereien"),
+    (r"\bTierarzney(?=schul)", "Tierarznei"), (r"\bInelspital", "Inselspital"), (r"\bBrunschwycler", "Brunschwyler"))]
 # Schreibweise der Zeit, vom Modell modernisiert: bis zu diesem Jahr steht im Druck immer die Form rechts
 UNTIL = [(1891, re.compile(r"\bKäfig(?=g)"), "Käfich"), (1901, re.compile(r"(?i)(geh)ilf(?=e|in)"), r"\1ülf")]
 
 
 # Seltene, aber gedruckte Form neben einem häufigen Wort: nicht berichtigen («Handlang.» = Handlanger, nicht Handlung;
-# «Schoss halde» = Schosshalde, nicht Schloss)
-PRINTED = {"Handlang", "Schoss"}
+# «Schoss halde» = Schosshalde, nicht Schloss; «Kolonialwaaren» 1881–1886; «Aaregg» = Ort in der Enge, nicht Aarbgg.)
+PRINTED = {"Handlang", "Schoss", "Kolonialwaaren", "Aaregg", "Hogantweg"}
 
 
 def keeps_list(table: dict[str, str], rules: list) -> dict[str, str]:
@@ -122,7 +127,11 @@ class Vocabulary:
         return self.join_hyphen(self.join_space(s))
 
     def join_space(self, s: str) -> str:
-        s = SPACE_STREET.sub(r"\1\2", s).replace("Zeughaus verwaltung", "Zeughausverwaltung")
+        s = SPACE_STREET.sub(r"\1\2", s)
+        s = re.sub(r"\b(Zeughaus|Telegraphen) verwaltung", r"\1verwaltung", s).replace("Agent schaften", "Agentschaften")
+        # ein einzelner abgetrennter Buchstabe; hier und nicht in JOBS, weil fix() dort Wort für Wort vergleicht
+        s = re.sub(r"\bPrivatier e\b", "Privatiere", s)
+        s = re.sub(r"\b(Schreiner|Schuhmacher|Bäcker|Schneider|Spengler) m\.", r"\1m.", s)
 
         def one(m: re.Match) -> str:
             a, b = m.groups()
@@ -284,10 +293,16 @@ def fix(r: dict, voc: Vocabulary) -> dict:
     first_address(r)
     for k in ("surname", "alliance_name", "text"):  # die Berner Familie heisst im Druck immer «v. Wurstemberger»
         r[k] = r[k].replace("Wurstenberger", "Wurstemberger")
+    if r["dash_prefix"] == "1" and re.search(r"[a-zäöü]['’]s$", r["surname"]):  # nach «Stämpfli's E. W. Witwe»: geerbt ist Stämpfli
+        r["surname"] = r["surname"][:-2]
+        flag(r, "korr_name")
     al = r["alliance_name"]
     if al and r["dash_prefix"] == "1" and r["text"].strip() and re.split(r"[-\s]+", al.strip())[-1] not in r["text"]:
         m = OWN_ALLIANCE.match(r["text"])        # «— Mathys, Karl»: Bindestrich vor dem Allianznamen nicht gelesen
         r["alliance_name"] = m.group(2) if m and (m.group(1) or voc.forename[m.group(2)] < voc.few) else ""
+        flag(r, "korr_allianz")
+    if re.fullmatch(r"[A-ZÄÖÜ]\.?", r["alliance_name"].strip()) and r["forename"].startswith(r["alliance_name"].strip(" .")):
+        r["alliance_name"] = ""                  # «- E., Frau»: die Initiale des Vornamens, kein Allianzname
         flag(r, "korr_allianz")
     return r
 
@@ -297,8 +312,13 @@ NO_RUBRIC = re.compile(r"^\(.*\)\W*$|Tele(?:ph|f)on |Teleph\.|empfiehlt|BERN\b| 
                        r"(?:gasse|strasse|platz|str\.|g\.)\s+\d|\b\d+[a-z]? [A-ZÄÖÜ]\w+(?:gasse|strasse|platz)", re.S)
 
 
+# Inserate und Fussnoten ohne Adresse, 1904 und 1905 als Rubrik gelesen (am Bild geprüft)
+AD_RUBRIC = re.compile(r"Gutsmolkerei H[oa]fwyl|^Otto Blunier|^EMIL BRAND|praktiziert nicht|^Installations-Geschäft$|"
+                       r"^Architektur- und Baubureau$")
+
+
 def is_rubric(h: str) -> bool:
-    return bool(h.strip()) and not NO_RUBRIC.search(h)
+    return bool(h.strip()) and not NO_RUBRIC.search(h) and not AD_RUBRIC.search(h)
 
 
 def rubrics(rows: list[dict]) -> list[dict]:
@@ -309,7 +329,12 @@ def rubrics(rows: list[dict]) -> list[dict]:
         r = dict(r)
         h = r["heading"]
         carried = "heading_carried" in r["qa_flags"]
-        if is_rubric(h):
+        if "praktiziert nicht" in h and "otare" not in last:
+            # die Fussnote steht nur bei Notaren und Fürsprechern (1900 und 1901 ist deren Titel nicht gelesen)
+            last = r["heading"] = "Fürsprecher."
+            flag(r, "korr_rubrik")
+            carried = True
+        elif is_rubric(h):
             last = h
         elif last:
             r["heading"] = last

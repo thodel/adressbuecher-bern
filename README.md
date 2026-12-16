@@ -1,4 +1,4 @@
-# Adressbücher der Stadt Bern 1861–1903
+# Adressbücher der Stadt Bern 1861–1905
 
 Einträge der Berner Adressbücher, maschinell gelesen. Quelle für
 [Vernetzte Schweiz 1860–1914](https://thodel.github.io/vernetzte-schweiz/), wo sie mit den
@@ -40,6 +40,8 @@ die Seite im PDF, bei den übrigen Bänden die Bildnummer bei e-rara.
 | Adressbuch der Stadt Bern 1901–1902 | 721 | 15 573 (Bild 155–409) | 7 265 (Bild 413–523) | qwen3.8 | 64/80 |
 | Adressbuch der Stadt Bern 1902–1903 | 686 | 14 713 (Bild 151–427) | 7 357 (Bild 431–542) | qwen3.8 | 70/80 |
 | Adressbuch der Stadt Bern 1903–1904 | 684 | 15 483 (Bild 145–417) | 7 171 (Bild 421–532) | qwen3.8 | 72/80 |
+| Adressbuch der Stadt Bern 1904–1905 | 687 | 16 885 (Bild 145–423) | 7 291 (Bild 427–540) | qwen3.8 | 70/80 |
+| Adressbuch der Stadt Bern 1905–1906 | 695 | 16 443 (Bild 149–425) | 7 318 (Bild 429–551) | qwen3.8 | 71/80 |
 
 ## Seite
 
@@ -150,6 +152,12 @@ Schema wie [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau),
   Geschäftsadresse im Strassenfeld. Beide Bände sind am 16.12.2026 auf tei nachgelesen (`be_nachlese.py`): Inseratenblätter mit eigener
   Zählung stehen mitten im Verzeichnis (1902 Bild 221–236 und 349–364, 1903 Bild 223–238 und 351–366), und der erste Lauf hatte nur den
   längsten Block dazwischen gelesen. Die Seite «Gesellschaft für Arbeitersäle & Kaffeehallen» darin (`SKIP_PAGES`) zählt nicht.
+- **Stichproben 1904 und 1905** (16.12.2026, je 80 Einträge, gleiche Regeln): 70 und 71 (88 und 89 %). Fehler: zwei Adressen im
+  Strassenfeld, einzelne Buchstaben («Opplinger» für «Oppliger»), ein abgetrennter Buchstabe («Privatier e»), ein Inserat als Rubrik
+  («Gutsmolkerei Hofwyl»), Allianzname ohne Bindestrich nicht erkannt. Was sich allgemein beheben liess, steht seither in `antiqua.py`
+  (abgetrennter Buchstabe, sechs Inserate und Fussnoten als Rubrik, Initiale als Allianzname); gezählt ist der Stand davor. «§ praktiziert
+  nicht.» war auch 1900 und 1901 als Rubrik gelesen; dort steht jetzt «Fürsprecher.» (124 Einträge). Inseratenblätter: 1904 Bild 209–216,
+  281–288 und 353–360, 1905 Bild 225–232, 297–304, 369–376 und 491–498. Geerbtes «Stämpfli's» (1905 Bild 383) ist berichtigt.
 - **Supplemente:** «1893–1894, Supplement» und «1896–1897, Supplement» sind vollständige Einwohnerverzeichnisse ohne Berufsregister,
   abgeschlossen auf den 15. Juni 1894 und den 15. November 1896 (Titelblatt); Vernetzte Schweiz führt sie als 1894 und 1896.
 - **Stichprobe, von Hand am Seitenbild:** 1883–84 61 von 73 Einträgen voll korrekt (84 %), 1900 121 von
@@ -188,6 +196,6 @@ Der Band 1860 (Fraktur) ist nicht ganz gelesen: in der Probe waren nur 40–60 %
 
 Die Bücher sind vor 1914 erschienen; ihr Inhalt ist gemeinfrei (URG Art. 2 Abs. 1, Art. 29 Abs. 2).
 Die Daten in `data/` stehen unter [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), der Code
-unter MIT. Gelesen haben qwen3.8 (1881–1903) und Gemini (1861–1863, 1865–1868, 1870, 1871, 1873, 1875, 1877, 1879); der Leser steht je Eintrag in
+unter MIT. Gelesen haben qwen3.8 (1881–1905) und Gemini (1861–1863, 1865–1868, 1870, 1871, 1873, 1875, 1877, 1879); der Leser steht je Eintrag in
 `parse_method`. Die Scans liegen nicht in diesem Repo. `ref/bernhist/` enthält Einzelwerte aus BERNHIST und
 steht wie BERNHIST unter der MIT-Lizenz (© 2019 Universität Bern, Universitätsbibliothek; `ref/bernhist/LICENSE`).
