@@ -23,3 +23,4 @@ volume,date,commit,entries,berufe,sample,note
 1896s,2026-12-15,f660ef2,13393,0,67/80,"qwen3.8, scripts/antiqua.py; Telefonzeichen und zweite Adresse getrennt vermerkt, nicht gezählt; vollständiges Verzeichnis vom 15. November 1896, in Vernetzte Schweiz 1896; erste Stichprobe 63/80"
 1897,2026-12-15,f660ef2,14225,5964,64/80,"qwen3.8, scripts/antiqua.py; Telefonzeichen und zweite Adresse getrennt vermerkt, nicht gezählt"
 1901,2026-12-15,f660ef2,15573,7265,64/80,"qwen3.8, scripts/antiqua.py; Telefonzeichen und zweite Adresse getrennt vermerkt, nicht gezählt"
+1899,2026-12-16,1700bb1,13379,6114,62/80,"qwen3.8, scripts/antiqua.py; unter der Schwelle (erste Stichprobe 61/80), übernommen auf Entscheid von Tobias; Telefonzeichen und zweite Adresse getrennt vermerkt, nicht gezählt; offen: Issue #4"

@@ -139,7 +139,7 @@ Schema wie [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau),
 - **Stichproben 1881–1901** (15.12.2026, je 80 Einträge, Regeln vorher festgelegt, `data/review/weekly_<Band>.csv`): 1881 74,
   1886 71, 1888 73, 1891 68, 1893 64, 1893 Supplement 67, 1895 65, 1897 64, 1901 64. 1896 Supplement zuerst 63, mit frischen 80
   Einträgen nach weiteren Regeln 67. **1899:** 61, mit frischen 80 Einträgen
-  62 von 80 (77 %), unter der Schwelle von 80 %; auf Entscheid von Tobias am 16.12.2026 trotzdem übernommen. Nicht als Fehler gezählt, aber in `getrennt`
+  62 von 80 (77 %), unter der Schwelle von 80 %; auf Entscheid von Tobias am 16.12.2026 trotzdem übernommen (Issue #4). Nicht als Fehler gezählt, aber in `getrennt`
   vermerkt: ein gedrucktes Hörerzeichen fehlt in `phone_flag` (48 von 800), oder die zweite Adresse steht nur in `text` (35 von 800).
   Häufigste Fehler sonst: einzelne Buchstaben in Namen («Schneider» für «Schneiter»), eine falsche Rubrik am Spaltenanfang,
   angeglichene Schreibweise («Aushilfe» für «Aushülfe»).
