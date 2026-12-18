@@ -73,6 +73,9 @@ https://thodel.github.io/adressbuecher-bern/korrektur/
     sonst Verknüpfung von Vernetzte Schweiz), mit Link auf die Person und das Seitenbild; Commit in `telefon_source.txt`.
   - `baende/<Band>.csv.gz` (`scripts/81_baende.py` schreibt `web/baende.csv`, nicht im Repo; `90_seite.py` teilt sie je
     Band und packt sie, seit 27.11.2026): dieselbe Person im anderen Band.
+    Seit 18.12.2026 prüft `scripts/baende_netz.py` jeden Verweis (wie in Zürich): verschiedene Allianznamen schliessen aus,
+    gegenseitig, einig mit den übrigen Bänden, je schwächer der Beleg und je häufiger der Name, desto weniger Jahre. 5,19 → 4,66 Mio.
+    Verweise; an HLS-geprüften Personen 0,6 % → 0,2 % falsch, 99,4 % der richtigen bleiben. Braucht numpy.
   - `normdaten.csv` (`scripts/82_normdaten.py --vs …`): am HLS-Artikel geprüfte Personen (Stufe «geprüft») und ungeprüfte Kandidaten aus HLS und Wikidata.
   - `geo/` (`scripts/10_geo.py`): Strassen nach der Hausnummerierung 1882 (aus adressbuecher-bern-frueh) und OpenStreetMap (Nominatim, Cache in `geo/nominatim_cache.json`).
   - Je Zeile ausserdem ein Link auf die Siegfriedkarte des Jahres (swisstopo Zeitreise).

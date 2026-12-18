@@ -80,7 +80,7 @@ Zeiten in MEZ. Nie einen Schlüssel ausgeben.
       - `data/csv/00_volumes.csv` um den Band ergänzen (Titel aus `queue.csv`, ohne PDF und Prüfsumme,
         `pages` = Zahl der Canvases, `covers` = Bern);
       - README-Tabelle und die Texte zur Stichprobe ergänzen;
-      - dann `10_geo.py`, `80_telefon.py`, `81_baende.py`, `82_normdaten.py`, `85_abdeckung.py` (nur
+      - dann `10_geo.py`, `80_telefon.py`, `81_baende.py` (mit `baende_netz.py`, braucht numpy), `82_normdaten.py`, `85_abdeckung.py` (nur
         wenn BERNHIST-Werte für das Jahr da sind), `90_seite.py`, `92_karte.py`.
    6. Commit `Bern <Band> (e-rara <erara_id>): Einwohner n, Berufsregister m` mit Pfaden, sauberer Klon, Push.
    7. In `scripts/weekly/ingested.csv` eintragen (`volume,date,commit,entries,berufe,sample,note`; bei Strom B
