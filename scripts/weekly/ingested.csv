@@ -36,3 +36,4 @@ volume,date,commit,entries,berufe,sample,note
 1914,2026-12-16,91dc23d,23310,8122,70/80,"qwen3.8, scripts/antiqua.py; am 16.12.2026 nachgelesen (be_nachlese.py); Fehler: Familienname 5, Rubrik 2, Strasse 2, Beruf 1; Vernetzte Schweiz ad06b88"
 1906,2026-12-16,3371835,15453,7389,71/80,"qwen3.8, scripts/antiqua.py; am 16.12.2026 nachgelesen (be_nachlese.py); zweite Adresse getrennt vermerkt, nicht gezählt; Fehler: Beruf 5, Strasse 1, Rubrik 1, Familienname 1, Vorname 1; Vernetzte Schweiz ad06b88"
 1907,2026-12-16,3371835,15242,7263,68/80,"qwen3.8, scripts/antiqua.py; am 16.12.2026 nachgelesen (be_nachlese.py); zweite Adresse getrennt vermerkt, nicht gezählt; Fehler: Allianzname 4, Familienname 3, Strasse 3, Beruf 2; Vernetzte Schweiz ad06b88"
+1860,2026-12-19,17c59e4,3067,1428,75/80,"gemini-3.8-flash (be_1860.py), 73 S., 3.54 $ (136 860 Token ein, 371 016 aus; zum Preis von 3.5-flash); Fehler: Strasse 3, Hausnummer 1, Vorname 1; Vernetzte Schweiz f811d76"

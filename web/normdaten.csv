@@ -1,4 +1,23 @@
 entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
+1860-berufe-161-051,möglich,Johann Amstutz,1819–1884,023254,Q78056907,1076338747,Politik,wikidata,
+1860-berufe-163-009,möglich,Gustav Adolf Hasler,1830–1900,029572,Q55851447,137537514,Wirtschaft und Beruf|Unternehmer,wikidata,
+1860-einwohner-099-035,möglich,Franz Allemann,1838–1905,031277,Q96230324,1070137162,Wirtschaft und Beruf|ingénieur ou ingénieure,wikidata,
+1860-einwohner-106-053,möglich,Auguste Cornaz,1834–1896,004461,Q2590860,1052024203,juge,wikidata,
+1860-einwohner-106-063,möglich,Louis Curchod,1826–1889,031826,Q6686949,1068159669,Wirtschaft und Beruf|Ingenieur,wikidata,
+1860-einwohner-111-027,möglich,Constant Fornerod,1819–1899,004321,Q116978,104143754,Rechtsanwalt,wikidata,
+1860-einwohner-114-038,wahrscheinlich,Eduard Güder,1817–1882,010651,Q1288550,141578815,Bildung und Wissenschaft|Religion|curé,wikidata,
+1860-einwohner-131-017,möglich,Gottlieb Ott,1832–1882,,Q426859,1177389010,personnalité politique,wikidata,
+1860-einwohner-131-051,möglich,Jakob Pfenninger,1841–1891,003674,Q2202317,1051815908,avocat ou avocate,wikidata,
+1860-einwohner-133-036,möglich,Heinrich Rieter,1814–1889,003678,Q50954027,119254158,Politik|Wirtschaft und Beruf|personnalité politique,wikidata,
+1860-einwohner-135-049,möglich,Rudolf Schärer,1823–1890,,Q2173794,1117146367,Lehrer,wikidata,
+1860-einwohner-136-023,möglich,Johann Ulrich Schiess,1813–1883,004158,Q685189,117230510,Politik|juge,wikidata,
+1860-einwohner-136-038,möglich,Ludwig Schläfli,1814–1895,028934,Q669576,118795082,Bildung und Wissenschaft|Mathematiker,wikidata,
+1860-einwohner-137-005,möglich,Josef Leonz Schmid senior,1810–1880,004401,Q21033396,105416780X,personnalité politique,wikidata,
+1860-einwohner-137-034,möglich,Anton Schnyder,1804–1884,004198,Q18615520,1051627931,Politiker,wikidata,
+1860-einwohner-141-025,möglich,Gottlieb Ludwig Studer,1801–1889,010868,Q1539821,117354058,Bildung und Wissenschaft|Religion|Historiker,wikidata,
+1860-einwohner-141-026,möglich,Gottlieb Samuel Studer,1804–1890,009418,Q118697,124714323,Bildung und Wissenschaft|Künste und Literaturen|Politik|Sport|écrivain ou écriva,wikidata,
+1860-einwohner-143-013,möglich,Adolf Vogt,1823–1907,048320,Q57356825,117467197,Bildung und Wissenschaft|Soziale Bewegungen|Wirtschaft und Beruf|Arzt,wikidata,
+1860-einwohner-143-040,möglich,Albert Walch,1816–1882,,Q47773473,1018720995,Maler,wikidata,
 1861-berufe-146-031,geprüft,Eduard Stettler,1803–1879,019939,Q94829421,1047114747,,hls,bestätigt: Architekt in Bern
 1861-berufe-146-037,geprüft,Theodor Zeerleder,1820–1868,049078,Q23000785,132350963,,hls,"bestätigt: Architekt in Bern, gestorben 1868"
 1861-berufe-150-050,geprüft,Johann August Weingart,1797–1878,004789,Q18626291,1037640918,,hls,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263
