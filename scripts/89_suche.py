@@ -33,7 +33,7 @@ CITY = {
     "korr": "korrektur/?tab={part}&vol={vol}&q={id}",
     "nav": [["karte.html", "Karte: Wohnorte nach Strassen"], ["abdeckung.html", "Abdeckung"]],
     "note": "Quellen: Adressbücher der Stadt Bern, Scans auf e-rara (Universitätsbibliothek Bern). Gelesen mit "
-            "qwen3.8 (Universität Bern; 1881–1914) bzw. Gemini 3.5 Flash (1861–1879), nicht von Hand "
+            "qwen3.8 (Universität Bern; 1881–1914) bzw. Gemini 3.5 Flash (1861–1879; 1860 Gemini 3.8 Flash), nicht von Hand "
             "korrigiert; im Zweifel gilt die Seite auf e-rara.",
     "page_note": "Die Seitenbilder liegen auf e-rara und werden nur verlinkt; «Seite» ist die gedruckte Seitenzahl.",
     "parts": {k: label for k, label, *_ in K.TABS},

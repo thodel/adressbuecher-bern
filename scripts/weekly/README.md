@@ -11,7 +11,8 @@ Hier eingebunden sind 1883–84 und 1900. Die übrigen 37 Bände von 1861 bis 19
 
 Zuerst Strom A, dann B, je aufsteigend. Strom A geht wie die Zürcher Bände (`run_qwen.py` auf tei, Seiten über
 IIIF). Strom B liest Gemini wie die frühen Berner und Aarauer Bände; qwen las die Fraktur von 1860 in der
-Probe nur zu 40–60 % richtig.
+Probe nur zu 40–60 % richtig. 1860 selbst las am 18.12.2026 `gemini-3.8-flash` nach (`be_1860.py`, auf tei neben
+`be_gemini.py`; Bild-IDs aus dem METS von e-rara 2440092, da der Band kein Manifest hat), Stichprobe 75/80.
 
 - `erara_liste.csv`: e-rara-ID und Titel je Band. Die IDs stammen aus der Bandliste der Reihe auf e-rara
   (Recherche 25.11.2026). Jedes Manifest ist am 25.11.2026 abgerufen und geprüft.

@@ -1,16 +1,17 @@
-# Adressbücher der Stadt Bern 1861–1914
+# Adressbücher der Stadt Bern 1860–1914
 
 Einträge der Berner Adressbücher, maschinell gelesen. Quelle für
 [Vernetzte Schweiz 1860–1914](https://thodel.github.io/vernetzte-schweiz/), wo sie mit den
 Telefonbüchern und den anderen Adressbüchern verknüpft werden. Die frühen Berner Adressbücher
 (1795–1839) liegen in [adressbuecher-bern-frueh](https://thodel.github.io/adressbuecher-bern-frueh/).
 
-Seit November 2026 kommen die Bände 1861–1914 von e-rara dazu (`scripts/weekly/`): die Fraktur-Bände
-1861–1879 gelesen mit Gemini, die Antiqua-Bände 1881–1914 mit qwen3.8. Bei 1883–84 und 1900 nennt «Seiten»
+Seit November 2026 kommen die Bände 1860–1914 von e-rara dazu (`scripts/weekly/`): die Fraktur-Bände
+1860–1879 gelesen mit Gemini, die Antiqua-Bände 1881–1914 mit qwen3.8. Bei 1883–84 und 1900 nennt «Seiten»
 die Seite im PDF, bei den übrigen Bänden die Bildnummer bei e-rara.
 
 | Band | Seiten | Einwohner | Berufsregister | Leser | Stichprobe |
 |---|---:|---:|---:|---|---:|
+| Hand- und Adressbuch der Bundesstadt Bern 1860 | 226 | 3 067 (Bild 99–147) | 1 428 (Bild 149–172) | Gemini 3.8 | 75/80 |
 | Adressbuch der Stadt Bern 1861 | 236 | 4 073 (Bild 79–145) | 2 361 (Bild 146–184) | Gemini | 16/20 |
 | Adressbuch der Stadt Bern 1862 | 260 | 4 096 (Bild 87–157) | 2 604 (Bild 158–200) | Gemini | 16/20 |
 | Adressbuch der Stadt Bern 1863 | 260 | 4 053 (Bild 85–156) | 2 685 (Bild 157–200) | Gemini | 18/20 |
@@ -135,6 +136,10 @@ Schema wie [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau),
   je Eintrag. Kosten 1861 4,88 $ (106 Seiten), 1862 5,37 $ (116 Seiten), 1863 5,28 $ (116 Seiten), 1864 5,56 $ (123 Seiten, Bild 213 am 27.11.2026 nachgelesen), 1865 5,73 $
   (127 Seiten), 1866 6,37 $ (140), 1867 6,64 $ (150), 1868 7,07 $ (164), 1870 7,71 $ (182), 1871 7,67 $ (181), 1873 7,28 $ (179),
   1875 7,88 $ (200), 1877 8,41 $ (218), 1879 8,57 $ (219).
+- **Modell (1860):** `gemini-3.8-flash`, am 18.12.2026 nachgeholt (`scripts/weekly/be_1860.py` auf tei). Der Band
+  («Hand- und Adressbuch der Bundesstadt Bern», 1859 gedruckt, e-rara 1757592) hat kein IIIF-Manifest; die Bilder
+  stammen aus dem METS-Eintrag, Bild = Druckseite. 73 Seiten, 3,54 $ (zum Preis von 3.5-flash gerechnet), 136 860
+  Token ein, 371 016 aus. Stichprobe 75/80; Fehler: Strasse 3, Hausnummer 1, Vorname 1.
 - **Fraktur-Bände, was convert.py ergänzt:** Im Berufsregister setzt ein Eintrag oben auf einer Seite ohne
   Rubrik die letzte Rubrik der Vorseite fort (`qa_flags` «rubrik_vorseite»); einen Absatz im Fliesstext
   (1861, Bild 166–184) teilt es in Einträge («fliesstext»); «=» vor einem Namen ist ein Allianzname zum

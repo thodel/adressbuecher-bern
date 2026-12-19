@@ -38,6 +38,10 @@ METHOD = {  # Leser → parse_method
 }
 
 
+# Bände, die ein anderes Modell gelesen hat als ihr Strom
+METHOD_VOLUME = {"1860": "gemini-3.8-flash, IIIF bis 1600 px (Bilder aus dem METS, ohne Manifest)"}
+
+
 def reader(volume: str) -> str:
     """«gemini» oder «qwen»: wo die Lesung des Bands liegt (Strom B unter data/gemini/)."""
     return "gemini" if (GEMINI / volume / "entries.csv").exists() else "qwen"
@@ -47,6 +51,9 @@ def reader(volume: str) -> str:
 # Geprüft an den ersten und letzten Einträgen und an den Seitenbildern davor und danach.
 MUNICIPALITY = "Bern"
 SECTIONS = {
+    # 1860 «Hand- und Adressbuch der Bundesstadt Bern» (e-rara 1757592, 1859 gedruckt): Bild = Druckseite. Davor
+    # Hauseigentümer (81–97) und eine Tafel (98), Bild 148 Tafel, danach Rechtsferien und Münztabellen (173–).
+    "1860": [("einwohner", 99, 147), ("berufe", 149, 172)],
     "1861": [("einwohner", 79, 145), ("berufe", 146, 184)],  # davor Versicherungsagenten, danach Wirthschaften
     "1862": [("einwohner", 87, 157), ("berufe", 158, 200)],  # davor Versicherungsagenten; Bild 201–202 Wirthschaften
                                                               # (bis 26.11.2026 mitgezählt, 68 Einträge)
@@ -312,7 +319,7 @@ def convert(volume: str, voc: antiqua.Vocabulary | None = None) -> tuple[list[di
             "occupation_raw": r["occupation"], "origin_raw": r["origin"], "origin_canton": "",
             "address_seq": "1", "address_role": "", "street_raw": street, "building_no": number,
             "phone_flag": "1" if r["phone"].strip() or "☎" in r["text"] and reader(volume) == "gemini" else "", "heading": r["heading"],
-            "parse_method": METHOD[reader(volume)],
+            "parse_method": METHOD_VOLUME.get(volume) or METHOD[reader(volume)],
             "parse_confidence": "medium" if {"street_rare", "hyphen", "unreadable", "surname_split", "fliesstext",
                                               "ohne_text"} & set(flags)
             else "high",
