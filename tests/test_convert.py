@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from convert import SAME, carry_heading, clean_street, fix_rubrics, fix_tz, own_surname, section_of, split_run_in  # noqa: E402
+from convert import SAME, carry_heading, clean_street, fix_at_image, fix_rubrics, fix_tz, own_surname, section_of, split_run_in  # noqa: E402
 
 
 class Street(unittest.TestCase):
@@ -126,3 +126,26 @@ class RubrikZ(unittest.TestCase):
         self.assertEqual(self.heads(["Bügler.", "Buchbinder."]), ["Zügler.", "Buchbinder."])
         r = fix_rubrics([_r(heading="Bahnärzte.")])[0]
         self.assertEqual((r["heading"], r["qa_flags"]), ("Zahnärzte.", "korr_rubrik"))
+
+
+class AtImage(unittest.TestCase):
+    """Am Bild geprüfte Verlesungen (convert.fix_at_image)."""
+
+    def row(self, **kw):
+        return {"entry_id": "x", "street_raw": "", "forename": "", "building_no": "", "text": "", "qa_flags": "", **kw}
+
+    def test_street_of_the_volume(self):
+        r = fix_at_image("1860", [self.row(street_raw="Gerbergrahen", text="Stübner, Gerbergrahen 139.")])[0]
+        self.assertEqual((r["street_raw"], r["text"], r["qa_flags"]), ("Gerberngraben", "Stübner, Gerberngraben 139.", "korr_bild"))
+
+    def test_other_volume_untouched(self):
+        r = self.row(street_raw="Junkergasse", text="X, Junkergasse 1.")
+        self.assertEqual(fix_at_image("1861", [r]), [r])
+
+    def test_single_entry(self):
+        r = fix_at_image("1861", [self.row(entry_id="1861-einwohner-135-056", forename="E", text="Sulger E., Buchbind.")])[0]
+        self.assertEqual((r["forename"], r["text"]), ("C", "Sulger C., Buchbind."))
+
+    def test_changed_reading_is_an_error(self):  # neue Lesung: die Korrektur passt nicht mehr und muss neu geprüft werden
+        with self.assertRaises(ValueError):
+            fix_at_image("1861", [self.row(entry_id="1861-einwohner-135-056", forename="F")])

@@ -188,6 +188,40 @@ def fix_tz(r: dict) -> dict:
     return new
 
 
+# Am Bild geprüfte Verlesungen (20.12.2026; Stichprobe 1860 und Durchsicht der Strassen, die in keinem anderen
+# Band vorkommen). STREET_AT_IMAGE: ganzer Strassenwert eines Bandes → gedruckte Form; ENTRY_AT_IMAGE: einzelne Felder.
+# Fraktur: ſ als f («Schofsh.»), h als b («Arzb.», «Schossbalde»), V als B («Bilette»), f für ſt/g («Junkernfrasse»).
+# Gedruckt wie gelesen und darum nicht hier: «Wenkdorf» (1860 S. 133).
+STREET_AT_IMAGE = {
+    "1860": {"Gerbergrahen": "Gerberngraben", "Gerbergaben": "Gerberngraben", "Metzergasse": "Metzgergasse",
+             "Axz": "Arz", "Arzb": "Arz", "Aarvgg": "Aarbgg", "Junkernfrasse": "Junkerngasse", "Junkergasse": "Junkerngasse",
+             "Schossbalde": "Schoßhalde", "Schofsh": "Schoßh", "Käsichgäßli": "Käfichgäßli",
+             "unteres Käschgäßlein": "unteres Käfichgäßlein", "Bilette": "Vilette", "Salzmazingasse": "Salzmagazingasse"},
+}
+ENTRY_AT_IMAGE = {
+    "1860-einwohner-103-039": {"building_no": ("224C", "224c")},
+    "1860-einwohner-134-007": {"forename": ("E. J", "C. J")},     # Rohr, Med. Dr. (Fraktur C/E)
+    "1861-einwohner-135-056": {"forename": ("E", "C")},           # Sulger, Buchbinder, Schauplatzgasse 229
+}
+
+
+def fix_at_image(volume: str, rows: list[dict]) -> list[dict]:
+    """Verlesungen nach STREET_AT_IMAGE und ENTRY_AT_IMAGE berichtigen, im Feld und im Text (qa_flags «korr_bild»)."""
+    streets, out = STREET_AT_IMAGE.get(volume, {}), []
+    for r in rows:
+        fix = {"street_raw": (r["street_raw"], streets[r["street_raw"]])} if r["street_raw"] in streets else {}
+        fix.update(ENTRY_AT_IMAGE.get(r["entry_id"], {}))
+        if fix:
+            r = dict(r)
+            for k, (old, new) in fix.items():
+                if r[k] != old:
+                    raise ValueError(f"{r['entry_id']}: {k} ist {r[k]!r}, erwartet {old!r}")
+                r[k], r["text"] = new, r["text"].replace(old, new, 1)
+            r["qa_flags"] = ";".join(f for f in (r["qa_flags"], "korr_bild") if f)
+        out.append(r)
+    return out
+
+
 def fix_rubrics(rows: list[dict]) -> list[dict]:
     """Rubriken mit verlesenem Z: Tabelle RUBRIK_Z; sonst eine B-Rubrik nach einer Z-Rubrik als Z, und «Ziegler.» nach
     «Zucker…» als «Zügler.» (die Rubriken stehen alphabetisch)."""
@@ -326,7 +360,7 @@ def convert(volume: str, voc: antiqua.Vocabulary | None = None) -> tuple[list[di
             "residual": "", "text": r["text"], "municipality": MUNICIPALITY, "qa_flags": ";".join(flags),
         })
         stats[sec] += 1
-    return out, stats
+    return fix_at_image(volume, out), stats
 
 
 def write(path: Path, rows: list[dict], fields: list[str]) -> None:
