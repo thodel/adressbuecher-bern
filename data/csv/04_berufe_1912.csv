@@ -2058,7 +2058,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1912-berufe-543-033,1912,543,berufe,33,33,person,,0,Iseli,,iegenthaler,,A. Marie,,,,,,,1,,Seidenw.,21,,Geschäfts- u. Commissionsbureaus.,"qwen3.8-27b, Bild 2x",medium,,"Iseliiegenthaler, A. Marie, Seidenw. 21",Bern,street_rare;hyphen;korr_trennstrich
 1912-berufe-543-034,1912,543,berufe,34,34,person,,0,Isenschmid,,,,Ros,,,,,,,1,,Zähringerstrasse,51,,Geschäfts- u. Commissionsbureaus.,"qwen3.8-27b, Bild 2x",medium,,"Isenschmid, Ros., Zähringerstrasse 51",Bern,street_rare
 1912-berufe-543-035,1912,543,berufe,35,35,person,,0,Jost,,Bieri,,Elisab,,,,,,,1,,Berchtoldstrasse,31,,Geschäfts- u. Commissionsbureaus.,"qwen3.8-27b, Bild 2x",medium,,"Jost-Bieri, Elisab., Berchtoldstrasse 31",Bern,street_rare
-1912-berufe-543-036,1912,543,berufe,36,36,person,,0,Küpper,,Rolli,,El,,,,,,,1,,Kramgasse,62,,Geschäfts- u. Commissionsbureaus.,"qwen3.8-27b, Bild 2x",medium,,"Küpper-Rolli, El., Kramgasse 62 (Stand)",Bern,street_rare
+1912-berufe-543-036,1912,543,berufe,36,36,person,,0,Küpfer,,Rolli,,El,,,,,,,1,,Kramgasse,62,,Geschäfts- u. Commissionsbureaus.,"qwen3.8-27b, Bild 2x",medium,,"Küpfer-Rolli, El., Kramgasse 62 (Stand)",Bern,street_rare;korr_wort_bild
 1912-berufe-543-037,1912,543,berufe,37,37,firma,,0,Läderach,,,,A.-G,,,,,,,1,,Flurweg,36,,Geschäfts- u. Commissionsbureaus.,"qwen3.8-27b, Bild 2x",medium,,"Läderach, A.-G., Flurweg 36",Bern,street_rare
 1912-berufe-543-038,1912,543,berufe,38,38,person,,0,Liniger,,,,Gottfr,,,,,,,1,,Hallerstrasse,21,,Geschäfts- u. Commissionsbureaus.,"qwen3.8-27b, Bild 2x",high,,"Liniger, Gottfr., Hallerstrasse 21",Bern,
 1912-berufe-543-039,1912,543,berufe,39,39,person,,0,Mannhart,,,,Fr,,,,,,,1,,Kramgasse,63,,Geschäfts- u. Commissionsbureaus.,"qwen3.8-27b, Bild 2x",medium,,"Mannhart, Fr., Kramgasse 63",Bern,street_rare
@@ -4649,7 +4649,7 @@ strasse 92",Bern,
 1912-berufe-591-033,1912,591,berufe,33,33,person,,0,Hügli,,,,Rud,,Sohn,,,,,1,,Marktg,17,1,Notariats- und Sachwalterbureaus,"qwen3.8-27b, Bild 2x",high,,"Hügli, Rud., Sohn, Marktg. 17 3138",Bern,korr_feld;korr_rubrik
 1912-berufe-591-034,1912,591,berufe,34,34,firma,,0,Jordi & Cie.,,,,,,,,,,,1,,Münsterplatz,12,1,Notariats- und Sachwalterbureaus,"qwen3.8-27b, Bild 2x",high,,"Jordi & Cie., Münsterplatz 12 844",Bern,korr_rubrik
 1912-berufe-591-035,1912,591,berufe,35,35,person,,0,Kaiser,,,,Paul,,,,,,,1,,Marktgasse,11,1,Notariats- und Sachwalterbureaus,"qwen3.8-27b, Bild 2x",high,,"Kaiser, Paul, Marktgasse 11 1683",Bern,korr_rubrik
-1912-berufe-591-036,1912,591,berufe,36,36,firma,,0,Küpper & Läderach,,,,,,,,,,,1,,Spitalg,30,1,Notariats- und Sachwalterbureaus,"qwen3.8-27b, Bild 2x",high,,"Küpper & Läderach, Spitalg. 30 607",Bern,korr_rubrik
+1912-berufe-591-036,1912,591,berufe,36,36,firma,,0,Küpfer & Läderach,,,,,,,,,,,1,,Spitalg,30,1,Notariats- und Sachwalterbureaus,"qwen3.8-27b, Bild 2x",high,,"Küpfer & Läderach, Spitalg. 30 607",Bern,korr_rubrik;korr_wort_bild
 1912-berufe-591-037,1912,591,berufe,37,37,firma,,0,Meyer & Ramseyer,,,,,,,,,,,1,,Schauplatzg,35,1,Notariats- und Sachwalterbureaus,"qwen3.8-27b, Bild 2x",high,,"Meyer & Ramseyer, Schauplatzg. 35 755",Bern,korr_rubrik
 1912-berufe-591-038,1912,591,berufe,38,38,firma,,0,Müller,,,,"F., & Söhne",,,,,,,1,,Spitalg,36,1,Notariats- und Sachwalterbureaus,"qwen3.8-27b, Bild 2x",high,,"Müller, F., & Söhne, Spitalg. 36 2263",Bern,korr_rubrik
 1912-berufe-591-039,1912,591,berufe,39,39,person,,0,Münch,,,,G,,,,,,,1,,Schwanengasse,8,1,Notariats- und Sachwalterbureaus,"qwen3.8-27b, Bild 2x",high,,"Münch, G., Schwanengasse 8 4227",Bern,korr_rubrik
@@ -7356,7 +7356,7 @@ Musterausstellung und Bureau:
 1912-berufe-639-039,1912,639,berufe,39,39,firma,,0,Konsumgenossenschaft,,,,,,,,Verkaufsmagazine,,,1,,,,1,Wein- und Likörhandlungen.,"qwen3.8-27b, Bild 2x",medium,,"Konsumgenossenschaft, Verkaufsmagazine siehe pag. 93 2165",Bern,hyphen;korr_trennstrich
 1912-berufe-639-040,1912,639,berufe,40,40,person,,0,Krähenbühl,,,,F,,,,,,,1,,Gerechtigkeitsg,21,1,Wein- und Likörhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Krähenbühl, F., Gerechtigkeitsg. 21 3161",Bern,
 1912-berufe-639-041,1912,639,berufe,41,41,person,,0,Kuert,,,,G,,,,,,,1,,Murtenstrasse,40,1,Wein- und Likörhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Kuert, G., Murtenstrasse 40 1064",Bern,
-1912-berufe-639-042,1912,639,berufe,42,42,person,,0,Küpper,,,,L. u. M,,,,,,,1,,Ryffligässchen,8,1,Wein- und Likörhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Küpper, L. u. M., Ryffligässchen 8 4002",Bern,
+1912-berufe-639-042,1912,639,berufe,42,42,person,,0,Küpfer,,,,L. u. M,,,,,,,1,,Ryffligässchen,8,1,Wein- und Likörhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Küpfer, L. u. M., Ryffligässchen 8 4002",Bern,korr_wort_bild
 1912-berufe-639-043,1912,639,berufe,43,43,person,,0,Läderach,,,,Ernst,,,,,,,1,,Spitalgasse,24,,Wein- und Likörhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Läderach, Ernst, Spitalgasse 24",Bern,
 1912-berufe-639-044,1912,639,berufe,44,44,firma,,0,Lebensmittel A.-G.,,,,,,,,,,,1,,Zeughausgasse,31,1,Wein- und Likörhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Lebensmittel A.-G., vorm. Joh. Sommer & Cie., Zeughausgasse 31; Filialen siehe pag. 270 1124",Bern,
 1912-berufe-639-045,1912,639,berufe,45,45,person,,0,Lenzin,,,,E,,,,,,,1,,Metzgergasse,23,,Wein- und Likörhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Lenzin, E., Metzgergasse 23",Bern,

@@ -1229,7 +1229,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-212-010,1881,212,berufe,10,10,person,,0,Hachen,,Siegenthaler,,,,,,,,,1,,Käfichg,30,,"Hutmacher, Huthändler u. Hutriester.","qwen3.8-27b, Bild 2x",high,,"Hachen-Siegenthaler, Käfichg. 30",Bern,korr_strasse
 1881-berufe-212-011,1881,212,berufe,11,11,person,,0,Jacquet,,,,G,,,,,,,1,,Marktgasse,40,,"Hutmacher, Huthändler u. Hutriester.","qwen3.8-27b, Bild 2x",high,,"Jacquet, G., Marktgasse 40",Bern,
 1881-berufe-212-012,1881,212,berufe,12,12,person,,0,Kindler,,,,El,,,,,,,1,,Aarbergerg,28,,"Hutmacher, Huthändler u. Hutriester.","qwen3.8-27b, Bild 2x",high,,"Kindler, El., Aarbergerg. 28",Bern,
-1881-berufe-212-013,1881,212,berufe,13,13,firma,,0,Küpper,,,,Karl,,,,Fabrik. v. Hüten,,,1,,Marktgasse,93,,"Hutmacher, Huthändler u. Hutriester.","qwen3.8-27b, Bild 2x",high,,"Küpper, Karl, Fabrik. v. Hüten, Marktgasse 93",Bern,
+1881-berufe-212-013,1881,212,berufe,13,13,firma,,0,Küpfer,,,,Karl,,,,Fabrik. v. Hüten,,,1,,Marktgasse,93,,"Hutmacher, Huthändler u. Hutriester.","qwen3.8-27b, Bild 2x",high,,"Küpfer, Karl, Fabrik. v. Hüten, Marktgasse 93",Bern,korr_wort_bild
 1881-berufe-212-014,1881,212,berufe,14,14,person,,0,Labhart,,,,,,Frau,,,,,1,,"Salzbüchsli,-Dr",99,,"Hutmacher, Huthändler u. Hutriester.","qwen3.8-27b, Bild 2x",medium,,"Labhart, Frau, Salzbüchsli, H.-Dr. 99",Bern,street_rare
 1881-berufe-212-015,1881,212,berufe,15,15,person,,0,Ledermann,,,,Rudolf,,,,,,,1,,Gerechtigkg,124,,"Hutmacher, Huthändler u. Hutriester.","qwen3.8-27b, Bild 2x",high,,"Ledermann, Rudolf, Gerechtigkg. 124",Bern,
 1881-berufe-212-016,1881,212,berufe,16,16,person,,0,Mäder,,,,Rudolf,,,,,,,1,,Marktg,55,,"Hutmacher, Huthändler u. Hutriester.","qwen3.8-27b, Bild 2x",high,,"Mäder, Rudolf, Marktg. 55",Bern,
@@ -1716,7 +1716,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-218-041,1881,218,berufe,41,41,person,,0,Schmid,,,,R. H,,,,Maler und Lackierer,,,1,,Postg,36,,Maler und Lackierer.,"qwen3.8-27b, Bild 2x",high,,"Schmid, R. H., Postg. 36",Bern,
 1881-berufe-218-042,1881,218,berufe,42,42,person,,0,Schmid,,,,F,,,,Maler und Lackierer,,,1,,Matte,84,,Maler und Lackierer.,"qwen3.8-27b, Bild 2x",high,,"Schmid, F., Matte 84",Bern,
 1881-berufe-218-043,1881,218,berufe,43,43,person,,0,Schmid,,,,Karl Rud,,,,Maler und Lackierer,,,1,,Lorraine,81,,Maler und Lackierer.,"qwen3.8-27b, Bild 2x",high,,"Schmid, Karl Rud., Lorraine 81",Bern,
-1881-berufe-218-044,1881,218,berufe,44,44,person,,0,Sigg,,,,J. K,,,,Maler und Lackierer,,,1,,Schwarzhorn,100,,Maler und Lackierer.,"qwen3.8-27b, Bild 2x",high,,"Sigg, J. K., Schwarzhorn 100",Bern,
+1881-berufe-218-044,1881,218,berufe,44,44,person,,0,Sigg,,,,J. K,,,,Maler und Lackierer,,,1,,Schwarzthor,100,,Maler und Lackierer.,"qwen3.8-27b, Bild 2x",high,,"Sigg, J. K., Schwarzthor 100",Bern,korr_wort_bild
 1881-berufe-218-045,1881,218,berufe,45,45,person,,0,Siegrist,,,,Wilhelm,,,,Maler und Lackierer,,,1,,Brunng,4/5,,Maler und Lackierer.,"qwen3.8-27b, Bild 2x",high,,"Siegrist, Wilhelm, Brunng. 4/5",Bern,korr_leerzeichen
 1881-berufe-218-046,1881,218,berufe,46,46,person,,0,Spring,,,,Abr. Gottl,,,,Maler und Lackierer,,,1,,Lorraine,58 k,,Maler und Lackierer.,"qwen3.8-27b, Bild 2x",high,,"Spring, Abr. Gottl., Lorraine 58 k",Bern,
 1881-berufe-218-047,1881,218,berufe,47,47,person,,0,Tscharner,,,,Peter,,,,Maler und Lackierer,,,1,,Länggasse,207,,Maler und Lackierer.,"qwen3.8-27b, Bild 2x",high,,"Tscharner, Peter, Länggasse 207",Bern,
@@ -1954,7 +1954,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-221-030,1881,221,berufe,30,30,person,,0,Heiniger,,,,Frz. Jos,,,,,,,1,,Marktg,64,,Milch- und Ankenhändler.,"qwen3.8-27b, Bild 2x",high,,"Heiniger, Frz. Jos., Marktg. 64",Bern,
 1881-berufe-221-031,1881,221,berufe,31,31,person,,0,Käser,,Streit,,,,,,Ankenhändler en gros,,,1,,Neueng,113,,Milch- und Ankenhändler.,"qwen3.8-27b, Bild 2x",high,,"Käser-Streit, Ankenhändler en gros, Neueng. 113",Bern,korr_strasse
 1881-berufe-221-032,1881,221,berufe,32,32,person,,0,Krenger,,,,Christ,,,,,,,1,,Schossh,75,,Milch- und Ankenhändler.,"qwen3.8-27b, Bild 2x",high,,"Krenger, Christ., Schossh. 75",Bern,
-1881-berufe-221-033,1881,221,berufe,33,33,person,,0,Küpper,,,,Dan. Rud,,,,,,,1,,Aarz,26,,Milch- und Ankenhändler.,"qwen3.8-27b, Bild 2x",high,,"Küpper, Dan. Rud., Aarz. 26",Bern,
+1881-berufe-221-033,1881,221,berufe,33,33,person,,0,Küpfer,,,,Dan. Rud,,,,,,,1,,Aarz,26,,Milch- und Ankenhändler.,"qwen3.8-27b, Bild 2x",high,,"Küpfer, Dan. Rud., Aarz. 26",Bern,korr_wort_bild
 1881-berufe-221-034,1881,221,berufe,34,34,person,,0,Lori,,,,Joh,,,,,,,1,,Holligen,115,,Milch- und Ankenhändler.,"qwen3.8-27b, Bild 2x",high,,"Lori, Joh., Holligen 115",Bern,
 1881-berufe-221-035,1881,221,berufe,35,35,person,,0,Meyer,,,,Sam,,,,,,,1,,Schosshalde,81 e,,Milch- und Ankenhändler.,"qwen3.8-27b, Bild 2x",high,,"Meyer, Sam., Schosshalde 81 e",Bern,
 1881-berufe-221-036,1881,221,berufe,36,36,person,,0,Müller,,,,G,,,,,,,1,,Kramg,156,,Milch- und Ankenhändler.,"qwen3.8-27b, Bild 2x",high,,"Müller, G., Kramg. 156",Bern,
@@ -2458,7 +2458,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-228-025,1881,228,berufe,25,25,person,,0,Nyffeler,,,,And,,,,,,,1,,Matte,94,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Nyffeler, And., Matte 94",Bern,
 1881-berufe-228-026,1881,228,berufe,26,26,person,,0,Nyffeler,,,,Jakob,,,,,,,1,,Matte,94,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Nyffeler, Jakob, Matte 94",Bern,
 1881-berufe-228-027,1881,228,berufe,27,27,person,,0,Petter,,,,K,,,,,,,1,,Metzgerg,101 u. 110,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Petter, K., Metzgerg. 101 u. 110",Bern,
-1881-berufe-228-028,1881,228,berufe,28,28,person,,0,Pfästerer,,,,Georg,,,,,,,1,,Speicherg,6 d,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Pfästerer, Georg, Speicherg. 6 d",Bern,
+1881-berufe-228-028,1881,228,berufe,28,28,person,,0,Pflästerer,,,,Georg,,,,,,,1,,Speicherg,6 d,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Pflästerer, Georg, Speicherg. 6 d",Bern,korr_wort_bild
 1881-berufe-228-029,1881,228,berufe,29,29,person,,0,Riesen,,,,R,,,,,,,1,,Stalden,227 b,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Riesen, R., Stalden 227 b",Bern,
 1881-berufe-228-030,1881,228,berufe,30,30,person,,0,Rindlisbacher,,,,,,,,,,,1,,Matte,111,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Rindlisbacher, Matte 111",Bern,
 1881-berufe-228-031,1881,228,berufe,31,31,person,,0,Rüegsegger,,,,,,,,,,,1,,Marktg,68,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",medium,,"Rüegsegger, Marktg. 68, Ateliers Brückfeld 233",Bern,street_rare;korr_zwei_adressen
@@ -2775,7 +2775,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-231-035,1881,231,berufe,35,35,person,,0,Lutstorf,,Richard,,,,Frau,,,,,1,,Brunng,33,,a) Damenschneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Lutstorf-Richard, Frau, Brunng. 33",Bern,triple;heading_carried
 1881-berufe-231-036,1881,231,berufe,36,36,person,,0,Mäder,,Braun,,A,,,,,,,1,,Stadtbach,180,,a) Damenschneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Mäder-Braun, A., Stadtbach 180",Bern,heading_carried
 1881-berufe-231-037,1881,231,berufe,37,37,person,,0,Margairaz,,Neuenschwander,,,,,,,,,1,,Aarbg,71,,a) Damenschneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Margairaz-Neuenschwander, Aarbg. 71",Bern,heading_carried
-1881-berufe-231-038,1881,231,berufe,38,38,person,,0,Marthaler,,Schmid,,,,Frau,,,,,1,,"Schwarzhornstrasse, Bentelihaus",,,a) Damenschneiderinnen.,"qwen3.8-27b, Bild 2x",medium,,"Marthaler-Schmid, Frau, Schwarzhornstrasse, Bentelihaus",Bern,street_rare;heading_carried
+1881-berufe-231-038,1881,231,berufe,38,38,person,,0,Marthaler,,Schmid,,,,Frau,,,,,1,,"Schwarzthorstrasse, Bentelihaus",,,a) Damenschneiderinnen.,"qwen3.8-27b, Bild 2x",medium,,"Marthaler-Schmid, Frau, Schwarzthorstrasse, Bentelihaus",Bern,street_rare;heading_carried;korr_wort_bild
 1881-berufe-231-039,1881,231,berufe,39,39,person,,0,Mazzoni,,Cottand,,,,,,,,,1,,Metzgerg,83,,a) Damenschneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Mazzoni-Cottand, Metzgerg. 83",Bern,heading_carried
 1881-berufe-231-040,1881,231,berufe,40,40,person,,0,Meier,,,,,,Frau,,,,,1,,Matte,1,,a) Damenschneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Meier, Frau, Matte 1",Bern,heading_carried
 1881-berufe-231-041,1881,231,berufe,41,41,person,,0,Metzler,,Liechti,,,,,,,,,1,,Lorraine,45,,a) Damenschneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Metzler-Liechti, Lorraine 45",Bern,heading_carried
@@ -2938,7 +2938,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-232-081,1881,232,berufe,81,81,firma,,0,Forster,,,,F,,,,,,,1,,inneres Bollwerk,83,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Forster, F., inneres Bollwerk 83",Bern,
 1881-berufe-232-082,1881,232,berufe,82,82,person,,0,Frei,,,,L,,,,,,,1,,Schauplatzg,209,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Frei, L., Schauplatzg. 209",Bern,
 1881-berufe-232-083,1881,232,berufe,83,83,person,,0,Frei,,,,"L., Sohn",,,,,,,1,,Schauplatzg,212,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Frei, L., Sohn, Schauplatzg. 212",Bern,
-1881-berufe-232-084,1881,232,berufe,84,84,person,,0,Frei,,Küpper,,L,,,,,,,1,,Neueng,117 a,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Frei-Küpper, L., Neueng. 117 a",Bern,korr_strasse
+1881-berufe-232-084,1881,232,berufe,84,84,person,,0,Frei,,Küpfer,,L,,,,,,,1,,Neueng,117 a,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Frei-Küpfer, L., Neueng. 117 a",Bern,korr_strasse;korr_wort_bild
 1881-berufe-232-085,1881,232,berufe,85,85,person,,0,Gammeter,,,,J,,,,,,,1,,Gerechtigkeitsg,72,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Gammeter, J., Gerechtigkeitsg. 72",Bern,
 1881-berufe-232-086,1881,232,berufe,86,86,person,,0,Geiser,,,,J,,,,,,,1,,Amthausg,126,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Geiser, J., Amthausg. 126",Bern,
 1881-berufe-232-087,1881,232,berufe,87,87,person,,0,Germann,,,,,,,,,,,1,,Lorraine,115,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Germann, Lorraine 115",Bern,
@@ -3229,7 +3229,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-235-058,1881,235,berufe,58,58,person,,0,Schneeberger,,,,Joh,,,,,,,1,,Bundesrain,20,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Schneeberger, Joh., Bundesrain 20",Bern,
 1881-berufe-235-059,1881,235,berufe,59,59,person,,0,Schneider,,,,,,,,,,,1,,Stadtbach,176 n,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Schneider, Stadtbach 176 n",Bern,
 1881-berufe-235-060,1881,235,berufe,60,60,person,,0,Schneider,,,,Jakob,,,,,,,1,,Matte,91,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Schneider, Jakob, Matte 91",Bern,korr_rubrik
-1881-berufe-235-061,1881,235,berufe,61,61,person,,0,Schörli,,,,Leop,,,,,,,1,,Schwarzhorn,104 a,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Schörli, Leop., Schwarzhorn 104 a",Bern,korr_rubrik
+1881-berufe-235-061,1881,235,berufe,61,61,person,,0,Schörli,,,,Leop,,,,,,,1,,Schwarzthor,104 a,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Schörli, Leop., Schwarzthor 104 a",Bern,korr_rubrik;korr_wort_bild
 1881-berufe-235-062,1881,235,berufe,62,62,person,,0,Schreier,,,,F,,,,,,,1,,Stalden,6,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Schreier, F., Stalden 6",Bern,korr_rubrik
 1881-berufe-235-063,1881,235,berufe,63,63,firma,,0,Schwager,,,,Jos. A,,,,,,,1,,Brunng,8,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Schwager, Jos. A., Brunng. 8",Bern,korr_leerzeichen;korr_rubrik
 1881-berufe-235-064,1881,235,berufe,64,64,person,,0,Schweinfurth,,,,J. H,,,,,,,1,,Marktg,69,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Schweinfurth, J. H., Marktg. 69",Bern,korr_rubrik
@@ -4101,7 +4101,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-246-027,1881,246,berufe,27,27,person,,0,Stucki,,,,Joh,,,,Zeugschmiede,,,1,,Anatomieg,12,,Zeugschmiede.,"qwen3.8-27b, Bild 2x",high,,"Stucki, Joh., Anatomieg. 12",Bern,
 1881-berufe-246-028,1881,246,berufe,28,28,person,,0,Wälti,,,,Joh,,,,Zeugschmiede,,,1,,Matte,12,,Zeugschmiede.,"qwen3.8-27b, Bild 2x",high,,"Wälti, Joh., Matte 12",Bern,
 1881-berufe-246-029,1881,246,berufe,29,29,person,,0,Badertscher,,,,Fr,,,,Zimmermeister,,,1,,Breitenrain,142 w,,Zimmermeister.,"qwen3.8-27b, Bild 2x",high,,"Badertscher, Fr., Breitenrain 142 w",Bern,
-1881-berufe-246-030,1881,246,berufe,30,30,person,,0,Blau,,,,A,,,,Zimmermeister,,,1,,Schwarzhorn,100 a,,Zimmermeister.,"qwen3.8-27b, Bild 2x",high,,"Blau, A., Schwarzhorn 100 a",Bern,
+1881-berufe-246-030,1881,246,berufe,30,30,person,,0,Blau,,,,A,,,,Zimmermeister,,,1,,Schwarzthor,100 a,,Zimmermeister.,"qwen3.8-27b, Bild 2x",high,,"Blau, A., Schwarzthor 100 a",Bern,korr_wort_bild
 1881-berufe-246-031,1881,246,berufe,31,31,person,,0,Blösch,,,,A,,,,Zimmermeister,,,1,,Altenb,160 a,,Zimmermeister.,"qwen3.8-27b, Bild 2x",high,,"Blösch, A., Altenb. 160 a",Bern,
 1881-berufe-246-032,1881,246,berufe,32,32,person,,0,Gerster,,,,,,,,Zimmermeister,,,1,,Längg,207 a,,Zimmermeister.,"qwen3.8-27b, Bild 2x",high,,"Gerster, Längg. 207 a; Abl. im Eisenladen Ed. und Fr. Fueter, Marktg.",Bern,dehyphen
 1881-berufe-246-033,1881,246,berufe,33,33,person,,0,Grossglauser,,,,,,,,Zimmermeister,,,1,,Längg,212 a,,Zimmermeister.,"qwen3.8-27b, Bild 2x",high,,"Grossglauser, Längg. 212 a",Bern,

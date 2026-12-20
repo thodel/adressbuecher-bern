@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from convert import SAME, carry_heading, clean_street, fix_at_image, fix_firm_tail, fix_office_groups, fix_rubrics, fix_tz, own_surname, section_of, split_run_in  # noqa: E402
+from convert import SAME, carry_heading, clean_street, fix_at_image, fix_firm_tail, fix_office_groups, fix_words, fix_rubrics, fix_tz, own_surname, section_of, split_run_in  # noqa: E402
 
 
 class Street(unittest.TestCase):
@@ -200,3 +200,24 @@ class FirmaFortsetzung(unittest.TestCase):
     def test_verlesener_name_bleibt(self):
         r = self.row("{— ", "& Cie", "{— & Cie, Bankgeschäft")
         self.assertEqual(fix_firm_tail([r]), [r])
+
+
+class WortAmBild(unittest.TestCase):
+    """In allen Bänden gleich verlesene Wörter (convert.fix_words, am Bild geprüft)."""
+
+    def row(self, **kw):
+        r = {"text": "", "surname": "", "alliance_name": "", "maiden_name": "", "occupation_raw": "", "street_raw": "",
+             "qa_flags": ""}
+        return {**r, **kw}
+
+    def test_strasse_und_name(self):
+        r = fix_words([self.row(text="Müller, J. J., Mattenhof, Schwarzhornstrasse 96", surname="Müller",
+                                street_raw="Schwarzhornstrasse")])[0]
+        self.assertEqual((r["street_raw"], r["text"][-21:], r["qa_flags"]),
+                         ("Schwarzthorstrasse", "Schwarzthorstrasse 96", "korr_wort_bild"))
+        r = fix_words([self.row(text="Pfästerer, G., Sattler", surname="Pfästerer")])[0]
+        self.assertEqual(r["surname"], "Pflästerer")
+
+    def test_nur_ganze_woerter(self):  # «Krang.» in «Ankrang.» oder ohne Punkt bleibt
+        r = self.row(text="Ankrang. 3, Krangasse")
+        self.assertEqual(fix_words([r]), [r])

@@ -2147,7 +2147,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1914-berufe-564-027,1914,564,berufe,27,27,person,,0,Jost,,Bieri,,Elisab,,,,,,,1,,Berchtoldstrasse,31,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Jost-Bieri, Elisab., Berchtoldstrasse 31",Bern,heading_carried
 1914-berufe-564-028,1914,564,berufe,28,28,person,,0,Keller,,,,Juliana,,,,,,,1,,Murifeldweg,26,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Keller, Juliana, Murifeldweg 26",Bern,heading_carried
 1914-berufe-564-029,1914,564,berufe,29,29,person,,0,Krenger,,,,Berta,,,,,,,1,,Bühlstrasse,55,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Krenger, Berta, Bühlstrasse 55",Bern,heading_carried;korr_strasse
-1914-berufe-564-030,1914,564,berufe,30,30,person,,0,Küpper,,Rolli,,El,,,,,,,1,,Kramgasse,62,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Küpper-Rolli, El., Kramgasse 62 (Stand)",Bern,heading_carried
+1914-berufe-564-030,1914,564,berufe,30,30,person,,0,Küpfer,,Rolli,,El,,,,,,,1,,Kramgasse,62,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Küpfer-Rolli, El., Kramgasse 62 (Stand)",Bern,heading_carried;korr_wort_bild
 1914-berufe-564-031,1914,564,berufe,31,31,person,,0,Läderach,,,,A. G,,,,,,,1,,Flurstrasse,36,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Läderach, A. G., Flurstrasse 36",Bern,heading_carried
 1914-berufe-564-032,1914,564,berufe,32,32,person,,0,Liniger,,,,Gottfr,,,,,,,1,,Hallerstrasse,21,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Liniger, Gottfr., Hallerstrasse 21",Bern,heading_carried
 1914-berufe-564-033,1914,564,berufe,33,33,person,,0,Mangili,,Bartoletti,,Marie,,,,,,,1,,Gerechtigkeitsgasse,23,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Mangili-Bartoletti, Marie, Gerechtigkeitsgasse 23",Bern,heading_carried
@@ -4759,8 +4759,8 @@ Aufträge bei ☎ Lauterburg & Cie., Marktgasse 46 1710",Bern,
 1914-berufe-612-014,1914,612,berufe,14,14,firma,,0,Knörri,,,,Emil,,,,Angestellter der Hypoth. Kasse,,,1,,,,,Notare.,"qwen3.8-27b, Bild 2x",high,,"Knörri, Emil, Angestellter der Hypoth. Kasse",Bern,
 1914-berufe-612-015,1914,612,berufe,15,15,person,,0,Krebs,,,,Arnold,,,,,,,1,,Bubenbergplatz,4,,Notare.,"qwen3.8-27b, Bild 2x",high,,"Krebs, Arnold, Bubenbergplatz 4",Bern,
 1914-berufe-612-016,1914,612,berufe,16,16,person,,0,Kunz,,,,Gottfried,,,,Regierungsrat,,,1,,,,,Notare.,"qwen3.8-27b, Bild 2x",high,,"Kunz, Gottfried, Regierungsrat",Bern,
-1914-berufe-612-017,1914,612,berufe,17,17,person,,0,Küpper,,Güder,,K. R,,,,,,,1,,Spitalg,30,1,Notare.,"qwen3.8-27b, Bild 2x",medium,,"Küpper-Güder, K. R., Spitalg. 30 670",Bern,surname_split
-1914-berufe-612-018,1914,612,berufe,18,18,firma,,0,Läderach,,,,C,,,,i. Fa. Küpper & Lädérach,,,1,,Spitalgasse,30,1,Notare.,"qwen3.8-27b, Bild 2x",high,,"Läderach, C., i. Fa. Küpper & Lädérach, Spitalgasse 30 670",Bern,dehyphen
+1914-berufe-612-017,1914,612,berufe,17,17,person,,0,Küpfer,,Güder,,K. R,,,,,,,1,,Spitalg,30,1,Notare.,"qwen3.8-27b, Bild 2x",medium,,"Küpfer-Güder, K. R., Spitalg. 30 670",Bern,surname_split;korr_wort_bild
+1914-berufe-612-018,1914,612,berufe,18,18,firma,,0,Läderach,,,,C,,,,i. Fa. Küpfer & Lädérach,,,1,,Spitalgasse,30,1,Notare.,"qwen3.8-27b, Bild 2x",high,,"Läderach, C., i. Fa. Küpfer & Lädérach, Spitalgasse 30 670",Bern,dehyphen;korr_wort_bild
 1914-berufe-612-019,1914,612,berufe,19,19,person,,0,Lanz,,,,Jakob,,,,,,,1,,Brunngasse,56,1,Notare.,"qwen3.8-27b, Bild 2x",high,,"Lanz, Jakob, Brunngasse 56 930",Bern,korr_strasse
 1914-berufe-612-020,1914,612,berufe,20,20,person,,0,Lehner,,,,F,,,,Amtsschreiber,,,1,,,,,Notare.,"qwen3.8-27b, Bild 2x",high,,"Lehner, F., Amtsschreiber",Bern,
 1914-berufe-612-021,1914,612,berufe,21,21,person,,0,Leuenberger,,,,Herm,,,,Bureau Borle,,,1,,Neuengasse,32,1,Notare.,"qwen3.8-27b, Bild 2x",high,,"Leuenberger, Herm. (Bureau Borle), Neuengasse 32 551",Bern,korr_strasse
@@ -6090,8 +6090,8 @@ Aufträge bei ☎ Lauterburg & Cie., Marktgasse 46 1710",Bern,
 1914-berufe-636-065,1914,636,berufe,65,65,person,,0,Kropf,,,,Mathilde,,,,,,,1,,Mittelstrasse,30,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Kropf, Mathilde, Mittelstrasse 30",Bern,heading_carried
 1914-berufe-636-066,1914,636,berufe,66,66,person,,0,Küng,,,,Rosa,,,,,,,1,,Brunnmattstrasse,21,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Küng, Rosa, Brunnmattstrasse 21",Bern,heading_carried
 1914-berufe-636-067,1914,636,berufe,67,67,person,,0,Kunz,,Vetter,,Hermine,,,,,,,1,,Brunngasse,62,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Kunz-Vetter, Hermine, Brunngasse 62",Bern,heading_carried;korr_strasse
-1914-berufe-636-068,1914,636,berufe,68,68,person,,0,Küpper,,,,Berta,,,,,,,1,,Predigergasse,4,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Küpper, Berta, Predigergasse 4",Bern,heading_carried
-1914-berufe-636-069,1914,636,berufe,69,69,person,,0,Küpper,,,,O. L. B,,,,,,,1,,Predigergasse,4,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Küpper, O. L. B., Predigergasse 4",Bern,heading_carried
+1914-berufe-636-068,1914,636,berufe,68,68,person,,0,Küpfer,,,,Berta,,,,,,,1,,Predigergasse,4,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Küpfer, Berta, Predigergasse 4",Bern,heading_carried;korr_wort_bild
+1914-berufe-636-069,1914,636,berufe,69,69,person,,0,Küpfer,,,,O. L. B,,,,,,,1,,Predigergasse,4,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Küpfer, O. L. B., Predigergasse 4",Bern,heading_carried;korr_wort_bild
 1914-berufe-636-070,1914,636,berufe,70,70,person,,0,Kurth,,,,Dina E,,,,,,,1,,Mittelstrasse,24,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Kurth, Dina E., Mittelstrasse 24",Bern,heading_carried
 1914-berufe-636-071,1914,636,berufe,71,71,person,,0,Langhard,,,,El,,,,,,,1,,Cäcilienstrasse,31,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Langhard, El., Cäcilienstrasse 31",Bern,heading_carried;korr_strasse
 1914-berufe-636-072,1914,636,berufe,72,72,person,,0,Lanz,,,,El,,,,,,,1,,Bantigerstrasse,10,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Lanz, El., Schossh., Bantigerstrasse 10",Bern,heading_carried

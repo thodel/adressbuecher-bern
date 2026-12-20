@@ -15,8 +15,8 @@ band,jahr,gruppe,zaehler,zaehler_was,nenner,nenner_art,nenner_herleitung,quote_p
 1883–84,1883,2. Sektor,2966,Personen nach erster Berufsangabe,9275,geschätzt,geschätzte Erwerbstätige mal Anteil des 2. Sektors 1910,32.0,Nenner mit der Struktur von 1910
 1883–84,1883,3. Sektor,3502,Personen nach erster Berufsangabe,9286,geschätzt,geschätzte Erwerbstätige mal Anteil des 3. Sektors 1910,37.7,Nenner mit der Struktur von 1910
 1883–84,1883,Berufsregister: Einheiten,3852,verschiedene Namen mit Adresse im Berufsregister,6151,geschätzt,"Bevölkerung mal Anteil der Selbständigen, zwischen 1856 und 1930 interpoliert",62.6,eine Einheit kann in mehreren Rubriken stehen
-1883–84,1883,Berufsregister: im Einwohnerverzeichnis wiedergefunden,3583,gleicher Name mit gleicher Adresse oder gleichem ersten Buchstaben des Vornamens,4222,direkt,Einträge im Berufsregister ohne Verweise,84.9,grosszügig: häufige Namen treffen auch Fremde
-1883–84,1883,Berufsregister: mit gleicher Adresse wiedergefunden,1825,"gleicher Name, gleiche Strasse und Hausnummer",4222,direkt,Einträge im Berufsregister ohne Verweise,43.2,streng: Geschäfts- und Wohnadresse weichen oft ab
+1883–84,1883,Berufsregister: im Einwohnerverzeichnis wiedergefunden,3585,gleicher Name mit gleicher Adresse oder gleichem ersten Buchstaben des Vornamens,4222,direkt,Einträge im Berufsregister ohne Verweise,84.9,grosszügig: häufige Namen treffen auch Fremde
+1883–84,1883,Berufsregister: mit gleicher Adresse wiedergefunden,1827,"gleicher Name, gleiche Strasse und Hausnummer",4222,direkt,Einträge im Berufsregister ohne Verweise,43.3,streng: Geschäfts- und Wohnadresse weichen oft ab
 1883–84,1883,Ärzte (Beruf nennt «Arzt»),21,"erste Berufsangabe mit «Arzt», ohne Zahn- und Tierärzte",82,interpoliert,"Zahl der Ärzte 1856 und 1910, linear",25.8,
 1883–84,1883,Ärzte (dazu Titel «Dr. med.»),51,"wie oben, dazu alle mit «med.» im Titel",82,interpoliert,"Zahl der Ärzte 1856 und 1910, linear",62.6,"mit Professoren, Beamten und Assistenten"
 1883–84,1883,"Ärzte (dazu Titel «Dr. med.», gegen Ärztedichte)",51,wie oben,69,geschätzt,"Bevölkerung mal Ärztedichte, zwischen 1856 und 1910 interpoliert",73.5,
@@ -42,11 +42,11 @@ band,jahr,gruppe,zaehler,zaehler_was,nenner,nenner_art,nenner_herleitung,quote_p
 1900,1900,Personen mit Erwerb,12342,Berufsangabe in Sektor 1–3 oder unbestimmt,26816,geschätzt,"Bevölkerung 1900 mal Erwerbsquote, zwischen 1856 und 1910 interpoliert (41.8 %)",46.0,
 1900,1900,Frauen mit Erwerb,1905,erkannte Frauen mit Berufsangabe,8147,geschätzt,geschätzte Erwerbstätige mal Frauenanteil der Erwerbstätigen 1910,23.4,Untergrenze
 1900,1900,1. Sektor,221,Personen nach erster Berufsangabe,514,geschätzt,geschätzte Erwerbstätige mal Anteil des 1. Sektors 1910,43.0,Nenner mit der Struktur von 1910
-1900,1900,2. Sektor,5156,Personen nach erster Berufsangabe,13143,geschätzt,geschätzte Erwerbstätige mal Anteil des 2. Sektors 1910,39.2,Nenner mit der Struktur von 1910
+1900,1900,2. Sektor,5157,Personen nach erster Berufsangabe,13143,geschätzt,geschätzte Erwerbstätige mal Anteil des 2. Sektors 1910,39.2,Nenner mit der Struktur von 1910
 1900,1900,3. Sektor,6681,Personen nach erster Berufsangabe,13158,geschätzt,geschätzte Erwerbstätige mal Anteil des 3. Sektors 1910,50.8,Nenner mit der Struktur von 1910
 1900,1900,Berufsregister: Einheiten,6182,verschiedene Namen mit Adresse im Berufsregister,8068,geschätzt,"Bevölkerung mal Anteil der Selbständigen, zwischen 1856 und 1930 interpoliert",76.6,eine Einheit kann in mehreren Rubriken stehen
-1900,1900,Berufsregister: im Einwohnerverzeichnis wiedergefunden,6312,gleicher Name mit gleicher Adresse oder gleichem ersten Buchstaben des Vornamens,7087,direkt,Einträge im Berufsregister ohne Verweise,89.1,grosszügig: häufige Namen treffen auch Fremde
-1900,1900,Berufsregister: mit gleicher Adresse wiedergefunden,2868,"gleicher Name, gleiche Strasse und Hausnummer",7087,direkt,Einträge im Berufsregister ohne Verweise,40.5,streng: Geschäfts- und Wohnadresse weichen oft ab
+1900,1900,Berufsregister: im Einwohnerverzeichnis wiedergefunden,6319,gleicher Name mit gleicher Adresse oder gleichem ersten Buchstaben des Vornamens,7087,direkt,Einträge im Berufsregister ohne Verweise,89.2,grosszügig: häufige Namen treffen auch Fremde
+1900,1900,Berufsregister: mit gleicher Adresse wiedergefunden,2869,"gleicher Name, gleiche Strasse und Hausnummer",7087,direkt,Einträge im Berufsregister ohne Verweise,40.5,streng: Geschäfts- und Wohnadresse weichen oft ab
 1900,1900,Ärzte (Beruf nennt «Arzt»),83,"erste Berufsangabe mit «Arzt», ohne Zahn- und Tierärzte",103,interpoliert,"Zahl der Ärzte 1856 und 1910, linear",80.4,
 1900,1900,Ärzte (dazu Titel «Dr. med.»),121,"wie oben, dazu alle mit «med.» im Titel",103,interpoliert,"Zahl der Ärzte 1856 und 1910, linear",117.2,"mit Professoren, Beamten und Assistenten"
 1900,1900,"Ärzte (dazu Titel «Dr. med.», gegen Ärztedichte)",121,wie oben,92,geschätzt,"Bevölkerung mal Ärztedichte, zwischen 1856 und 1910 interpoliert",131.4,

@@ -659,7 +659,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1891-berufe-304-057,1891,304,berufe,57,57,person,,0,Züllig,,Wissler,,Pauline,,,,,,,1,,Kirchgasse,22,,Bürstenmacher und -Händler.,"qwen3.8-27b, Bild 2x",medium,,"Züllig-Wissler, Pauline, Kirchgasse 22",Bern,surname_split
 1891-berufe-304-058,1891,304,berufe,58,58,person,,0,Zumstein,,,,Jak,,,,,,,1,,Seidenweg,21,,Bürstenmacher und -Händler.,"qwen3.8-27b, Bild 2x",high,,"Zumstein, Jak., Längg., Seidenweg 21",Bern,
 1891-berufe-304-059,1891,304,berufe,59,59,person,,0,Balz,,,,,,Frau,,,,,1,,Gerberg,3,,Calandriererinnen.,"qwen3.8-27b, Bild 2x",high,,"Balz, Frau, Matte, Gerberg. 3",Bern,
-1891-berufe-304-060,1891,304,berufe,60,60,person,,0,Böhlen,,Küpper,,El,,,,,,,1,,Hirschengraben,20,,Calandriererinnen.,"qwen3.8-27b, Bild 2x",medium,,"Böhlen-Küpper, El., Hirschengraben 20",Bern,surname_split
+1891-berufe-304-060,1891,304,berufe,60,60,person,,0,Böhlen,,Küpfer,,El,,,,,,,1,,Hirschengraben,20,,Calandriererinnen.,"qwen3.8-27b, Bild 2x",medium,,"Böhlen-Küpfer, El., Hirschengraben 20",Bern,surname_split;korr_wort_bild
 1891-berufe-304-061,1891,304,berufe,61,61,person,,0,Freiburghaus,,,,,,Frau,,,,,1,,Metzgergasse,4,,Calandriererinnen.,"qwen3.8-27b, Bild 2x",high,,"Freiburghaus, Frau, Metzgergasse 4",Bern,korr_leerzeichen
 1891-berufe-304-062,1891,304,berufe,62,62,person,,0,Gerber,,,,El,,Wwe.,,,,,1,,Mattenenge,6,,Calandriererinnen.,"qwen3.8-27b, Bild 2x",high,,"Gerber, El., Wwe., Mattenenge 6",Bern,
 1891-berufe-304-063,1891,304,berufe,63,63,person,,0,Gerber,,,,Ros,,Wwe.,,,,,1,,Aarbergergasse,55,,Calandriererinnen.,"qwen3.8-27b, Bild 2x",high,,"Gerber, Ros., Wwe., Aarbergergasse 55",Bern,korr_strasse
@@ -1490,7 +1490,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1891-berufe-316-050,1891,316,berufe,50,50,person,,0,Beyeler,,,,N,,,,,,,1,,"Mattenh., Brunnhofw",27 a,,Gypser und Maler,"qwen3.8-27b, Bild 2x",high,,"Beyeler, N., Mattenh., Brunnhofw. 27 a",Bern,
 1891-berufe-316-051,1891,316,berufe,51,51,person,,0,Bieri,,,,Gottlieb,,,,,,,1,,Waisenhausplatz,16,,Gypser und Maler,"qwen3.8-27b, Bild 2x",high,,"Bieri, Gottlieb, Waisenhausplatz 16",Bern,
 1891-berufe-316-052,1891,316,berufe,52,52,person,,0,Bieri,,,,P,,,,,,,1,,Holligenstrasse,30 a,,Gypser und Maler,"qwen3.8-27b, Bild 2x",high,,"Bieri, P., Holligenstrasse 30 a",Bern,
-1891-berufe-316-053,1891,316,berufe,53,53,person,,0,Bilgeri,,,,Hans,,,,,,,1,,Schwarzhornstrasse,27,,Gypser und Maler,"qwen3.8-27b, Bild 2x",high,,"Bilgeri, Hans, Schwarzhornstrasse 27",Bern,
+1891-berufe-316-053,1891,316,berufe,53,53,person,,0,Bilgeri,,,,Hans,,,,,,,1,,Schwarzthorstrasse,27,,Gypser und Maler,"qwen3.8-27b, Bild 2x",high,,"Bilgeri, Hans, Schwarzthorstrasse 27",Bern,korr_wort_bild
 1891-berufe-316-054,1891,316,berufe,54,54,person,,0,Brechthühler,,,,J,,,,,,,1,,Aarbergerg,11,,Gypser und Maler,"qwen3.8-27b, Bild 2x",high,,"Brechthühler, J., Aarbergerg. 11",Bern,korr_strasse
 1891-berufe-316-055,1891,316,berufe,55,55,person,,0,Brogli,,,,F,,,,,,,1,,Herrengasse,18,,Gypser und Maler,"qwen3.8-27b, Bild 2x",high,,"Brogli, F., Herrengasse 18",Bern,
 1891-berufe-316-056,1891,316,berufe,56,56,person,,0,Bürki,,,,G,,,,,,,1,,"Matte, Badgasse",27,,Gypser und Maler,"qwen3.8-27b, Bild 2x",high,,"Bürki, G., Matte, Badgasse 27",Bern,
@@ -1793,7 +1793,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1891-berufe-320-045,1891,320,berufe,45,45,person,,0,Hachen,,Siegenthaler,,C,,,,"Hutmacher, Huthändler u. Hutriester",,,1,,äuss. Bollw,17,,"Hutmacher, Huthändler u. Hutriester.","qwen3.8-27b, Bild 2x",medium,,"Hachen-Siegenthaler, C., äuss. Bollw. 17",Bern,street_rare;korr_rubrik
 1891-berufe-320-046,1891,320,berufe,46,46,person,,0,Hofer,,,,J,,,,"Hutmacher, Huthändler u. Hutriester",,,1,,Altenbergstr,54,,"Hutmacher, Huthändler u. Hutriester.","qwen3.8-27b, Bild 2x",high,,"Hofer, J., Altenbergstr. 54",Bern,korr_rubrik
 1891-berufe-320-047,1891,320,berufe,47,47,person,,0,Iseli,,,,Andr,,,,"Hutmacher, Huthändler u. Hutriester",,,1,,Quartierhof,8,,"Hutmacher, Huthändler u. Hutriester.","qwen3.8-27b, Bild 2x",high,,"Iseli, Andr., Lorr., Quartierhof 8",Bern,korr_rubrik
-1891-berufe-320-048,1891,320,berufe,48,48,person,,0,Küpper,,,,Karl,,,,"Hutmacher, Huthändler u. Hutriester",,,1,,Marktgasse,63,,"Hutmacher, Huthändler u. Hutriester.","qwen3.8-27b, Bild 2x",high,,"Küpper, Karl, Marktgasse 63",Bern,korr_rubrik
+1891-berufe-320-048,1891,320,berufe,48,48,person,,0,Küpfer,,,,Karl,,,,"Hutmacher, Huthändler u. Hutriester",,,1,,Marktgasse,63,,"Hutmacher, Huthändler u. Hutriester.","qwen3.8-27b, Bild 2x",high,,"Küpfer, Karl, Marktgasse 63",Bern,korr_rubrik;korr_wort_bild
 1891-berufe-320-049,1891,320,berufe,49,49,person,,0,Ledermann,,,,Rud,,,,"Hutmacher, Huthändler u. Hutriester",,,1,,Gerechtigkeitsg,70,,"Hutmacher, Huthändler u. Hutriester.","qwen3.8-27b, Bild 2x",high,,"Ledermann, Rud., Gerechtigkeitsg. 70",Bern,korr_rubrik
 1891-berufe-320-050,1891,320,berufe,50,50,person,,0,Lehmann,,,,Chr,,,,"Hutmacher, Huthändler u. Hutriester",,,1,,Metzgergasse,60,,"Hutmacher, Huthändler u. Hutriester.","qwen3.8-27b, Bild 2x",high,,"Lehmann, Chr., Metzgergasse 60",Bern,korr_rubrik
 1891-berufe-320-051,1891,320,berufe,51,51,person,,0,Mäder,,,,Rudolf,,,,"Hutmacher, Huthändler u. Hutriester",,,1,,Spitalg,5,,"Hutmacher, Huthändler u. Hutriester.","qwen3.8-27b, Bild 2x",high,,"Mäder, Rudolf, Spitalg. 5",Bern,korr_rubrik
@@ -2014,7 +2014,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1891-berufe-323-045,1891,323,berufe,45,45,firma,,0,Fischli & Cie.,,,,,,,,Bazar parisien,,,1,,Bärenpl,4,,Kinderwagen.,"qwen3.8-27b, Bild 2x",high,,"Fischli & Cie. (Bazar parisien), Bärenpl. 4",Bern,
 1891-berufe-323-046,1891,323,berufe,46,46,person,,0,Forster,,,,F,,,,,,,1,,Neuengasse,18,,Kinderwagen.,"qwen3.8-27b, Bild 2x",high,,"Forster, F., Neuengasse 18",Bern,korr_strasse
 1891-berufe-323-047,1891,323,berufe,47,47,person,,0,Gräber,,,,K. L,,,,,,,1,,Kramg,56,,Kinderwagen.,"qwen3.8-27b, Bild 2x",high,,"Gräber, K. L., Kramg. 56",Bern,
-1891-berufe-323-048,1891,323,berufe,48,48,person,,0,Pfästerer,,,,G,,,,Sattler,,,1,,Speicherg,13,,Kinderwagen.,"qwen3.8-27b, Bild 2x",high,,"Pfästerer, G., Sattler, Speicherg. 13",Bern,
+1891-berufe-323-048,1891,323,berufe,48,48,person,,0,Pflästerer,,,,G,,,,Sattler,,,1,,Speicherg,13,,Kinderwagen.,"qwen3.8-27b, Bild 2x",high,,"Pflästerer, G., Sattler, Speicherg. 13",Bern,korr_wort_bild
 1891-berufe-323-049,1891,323,berufe,49,49,person,,0,Rüegsegger,,,,C. E,,,,Baz. bernois,,,1,,Marktgasse,13,,Kinderwagen.,"qwen3.8-27b, Bild 2x",high,,"Rüegsegger, C. E. (Baz. bernois), Marktgasse 13 u. Amthausgasse 8",Bern,korr_zwei_adressen
 1891-berufe-323-050,1891,323,berufe,50,50,person,,0,Sager,,,,J. J,,,,Sattler,,,1,,Spitalg,32,,Kinderwagen.,"qwen3.8-27b, Bild 2x",high,,"Sager, J. J., Sattler, Spitalg. 32",Bern,
 1891-berufe-323-051,1891,323,berufe,51,51,person,,0,Beetschen,,,,S,,,,,,,1,,Marktgasse,50,,Klavierhändler und -Vermiether.,"qwen3.8-27b, Bild 2x",high,,"Beetschen, S., Marktgasse 50",Bern,
@@ -2688,7 +2688,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1891-berufe-332-086,1891,332,berufe,86,86,person,,0,Krähenbühl,,,,Utr,,,,"Milch-, Anken- und Käsehändler",,,1,,"Längg., Conradw",7,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Krähenbühl, Utr., Längg., Conradw. 7",Bern,
 1891-berufe-332-087,1891,332,berufe,87,87,person,,0,Krebs,,,,Fried,,,,"Milch-, Anken- und Käsehändler",,,1,,Beundenweg,22,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Krebs, Fried., Beundenweg 22",Bern,
 1891-berufe-332-088,1891,332,berufe,88,88,person,,0,Krebs,,,,G,,,,"Milch-, Anken- und Käsehändler",,,1,,Schönauweg,6,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Krebs, G., Schönauweg 6",Bern,
-1891-berufe-332-089,1891,332,berufe,89,89,person,,0,Küpper,,Rolli,,El,,,,"Milch-, Anken- und Käsehändler",,,1,,Kramgasse,62,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Küpper-Rolli, El., Kramgasse 62",Bern,
+1891-berufe-332-089,1891,332,berufe,89,89,person,,0,Küpfer,,Rolli,,El,,,,"Milch-, Anken- und Käsehändler",,,1,,Kramgasse,62,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Küpfer-Rolli, El., Kramgasse 62",Bern,korr_wort_bild
 1891-berufe-332-090,1891,332,berufe,90,90,person,,0,Lanz,,,,G,,,,"Milch-, Anken- und Käsehändler",,,1,,"Weissenbühl, Seftigenstr",69,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Lanz, G., Weissenbühl, Seftigenstr. 69",Bern,
 1891-berufe-332-091,1891,332,berufe,91,91,person,,0,Leibundgut,,,,,,Frau,,"Milch-, Anken- und Käsehändler",,,1,,Kramgasse,82,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Leibundgut, Frau, Kramgasse 82",Bern,
 1891-berufe-332-092,1891,332,berufe,92,92,person,,0,Liechti,,,,,,Frau,,"Milch-, Anken- und Käsehändler",,,1,,"Längg., Muesmattstr",43,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Liechti, Frau, Längg., Muesmattstr. 43",Bern,
@@ -3301,7 +3301,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1891-berufe-341-047,1891,341,berufe,47,47,person,,0,Moser,,,,Joh,,,,Sägenfeiler,,,1,,Kl. Muristalden,3,,Sägenfeiler,"qwen3.8-27b, Bild 2x",high,,"Moser, Joh., Kl. Muristalden 3",Bern,
 1891-berufe-341-048,1891,341,berufe,48,48,person,,0,Schober,,,,Chr,,,,Sägenfeiler,,,1,,Aarbergergasse,38,,Sägenfeiler,"qwen3.8-27b, Bild 2x",high,,"Schober, Chr., Aarbergergasse 38",Bern,korr_strasse
 1891-berufe-341-049,1891,341,berufe,49,49,firma,,0,Bischhausen,,,,Gebr,,,,Sägewerke,,,1,,Wasserwerksgasse,17 u. 22,,Sägewerke,"qwen3.8-27b, Bild 2x",high,,"Bischhausen, Gebr., Matte, Wasserwerksgasse 17 u. 22 u. Mühlenplatz 5",Bern,
-1891-berufe-341-050,1891,341,berufe,50,50,person,,0,Blau,,,,A,,,,Sägewerke,,,1,,Könizstr,18,1,Sägewerke,"qwen3.8-27b, Bild 2x",high,,"☎ Blau, A., Könizstr. 18 (Schwarzhorn)",Bern,telefonzeichen
+1891-berufe-341-050,1891,341,berufe,50,50,person,,0,Blau,,,,A,,,,Sägewerke,,,1,,Könizstr,18,1,Sägewerke,"qwen3.8-27b, Bild 2x",high,,"☎ Blau, A., Könizstr. 18 (Schwarzthor)",Bern,telefonzeichen;korr_wort_bild
 1891-berufe-341-051,1891,341,berufe,51,51,person,,0,Moser,,,,Ph,,,,Sägewerke,,,1,,Dalmaziweg,80,,Sägewerke,"qwen3.8-27b, Bild 2x",high,,"Moser, Ph., Dalmaziweg 80",Bern,
 1891-berufe-341-052,1891,341,berufe,52,52,person,,0,Schmid,,,,"Rudolf, Sohn",,,,Sägewerke,,,1,,Gerbergasse,30,,Sägewerke,"qwen3.8-27b, Bild 2x",high,,"Schmid, Rudolf, Sohn, Matte, Gerbergasse 30",Bern,
 1891-berufe-341-053,1891,341,berufe,53,53,person,,0,Wetli,,,,M,,,,Sägewerke,,,1,,Gerbergasse,23,1,Sägewerke,"qwen3.8-27b, Bild 2x",high,,"☎ Wetli, M., Matte, Gerbergasse 23",Bern,telefonzeichen

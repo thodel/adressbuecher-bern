@@ -364,7 +364,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1899-berufe-366-024,1899,366,berufe,24,24,person,,0,Leder,,,,Fr,,,,,,,1,,Reichenbachstrasse,5,,Baumeister u. Bauunternehmer.,"qwen3.8-27b, Bild 2x",high,,"Leder, Fr., Reichenbachstrasse 5",Bern,
 1899-berufe-366-025,1899,366,berufe,25,25,firma,,0,Lindenmann & Chiesa,,,,,,,,Kamin- u. Ofenbau,,,1,,Kramgasse,47,,Baumeister u. Bauunternehmer.,"qwen3.8-27b, Bild 2x",high,,"Lindenmann & Chiesa (Kamin- u. Ofenbau), Kramgasse 47",Bern,
 1899-berufe-366-026,1899,366,berufe,26,26,person,,0,Marbach,,,,Fr,,,,,,,1,,"Breitenr., Jägerweg",16,,Baumeister u. Bauunternehmer.,"qwen3.8-27b, Bild 2x",high,,"Marbach, Fr., Breitenr., Jägerweg 16",Bern,
-1899-berufe-366-027,1899,366,berufe,27,27,person,,0,Müller,,,,J. J,,,,,,,1,,"Mattenhof, Schwarzhornstrasse",96,,Baumeister u. Bauunternehmer.,"qwen3.8-27b, Bild 2x",high,,"Müller, J. J., Mattenhof, Schwarzhornstrasse 96",Bern,
+1899-berufe-366-027,1899,366,berufe,27,27,person,,0,Müller,,,,J. J,,,,,,,1,,"Mattenhof, Schwarzthorstrasse",96,,Baumeister u. Bauunternehmer.,"qwen3.8-27b, Bild 2x",high,,"Müller, J. J., Mattenhof, Schwarzthorstrasse 96",Bern,korr_wort_bild
 1899-berufe-366-028,1899,366,berufe,28,28,person,,0,Notaris,,,,A,,,,,,,1,,"Kirchenfeld, Helvetiastr",7,,Baumeister u. Bauunternehmer.,"qwen3.8-27b, Bild 2x",high,,"Notaris, A., Kirchenfeld, Helvetiastr. 7",Bern,
 1899-berufe-366-029,1899,366,berufe,29,29,person,,0,Perello,,Brügger,,A,,,,,,,1,,Kramgasse,75,,Baumeister u. Bauunternehmer.,"qwen3.8-27b, Bild 2x",high,,"Perello-Brügger, A., Kramgasse 75",Bern,
 1899-berufe-366-030,1899,366,berufe,30,30,person,,0,Pfeifer,,,,"H. F., Sohn",,,,,,,1,,"Kirchenf., Ringstr",3,,Baumeister u. Bauunternehmer.,"qwen3.8-27b, Bild 2x",high,,"Pfeifer, H. F., Sohn, Kirchenf., Ringstr. 3",Bern,
@@ -1019,7 +1019,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1899-berufe-375-086,1899,375,berufe,86,86,firma,,0,Bommer,,,,,,,,,,,1,,Spitalgasse,27,,e) Von Militär-Uniformierungs- und Ausrüstungseffekten.,"qwen3.8-27b, Bild 2x",high,,"Bommer, Rabus & Cie., Spitalgasse 27",Bern,
 1899-berufe-375-087,1899,375,berufe,87,87,person,,0,Burkhalter,,,,Jak,,,,,,,1,,Schauplatzgasse,30,,e) Von Militär-Uniformierungs- und Ausrüstungseffekten.,"qwen3.8-27b, Bild 2x",high,,"Burkhalter, Jak., Schauplatzgasse 30",Bern,
 1899-berufe-375-088,1899,375,berufe,88,88,person,,0,Dasen,,,,Chs,,,,,,,1,,Zeughausgasse,5,,e) Von Militär-Uniformierungs- und Ausrüstungseffekten.,"qwen3.8-27b, Bild 2x",high,,"Dasen, Chs., Zeughausgasse 5",Bern,
-1899-berufe-375-089,1899,375,berufe,89,89,person,,0,Küpper,,,,Ed,,,,,,,1,,Marktg,23,,e) Von Militär-Uniformierungs- und Ausrüstungseffekten.,"qwen3.8-27b, Bild 2x",high,,"Küpper, Ed., Marktg. 23",Bern,
+1899-berufe-375-089,1899,375,berufe,89,89,person,,0,Küpfer,,,,Ed,,,,,,,1,,Marktg,23,,e) Von Militär-Uniformierungs- und Ausrüstungseffekten.,"qwen3.8-27b, Bild 2x",high,,"Küpfer, Ed., Marktg. 23",Bern,korr_wort_bild
 1899-berufe-375-090,1899,375,berufe,90,90,person,,0,Læmlé,,,,M,,,,,,,1,,Christoffelgasse,3,,e) Von Militär-Uniformierungs- und Ausrüstungseffekten.,"qwen3.8-27b, Bild 2x",high,,"Læmlé, M., Christoffelgasse 3",Bern,
 1899-berufe-375-091,1899,375,berufe,91,91,firma,,0,Lang,,,,,,,,,,,1,,Bärenplatz,2,,e) Von Militär-Uniformierungs- und Ausrüstungseffekten.,"qwen3.8-27b, Bild 2x",high,,"Lang & Schneider, Bärenplatz 2, I.",Bern,
 1899-berufe-375-092,1899,375,berufe,92,92,person,,0,Mäder,,,,Rud,,,,,,,1,,Spitalgasse,5,,e) Von Militär-Uniformierungs- und Ausrüstungseffekten.,"qwen3.8-27b, Bild 2x",high,,"Mäder, Rud., Spitalgasse 5",Bern,
@@ -1027,7 +1027,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1899-berufe-376-001,1899,376,berufe,1,1,person,,0,Schärer,,,,J. G. E,,sen.,,Uniformknöpfe,,,1,,"Stadtbach, Terrassenweg",18,,e) Von Militär-Uniformierungs- und Ausrüstungseffekten.,"qwen3.8-27b, Bild 2x",high,,"Schärer, J. G. E., sen. (Uniformknöpfe), Stadtbach, Terrassenweg 18 (siehe Inseratenteil, pag. 19)",Bern,heading_carried
 1899-berufe-376-002,1899,376,berufe,2,2,person,,0,Scheidegger,,,,E,,,,,,,1,,Amthausgasse,26,,e) Von Militär-Uniformierungs- und Ausrüstungseffekten.,"qwen3.8-27b, Bild 2x",high,,"Scheidegger, E., Amthausgasse 26 (siehe Inseratenteil, pag. 19)",Bern,heading_carried
 1899-berufe-376-003,1899,376,berufe,3,3,firma,,0,"Speyer, Behm & Cie.",,,,,,,,Uniformenfabrik,Schweiz.,,1,,Bubenbergplatz,11,,e) Von Militär-Uniformierungs- und Ausrüstungseffekten.,"qwen3.8-27b, Bild 2x",high,,"Speyer, Behm & Cie., Bubenbergl. 10 Uniformenfabrik, Schweiz., Bubenbergplatz 11",Bern,heading_carried
-1899-berufe-376-004,1899,376,berufe,4,4,person,,0,Küpper,,,,Ed,,,,,,,1,,Marktgasse,23,,f) Von Feuerwehr-Requisiten.,"qwen3.8-27b, Bild 2x",high,,"Küpper, Ed., Marktgasse 23",Bern,
+1899-berufe-376-004,1899,376,berufe,4,4,person,,0,Küpfer,,,,Ed,,,,,,,1,,Marktgasse,23,,f) Von Feuerwehr-Requisiten.,"qwen3.8-27b, Bild 2x",high,,"Küpfer, Ed., Marktgasse 23",Bern,korr_wort_bild
 1899-berufe-376-005,1899,376,berufe,5,5,person,,0,Mäder,,,,R,,,,,,,1,,Spitalgasse,5,,f) Von Feuerwehr-Requisiten.,"qwen3.8-27b, Bild 2x",high,,"Mäder, R., Spitalgasse 5",Bern,
 1899-berufe-376-006,1899,376,berufe,6,6,firma,,0,"Speyer, Behm & Cie.",,,,,,,,Uniformenfabrik,Schweiz.,,1,,Bubenbergplatz,11,,f) Von Feuerwehr-Requisiten.,"qwen3.8-27b, Bild 2x",high,,"Speyer, Behm & Cie., Bubenbergl. 10 Uniformenfabrik, Schweiz., Bubenbergplatz 11",Bern,
 1899-berufe-376-007,1899,376,berufe,7,7,person,,0,Au Bon Marché,,,,,,,,,,,1,,Marktgasse,52,,Corsetmacher u. -Verkäufer.,"qwen3.8-27b, Bild 2x",high,,"Au Bon Marché (A. Lauterburg), Marktgasse 52",Bern,
@@ -1171,7 +1171,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1899-berufe-378-030,1899,378,berufe,30,30,firma,,0,Messerli & Moser,,,,,,,,,,,1,,"Lorr., Jurastr",6,,Elektrotechniker.,"qwen3.8-27b, Bild 2x",high,,"Messerli & Moser, Lorr., Jurastr. 6",Bern,
 1899-berufe-378-031,1899,378,berufe,31,31,person,,0,Schärer,,,,K,,,,,,,1,,"Lgg., Zähringerstr",36 a,,Elektrotechniker.,"qwen3.8-27b, Bild 2x",high,,"Schärer, K., Lgg., Zähringerstr. 36 a",Bern,
 1899-berufe-378-032,1899,378,berufe,32,32,person,,0,Spycher,,,,Rob,,,,Monteur,,,1,,Weissensteinstrasse,47,,Elektrotechniker.,"qwen3.8-27b, Bild 2x",high,,"Spycher, Rob., Monteur, Weissensteinstrasse 47 (siehe Inseratenteil, pag. 71)",Bern,
-1899-berufe-378-033,1899,378,berufe,33,33,person,,0,Telegr.-Werkstätte,,,,,,,,,,,1,,"Mattenh., Schwarzhornstr",50,,Elektrotechniker.,"qwen3.8-27b, Bild 2x",high,,"Telegr.-Werkstätte, Mattenh., Schwarzhornstr. 50",Bern,
+1899-berufe-378-033,1899,378,berufe,33,33,person,,0,Telegr.-Werkstätte,,,,,,,,,,,1,,"Mattenh., Schwarzthorstr",50,,Elektrotechniker.,"qwen3.8-27b, Bild 2x",high,,"Telegr.-Werkstätte, Mattenh., Schwarzthorstr. 50",Bern,korr_wort_bild
 1899-berufe-378-034,1899,378,berufe,34,34,person,,0,Wenger,,,,Gottl,,,,,,,1,,Münzrain,10,,Elektrotechniker.,"qwen3.8-27b, Bild 2x",high,,"Wenger, Gottl., Münzrain 10 (alte Telegraphenwerkstätte)",Bern,
 1899-berufe-378-035,1899,378,berufe,35,35,person,,0,Bernheim,,Vögeli,,E,,,,,,,1,,"Kirchenf., Bubenbergstrasse",2,,Elektrotechnische Artikel.,"qwen3.8-27b, Bild 2x",high,,"Bernheim-Vögeli, E., Kirchenf., Bubenbergstrasse 2",Bern,korr_leerzeichen
 1899-berufe-378-036,1899,378,berufe,36,36,person,,0,Lommel,,,,E. St,,,,,,,1,,"Stadtbach, Pavillonw",10,,Elektrotechnische Artikel.,"qwen3.8-27b, Bild 2x",high,,"Lommel, E. St., Stadtbach, Pavillonw. 10 (siehe Inseratenteil, pag. 54)",Bern,
@@ -1411,7 +1411,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1899-berufe-382-065,1899,382,berufe,65,65,person,,0,Bär,,,,Bernh,,,,,,,1,,Christoffelgasse,6,,Getreidehändler.,"qwen3.8-27b, Bild 2x",high,,"Bär, Bernh., Christoffelgasse 6",Bern,
 1899-berufe-382-066,1899,382,berufe,66,66,person,,0,Howald,,,,Fr,,,,,,,1,,Zeughausg,5,,Getreidehändler.,"qwen3.8-27b, Bild 2x",high,,"Howald, Fr., Zeughausg. 5",Bern,
 1899-berufe-382-067,1899,382,berufe,67,67,person,,0,Krebs,,Streit,,Jakob,,,,,,,1,,Waldweg,2,,Getreidehändler.,"qwen3.8-27b, Bild 2x",high,,"Krebs-Streit, Jakob, Lorr., Waldweg 2",Bern,
-1899-berufe-382-068,1899,382,berufe,68,68,firma,,0,Lanz & Jost,,,,,,,,,,,1,,Schwarzhornstrasse,39,,Getreidehändler.,"qwen3.8-27b, Bild 2x",high,,"Lanz & Jost, Mattenhof, Schwarzhornstrasse 39",Bern,
+1899-berufe-382-068,1899,382,berufe,68,68,firma,,0,Lanz & Jost,,,,,,,,,,,1,,Schwarzthorstrasse,39,,Getreidehändler.,"qwen3.8-27b, Bild 2x",high,,"Lanz & Jost, Mattenhof, Schwarzthorstrasse 39",Bern,korr_wort_bild
 1899-berufe-382-069,1899,382,berufe,69,69,person,,0,Niederhäuser,,,,R,,,,,,,1,,Laubeckstr,60,,Getreidehändler.,"qwen3.8-27b, Bild 2x",high,,"Niederhäuser, R., Schossh., Laubeckstr. 60",Bern,
 1899-berufe-382-070,1899,382,berufe,70,70,person,,0,Rellstab,,,,M,,Wwe.,,,,,1,,Stadtbachstr,44,,Getreidehändler.,"qwen3.8-27b, Bild 2x",high,,"Rellstab, M., Wwe., Stadtbachstr. 44",Bern,
 1899-berufe-382-071,1899,382,berufe,71,71,firma,,0,Schoop,,,,J,,,,,,,1,,Gesellschaftsstr,7,,Getreidehändler.,"qwen3.8-27b, Bild 2x",high,,"Schoop, J., Längg., Gesellschaftsstr. 7",Bern,
@@ -1919,7 +1919,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1899-berufe-390-010,1899,390,berufe,10,10,person,,0,Gasser,,,,Joh,,,,,,,1,,Zähringerstr,27,,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"Gasser, Joh., Längg., Zähringerstr. 27",Bern,
 1899-berufe-390-011,1899,390,berufe,11,11,person,,0,Hirschburger,,,,Ph,,,,,,,1,,Bankgässchen,8,,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"Hirschburger, Ph., Bankgässchen 8",Bern,
 1899-berufe-390-012,1899,390,berufe,12,12,person,,0,Kressmann,,,,H. G. G,,,,,,,1,,Spitalgasse,55,,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"Kressmann, H. G. G., Spitalgasse 55",Bern,
-1899-berufe-390-013,1899,390,berufe,13,13,person,,0,Küpper,,,,Ed,,,,,,,1,,Marktgasse,23,,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"Küpper, Ed., Marktgasse 23 (siehe innere Einbanddecke, hinten.)",Bern,
+1899-berufe-390-013,1899,390,berufe,13,13,person,,0,Küpfer,,,,Ed,,,,,,,1,,Marktgasse,23,,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"Küpfer, Ed., Marktgasse 23 (siehe innere Einbanddecke, hinten.)",Bern,korr_wort_bild
 1899-berufe-390-014,1899,390,berufe,14,14,person,,0,Mäder,,,,Rud,,,,,,,1,,Spitalgasse,5,,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"Mäder, Rud., Spitalgasse 5",Bern,
 1899-berufe-390-015,1899,390,berufe,15,15,person,,0,Merkel,,,,R,,,,,,,1,,Mittelstrasse,13,,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"Merkel, R., Länggasse, Mittelstrasse 13",Bern,
 1899-berufe-390-016,1899,390,berufe,16,16,person,,0,Regli,,,,J,,,,,,,1,,Christoffelgasse,4,,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"Regli, J., Christoffelgasse 4",Bern,
@@ -1976,7 +1976,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1899-berufe-391-014,1899,391,berufe,14,14,person,,0,Gräber,,,,K. L,,,,Kinderwagen,,,1,,Kramg,56,,Kinderwagen.,"qwen3.8-27b, Bild 2x",high,,"Gräber, K. L., Kramg. 56",Bern,
 1899-berufe-391-015,1899,391,berufe,15,15,person,,0,Leuenberger,,,,Jak,,,,Kinderwagen,,,1,,Neuengasse,18,,Kinderwagen.,"qwen3.8-27b, Bild 2x",high,,"Leuenberger, Jak., Neuengasse 18",Bern,korr_strasse
 1899-berufe-391-016,1899,391,berufe,16,16,person,,0,Marbach,,,,L,,Frl.,,Kinderwagen,,,1,,Kramgasse,59,,Kinderwagen.,"qwen3.8-27b, Bild 2x",high,,"Marbach, L., Frl., Kramgasse 59",Bern,
-1899-berufe-391-017,1899,391,berufe,17,17,person,,0,Pfästerer,,,,G,,,,Sattler,,,1,,Speicherg,13,,Kinderwagen.,"qwen3.8-27b, Bild 2x",high,,"Pfästerer, G., Sattler, Speicherg. 13",Bern,
+1899-berufe-391-017,1899,391,berufe,17,17,person,,0,Pflästerer,,,,G,,,,Sattler,,,1,,Speicherg,13,,Kinderwagen.,"qwen3.8-27b, Bild 2x",high,,"Pflästerer, G., Sattler, Speicherg. 13",Bern,korr_wort_bild
 1899-berufe-391-018,1899,391,berufe,18,18,person,,0,Ris,,,,L,,,,Kinderwagen,,,1,,Schwanengasse,13,,Kinderwagen.,"qwen3.8-27b, Bild 2x",high,,"Ris, L. (Nachf. v J. Brosy), Schwanengasse 13",Bern,
 1899-berufe-391-019,1899,391,berufe,19,19,person,,0,Rüegseggers Witwe,,,,C. E,,Witwe,,Kinderwagen,,,1,,Marktg,13,,Kinderwagen.,"qwen3.8-27b, Bild 2x",high,,"Rüegseggers Witwe, C. E. (Bazar bernois), Marktg. 13 u. Amthausg. 8 (siehe Inseratenteil, pag. 28)",Bern,dehyphen;korr_zwei_adressen
 1899-berufe-391-020,1899,391,berufe,20,20,person,,0,Schärer,,,,Rahel,,,,Kinderwagen,,,1,,Amthausgasse,11,,Kinderwagen.,"qwen3.8-27b, Bild 2x",high,,"Schärer, Rahel, Amthausgasse 11",Bern,
@@ -2352,7 +2352,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1899-berufe-396-023,1899,396,berufe,23,23,person,,0,Baumgartner,,Wissler,,Chr,,,,,,,1,,"Mattenhof, Zieglerstr",33,,Kunstmaler.,"qwen3.8-27b, Bild 2x",high,,"Baumgartner-Wissler, Chr., Mattenhof, Zieglerstr. 33",Bern,
 1899-berufe-396-024,1899,396,berufe,24,24,person,,0,Benteli,,,,Wilh,,,,,,,1,,"Mattenh., Effingerstr",40,,Kunstmaler.,"qwen3.8-27b, Bild 2x",high,,"Benteli, Wilh., Mattenh., Effingerstr. 40",Bern,
 1899-berufe-396-025,1899,396,berufe,25,25,person,,0,Brändlin,,,,R,,,,Restaurateur von Oelgemälde,,,1,,Metzgergasse,4,,Kunstmaler.,"qwen3.8-27b, Bild 2x",high,,"Brändlin, R., Restaurateur von Oelgemälde, Metzgergasse 4",Bern,dehyphen
-1899-berufe-396-026,1899,396,berufe,26,26,person,,0,Dietzi,,,,H. L,,,,Portraits u. Landschaften,,,1,,Krang,15,,Kunstmaler.,"qwen3.8-27b, Bild 2x",high,,"Dietzi, H. L. (Portraits u. Landschaften), Krang. 15",Bern,
+1899-berufe-396-026,1899,396,berufe,26,26,person,,0,Dietzi,,,,H. L,,,,Portraits u. Landschaften,,,1,,Krang,15,,Kunstmaler.,"qwen3.8-27b, Bild 2x",high,,"Dietzi, H. L. (Portraits u. Landschaften), Kramg. 15",Bern,korr_wort_bild
 1899-berufe-396-027,1899,396,berufe,27,27,person,,0,Göschke,,,,O,,,,,,,1,,"Weissenb., Seftigenstr",32,,Kunstmaler.,"qwen3.8-27b, Bild 2x",high,,"Göschke, O., Weissenb., Seftigenstr. 32",Bern,
 1899-berufe-396-028,1899,396,berufe,28,28,person,,0,Haberer,,,,O,,,,,,,1,,Sulgenauweg,31,,Kunstmaler.,"qwen3.8-27b, Bild 2x",high,,"Haberer, O., Sulgenauweg 31",Bern,
 1899-berufe-396-029,1899,396,berufe,29,29,person,,0,Haug,,,,A,,,,,,,1,,Länggassstrasse,15,,Kunstmaler.,"qwen3.8-27b, Bild 2x",high,,"Haug, A., Länggassstrasse 15",Bern,
@@ -2482,7 +2482,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1899-berufe-398-060,1899,398,berufe,60,60,person,,0,Mory,,,,A,,,,,,,1,,Amthausgasse,15,,Lohnkutscher.,"qwen3.8-27b, Bild 2x",high,,"Mory, A., Amthausgasse 15",Bern,
 1899-berufe-398-061,1899,398,berufe,61,61,person,,0,Rohrbach,,,,Hans,,,,,,,1,,Junkerngasse,26,,Lohnkutscher.,"qwen3.8-27b, Bild 2x",high,,"Rohrbach, Hans, Junkerngasse 26",Bern,
 1899-berufe-398-062,1899,398,berufe,62,62,person,,0,Rohrbach,,Fankhauser,,J. F,,,,,,,1,,Brunng,27,,Lohnkutscher.,"qwen3.8-27b, Bild 2x",medium,,"Rohrbach-Fankhauser, J. F., Brunng. 27",Bern,surname_split;korr_leerzeichen
-1899-berufe-398-063,1899,398,berufe,63,63,person,,0,Tschannen,,,,G,,,,,,,1,,Schwarzhornstrasse,93,,Lohnkutscher.,"qwen3.8-27b, Bild 2x",high,,"Tschannen, G., Schwarzhornstrasse 93",Bern,
+1899-berufe-398-063,1899,398,berufe,63,63,person,,0,Tschannen,,,,G,,,,,,,1,,Schwarzthorstrasse,93,,Lohnkutscher.,"qwen3.8-27b, Bild 2x",high,,"Tschannen, G., Schwarzthorstrasse 93",Bern,korr_wort_bild
 1899-berufe-398-064,1899,398,berufe,64,64,person,,0,Flückiger,,,,E,,Wwe.,,,,,1,,Gerechtigkeitsgasse,5,,Lumpen- und Knochenhändler.,"qwen3.8-27b, Bild 2x",high,,"Flückiger, E., Wwe. & Sohn, Gerechtigkeitsgasse 5",Bern,
 1899-berufe-398-065,1899,398,berufe,65,65,person,,0,Gfeller,,,,Anna,,Wwe.,,,,,1,,Könizstr,66 a,,Lumpen- und Knochenhändler.,"qwen3.8-27b, Bild 2x",high,,"Gfeller, Anna, Wwe., Könizstr. 66 a",Bern,
 1899-berufe-398-066,1899,398,berufe,66,66,person,,0,Jost,,,,F,,,,,,,1,,"Lorr., Haldenweg",16,,Lumpen- und Knochenhändler.,"qwen3.8-27b, Bild 2x",high,,"Jost, F., Lorr., Haldenweg 16",Bern,
@@ -3123,7 +3123,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1899-berufe-406-066,1899,406,berufe,66,66,person,,0,Förster,,,,K. A. H,,,,,,,1,,"Lorr., Randweg",1,,Musiker.,"qwen3.8-27b, Bild 2x",high,,"Förster, K. A. H., Lorr., Randweg 1",Bern,
 1899-berufe-406-067,1899,406,berufe,67,67,person,,0,v. Ganting,,,,K,,,,,,,1,,"Kirchenf., Marienstr",23,,Musiker.,"qwen3.8-27b, Bild 2x",high,,"v. Ganting, K., Kirchenf., Marienstr. 23",Bern,
 1899-berufe-406-068,1899,406,berufe,68,68,person,,0,Gerlach,,,,Friedr,,,,,,,1,,Junkerngasse,46,,Musiker.,"qwen3.8-27b, Bild 2x",high,,"Gerlach, Friedr., Junkerngasse 46",Bern,
-1899-berufe-406-069,1899,406,berufe,69,69,person,,0,Gipp,,,,L,,,,,,,1,,"Mattenhof, Schwarzhornstr",59,,Musiker.,"qwen3.8-27b, Bild 2x",high,,"Gipp, L., Mattenhof, Schwarzhornstr. 59",Bern,
+1899-berufe-406-069,1899,406,berufe,69,69,person,,0,Gipp,,,,L,,,,,,,1,,"Mattenhof, Schwarzthorstr",59,,Musiker.,"qwen3.8-27b, Bild 2x",high,,"Gipp, L., Mattenhof, Schwarzthorstr. 59",Bern,korr_wort_bild
 1899-berufe-406-070,1899,406,berufe,70,70,person,,0,Haugk,,,,F. G,,,,,,,1,,Metzgerg,50,,Musiker.,"qwen3.8-27b, Bild 2x",high,,"Haugk, F. G., Metzgerg. 50",Bern,
 1899-berufe-406-071,1899,406,berufe,71,71,person,,0,Haymoz,,,,Prosp,,,,,,,1,,Kramg,59,,Musiker.,"qwen3.8-27b, Bild 2x",high,,"Haymoz, Prosp., Kramg. 59",Bern,
 1899-berufe-406-072,1899,406,berufe,72,72,person,,0,Hoffmann,,,,O,,,,,,,1,,Spitalg,4,,Musiker.,"qwen3.8-27b, Bild 2x",high,,"Hoffmann, O., Spitalg. 4",Bern,
@@ -3642,7 +3642,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1899-berufe-415-021,1899,415,berufe,21,21,person,,0,Messerli,,,,K,,,,,,,1,,Zeughausgasse,19,,Sattler und Sattlerwaren.,"qwen3.8-27b, Bild 2x",high,,"Messerli, K., Zeughausgasse 19",Bern,
 1899-berufe-415-022,1899,415,berufe,22,22,person,,0,Müller,,,,J,,,,,,,1,,"Linde, Murtenstr",47,,Sattler und Sattlerwaren.,"qwen3.8-27b, Bild 2x",high,,"Müller, J., Linde, Murtenstr. 47",Bern,
 1899-berufe-415-023,1899,415,berufe,23,23,person,,0,Petter,,,,K,,,,Carrossier,,,1,,"Mattenhof, Belpstrasse",24,,Sattler und Sattlerwaren.,"qwen3.8-27b, Bild 2x",high,,"Petter, K. (Carrossier), Mattenhof, Belpstrasse 24",Bern,
-1899-berufe-415-024,1899,415,berufe,24,24,person,,0,Pfästerer,,,,Georg,,,,Carrossier,,,1,,Speichergasse,13,,Sattler und Sattlerwaren.,"qwen3.8-27b, Bild 2x",high,,"Pfästerer, Georg (Carrossier), Speichergasse 13",Bern,dehyphen
+1899-berufe-415-024,1899,415,berufe,24,24,person,,0,Pflästerer,,,,Georg,,,,Carrossier,,,1,,Speichergasse,13,,Sattler und Sattlerwaren.,"qwen3.8-27b, Bild 2x",high,,"Pflästerer, Georg (Carrossier), Speichergasse 13",Bern,dehyphen;korr_wort_bild
 1899-berufe-415-025,1899,415,berufe,25,25,person,,0,Raaffaub,,,,Karl,,,,Carrossier,,,1,,Schützenmattstrasse,12,,Sattler und Sattlerwaren.,"qwen3.8-27b, Bild 2x",high,,"Raaffaub, Karl (Carrossier), Schützenmattstrasse 12",Bern,dehyphen
 1899-berufe-415-026,1899,415,berufe,26,26,person,,0,Rechsteiner,,,,Aug,,,,,,,1,,Metzgerg,7,,Sattler und Sattlerwaren.,"qwen3.8-27b, Bild 2x",high,,"Rechsteiner, Aug., Metzgerg. 7 (Galerie Rebold)",Bern,
 1899-berufe-415-027,1899,415,berufe,27,27,person,,0,Rindlisbacher,,,,J,,,,,,,1,,"Matte, Gerberg",15,,Sattler und Sattlerwaren.,"qwen3.8-27b, Bild 2x",high,,"Rindlisbacher, J., Matte, Gerberg. 15",Bern,
@@ -5287,7 +5287,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1899-berufe-435-017,1899,435,berufe,17,17,person,,0,Wespi,,Glauser,,R,,Wwe.,,,,,1,,Kramg,42,,Waffenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Wespi-Glauser, R., Wwe., Kramg. 42",Bern,
 1899-berufe-435-018,1899,435,berufe,18,18,person,,0,Keller,,,,Fr,,,,,,,1,,"Linde, Murtenstrasse",16,,Wagenbauer.,"qwen3.8-27b, Bild 2x",high,,"Keller, Fr., Linde, Murtenstrasse 16",Bern,
 1899-berufe-435-019,1899,435,berufe,19,19,person,,0,Petter,,,,K,,,,,,,1,,"Mattenhof, Belpstrasse",24,,Wagenbauer.,"qwen3.8-27b, Bild 2x",high,,"Petter, K., Mattenhof, Belpstrasse 24",Bern,
-1899-berufe-435-020,1899,435,berufe,20,20,person,,0,Pfästerer,,,,Georg,,,,,,,1,,Speichergasse,13,,Wagenbauer.,"qwen3.8-27b, Bild 2x",high,,"Pfästerer, Georg, Speichergasse 13",Bern,
+1899-berufe-435-020,1899,435,berufe,20,20,person,,0,Pflästerer,,,,Georg,,,,,,,1,,Speichergasse,13,,Wagenbauer.,"qwen3.8-27b, Bild 2x",high,,"Pflästerer, Georg, Speichergasse 13",Bern,korr_wort_bild
 1899-berufe-435-021,1899,435,berufe,21,21,person,,0,Raaffaub,,,,K,,,,,,,1,,Schützenmattstrasse,12,,Wagenbauer.,"qwen3.8-27b, Bild 2x",high,,"Raaffaub, K., Schützenmattstrasse 12",Bern,
 1899-berufe-435-022,1899,435,berufe,22,22,person,,0,Rossi,,,,A,,,,,,,1,,"neue Reitschule, Engestr",8,,Wagendepot.,"qwen3.8-27b, Bild 2x",high,,"Rossi, A., neue Reitschule, Engestr. 8",Bern,
 1899-berufe-435-023,1899,435,berufe,23,23,person,,0,Kupferschmid,,,,G,,,,,,,1,,"Längg., Erlachstr",7,,Wagenmaler.,"qwen3.8-27b, Bild 2x",high,,"Kupferschmid, G., Längg., Erlachstr. 7",Bern,
@@ -5448,7 +5448,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1899-berufe-437-024,1899,437,berufe,24,24,person,,0,Ramseyer,,,,Joh,,,,,,,1,,Rodtmattw,50,,Wasser- u. Heizeinrichtungen. (Wasserleitungsunternehmer),"qwen3.8-27b, Bild 2x",high,,"Ramseyer, Joh., Wyler, Rodtmattw. 50",Bern,
 1899-berufe-437-025,1899,437,berufe,25,25,person,,0,Roggen,,,,H,,,,,,,1,,Thunstr,12,,Wasser- u. Heizeinrichtungen. (Wasserleitungsunternehmer),"qwen3.8-27b, Bild 2x",high,,"Roggen, H., Kirchenfeld, Thunstr. 12",Bern,
 1899-berufe-437-026,1899,437,berufe,26,26,person,,0,Ruef,,,,J,,,,Centralheizungs werkstätte,,,1,,Fabrikstrasse,12,,Wasser- u. Heizeinrichtungen. (Wasserleitungsunternehmer),"qwen3.8-27b, Bild 2x",high,,"Ruef, J., Centralheizungs werkstätte, Muesmatt, Fabrikstrasse 12 (s. Inseratenteil, pag. 9 u. 10)",Bern,
-1899-berufe-437-027,1899,437,berufe,27,27,firma,,0,Weber,,,,J,,,,,,,1,,Schauplatzg,23,,Wasser- u. Heizeinrichtungen. (Wasserleitungsunternehmer),"qwen3.8-27b, Bild 2x",high,,"Weber, J., Schauplatzg. 23; Fabrik u. Lager: Mattenhof, Schwarzhornstrasse 102 (s. Inseratenteil, pag. 69 u. 70)",Bern,
+1899-berufe-437-027,1899,437,berufe,27,27,firma,,0,Weber,,,,J,,,,,,,1,,Schauplatzg,23,,Wasser- u. Heizeinrichtungen. (Wasserleitungsunternehmer),"qwen3.8-27b, Bild 2x",high,,"Weber, J., Schauplatzg. 23; Fabrik u. Lager: Mattenhof, Schwarzthorstrasse 102 (s. Inseratenteil, pag. 69 u. 70)",Bern,korr_wort_bild
 1899-berufe-437-028,1899,437,berufe,28,28,person,,0,Billetter,,,,H,,,,,,,1,,Giessereiweg,20,,Wattenfabrikant.,"qwen3.8-27b, Bild 2x",high,,"Billetter, H., Sulgenb., Giessereiweg 20",Bern,
 1899-berufe-437-029,1899,437,berufe,29,29,person,,0,Balmer,,,,Fritz,,,,,,,1,,Spitalgasse,25,,Wein- u. Liqueurhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Balmer, Fritz, Spitalgasse 25 (Café Central)",Bern,
 1899-berufe-437-030,1899,437,berufe,30,30,person,,0,Balsiger,,Streit,,M,,Wwe.,,,,,1,,Sulgenrain,22,,Wein- u. Liqueurhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Balsiger-Streit, M., Wwe., Sulgenrain 22",Bern,

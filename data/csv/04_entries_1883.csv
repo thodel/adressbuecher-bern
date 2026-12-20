@@ -1328,7 +1328,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-100-046,1883,100,einwohner,46,46,person,,1,Dasen,1,,,,,Frau,,,,,1,,Schanzenstr,10,,,"qwen3.8-27b, Bild 2x",high,,"— Frau, Längg. Schanzenstr. 10",Bern,korr_zivilstand
 1883-einwohner-100-047,1883,100,einwohner,47,47,person,,0,Dättwyler,,,,Fr,,,,Arzt,,,1,,Marktg,52,,,"qwen3.8-27b, Bild 2x",high,,"Dättwyler, Fr., Arzt, Marktg. 52",Bern,
 1883-einwohner-100-048,1883,100,einwohner,48,48,person,,1,Dättwyler,1,,,Daniel,,,,Handlanger,,,1,,Polygonweg,9,,,"qwen3.8-27b, Bild 2x",high,,"— Daniel, Handlanger, Lorraine, Polygonweg 9",Bern,
-1883-einwohner-100-049,1883,100,einwohner,49,49,person,,1,Dättwyler,1,Küpper,,,,,,,,,1,,Junkerngasse,35,,,"qwen3.8-27b, Bild 2x",high,,"— -Küpper, Junkerngasse 35",Bern,
+1883-einwohner-100-049,1883,100,einwohner,49,49,person,,1,Dättwyler,1,Küpfer,,,,,,,,,1,,Junkerngasse,35,,,"qwen3.8-27b, Bild 2x",high,,"— -Küpfer, Junkerngasse 35",Bern,korr_wort_bild
 1883-einwohner-100-050,1883,100,einwohner,50,50,person,,1,Dättwyler,1,,,Jakob,,,,Droschkenhalter,,,1,,Postg,31,,,"qwen3.8-27b, Bild 2x",high,,"— Jakob, Droschkenhalter, Postg. 31",Bern,
 1883-einwohner-100-051,1883,100,einwohner,51,51,person,,1,Dättwyler,1,,,Johann,,,,Schreiner,,,1,,Matte Badgasse,7,,,"qwen3.8-27b, Bild 2x",high,,"— Johann, Schreiner, Matte Badgasse 7",Bern,
 1883-einwohner-100-052,1883,100,einwohner,52,52,person,,0,Daugé,,,,U,,,,Coiffeur,,,1,,Schauplatzgasse,1,,,"qwen3.8-27b, Bild 2x",high,,"Daugé, U., Coiffeur (Wohn. Spitalg. 17), Schauplatzgasse 1",Bern,
@@ -1378,7 +1378,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-101-023,1883,101,einwohner,23,23,person,,1,Dick,1,,,Frz,,,,Schlossermeister,,,1,,Kesslerg,30,,,"qwen3.8-27b, Bild 2x",high,,"— Frz., Schlossermeister, Kesslerg. 30",Bern,
 1883-einwohner-101-024,1883,101,einwohner,24,24,person,,1,Dick,1,,,Karl,,,,Pflästerer,,,1,,Inn. Bollw,3,,,"qwen3.8-27b, Bild 2x",high,,"— Karl, Pflästerer, Inn. Bollw. 3",Bern,
 1883-einwohner-101-025,1883,101,einwohner,25,25,person,,1,Dick,1,Uebersax,,,,Wittwe,,,,,1,,Schauplatzg,11,,,"qwen3.8-27b, Bild 2x",high,,"— -Uebersax, Wittwe, Schauplatzg. 11",Bern,
-1883-einwohner-101-026,1883,101,einwohner,26,26,person,,1,Dick,1,Kocher,,K,,,,Geschäftsführer der Volksbankfiliale,,,1,,Schwarzhornstr,20,,,"qwen3.8-27b, Bild 2x",high,,"— -Kocher, K., Geschäftsführer der Volksbankfiliale, Schwarzhornstr. 20",Bern,
+1883-einwohner-101-026,1883,101,einwohner,26,26,person,,1,Dick,1,Kocher,,K,,,,Geschäftsführer der Volksbankfiliale,,,1,,Schwarzthorstr,20,,,"qwen3.8-27b, Bild 2x",high,,"— -Kocher, K., Geschäftsführer der Volksbankfiliale, Schwarzthorstr. 20",Bern,korr_wort_bild
 1883-einwohner-101-027,1883,101,einwohner,27,27,person,,1,Dick,1,,,M. A,,,,Klassenlehrerin d. Mädchensekundarschule,,,1,,Aarbergerg,37,,,"qwen3.8-27b, Bild 2x",high,,"— M. A., Klassenlehrerin d. Mädchensekundarschule, Aarbergerg. 37",Bern,dehyphen;korr_strasse
 1883-einwohner-101-028,1883,101,einwohner,28,28,person,,1,Dick,1,,,Martha,,,,Lehrerin d. Länggasschule,,,1,,Aarbergerg,37,,,"qwen3.8-27b, Bild 2x",high,,"— Martha, Lehrerin d. Länggasschule, Aarbergerg. 37",Bern,triple;korr_strasse
 1883-einwohner-101-029,1883,101,einwohner,29,29,person,,1,Dick,1,,,L. J,,,,gew. Sigrist,,,1,,Waaghausg,8,,,"qwen3.8-27b, Bild 2x",high,,"— L. J., gew. Sigrist, Waaghausg. 8",Bern,
@@ -1944,7 +1944,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-108-076,1883,108,einwohner,76,76,person,,0,Fruhwirth,,,,L,,,,Schneidet,,,1,,Postg,22,,,"qwen3.8-27b, Bild 2x",high,,"Fruhwirth, L., Schneidet, Postg. 22",Bern,
 1883-einwohner-109-001,1883,109,einwohner,1,1,person,,0,Frutig,,,,Bendicht,,,,Schneider u. Kleiderhändler,,,1,,"Längg., Mittelstr",21,,,"qwen3.8-27b, Bild 2x",high,,"Frutig, Bendicht, Schneider u. Kleiderhändler, Längg., Mittelstr. 21",Bern,
 1883-einwohner-109-002,1883,109,einwohner,2,2,person,,0,Frutiger,,,,J,,,,Gärtner,,,1,,Brunnadernweg,45,,,"qwen3.8-27b, Bild 2x",high,,"Frutiger, J., Gärtner, Brunnadernweg 45",Bern,
-1883-einwohner-109-003,1883,109,einwohner,3,3,person,,0,Frymann,,,,J,,,,Buchdrucker,,,1,,Krang,53,,,"qwen3.8-27b, Bild 2x",high,,"Frymann, J., Buchdrucker, Krang. 53",Bern,
+1883-einwohner-109-003,1883,109,einwohner,3,3,person,,0,Frymann,,,,J,,,,Buchdrucker,,,1,,Krang,53,,,"qwen3.8-27b, Bild 2x",high,,"Frymann, J., Buchdrucker, Kramg. 53",Bern,korr_wort_bild
 1883-einwohner-109-004,1883,109,einwohner,4,4,person,,0,Fuchs,,,,A. F,,,,Pflästerer,,,1,,Metzgerg,80,,,"qwen3.8-27b, Bild 2x",high,,"Fuchs, A. F., Pflästerer, Metzgerg. 80",Bern,
 1883-einwohner-109-005,1883,109,einwohner,5,5,person,,1,Fuchs,1,,,Fr. N,,,,Schuhmach.,,,1,,"Lorr., Randw",9,,,"qwen3.8-27b, Bild 2x",high,,"— Fr. N., Schuhmach., Lorr., Randw. 9",Bern,
 1883-einwohner-109-006,1883,109,einwohner,6,6,person,,1,Fuchs,1,,,L. M,,,,eidgen. Oberpostcontroleur,,,1,,Christoffelpl,13,,,"qwen3.8-27b, Bild 2x",high,,"— L. M., eidgen. Oberpostcontroleur, Christoffelpl. 13",Bern,
@@ -1959,7 +1959,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-109-015,1883,109,einwohner,15,15,person,,1,Fueter'sche Apotheke,1,,,,,Frl.,,,,,1,,"Längg., Schlachthausweg",4,,,"qwen3.8-27b, Bild 2x",high,,"— Frl., Längg., Schlachthausweg 4",Bern,korr_zivilstand
 1883-einwohner-109-016,1883,109,einwohner,16,16,person,,1,Fueter'sche Apotheke,1,,,Louise,,,,Privatière,,,1,,Marktg,6,,,"qwen3.8-27b, Bild 2x",high,,"— Louise, Privatière, Marktg. 6",Bern,
 1883-einwohner-109-017,1883,109,einwohner,17,17,person,,1,Fueter'sche Apotheke,1,,,,,Wittwe d. Pfarrers,,,,,1,,Neubrückstr. (Schönegg),,,,"qwen3.8-27b, Bild 2x",medium,,"— Wittwe d. Pfarrers, Neubrückstr. (Schönegg)",Bern,street_rare
-1883-einwohner-109-018,1883,109,einwohner,18,18,person,,0,Fügler,,Büttikofer,,,,,,Färber,,,1,,Krang,10,,,"qwen3.8-27b, Bild 2x",high,,"Fügler-Büttikofer, Färber, Krang. 10",Bern,
+1883-einwohner-109-018,1883,109,einwohner,18,18,person,,0,Fügler,,Büttikofer,,,,,,Färber,,,1,,Krang,10,,,"qwen3.8-27b, Bild 2x",high,,"Fügler-Büttikofer, Färber, Kramg. 10",Bern,korr_wort_bild
 1883-einwohner-109-019,1883,109,einwohner,19,19,person,,0,Fügletaller,,,,U,,,,Sattler,,,1,,Brunng,34,,,"qwen3.8-27b, Bild 2x",high,,"Fügletaller, U., Sattler, Brunng. 34",Bern,korr_strasse
 1883-einwohner-109-020,1883,109,einwohner,20,20,person,,0,Funcke,,,,E,,,,gew. Justizbeamter,,,1,,Mattenhofstrasse,7,,,"qwen3.8-27b, Bild 2x",high,,"Funcke, E., gew. Justizbeamter, Mattenhofstrasse 7",Bern,
 1883-einwohner-109-021,1883,109,einwohner,21,21,person,,0,Furer,,,,J. H,,,,,,,1,,"Schlosserstr., Brunng",12,,,"qwen3.8-27b, Bild 2x",high,,"Furer, J. H., Schlosserstr., Brunng. 12",Bern,korr_strasse
@@ -2253,7 +2253,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-113-015,1883,113,einwohner,15,15,person,,0,Glutz,,Blotzheim,,Karl,,,,Banquier,,,1,,Kramg,72,,,"qwen3.8-27b, Bild 2x",high,,"Glutz-Blotzheim, Karl, Banquier (Marktgasse 24), Kramg. 72",Bern,
 1883-einwohner-113-016,1883,113,einwohner,16,16,person,,1,Glutz,1,,,Arn,,,,Schreiner,,,1,,"Längg., Seidenw",23,,,"qwen3.8-27b, Bild 2x",high,,"— Arn., Schreiner, Längg., Seidenw. 23",Bern,
 1883-einwohner-113-017,1883,113,einwohner,17,17,person,,1,Glutz,1,,,Leop,,,,Schreiner,,,1,,"Lgg., Seidenw",21,,,"qwen3.8-27b, Bild 2x",high,,"— Leop., Schreiner, Lgg., Seidenw. 21",Bern,
-1883-einwohner-113-018,1883,113,einwohner,18,18,person,,0,Gobat,,,,A,Reg.-Rath,,,,,,1,,Schwarzhornstr,20,,,"qwen3.8-27b, Bild 2x",high,,"Gobat, A., Reg.-Rath, Schwarzhornstr. 20",Bern,
+1883-einwohner-113-018,1883,113,einwohner,18,18,person,,0,Gobat,,,,A,Reg.-Rath,,,,,,1,,Schwarzthorstr,20,,,"qwen3.8-27b, Bild 2x",high,,"Gobat, A., Reg.-Rath, Schwarzthorstr. 20",Bern,korr_wort_bild
 1883-einwohner-113-019,1883,113,einwohner,19,19,person,,1,Gobat,1,,,Ph,,,,Rentier,,,1,,Breitenrain,16,,,"qwen3.8-27b, Bild 2x",high,,"— Ph., Rentier, Breitenrain 16",Bern,
 1883-einwohner-113-020,1883,113,einwohner,20,20,person,,0,Gobeli,,Tribolet,,,,Frau,,Kostgeberin,,,1,,Postgasse,18,,,"qwen3.8-27b, Bild 2x",high,,"Gobeli-Tribolet, Frau, Kostgeberin, Postgasse 18",Bern,
 1883-einwohner-113-021,1883,113,einwohner,21,21,person,,0,Gohl,,,,Maria,,,,Lehrerin d. Privatschule,,,1,,im Bärenhöfli,,,,"qwen3.8-27b, Bild 2x",medium,,"Gohl, Maria, Lehrerin d. Privatschule im Bärenhöfli",Bern,street_rare
@@ -2509,7 +2509,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-116-036,1883,116,einwohner,36,36,person,,0,Haaf,,Haller,,K,,,,"patent. Apoth., chem. Laboratorium Monbijou, Droguerie-Gesch.",,,1,,Schwanengasse,11,,H.,"qwen3.8-27b, Bild 2x",medium,,"Haaf-Haller, K., patent. Apoth., Schwanengasse 11, chem. Laboratorium Monbijou, Droguerie-Gesch. Marktgasse 44",Bern,dehyphen;surname_split;korr_zwei_adressen
 1883-einwohner-116-037,1883,116,einwohner,37,37,person,,0,Haag,,Rosselet,,F,Dr. med.,,,,,,1,,Hirschengraben,4,,H.,"qwen3.8-27b, Bild 2x",medium,,"Haag-Rosselet, F., Dr. med., Hirschengraben 4",Bern,dehyphen;surname_split
 1883-einwohner-116-038,1883,116,einwohner,38,38,firma,,1,Haag,1,Schläfli,,Friedr,,,,Kassier d. Volksbank,,,1,,Christoffelg,7,,H.,"qwen3.8-27b, Bild 2x",high,,"— -Schläfli, Friedr., Kassier d. Volksbank, Christoffelg. 7",Bern,dehyphen
-1883-einwohner-116-039,1883,116,einwohner,39,39,person,,1,Haag,1,Küpper,,,,,,Weinhandlung,,,1,,Christoffelplatz,9,,H.,"qwen3.8-27b, Bild 2x",high,,"— -Küpper, Weinhandlung, Christoffelplatz 9",Bern,dehyphen
+1883-einwohner-116-039,1883,116,einwohner,39,39,person,,1,Haag,1,Küpfer,,,,,,Weinhandlung,,,1,,Christoffelplatz,9,,H.,"qwen3.8-27b, Bild 2x",high,,"— -Küpfer, Weinhandlung, Christoffelplatz 9",Bern,dehyphen;korr_wort_bild
 1883-einwohner-116-040,1883,116,einwohner,40,40,person,,0,Haas,,,,,,,,Gärtner,,,1,,Weissenbühlweg,43,,H.,"qwen3.8-27b, Bild 2x",high,,"Haas, Gärtner, Weissenbühlweg 43",Bern,
 1883-einwohner-116-041,1883,116,einwohner,41,41,person,,1,Haas,1,,,Jost,,,,Angestellter der J.-B.-L.-B.,,,1,,Hotelgasse,2,,H.,"qwen3.8-27b, Bild 2x",high,,"— Jost, Angestellter der J.-B.-L.-B., Hotelgasse 2",Bern,
 1883-einwohner-116-042,1883,116,einwohner,42,42,firma,,0,Haasenstein & Vogler,,,,,,,,Annoncen-Exped.,,,1,,Christoffelplatz,3,,H.,"qwen3.8-27b, Bild 2x",high,,"Haasenstein & Vogler, Annoncen-Exped., Christoffelplatz 3",Bern,
@@ -3299,7 +3299,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-127-002,1883,127,einwohner,2,2,person,,0,v. Jenner,,Marcuard,,C. D. F,,,,Banquier,,,1,,Amthausg,5,,,"qwen3.8-27b, Bild 2x",high,,"v. Jenner-Marcuard, C. D. F., Banquier, Amthausg. 5",Bern,
 1883-einwohner-127-003,1883,127,einwohner,3,3,person,,1,v. Jenner,1,,,Julie,,,,Negotiantin,,,1,,Kramg,71,,,"qwen3.8-27b, Bild 2x",high,,"— Julie, Negotiantin, Kramg. 71",Bern,korr_allianz
 1883-einwohner-127-004,1883,127,einwohner,4,4,person,,1,v. Jenner,1,,,Max,,,,Cavalleriehauptm.,,,1,,Hirschengraben,6,,,"qwen3.8-27b, Bild 2x",high,,"— Max, Cavalleriehauptm., Hirschengraben 6",Bern,korr_allianz
-1883-einwohner-127-005,1883,127,einwohner,5,5,person,,1,v. Jenner,1,,,Marie,,Frl.,,Arbeitslehrerin,,,1,,Schwarzhorn,32,,,"qwen3.8-27b, Bild 2x",high,,"— Frl. Marie, Arbeitslehrerin, Schwarzhorn 32",Bern,korr_allianz
+1883-einwohner-127-005,1883,127,einwohner,5,5,person,,1,v. Jenner,1,,,Marie,,Frl.,,Arbeitslehrerin,,,1,,Schwarzthor,32,,,"qwen3.8-27b, Bild 2x",high,,"— Frl. Marie, Arbeitslehrerin, Schwarzthor 32",Bern,korr_allianz;korr_wort_bild
 1883-einwohner-127-006,1883,127,einwohner,6,6,person,,1,v. Jenner,1,Lutz,,Lutz,,Wittwe,,,,,1,,Hirschengr,6,,,"qwen3.8-27b, Bild 2x",high,,"— Lutz, Wittwe, Hirschengr. 6",Bern,korr_allianz
 1883-einwohner-127-007,1883,127,einwohner,7,7,person,,1,v. Jenner,1,Frymann,,Frymann,,Frau,,,,,1,,Kramg,53,,,"qwen3.8-27b, Bild 2x",high,,"— Frymann, Frau, Kramg. 53",Bern,korr_allianz
 1883-einwohner-127-008,1883,127,einwohner,8,8,person,,1,v. Jenner,1,,,Herzog,,Wittwe,,,,,1,,Zähringerstrasse,38,,,"qwen3.8-27b, Bild 2x",high,,"— Herzog, Wittwe, Länggasse, Zähringerstrasse 38",Bern,korr_allianz
@@ -3540,7 +3540,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-130-030,1883,130,einwohner,30,30,person,,1,Käser,1,,,Jak,,,,Schreiner,,,1,,Mittelstr,18,,,"qwen3.8-27b, Bild 2x",high,,"— Jak., Schreiner, Mittelstr. 18",Bern,
 1883-einwohner-130-031,1883,130,einwohner,31,31,person,,1,Käser,1,,,Otto,,,,Buchhandlg. M. Fiala,,,1,,Spitalgasse,49,,,"qwen3.8-27b, Bild 2x",high,,"— Otto (Buchhandlg. M. Fiala), Spitalgasse 49, Buchhandlung Kramg. 29",Bern,
 1883-einwohner-130-032,1883,130,einwohner,32,32,person,,1,Käser,1,,,O,,,,Leihbibl.,,,1,,Müstergässchen,1,,,"qwen3.8-27b, Bild 2x",medium,,"— O., Leihbibl., Müstergässchen 1",Bern,street_rare
-1883-einwohner-130-033,1883,130,einwohner,33,33,person,,1,Käser,1,Küpper,,,,Wittwe,,,,,1,,Spitalg,49,,,"qwen3.8-27b, Bild 2x",high,,"— -Küpper, Wittwe, Spitalg. 49",Bern,
+1883-einwohner-130-033,1883,130,einwohner,33,33,person,,1,Käser,1,Küpfer,,,,Wittwe,,,,,1,,Spitalg,49,,,"qwen3.8-27b, Bild 2x",high,,"— -Küpfer, Wittwe, Spitalg. 49",Bern,korr_wort_bild
 1883-einwohner-130-034,1883,130,einwohner,34,34,person,,1,Käser,1,,,Sam,,,,Spengler u. Trödler,,,1,,Mtzg,58,,,"qwen3.8-27b, Bild 2x",high,,"— Sam., Spengler u. Trödler, Mtzg. 58",Bern,
 1883-einwohner-130-035,1883,130,einwohner,35,35,person,,1,Käser,1,,,,,Frau,,,,,1,,"Weissenbühl, Seftigenstr",29,,,"qwen3.8-27b, Bild 2x",high,,"— Frau, Weissenbühl, Seftigenstr. 29",Bern,
 1883-einwohner-130-036,1883,130,einwohner,36,36,person,,0,Käsermann,,v. Allmen,,,,,,,,,1,,Aarbergerg,57,,,"qwen3.8-27b, Bild 2x",medium,,"Käsermann - v. Allmen, Aarbergerg. 57",Bern,street_rare;korr_strasse
@@ -3793,7 +3793,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-133-043,1883,133,einwohner,43,43,person,,1,König,1,,,W,,,,"Komm., Verw. d. Burgerspitals",,,1,,,,,,"qwen3.8-27b, Bild 2x",high,,"— W., Komm., Verw. d. Burgerspitals",Bern,
 1883-einwohner-133-044,1883,133,einwohner,44,44,person,,1,König,1,,,W,,,,Registrator im eidg. Justizdep.,,,1,,Könizstrasse,6,,,"qwen3.8-27b, Bild 2x",high,,"— W., Registrator im eidg. Justizdep., Könizstrasse 6",Bern,
 1883-einwohner-133-045,1883,133,einwohner,45,45,person,,1,König,1,Hummeler,,,,Wittwe,,,,,1,,Gurteng,6,,,"qwen3.8-27b, Bild 2x",high,,"— -Hummeler, Wittwe, Gurteng. 6",Bern,
-1883-einwohner-133-046,1883,133,einwohner,46,46,person,,1,König,1,Küpper,,,,Wittwe,,,,,1,,Junkerng,15,,,"qwen3.8-27b, Bild 2x",high,,"— -Küpper, Wittwe, Junkerng. 15",Bern,
+1883-einwohner-133-046,1883,133,einwohner,46,46,person,,1,König,1,Küpfer,,,,Wittwe,,,,,1,,Junkerng,15,,,"qwen3.8-27b, Bild 2x",high,,"— -Küpfer, Wittwe, Junkerng. 15",Bern,korr_wort_bild
 1883-einwohner-133-047,1883,133,einwohner,47,47,person,,1,König,1,Mögling,,,,,,,,,1,,Gerechtigkeitsg,45,,,"qwen3.8-27b, Bild 2x",high,,"— -Mögling, Gerechtigkeitsg. 45",Bern,
 1883-einwohner-133-048,1883,133,einwohner,48,48,person,,1,König,1,,,,,Wittwe des Schulinspect.,,,,,1,,"Lorraine, Platanenweg",3,,,"qwen3.8-27b, Bild 2x",high,,"— Wittwe des Schulinspect., Lorraine, Platanenweg 3",Bern,
 1883-einwohner-133-049,1883,133,einwohner,49,49,person,,0,Konrad,,,,Frz,,,,Baumstr.,,,1,,"Lgg., Hallerstr",17,,,"qwen3.8-27b, Bild 2x",high,,"Konrad, Frz., Baumstr., Lgg., Hallerstr. 17",Bern,
@@ -4108,7 +4108,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-137-047,1883,137,einwohner,47,47,person,,1,Lanzrein,1,,,Alex,,,,Papier- u. Spezereihandlung,,,1,,Postg,56,,,"qwen3.8-27b, Bild 2x",medium,,"— Alex., Papier- u. Spezereihandlung, Postg. 56",Bern,hyphen;surname_split;korr_trennstrich
 1883-einwohner-137-048,1883,137,einwohner,48,48,person,,0,Lapp,,,,Jean,,,,Schreiner bei Hrn. Schmidt,,,1,,Mattenhofstr,27,,,"qwen3.8-27b, Bild 2x",high,,"Lapp, Jean, Schreiner bei Hrn. Schmidt, Mattenhofstr. 27",Bern,
 1883-einwohner-137-049,1883,137,einwohner,49,49,firma,,0,Largin,,,,Alex,,,,Generaldirektor d. eidg. Bank,,,1,,Christoffelplatz,3,,,"qwen3.8-27b, Bild 2x",high,,"Largin, Alex., Generaldirektor d. eidg. Bank, Christoffelplatz 3",Bern,
-1883-einwohner-137-050,1883,137,einwohner,50,50,person,,0,Lasche,,,,Ad,,,,Rektor der Real- u. Handelsschule,,,1,,Schwarzhornstr,26,,,"qwen3.8-27b, Bild 2x",high,,"Lasche, Ad., Rektor der Real- u. Handelsschule, Schwarzhornstr. 26",Bern,
+1883-einwohner-137-050,1883,137,einwohner,50,50,person,,0,Lasche,,,,Ad,,,,Rektor der Real- u. Handelsschule,,,1,,Schwarzthorstr,26,,,"qwen3.8-27b, Bild 2x",high,,"Lasche, Ad., Rektor der Real- u. Handelsschule, Schwarzthorstr. 26",Bern,korr_wort_bild
 1883-einwohner-137-051,1883,137,einwohner,51,51,person,,0,Läser,,,,Joh. Jak. Rud,,,,Bahnhofarbeiter,,,1,,"Längg., Mittelstr",17,,,"qwen3.8-27b, Bild 2x",high,,"Läser, Joh. Jak. Rud., Bahnhofarbeiter, Längg., Mittelstr. 17",Bern,
 1883-einwohner-137-052,1883,137,einwohner,52,52,person,,0,Lässer,,,,Joh,,,,Schneider,,,1,,Postg,34,,,"qwen3.8-27b, Bild 2x",high,,"Lässer, Joh., Schneider, Postg. 34",Bern,
 1883-einwohner-137-053,1883,137,einwohner,53,53,person,,0,Lasserre,,Haller,,,,Wittwe des Pfarrers,,,,,1,,Junkerng,34,,,"qwen3.8-27b, Bild 2x",medium,,"Lasserre-Haller, Wittwe des Pfarrers, Junkerng. 34",Bern,surname_split
@@ -4572,7 +4572,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-144-015,1883,144,einwohner,15,15,person,,0,Marteng,,,,Chr,,,,Schuhfabr.,,,1,,Brunng,18,,,"qwen3.8-27b, Bild 2x",high,,"Marteng, Chr., Schuhfabr., Brunng. 18",Bern,korr_strasse
 1883-einwohner-144-016,1883,144,einwohner,16,16,person,,0,Marthaler,,,,,,,,Schreinermeister,,,1,,Murtenstrasse,22,,,"qwen3.8-27b, Bild 2x",high,,"Marthaler, Schreinermeister, Murtenstrasse 22 (Lindenhof)",Bern,
 1883-einwohner-144-017,1883,144,einwohner,17,17,person,,1,Marthaler,1,,,F,,,,Hafner,,,1,,Stalden,15,,,"qwen3.8-27b, Bild 2x",high,,"— F., Hafner, Stalden 15",Bern,
-1883-einwohner-144-018,1883,144,einwohner,18,18,person,,1,Marthaler,1,,,Karl,,,,Schreiner,,,1,,"Holligen, Schwarzhornstrasse",9,,,"qwen3.8-27b, Bild 2x",medium,,"— Karl, Schreiner, Holligen, Schwarzhornstrasse 9",Bern,street_rare
+1883-einwohner-144-018,1883,144,einwohner,18,18,person,,1,Marthaler,1,,,Karl,,,,Schreiner,,,1,,"Holligen, Schwarzthorstrasse",9,,,"qwen3.8-27b, Bild 2x",medium,,"— Karl, Schreiner, Holligen, Schwarzthorstrasse 9",Bern,street_rare;korr_wort_bild
 1883-einwohner-144-019,1883,144,einwohner,19,19,person,,1,Marthaler,1,,,Otto,,,,Buchhalter bei Hrn. Pfeifer,,,1,,"Lorraine, Lagerweg",2,,,"qwen3.8-27b, Bild 2x",high,,"— Otto, Buchhalter bei Hrn. Pfeifer, Lorraine, Lagerweg 2",Bern,
 1883-einwohner-144-020,1883,144,einwohner,20,20,person,,1,Marthaler,1,,,,,Frau,,Vorgängerin,,,1,,Anatomieg,1,,,"qwen3.8-27b, Bild 2x",high,,"— Frau, Vorgängerin, Anatomieg. 1",Bern,
 1883-einwohner-144-021,1883,144,einwohner,21,21,person,,0,Marti,,,,Ad,Dr. med.,,,,,,1,,Marktg,1,,,"qwen3.8-27b, Bild 2x",high,,"Marti, Ad., Dr. med., Marktg. 1, Eing. Theaterpl. 2",Bern,
@@ -5336,7 +5336,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-154-025,1883,154,einwohner,25,25,person,,1,Ott,1,,,Rud,,,,Ausschank,,,1,,Marktg,47,,,"qwen3.8-27b, Bild 2x",high,,"— Rud., Ausschank, Marktg. 47",Bern,
 1883-einwohner-154-026,1883,154,einwohner,26,26,person,,1,Ott,1,,,Johann,,,,Schreiner bei Hrn. Moser,,,1,,Brunngasse,36,,,"qwen3.8-27b, Bild 2x",high,,"— Johann, Schreiner bei Hrn. Moser, Brunngasse 36",Bern,
 1883-einwohner-154-027,1883,154,einwohner,27,27,person,,0,Otteloo,,,,Heinr. Theod,,,,Schriftgiesser,,,1,,Murtenstrasse,62,,,"qwen3.8-27b, Bild 2x",high,,"Otteloo, Heinr. Theod., Schriftgiesser, Murtenstrasse 62",Bern,
-1883-einwohner-154-028,1883,154,einwohner,28,28,person,,0,van Otterloo,,,,W. M,,,,General-Agent d. Londoner Union,,,1,,Bundesg,8,,,"qwen3.8-27b, Bild 2x",high,,"van Otterloo, W. M., General-Agent d. Londoner Union (Schwarzhornstr. 12) Bundesg. 8",Bern,
+1883-einwohner-154-028,1883,154,einwohner,28,28,person,,0,van Otterloo,,,,W. M,,,,General-Agent d. Londoner Union,,,1,,Bundesg,8,,,"qwen3.8-27b, Bild 2x",high,,"van Otterloo, W. M., General-Agent d. Londoner Union (Schwarzthorstr. 12) Bundesg. 8",Bern,korr_wort_bild
 1883-einwohner-154-029,1883,154,einwohner,29,29,person,,0,von Ottenfels,,,,Freiherr,,,,kaiserl. österr. Gesandter,,,1,,Neubrückstr,2,,,"qwen3.8-27b, Bild 2x",high,,"von Ottenfels, Freiherr, kaiserl. österr. Gesandter, Neubrückstr. 2",Bern,korr_strasse
 1883-einwohner-154-030,1883,154,einwohner,30,30,person,,0,Otz,,,,C,,,,Mechaniker,,,1,,Metzgerg,43,,,"qwen3.8-27b, Bild 2x",high,,"Otz, C., Mechaniker, Metzgerg. 43",Bern,
 1883-einwohner-154-031,1883,154,einwohner,31,31,person,,1,Otz,1,,,Chr,,,,Wegknecht,,,1,,Worblaufenstr,,,,"qwen3.8-27b, Bild 2x",high,,"— Chr., Wegknecht, Worblaufenstr.",Bern,
@@ -6098,7 +6098,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-164-027,1883,164,einwohner,27,27,person,,0,Schädeli,,,,B,,,,Briefträger,,,1,,Aarziele,13,,,"qwen3.8-27b, Bild 2x",high,,"Schädeli, B., Briefträger, Aarziele 13",Bern,
 1883-einwohner-164-028,1883,164,einwohner,28,28,person,,1,Schädeli,1,,,Chr,,,,Schreiner,,,1,,Kreuzm,13,,,"qwen3.8-27b, Bild 2x",medium,,"— Chr., Schreiner, Kreuzm. 13",Bern,street_rare
 1883-einwohner-164-029,1883,164,einwohner,29,29,person,,1,Schädeli,1,,,Jak,,,,gew. Zimmermann,,,1,,Freiburgerstrasse,74,,,"qwen3.8-27b, Bild 2x",high,,"— Jak., gew. Zimmermann, Freiburgerstrasse 74",Bern,
-1883-einwohner-164-030,1883,164,einwohner,30,30,firma,,1,Schädeli,1,Küpper,,Nikl,,,,Angest. d. J.-B.-L.-B.,,,1,,Gesellschaftsstr,27,,,"qwen3.8-27b, Bild 2x",high,,"— -Küpper, Nikl., Angest. d. J.-B.-L.-B., Gesellschaftsstr. 27",Bern,
+1883-einwohner-164-030,1883,164,einwohner,30,30,firma,,1,Schädeli,1,Küpfer,,Nikl,,,,Angest. d. J.-B.-L.-B.,,,1,,Gesellschaftsstr,27,,,"qwen3.8-27b, Bild 2x",high,,"— -Küpfer, Nikl., Angest. d. J.-B.-L.-B., Gesellschaftsstr. 27",Bern,korr_wort_bild
 1883-einwohner-164-031,1883,164,einwohner,31,31,person,,1,Schädeli,1,,,,,Wittwe,,Schneiderin,,,1,,Schauplg,17,,,"qwen3.8-27b, Bild 2x",high,,"— Wittwe, Schneiderin, Schauplg. 17",Bern,
 1883-einwohner-164-032,1883,164,einwohner,32,32,person,,0,Schädelin,,,,Emil,,,,Buchhalter u. Sekret. d. mechanischen Seidenstoffweberei,,,1,,Mittelstr,38,,,"qwen3.8-27b, Bild 2x",high,,"Schädelin, Emil, Buchhalter u. Sekret. d. mechanischen Seidenstoffweberei, Mittelstr. 38 (Längg.-Brückf.-Seite)",Bern,
 1883-einwohner-164-033,1883,164,einwohner,33,33,person,,1,Schädelin,1,Küng,,,,Wwe. d. Pfarrers,,,,,1,,Bollw,23,,,"qwen3.8-27b, Bild 2x",high,,"— -Küng, Wwe. d. Pfarrers, Bollw. 23",Bern,
@@ -6267,7 +6267,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-166-036,1883,166,einwohner,36,36,person,,1,Schiffmann,1,,,R,,,,Postbeamter,,,1,,Kramg,80,,,"qwen3.8-27b, Bild 2x",high,,"— R., Postbeamter, Kramg. 80",Bern,
 1883-einwohner-166-037,1883,166,einwohner,37,37,person,,1,Schiffmann,1,,,,,Jgfr.,,Kostgeberin,,,1,,Kesslerg,25/27,,,"qwen3.8-27b, Bild 2x",high,,"— Jgfr., Kostgeberin, Kesslerg. 25/27",Bern,
 1883-einwohner-166-038,1883,166,einwohner,38,38,person,,0,Schilbach,,,,R,,,,Cementer,,,1,,Philosophenweg,21,,,"qwen3.8-27b, Bild 2x",high,,"Schilbach, R., Cementer, Mattenhof, Philosophenweg 21",Bern,
-1883-einwohner-166-039,1883,166,einwohner,39,39,person,,0,Schilt,,Küpper,,Lina,,,,Lehrerin,,,1,,Philosophenweg,59,,,"qwen3.8-27b, Bild 2x",high,,"Schilt-Küpper, Lina, Lehrerin, Philosophenweg 59",Bern,
+1883-einwohner-166-039,1883,166,einwohner,39,39,person,,0,Schilt,,Küpfer,,Lina,,,,Lehrerin,,,1,,Philosophenweg,59,,,"qwen3.8-27b, Bild 2x",high,,"Schilt-Küpfer, Lina, Lehrerin, Philosophenweg 59",Bern,korr_wort_bild
 1883-einwohner-166-040,1883,166,einwohner,40,40,person,,1,Schilt,1,Marti,,P,,,,Coiffeur,,,1,,Bahnhofplatz,1,,,"qwen3.8-27b, Bild 2x",high,,"— -Marti, P., Coiffeur, (Maulbeerbaum 24) Bahnhofplatz 1",Bern,
 1883-einwohner-166-041,1883,166,einwohner,41,41,person,,1,Schilt,1,,,,,Frau,,Abwart d. Kantonsbuchhalt.,,,1,,,,,,"qwen3.8-27b, Bild 2x",high,,"— Frau, Abwart d. Kantonsbuchhalt.,",Bern,korr_allianz
 1883-einwohner-166-042,1883,166,einwohner,42,42,person,,1,Schilt,1,,,,,Frau,,Kostgeberin,,,1,,Wallg,2,,,"qwen3.8-27b, Bild 2x",high,,"— Frau, Kostgeberin, Wallg. 2",Bern,korr_allianz
@@ -6659,7 +6659,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-172-003,1883,172,einwohner,3,3,person,,1,Sieber,1,,,Joh,,,,Dachdecker,,,1,,Brunng,16,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Dachdecker, Brunng. 16",Bern,korr_leerzeichen
 1883-einwohner-172-004,1883,172,einwohner,4,4,person,,1,Sieber,1,,,,,,,Mechaniker,,,1,,Brunngasse,7,,,"qwen3.8-27b, Bild 2x",high,,"— Mechaniker, Brunngasse 7",Bern,korr_leerzeichen
 1883-einwohner-172-005,1883,172,einwohner,5,5,person,,0,Siebler,,Meyer,,,,,,Privatier,,,1,,Altenbergstr,96,,,"qwen3.8-27b, Bild 2x",high,,"Siebler-Meyer, Privatier, Altenbergstr. 96",Bern,
-1883-einwohner-172-006,1883,172,einwohner,6,6,person,,0,Siegenthaler,,,,Fr,,,,Briefträger,,,1,,Schwarzhornstr,9,,,"qwen3.8-27b, Bild 2x",high,,"Siegenthaler, Fr., Briefträger, Schwarzhornstr. 9",Bern,
+1883-einwohner-172-006,1883,172,einwohner,6,6,person,,0,Siegenthaler,,,,Fr,,,,Briefträger,,,1,,Schwarzthorstr,9,,,"qwen3.8-27b, Bild 2x",high,,"Siegenthaler, Fr., Briefträger, Schwarzthorstr. 9",Bern,korr_wort_bild
 1883-einwohner-172-007,1883,172,einwohner,7,7,person,,1,Siegenthaler,1,,,Sam,,,,Zügler u. Packer,,,1,,Neueng,35,,,"qwen3.8-27b, Bild 2x",high,,"— Sam., Zügler u. Packer, Neueng. 35",Bern,korr_leerzeichen
 1883-einwohner-172-008,1883,172,einwohner,8,8,person,,1,Siegenthaler,1,,,Joh. Fr,,,,Lehrer und Hausvater,,,1,,Evang. Seminar,,,,"qwen3.8-27b, Bild 2x",medium,,"— Joh. Fr., Lehrer und Hausvater im Evang. Seminar.",Bern,street_rare
 1883-einwohner-172-009,1883,172,einwohner,9,9,firma,,1,Siegenthaler,1,Müller,,Fr,,,,Angestellter d. Herren Balsiger & Sohn,,,1,,Gerechtigkeitsg,13,,,"qwen3.8-27b, Bild 2x",high,,"— -Müller, Fr., Angestellter d. Herren Balsiger & Sohn, Gerechtigkeitsg. 13",Bern,
@@ -6685,7 +6685,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-172-029,1883,172,einwohner,29,29,person,,1,Siegrist,1,,,Jul,,,,Lokomotivheizer der C.-Bahn,,,1,,Stadtbachstr,23 a,,,"qwen3.8-27b, Bild 2x",high,,"— Jul., Lokomotivheizer der C.-Bahn, Stadtbachstr. 23 a",Bern,
 1883-einwohner-172-030,1883,172,einwohner,30,30,person,,0,Siegwart,,,,F,,,,Revisor a. d. eidg. Finanz- u. Zolldepartem.,,,1,,Effingerstr,51,,,"qwen3.8-27b, Bild 2x",high,,"Siegwart, F., Revisor a. d. eidg. Finanz- u. Zolldepartem., Effingerstr. 51",Bern,
 1883-einwohner-172-031,1883,172,einwohner,31,31,person,,0,Sievers,,,,K,,,,Zahnarzt,,,1,,Gerechtigkg,68,,,"qwen3.8-27b, Bild 2x",high,,"Sievers, K., Zahnarzt, Gerechtigkg. 68",Bern,
-1883-einwohner-172-032,1883,172,einwohner,32,32,person,,0,Sigg,,,,J. K,,,,Maler u. Lakirer,,,1,,Schwarzhorn,,,,"qwen3.8-27b, Bild 2x",high,,"Sigg, J. K., Maler u. Lakirer, (Mattenhofstr. 9) Schwarzhorn",Bern,
+1883-einwohner-172-032,1883,172,einwohner,32,32,person,,0,Sigg,,,,J. K,,,,Maler u. Lakirer,,,1,,Schwarzthor,,,,"qwen3.8-27b, Bild 2x",high,,"Sigg, J. K., Maler u. Lakirer, (Mattenhofstr. 9) Schwarzthor",Bern,korr_wort_bild
 1883-einwohner-172-033,1883,172,einwohner,33,33,person,,1,Sigg,1,,,Jak,,,,Revisionsgehülfe d. Oberpostdirektion,,,1,,Turnweg,31,,,"qwen3.8-27b, Bild 2x",high,,"— Jak., Revisionsgehülfe d. Oberpostdirektion, Turnweg 31",Bern,
 1883-einwohner-172-034,1883,172,einwohner,34,34,person,,0,Sigri,,,,Gustav,,,,Stellvertreter des Oberkriegskommissärs,,,1,,"Längg., Sennw",4,,,"qwen3.8-27b, Bild 2x",high,,"Sigri, Gustav, Stellvertreter des Oberkriegskommissärs, Längg., Sennw. 4",Bern,
 1883-einwohner-172-035,1883,172,einwohner,35,35,person,,0,Sigrist,,Streiff,,Martin,,,,Handelsmann,,,1,,Brückfeldstr,14/16,,,"qwen3.8-27b, Bild 2x",high,,"Sigrist-Streiff, Martin, Handelsmann, Brückfeldstr. 14/16",Bern,
@@ -6810,7 +6810,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-174-007,1883,174,einwohner,7,7,person,,1,Stalder,1,,,Emil,,,,Schriftsetzer,,,1,,Kramg,62,,,"qwen3.8-27b, Bild 2x",high,,"— Emil, Schriftsetzer, Kramg. 62",Bern,
 1883-einwohner-174-008,1883,174,einwohner,8,8,person,,1,Stalder,1,,,,,,,mech. Werkstätte,,,1,,Postgasse,47,,,"qwen3.8-27b, Bild 2x",high,,"— mech. Werkstätte in Oberburg, Ablage Postgasse 47",Bern,dehyphen
 1883-einwohner-174-009,1883,174,einwohner,9,9,person,,0,Stamm,,Risold,,W,,,,Weinhandlg.,,,1,,Kornhauspl,17,,,"qwen3.8-27b, Bild 2x",high,,"Stamm-Risold, W., Weinhandlg., Kornhauspl. 17",Bern,dehyphen
-1883-einwohner-174-010,1883,174,einwohner,10,10,firma,,0,Stamminger,,,,A,,,,Maschinenhandlung und Buchdruckerei-Utensilien,,,1,,Schwarzhornstr,17,,,"qwen3.8-27b, Bild 2x",high,,"Stamminger & Comp., A., Maschinenhandlung und Buchdruckerei-Utensilien, Schwarzhornstr. 17",Bern,dehyphen
+1883-einwohner-174-010,1883,174,einwohner,10,10,firma,,0,Stamminger,,,,A,,,,Maschinenhandlung und Buchdruckerei-Utensilien,,,1,,Schwarzthorstr,17,,,"qwen3.8-27b, Bild 2x",high,,"Stamminger & Comp., A., Maschinenhandlung und Buchdruckerei-Utensilien, Schwarzthorstr. 17",Bern,dehyphen;korr_wort_bild
 1883-einwohner-174-011,1883,174,einwohner,11,11,person,,0,Stammler,,,,Jak,,,,röm.-kath. Pfarrer,,,1,,Gerechtigkeitsg,64,,,"qwen3.8-27b, Bild 2x",high,,"Stammler, Jak., röm.-kath. Pfarrer, Gerechtigkeitsg. 64",Bern,dehyphen
 1883-einwohner-174-012,1883,174,einwohner,12,12,person,,0,Stampfli,,,,Frz,,,,Buchdrucker,,,1,,Zähringerstrasse,40,,,"qwen3.8-27b, Bild 2x",high,,"Stampfli, Frz., Buchdrucker, Zähringerstrasse 40",Bern,dehyphen
 1883-einwohner-174-013,1883,174,einwohner,13,13,firma,,1,Stampfli,1,,,,,,,Buchdruckerei,,,1,,Bollwerk,63,,,"qwen3.8-27b, Bild 2x",high,,"— Lack & Scheim, Buchdruckerei, Bollwerk 63",Bern,dehyphen

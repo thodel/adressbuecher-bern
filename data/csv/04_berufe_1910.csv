@@ -2045,7 +2045,7 @@ und Buntdruck",Bern,
 1910-berufe-483-031,1910,483,berufe,31,31,person,,0,Hofer,,,,J,,,,,,,1,,Kramgasse,83,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Hofer, J., Kramgasse 83",Bern,
 1910-berufe-483-032,1910,483,berufe,32,32,person,,0,Isenschmid,,,,Ros,,,,,,,1,,Länggassstrasse,53,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Isenschmid, Ros., Länggassstrasse 53",Bern,
 1910-berufe-483-033,1910,483,berufe,33,33,person,,0,Jost,,Bieri,,Elisab,,,,,,,1,,Seidenweg,21,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Jost-Bieri, Elisab., Seidenweg 21",Bern,
-1910-berufe-483-034,1910,483,berufe,34,34,person,,0,Küpper,,Rolli,,El,,,,,,,1,,Kesslergasse,9,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Küpper-Rolli, El., Kesslergasse 9",Bern,
+1910-berufe-483-034,1910,483,berufe,34,34,person,,0,Küpfer,,Rolli,,El,,,,,,,1,,Kesslergasse,9,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Küpfer-Rolli, El., Kesslergasse 9",Bern,korr_wort_bild
 1910-berufe-483-035,1910,483,berufe,35,35,person,,0,Mannhart,,,,Fr,,,,,,,1,,Kramgasse,63,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Mannhart, Fr., Kramgasse 63",Bern,
 1910-berufe-483-036,1910,483,berufe,36,36,person,,0,Müller,,,,Karl O,,,,,,,1,,"Längg., Seidenweg",11,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Müller, Karl O., Längg., Seidenweg 11",Bern,
 1910-berufe-483-037,1910,483,berufe,37,37,person,,0,Schmid,,Staub,,Nikl,,,,,,,1,,Spitalgasse,3,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Schmid-Staub, Nikl., Spitalgasse 3",Bern,
@@ -4389,8 +4389,8 @@ und Buntdruck",Bern,
 1910-berufe-530-010,1910,530,berufe,10,10,person,,0,Kohler,,,,Jak,,,,bei der ☎ Obergerichtskanzlei,,,1,,,,1,Notare.,"qwen3.8-27b, Bild 2x",medium,,"§☎ Kohler, Jak., bei der ☎ Obergerichtskanzlei 1498",Bern,hyphen;korr_trennstrich
 1910-berufe-530-011,1910,530,berufe,11,11,person,,0,Krebs,,,,Arnold,,,,,,,1,,Bubenbergplatz,4,,Notare.,"qwen3.8-27b, Bild 2x",high,,"Krebs, Arnold, Bubenbergplatz 4",Bern,
 1910-berufe-530-012,1910,530,berufe,12,12,person,,0,Kunz,,,,Gottfr,,,,Regierungsrat,,,1,,,,1,Notare.,"qwen3.8-27b, Bild 2x",high,,"☎ Kunz, Gottfr., Regierungsrat",Bern,telefonzeichen
-1910-berufe-530-013,1910,530,berufe,13,13,person,,0,Küpper,,Güder,,K. R,,,,,,,1,,Spitalg,30,1,Notare.,"qwen3.8-27b, Bild 2x",medium,,"☎ Küpper-Güder, K. R., Spitalg. 30 670",Bern,surname_split
-1910-berufe-530-014,1910,530,berufe,14,14,firma,,0,Läderach,,,,C,,,,i. Fa. ☎ Küpper & Läderach,,,1,,Spitalgasse,30,1,Notare.,"qwen3.8-27b, Bild 2x",high,,"☎ Läderach, C., i. Fa. ☎ Küpper & Läderach, Spitalgasse 30 670",Bern,
+1910-berufe-530-013,1910,530,berufe,13,13,person,,0,Küpfer,,Güder,,K. R,,,,,,,1,,Spitalg,30,1,Notare.,"qwen3.8-27b, Bild 2x",medium,,"☎ Küpfer-Güder, K. R., Spitalg. 30 670",Bern,surname_split;korr_wort_bild
+1910-berufe-530-014,1910,530,berufe,14,14,firma,,0,Läderach,,,,C,,,,i. Fa. ☎ Küpfer & Läderach,,,1,,Spitalgasse,30,1,Notare.,"qwen3.8-27b, Bild 2x",high,,"☎ Läderach, C., i. Fa. ☎ Küpfer & Läderach, Spitalgasse 30 670",Bern,korr_wort_bild
 1910-berufe-530-015,1910,530,berufe,15,15,person,,0,Lanz,,,,Jakob,,,,,,,1,,Brunngasse,56,1,Notare.,"qwen3.8-27b, Bild 2x",high,,"☎ Lanz, Jakob, Brunngasse 56 930",Bern,korr_strasse
 1910-berufe-530-016,1910,530,berufe,16,16,person,,0,Lehner,,,,F,,,,Amtsschreiber,,,1,,,,1,Notare.,"qwen3.8-27b, Bild 2x",high,,"☎ Lehner, F., Amtsschreiber",Bern,telefonzeichen
 1910-berufe-530-017,1910,530,berufe,17,17,person,,0,Leuenberger,,,,Herm,,,,(Bureau Borle),,,1,,Neuengasse,32,1,Notare.,"qwen3.8-27b, Bild 2x",high,,"☎ Leuenberger, Herm. (Bureau Borle), Neuengasse 32 551",Bern,korr_strasse
@@ -4477,7 +4477,7 @@ und Buntdruck",Bern,
 1910-berufe-531-017,1910,531,berufe,17,17,firma,,0,Jordi & Cie.,,,,,,,,,,,1,,Münsterplatz,12,1,Notariats- und Sachwalterbureaus.,"qwen3.8-27b, Bild 2x",high,,"Jordi & Cie., Münsterplatz 12 844",Bern,heading_carried
 1910-berufe-531-018,1910,531,berufe,18,18,person,,0,Isenschmid,,Nagel,,Rudolf,,,,,,,1,,Kornhauspl,7,,Notariats- und Sachwalterbureaus.,"qwen3.8-27b, Bild 2x",medium,,"Isenschmid-Nagel, Rudolf, Kornhauspl. 7",Bern,surname_split;heading_carried
 1910-berufe-531-019,1910,531,berufe,19,19,person,,0,Kaiser,,,,Paul,,,,,,,1,,Marktgasse,41,1,Notariats- und Sachwalterbureaus.,"qwen3.8-27b, Bild 2x",high,,"Kaiser, Paul, Marktgasse 41 1683",Bern,heading_carried
-1910-berufe-531-020,1910,531,berufe,20,20,firma,,0,Küpper & Läderach,,,,,,,,,,,1,,Spitalg,30,1,Notariats- und Sachwalterbureaus.,"qwen3.8-27b, Bild 2x",high,,"Küpper & Läderach, Spitalg. 30 670",Bern,heading_carried
+1910-berufe-531-020,1910,531,berufe,20,20,firma,,0,Küpfer & Läderach,,,,,,,,,,,1,,Spitalg,30,1,Notariats- und Sachwalterbureaus.,"qwen3.8-27b, Bild 2x",high,,"Küpfer & Läderach, Spitalg. 30 670",Bern,heading_carried;korr_wort_bild
 1910-berufe-531-021,1910,531,berufe,21,21,person,,0,Marti,,,,Fritz,,,,,,,1,,Marktgasse,2,1,Notariats- und Sachwalterbureaus.,"qwen3.8-27b, Bild 2x",high,,"Marti, Fritz, Marktgasse 2 3105",Bern,heading_carried
 1910-berufe-531-022,1910,531,berufe,22,22,person,,0,von May,,,,Hans,,,,,,,1,,Laupenstrasse,33,,Notariats- und Sachwalterbureaus.,"qwen3.8-27b, Bild 2x",high,,"von May, Hans, Laupenstrasse 33",Bern,heading_carried
 1910-berufe-531-023,1910,531,berufe,23,23,firma,,0,Meyer & Ramseyer,,,,,,,,,,,1,,Schauplatzg,35,1,Notariats- und Sachwalterbureaus.,"qwen3.8-27b, Bild 2x",high,,"Meyer & Ramseyer, Schauplatzg. 35 755",Bern,heading_carried
@@ -4910,7 +4910,7 @@ und Buntdruck",Bern,
 1910-berufe-540-015,1910,540,berufe,15,15,person,,0,Munzinger,,,,K,,,,Gesang u. Klavier,,,1,,"Grosse Schanze, Kanonenw",14,1,g) Musiklehrer.,"qwen3.8-27b, Bild 2x",high,,"☎ Munzinger, K., (Gesang u. Klavier), Grosse Schanze, Kanonenw. 14 303",Bern,heading_carried
 1910-berufe-540-016,1910,540,berufe,16,16,firma,,0,Müller,,,,H,,,,,,,1,,"Mänggasse, Gesellschaftsstrasse",3,1,g) Musiklehrer.,"qwen3.8-27b, Bild 2x",high,,"☎ Müller, H., Mänggasse, Gesellschaftsstrasse 3 3392",Bern,heading_carried
 1910-berufe-540-017,1910,540,berufe,17,17,person,,0,Otz,,,,Walter,,,,Gesang,,,1,,Wylerstrasse,4,,g) Musiklehrer.,"qwen3.8-27b, Bild 2x",high,,"Otz, Walter (Gesang), Wylerstrasse 4",Bern,heading_carried
-1910-berufe-540-018,1910,540,berufe,18,18,person,,0,Pfästerer,,,,E,,Frl.,,Klavier,,,1,,Speichergasse,13,,g) Musiklehrer.,"qwen3.8-27b, Bild 2x",high,,"Pfästerer, E., Frl. (Klavier), Speichergasse 13",Bern,heading_carried
+1910-berufe-540-018,1910,540,berufe,18,18,person,,0,Pflästerer,,,,E,,Frl.,,Klavier,,,1,,Speichergasse,13,,g) Musiklehrer.,"qwen3.8-27b, Bild 2x",high,,"Pflästerer, E., Frl. (Klavier), Speichergasse 13",Bern,heading_carried;korr_wort_bild
 1910-berufe-540-019,1910,540,berufe,19,19,person,,0,v. Reding,,,,Dominik,,,,Klavier,,,1,,Dählhölzliweg,14,,g) Musiklehrer.,"qwen3.8-27b, Bild 2x",high,,"v. Reding, Dominik (Klavier), Dählhölzliweg 14",Bern,heading_carried
 1910-berufe-540-020,1910,540,berufe,20,20,person,,0,Rennefahrt,,,,W,,,,"Gesang und Theorie, Harmonie u. Kontrapunkt",,,1,,"Marzili, Moosweg",9,,g) Musiklehrer.,"qwen3.8-27b, Bild 2x",high,,"Rennefahrt, W. (Gesang und Theorie, Harmonie u. Kontrapunkt), Marzili, Moosweg 9",Bern,heading_carried
 1910-berufe-540-021,1910,540,berufe,21,21,person,,0,Röser,,,,F,,,,Violine und Oboe,,,1,,Breitenrainstrasse,13,,g) Musiklehrer.,"qwen3.8-27b, Bild 2x",high,,"Röser, F. (Violine und Oboe), Breitenrainstrasse 13",Bern,heading_carried
@@ -5656,7 +5656,7 @@ Ecke Hallerstrasse",Bern,
 1910-berufe-550-068,1910,550,berufe,68,68,person,,0,Kuhn,,Humbel,,Anna,,,,,,,1,,Herzogstrasse,26,,a) Damenschneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Kuhn-Humbel, Anna, Herzogstrasse 26",Bern,heading_carried
 1910-berufe-550-069,1910,550,berufe,69,69,person,,0,Kündig,,,,L,,,,,,,1,,Thunstrasse,18,,a) Damenschneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Kündig, L., Thunstrasse 18",Bern,heading_carried
 1910-berufe-550-070,1910,550,berufe,70,70,person,,0,Kunz,,Vetter,,Hermine,,,,,,,1,,Brunngasse,62,,a) Damenschneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Kunz-Vetter, Hermine, Brunngasse 62",Bern,triple;heading_carried
-1910-berufe-550-071,1910,550,berufe,71,71,person,,0,Küpper,,,,Berta,,,,,,,1,,Predigergasse,4,,a) Damenschneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Küpper, Berta, Predigergasse 4",Bern,heading_carried
+1910-berufe-550-071,1910,550,berufe,71,71,person,,0,Küpfer,,,,Berta,,,,,,,1,,Predigergasse,4,,a) Damenschneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Küpfer, Berta, Predigergasse 4",Bern,heading_carried;korr_wort_bild
 1910-berufe-550-072,1910,550,berufe,72,72,person,,0,Langhard,,,,El,,,,,,,1,,Cäcilienstrasse,31,,a) Damenschneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Langhard, El., Cäcilienstrasse 31",Bern,heading_carried;korr_strasse
 1910-berufe-550-073,1910,550,berufe,73,73,person,,0,Lanz,,,,El,,,,,,,1,,"Schossh., Bantigerstrasse",10,,a) Damenschneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Lanz, El., Schossh., Bantigerstrasse 10",Bern,heading_carried
 1910-berufe-550-074,1910,550,berufe,74,74,person,,0,Ledermann,,Balmer,,L,,,,,,,1,,Marktgasse,54,,a) Damenschneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Ledermann-Balmer, L., Marktgasse 54",Bern,heading_carried

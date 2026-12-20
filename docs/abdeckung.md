@@ -136,11 +136,11 @@ wäre die Bevölkerung um rund 350 Personen grösser und die Quote um 0,1 Prozen
 | Personen mit Erwerb | 6 794 | 18 924 | 35,9 % | 12 342 | 26 816 | 46,0 % |
 | Frauen mit Erwerb | 968 | 5 750 | 16,8 % | 1 905 | 8 147 | 23,4 % |
 | 1. Sektor | 118 | 363 | 32,5 % | 221 | 514 | 43,0 % |
-| 2. Sektor | 2 966 | 9 275 | 32,0 % | 5 156 | 13 143 | 39,2 % |
+| 2. Sektor | 2 966 | 9 275 | 32,0 % | 5 157 | 13 143 | 39,2 % |
 | 3. Sektor | 3 502 | 9 286 | 37,7 % | 6 681 | 13 158 | 50,8 % |
 | Berufsregister: Einheiten | 3 852 | 6 151 | 62,6 % | 6 182 | 8 068 | 76,6 % |
-| Berufsregister: im Einwohnerverzeichnis wiedergefunden | 3 583 | 4 222 | 84,9 % | 6 312 | 7 087 | 89,1 % |
-| Berufsregister: mit gleicher Adresse wiedergefunden | 1 825 | 4 222 | 43,2 % | 2 868 | 7 087 | 40,5 % |
+| Berufsregister: im Einwohnerverzeichnis wiedergefunden | 3 585 | 4 222 | 84,9 % | 6 319 | 7 087 | 89,2 % |
+| Berufsregister: mit gleicher Adresse wiedergefunden | 1 827 | 4 222 | 43,3 % | 2 869 | 7 087 | 40,5 % |
 | Ärzte (Beruf nennt «Arzt») | 21 | 82 | 25,8 % | 83 | 103 | 80,4 % |
 | Ärzte (dazu Titel «Dr. med.») | 51 | 82 | 62,6 % | 121 | 103 | 117,2 % |
 | Ärzte (dazu Titel «Dr. med.», gegen Ärztedichte) | 51 | 69 | 73,5 % | 121 | 92 | 131,4 % |
@@ -159,9 +159,9 @@ Verteilung der Personen nach erster Berufsangabe (Anteile in Prozent der Persone
 | | 1883–84: Personen | Anteil | 1900: Personen | Anteil | BERNHIST 1856 | BERNHIST 1910 |
 |---|---:|---:|---:|---:|---:|---:|
 | 1. Sektor | 118 | 1,8 | 221 | 1,8 | 45,3 | 1,9 |
-| 2. Sektor | 2 966 | 45,0 | 5 156 | 42,8 | 31,7 | 49,0 |
+| 2. Sektor | 2 966 | 45,0 | 5 157 | 42,8 | 31,7 | 49,0 |
 | 3. Sektor | 3 502 | 53,2 | 6 681 | 55,4 | 23,0 | 49,1 |
-| Beruf ohne Sektor (Taglöhner, Arbeiter …) | 208 |  | 284 |  |  |  |
+| Beruf ohne Sektor (Taglöhner, Arbeiter …) | 208 |  | 283 |  |  |  |
 | ohne Erwerb (Privatier, «gew.», Witwe des …) | 370 |  | 870 |  |  |  |
 | keine Angabe | 805 |  | 974 |  |  |  |
 

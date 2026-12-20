@@ -2064,7 +2064,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1909-berufe-488-042,1909,488,berufe,42,42,person,,0,Hofer,,,,J,,,,,,,1,,Kramgasse,83,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Hofer, J., Kramgasse 83",Bern,korr_leerzeichen
 1909-berufe-488-043,1909,488,berufe,43,43,person,,0,Isenschmid,,,,Ros,,,,,,,1,,Länggassstrasse,53,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Isenschmid, Ros., Länggassstrasse 53",Bern,
 1909-berufe-488-044,1909,488,berufe,44,44,person,,0,Jost,,Bieri,,Elisab,,,,,,,1,,Seidenweg,21,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Jost-Bieri, Elisab., Seidenweg 21",Bern,
-1909-berufe-488-045,1909,488,berufe,45,45,person,,0,Küpper,,Rolli,,El,,,,,,,1,,Kesslergasse,9,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Küpper-Rolli, El., Kesslergasse 9",Bern,
+1909-berufe-488-045,1909,488,berufe,45,45,person,,0,Küpfer,,Rolli,,El,,,,,,,1,,Kesslergasse,9,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Küpfer-Rolli, El., Kesslergasse 9",Bern,korr_wort_bild
 1909-berufe-488-046,1909,488,berufe,46,46,person,,0,Mannhart,,,,Fr,,,,,,,1,,Kramgasse,63,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Mannhart, Fr., Kramgasse 63",Bern,
 1909-berufe-488-047,1909,488,berufe,47,47,person,,0,Müller,,,,Karl O,,,,,,,1,,Seidenweg,11,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Müller, Karl O., Längg., Seidenweg 11",Bern,
 1909-berufe-488-048,1909,488,berufe,48,48,person,,0,Nahlow sky,,Zahn,,L,,,,,,,1,,Militärstrasse,63,,Gemüse- und Früchtehändler.,"qwen3.8-27b, Bild 2x",high,,"Nahlow sky-Zahn, L., Militärstrasse 63",Bern,
@@ -4950,7 +4950,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1909-berufe-547-018,1909,547,berufe,18,18,person,,0,Carli,,,,Primo,,,,,,,1,,Gerechtigkeitsgasse,15,,Schirmfabrikanten u. -Händler.,"qwen3.8-27b, Bild 2x",high,,"Carli, Primo, Gerechtigkeitsgasse 15",Bern,
 1909-berufe-547-019,1909,547,berufe,19,19,person,,0,Daut,,Grieb,,H,,,,en gros und détail,,,1,,Christoffelgasse,5,1,Schirmfabrikanten u. -Händler.,"qwen3.8-27b, Bild 2x",medium,,"*Daut-Grieb, H., en gros und détail, Christoffelgasse 5 749",Bern,surname_split
 1909-berufe-547-020,1909,547,berufe,20,20,person,,0,Jacazzi,,,,C. L,,,,,,,1,,Waisenhausstrasse,18,,Schirmfabrikanten u. -Händler.,"qwen3.8-27b, Bild 2x",high,,"Jacazzi, C. L., Waisenhausstrasse 18",Bern,
-1909-berufe-547-021,1909,547,berufe,21,21,person,,0,Küpper,,,,Ed,,,,,,,1,,Marktgasse,23,1,Schirmfabrikanten u. -Händler.,"qwen3.8-27b, Bild 2x",high,,"*Küpper, Ed., Marktgasse 23 1628",Bern,
+1909-berufe-547-021,1909,547,berufe,21,21,person,,0,Küpfer,,,,Ed,,,,,,,1,,Marktgasse,23,1,Schirmfabrikanten u. -Händler.,"qwen3.8-27b, Bild 2x",high,,"*Küpfer, Ed., Marktgasse 23 1628",Bern,korr_wort_bild
 1909-berufe-547-022,1909,547,berufe,22,22,person,,0,Müller,,,,Berta,,,,,,,1,,Kramgasse,14,,Schirmfabrikanten u. -Händler.,"qwen3.8-27b, Bild 2x",high,,"Müller, Berta, Kramgasse 14",Bern,
 1909-berufe-547-023,1909,547,berufe,23,23,person,,0,Seidenstoffweberei,,,,,,,,mechan.,,,1,,Seidenweg,10,1,Schirmfabrikanten u. -Händler.,"qwen3.8-27b, Bild 2x",high,,"Seidenstoffweberei, mechan., Längg., Seidenweg 10 63",Bern,
 1909-berufe-547-024,1909,547,berufe,24,24,person,,0,Weiss,,,,Schwestern,,,,,,,1,,Marktgasse,49,,Schirmfabrikanten u. -Händler.,"qwen3.8-27b, Bild 2x",high,,"*Weiss, Schwestern, Marktgasse 49",Bern,

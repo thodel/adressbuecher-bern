@@ -756,7 +756,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1888-berufe-266-030,1888,266,berufe,30,30,person,,0,Bürki,,,,J,,,,,,,1,,Kramg,64,,Comestibles- und Delicatessenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Bürki, J., Kramg. 64",Bern,
 1888-berufe-266-031,1888,266,berufe,31,31,person,,0,Gaggione,,,,C,,,,,,,1,,Kramgasse,75,,Comestibles- und Delicatessenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Gaggione, C., Kramgasse 75",Bern,
 1888-berufe-266-032,1888,266,berufe,32,32,firma,,0,Häberli,,,,C,,,,,,,1,,Kramg,19,,Comestibles- und Delicatessenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Häberli & Cie., C., Kramg. 19",Bern,
-1888-berufe-266-033,1888,266,berufe,33,33,person,,0,Küpper,,Scherrer,,Emil,,,,,,,1,,Marktg,48,,Comestibles- und Delicatessenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Küpper-Scherrer, Emil, Marktg. 48",Bern,
+1888-berufe-266-033,1888,266,berufe,33,33,person,,0,Küpfer,,Scherrer,,Emil,,,,,,,1,,Marktg,48,,Comestibles- und Delicatessenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Küpfer-Scherrer, Emil, Marktg. 48",Bern,korr_wort_bild
 1888-berufe-266-034,1888,266,berufe,34,34,person,,0,Locher,,,,J. F,,,,,,,1,,Kramg,8,,Comestibles- und Delicatessenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Locher, J. F., Kramg. 8",Bern,
 1888-berufe-266-035,1888,266,berufe,35,35,person,,0,Ludwig,,,,Herm,,,,,,,1,,Marktg,61,,Comestibles- und Delicatessenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Ludwig, Herm., Marktg. 61",Bern,
 1888-berufe-266-036,1888,266,berufe,36,36,person,,0,Mannhart,,,,F,,,,Südfrüchte,,,1,,Kramg,63,,Comestibles- und Delicatessenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Mannhart, F. (Südfrüchte), Kramg. 63",Bern,
@@ -2437,8 +2437,8 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1888-berufe-289-046,1888,289,berufe,46,46,person,,0,Jäger,,,,Fr,,,,,,,1,,"Sulgenbach, Könizstr",60,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Jäger, Fr., Sulgenbach, Könizstr. 60",Bern,
 1888-berufe-289-047,1888,289,berufe,47,47,person,,0,Keller,,,,S,,,,,,,1,,Zwiebelngässchen,8,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Keller, S., Zwiebelngässchen 8",Bern,
 1888-berufe-289-048,1888,289,berufe,48,48,person,,0,Krebs,,,,Fried,,,,,,,1,,Beundenweg,22,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Krebs, Fried., Beundenweg 22",Bern,
-1888-berufe-289-049,1888,289,berufe,49,49,person,,0,Küpper,,,,B,,,,,,,1,,Kramg,62,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Küpper, B., Kramg. 62",Bern,
-1888-berufe-289-050,1888,289,berufe,50,50,person,,0,Küpper,,,,,,Frau,,,,,1,,Marzilistr,15,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Küpper, Frau, Marzilistr. 15",Bern,korr_leerzeichen;korr_zivilstand
+1888-berufe-289-049,1888,289,berufe,49,49,person,,0,Küpfer,,,,B,,,,,,,1,,Kramg,62,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Küpfer, B., Kramg. 62",Bern,korr_wort_bild
+1888-berufe-289-050,1888,289,berufe,50,50,person,,0,Küpfer,,,,,,Frau,,,,,1,,Marzilistr,15,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Küpfer, Frau, Marzilistr. 15",Bern,korr_leerzeichen;korr_zivilstand;korr_wort_bild
 1888-berufe-289-051,1888,289,berufe,51,51,person,,0,Landolt,,,,Kasp,,,,Schabzieger,,,1,,Anatomiegasse,9,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Landolt, Kasp. (Schabzieger), Anatomiegasse 9",Bern,
 1888-berufe-289-052,1888,289,berufe,52,52,person,,0,Lanz,,,,G,,,,,,,1,,"Weissenbühl, Seftigenstr",69,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Lanz, G., Weissenbühl, Seftigenstr. 69",Bern,
 1888-berufe-289-053,1888,289,berufe,53,53,person,,0,Liechti,,,,J. J,,,,,,,1,,Sulgeneckstrasse,16,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Liechti, J. J., Sulgeneckstrasse 16",Bern,
@@ -3001,7 +3001,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1888-berufe-297-042,1888,297,berufe,42,42,person,,0,Schober,,,,Chr,,,,Sägenfeiler,,,1,,Wasserwerkg,17,,Sägenfeiler.,"qwen3.8-27b, Bild 2x",high,,"Schober, Chr., Matte, Wasserwerkg. 17",Bern,
 1888-berufe-297-043,1888,297,berufe,43,43,person,,0,Sommer,,,,Ulr,,,,Sägenfeiler,,,1,,Bäckereiweg,17,,Sägenfeiler.,"qwen3.8-27b, Bild 2x",high,,"Sommer, Ulr., Längg., Bäckereiweg 17",Bern,
 1888-berufe-297-044,1888,297,berufe,44,44,firma,,0,Bischhausen,,,,Gebr,,,,Sägewerke,,,1,,Wasserwerkgasse,17 u. 22,,Sägewerke.,"qwen3.8-27b, Bild 2x",high,,"Bischhausen, Gebr., Matte, Wasserwerkgasse 17 u. 22 u. Mühlenplatz 5",Bern,dehyphen
-1888-berufe-297-045,1888,297,berufe,45,45,person,,0,Blau,,,,A,,,,Sägewerke,,,1,,Könizstr,18,,Sägewerke.,"qwen3.8-27b, Bild 2x",high,,"Blau, A., Könizstr. 18 (Schwarzhorn)",Bern,
+1888-berufe-297-045,1888,297,berufe,45,45,person,,0,Blau,,,,A,,,,Sägewerke,,,1,,Könizstr,18,,Sägewerke.,"qwen3.8-27b, Bild 2x",high,,"Blau, A., Könizstr. 18 (Schwarzthor)",Bern,korr_wort_bild
 1888-berufe-297-046,1888,297,berufe,46,46,person,,0,Moser,,,,Ph,,,,Sägewerke,,,1,,Dalmaziweg,80,,Sägewerke.,"qwen3.8-27b, Bild 2x",high,,"Moser, Ph., Dalmaziweg 80",Bern,
 1888-berufe-297-047,1888,297,berufe,47,47,firma,,0,Schmid & Sohn,,,,Ulr,,,,Sägewerke,,,1,,Gerberg,30,,Sägewerke.,"qwen3.8-27b, Bild 2x",high,,"Schmid & Sohn, Ulr., Matte, Gerberg. 30",Bern,
 1888-berufe-297-048,1888,297,berufe,48,48,person,,0,Wetli,,,,M,,,,Sägewerke,,,1,,Gerbergasse,23,,Sägewerke.,"qwen3.8-27b, Bild 2x",high,,"Wetli, M., Matte, Gerbergasse 23",Bern,
@@ -3044,7 +3044,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1888-berufe-298-015,1888,298,berufe,15,15,person,,0,Müller,,,,J,,,,,,,1,,Murtenstr,54,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Müller, J., Murtenstr. 54",Bern,heading_carried
 1888-berufe-298-016,1888,298,berufe,16,16,person,,0,Nyffeler,,,,Jakob,,,,,,,1,,"Matte, Badg",3,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Nyffeler, Jakob, Matte, Badg. 3",Bern,heading_carried
 1888-berufe-298-017,1888,298,berufe,17,17,person,,0,Petter,,,,K,,,,Carrossier,,,1,,Metzgergasse,13,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Petter, K. (Carrossier), Metzgergasse 13",Bern,heading_carried
-1888-berufe-298-018,1888,298,berufe,18,18,person,,0,Pfästerer,,,,Georg,,,,Carrossier,,,1,,Speichergasse,13,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Pfästerer, Georg (Carrossier), Speichergasse 13",Bern,heading_carried;korr_leerzeichen
+1888-berufe-298-018,1888,298,berufe,18,18,person,,0,Pflästerer,,,,Georg,,,,Carrossier,,,1,,Speichergasse,13,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Pflästerer, Georg (Carrossier), Speichergasse 13",Bern,heading_carried;korr_leerzeichen;korr_wort_bild
 1888-berufe-298-019,1888,298,berufe,19,19,person,,0,Raafflaub,,,,Karl,,,,Carrossier,,,1,,Schützenmattstrasse,12,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Raafflaub, Karl (Carrossier), Schützenmattstrasse 12",Bern,heading_carried;korr_leerzeichen
 1888-berufe-298-020,1888,298,berufe,20,20,person,,0,Reich,,,,M,,,,,,,1,,Aarbergerg,25,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Reich, M., Aarbergerg. 25",Bern,heading_carried;korr_leerzeichen
 1888-berufe-298-021,1888,298,berufe,21,21,person,,0,Riesen,,,,R,,,,,,,1,,"Stalden, Läuferpl",5,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Riesen, R., Stalden, Läuferpl. 5",Bern,heading_carried
@@ -3063,7 +3063,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1888-berufe-298-034,1888,298,berufe,34,34,person,,0,Felber,,,,Kasp,,,,,,,1,,"Sulgenb., Könizstr",66,,Sauerkrautfabrikanten.,"qwen3.8-27b, Bild 2x",high,,"Felber, Kasp., Sulgenb., Könizstr. 66",Bern,
 1888-berufe-298-035,1888,298,berufe,35,35,person,,0,Käser,,Streit,,Gottl,,,,,,,1,,Neuengasse,21,,Sauerkrautfabrikanten.,"qwen3.8-27b, Bild 2x",high,,"Käser-Streit, Gottl., Neuengasse 21",Bern,korr_leerzeichen
 1888-berufe-298-036,1888,298,berufe,36,36,person,,0,Keller,,,,Gottl,,,,,,,1,,"Mattenhof, Brunnhofw",45,,Sauerkrautfabrikanten.,"qwen3.8-27b, Bild 2x",high,,"Keller, Gottl. Mattenhof, Brunnhofw. 45",Bern,
-1888-berufe-298-037,1888,298,berufe,37,37,person,,0,Küpper,,,,Magdal,,Frau,,,,,1,,Postg,44,,Sauerkrautfabrikanten.,"qwen3.8-27b, Bild 2x",high,,"Küpper, Magdal., Frau, Postg. 44",Bern,
+1888-berufe-298-037,1888,298,berufe,37,37,person,,0,Küpfer,,,,Magdal,,Frau,,,,,1,,Postg,44,,Sauerkrautfabrikanten.,"qwen3.8-27b, Bild 2x",high,,"Küpfer, Magdal., Frau, Postg. 44",Bern,korr_wort_bild
 1888-berufe-298-038,1888,298,berufe,38,38,person,,0,Zingg's Söhne,,,,R,,,,,,,1,,"Sandrain, Dorng",8,1,Sauerkrautfabrikanten.,"qwen3.8-27b, Bild 2x",high,,"☎ Zingg's Söhne, R., Sandrain, Dorng. 8",Bern,korr_leerzeichen;telefonzeichen
 1888-berufe-298-040,1888,298,berufe,40,40,person,,0,Fazan,,Hurni,,J. L,,,,,,,1,,Metzgergasse,1,,Sauerkrauthändler.,"qwen3.8-27b, Bild 2x",high,,"Fazan-Hurni, J. L., Metzgergasse 1",Bern,
 1888-berufe-298-041,1888,298,berufe,41,41,person,,0,Kuert,,,,G,,,,,,,1,,Murtenstr,40,,Sauerkrauthändler.,"qwen3.8-27b, Bild 2x",high,,"Kuert, G., Murtenstr. 40",Bern,

@@ -599,7 +599,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-201-076,1883,201,berufe,76,76,person,,0,Bärtschi,,Anderegg,,,,,,Comestibles- und Delicatessenhandlungen,,,1,,Storcheng,4,,Comestibles- und Delicatessenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Bärtschi-Anderegg, Storcheng. 4",Bern,
 1883-berufe-201-077,1883,201,berufe,77,77,person,,0,Gehrig,,,,Fr,,,,Comestibles- und Delicatessenhandlungen,,,1,,Neueng,18,,Comestibles- und Delicatessenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Gehrig, Fr., Neueng. 18",Bern,korr_strasse
 1883-berufe-201-078,1883,201,berufe,78,78,firma,,0,Häberli,,,,Gebr,,,,Comestibles- und Delicatessenhandlungen,,,1,,Kramg,19,,Comestibles- und Delicatessenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Häberli, Gebr., Kramg. 19",Bern,
-1883-berufe-201-079,1883,201,berufe,79,79,person,,0,Küpper,,Scherrer,,Emil,,,,Comestibles- und Delicatessenhandlungen,,,1,,Marktgasse,28,,Comestibles- und Delicatessenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Küpper-Scherrer, Emil, Marktgasse 28, (Schützengang)",Bern,
+1883-berufe-201-079,1883,201,berufe,79,79,person,,0,Küpfer,,Scherrer,,Emil,,,,Comestibles- und Delicatessenhandlungen,,,1,,Marktgasse,28,,Comestibles- und Delicatessenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Küpfer-Scherrer, Emil, Marktgasse 28, (Schützengang)",Bern,korr_wort_bild
 1883-berufe-201-080,1883,201,berufe,80,80,person,,0,Locher,,,,J. F,,,,Comestibles- und Delicatessenhandlungen,,,1,,Kramg,8,,Comestibles- und Delicatessenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Locher, J. F., Kramg. 8",Bern,
 1883-berufe-201-081,1883,201,berufe,81,81,person,,0,Suter,,,,Emil,,,,Comestibles- und Delicatessenhandlungen,,,1,,Christoffelpl,8,,Comestibles- und Delicatessenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Suter, Emil, Christoffelpl. 8",Bern,
 1883-berufe-201-082,1883,201,berufe,82,82,firma,,0,"Tonoli, Alb. & Comp.",,,,,,,,Comestibles- und Delicatessenhandlungen,,,1,,Marktg,43,,Comestibles- und Delicatessenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Tonoli, Alb. & Comp., Marktg. 43",Bern,
@@ -1287,7 +1287,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-211-059,1883,211,berufe,59,59,person,,0,Balsiger,,,,,,,,,,,1,,Scheuerrain,1,,Kabishändler.,"qwen3.8-27b, Bild 2x",high,,"Balsiger, Scheuerrain 1",Bern,
 1883-berufe-211-060,1883,211,berufe,60,60,person,,0,Felber,,,,Kasp,,,,,,,1,,Könizstr,66,,Kabishändler.,"qwen3.8-27b, Bild 2x",high,,"Felber, Kasp., Könizstr. 66",Bern,
 1883-berufe-211-061,1883,211,berufe,61,61,person,,0,Hurni,,,,J,,,,,,,1,,Gerechtigkeitsg,35,,Kabishändler.,"qwen3.8-27b, Bild 2x",high,,"Hurni, J., Gerechtigkeitsg. 35",Bern,
-1883-berufe-211-062,1883,211,berufe,62,62,person,,0,Küpper,,,,,,Frau,,,,,1,,Postg,44,,Kabishändler.,"qwen3.8-27b, Bild 2x",high,,"Küpper, Frau, Postg. 44",Bern,
+1883-berufe-211-062,1883,211,berufe,62,62,person,,0,Küpfer,,,,,,Frau,,,,,1,,Postg,44,,Kabishändler.,"qwen3.8-27b, Bild 2x",high,,"Küpfer, Frau, Postg. 44",Bern,korr_wort_bild
 1883-berufe-211-063,1883,211,berufe,63,63,person,,0,Käser,,Streit,,,,Frau,,,,,1,,Neueng,21,,Kabishändler.,"qwen3.8-27b, Bild 2x",medium,,"Käser-Streit, Frau, Neueng. 21",Bern,surname_split;korr_strasse
 1883-berufe-211-064,1883,211,berufe,64,64,person,,0,Aberhalden,,,,,,Wittwe,,,,,1,,Murtenstrasse,26,,Kabishobler.,"qwen3.8-27b, Bild 2x",high,,"Aberhalden, Wittwe, Murtenstrasse 26 (Lindenhof)",Bern,
 1883-berufe-211-065,1883,211,berufe,65,65,person,,0,Jaggi,,,,,,Frau,,,,,1,,Aarbergerg,38,,Kabishobler.,"qwen3.8-27b, Bild 2x",high,,"Jaggi, Frau, Aarbergerg. 38",Bern,korr_strasse
@@ -1357,7 +1357,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-212-057,1883,212,berufe,57,57,person,,0,Werren,,Heller,,,,Frau,,Kinderspielwaren,,,1,,Kramg,6,,Kinderspielwaren.,"qwen3.8-27b, Bild 2x",high,,"Werren-Heller, Frau, Kramg. 6",Bern,
 1883-berufe-212-058,1883,212,berufe,58,58,person,,0,Forster,,,,F,,,,Kinderwagen,,,1,,Neuengasse,5 u. 7,,Kinderwagen.,"qwen3.8-27b, Bild 2x",high,,"Forster, F., Neuengasse 5 u. 7",Bern,korr_strasse
 1883-berufe-212-059,1883,212,berufe,59,59,person,,0,Gräber,,,,K. L,,,,Kinderwagen,,,1,,Kramg,54,,Kinderwagen.,"qwen3.8-27b, Bild 2x",high,,"Gräber, K. L., Kramg. 54",Bern,
-1883-berufe-212-060,1883,212,berufe,60,60,person,,0,Pfästerer,,,,,,,,Sattler,,,1,,Speicherg,13,,Kinderwagen.,"qwen3.8-27b, Bild 2x",high,,"Pfästerer, Sattler, Speicherg. 13",Bern,
+1883-berufe-212-060,1883,212,berufe,60,60,person,,0,Pflästerer,,,,,,,,Sattler,,,1,,Speicherg,13,,Kinderwagen.,"qwen3.8-27b, Bild 2x",high,,"Pflästerer, Sattler, Speicherg. 13",Bern,korr_wort_bild
 1883-berufe-212-061,1883,212,berufe,61,61,person,,0,Rüegsegger,,,,,,,,Kinderwagen,,,1,,Marktgasse,13,,Kinderwagen.,"qwen3.8-27b, Bild 2x",high,,"Rüegsegger, Marktgasse 13",Bern,
 1883-berufe-212-062,1883,212,berufe,62,62,person,,0,Sager,,,,,,,,Sattler,,,1,,Spitalg,32,,Kinderwagen.,"qwen3.8-27b, Bild 2x",high,,"Sager, Sattler, Spitalg. 32",Bern,
 1883-berufe-212-063,1883,212,berufe,63,63,person,,0,Bestgen,,,,H,,,,Klaviermacher,,,1,,Wabernstrasse,6,,Klaviermacher.,"qwen3.8-27b, Bild 2x",high,,"Bestgen, H., Wabernstrasse 6",Bern,
@@ -2391,7 +2391,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-226-029,1883,226,berufe,29,29,person,,0,Nyffeler,,,,And,,,,,,,1,,"Matte, Badg",3,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Nyffeler, And., Matte, Badg. 3",Bern,
 1883-berufe-226-030,1883,226,berufe,30,30,person,,0,Nyffeler,,,,Jakob,,,,,,,1,,"Matte, Badg",3,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Nyffeler, Jakob, Matte, Badg. 3",Bern,
 1883-berufe-226-031,1883,226,berufe,31,31,person,,0,Petter,,,,K,,,,,,,1,,Metzgerg,13,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Petter, K., Metzgerg. 13",Bern,
-1883-berufe-226-032,1883,226,berufe,32,32,person,,0,Pfästerer,,,,Georg,,,,,,,1,,Speicherg,13,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Pfästerer, Georg, Speicherg. 13",Bern,
+1883-berufe-226-032,1883,226,berufe,32,32,person,,0,Pflästerer,,,,Georg,,,,,,,1,,Speicherg,13,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Pflästerer, Georg, Speicherg. 13",Bern,korr_wort_bild
 1883-berufe-226-033,1883,226,berufe,33,33,person,,0,Reber,,,,G. E. Karl,,,,,,,1,,"Lorr., Polygonw",15,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",medium,,"Reber, G. E. Karl, Lorr., Polygonw. 15",Bern,street_rare;korr_strasse
 1883-berufe-226-034,1883,226,berufe,34,34,person,,0,Reich,,,,M,,,,,,,1,,Aarbergerg,25,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Reich, M., Aarbergerg. 25",Bern,korr_strasse
 1883-berufe-226-035,1883,226,berufe,35,35,person,,0,Riesen,,,,R,,,,,,,1,,Stalden Läuferpl,8,,Sattler und Sattlerwaaren.,"qwen3.8-27b, Bild 2x",medium,,"Riesen, R., Stalden Läuferpl. 8",Bern,street_rare;korr_strasse
@@ -3523,7 +3523,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-237-074,1883,237,berufe,74,74,person,,0,Jacot,,,,Emil,,,,,,,1,,Spitalg,42,,Tapezierer.,"qwen3.8-27b, Bild 2x",high,,"Jacot, Emil, Spitalg. 42",Bern,
 1883-berufe-237-075,1883,237,berufe,75,75,person,,0,Kuenzi,,,,Jakob,,,,,,,1,,Postgasse,60,,Tapezierer.,"qwen3.8-27b, Bild 2x",high,,"Kuenzi, Jakob, Postgasse 60",Bern,
 1883-berufe-237-076,1883,237,berufe,76,76,person,,0,Kunz,,,,Dan. Jak,,,,,,,1,,"Matte, Gerberg",42,,Tapezierer.,"qwen3.8-27b, Bild 2x",high,,"Kunz, Dan. Jak., Matte, Gerberg. 42",Bern,
-1883-berufe-237-077,1883,237,berufe,77,77,person,,0,Küpper,,,,Gottl,,,,,,,1,,Altenbergstr,48,,Tapezierer.,"qwen3.8-27b, Bild 2x",high,,"Küpper, Gottl., Altenbergstr. 48",Bern,
+1883-berufe-237-077,1883,237,berufe,77,77,person,,0,Küpfer,,,,Gottl,,,,,,,1,,Altenbergstr,48,,Tapezierer.,"qwen3.8-27b, Bild 2x",high,,"Küpfer, Gottl., Altenbergstr. 48",Bern,korr_wort_bild
 1883-berufe-237-078,1883,237,berufe,78,78,person,,0,Lüthi,,,,Friedr,,,,,,,1,,"Längg., Sodweg",13,,Tapezierer.,"qwen3.8-27b, Bild 2x",high,,"Lüthi, Friedr., Längg., Sodweg 13",Bern,
 1883-berufe-237-079,1883,237,berufe,79,79,person,,0,Maurer,,,,Karl,,,,,,,1,,Metzgerg,8,,Tapezierer.,"qwen3.8-27b, Bild 2x",high,,"Maurer, Karl, Metzgerg. 8",Bern,
 1883-berufe-237-080,1883,237,berufe,80,80,person,,0,Medina,,,,A,,,,,,,1,,Spitalg,36 u. 31,,Tapezierer.,"qwen3.8-27b, Bild 2x",high,,"Medina, A., Spitalg. 36 u. 31",Bern,

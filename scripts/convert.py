@@ -263,6 +263,36 @@ def fix_firm_tail(rows: list[dict]) -> list[dict]:
     return out
 
 
+# Wörter, die qwen in allen Bänden gleich verliest; am Bild geprüft (#4, 20.12.2026: je 1–5 Stellen in 1881–1912,
+# alle verlesen). Nur ganze Wörter; «Küpper» und «Gehrige» kommen im Druck nicht vor, nur «Küpfer» und «Gehrig».
+WORD_AT_IMAGE = {
+    "Schwarzhorn": "Schwarzthor",  # 1886, 1899 (4 von 4); auch in «Schwarzhornstrasse»
+    "Pfästerer": "Pflästerer",  # Beruf und Familienname (Speichergasse 13)
+    "Küpper": "Küpfer",  # 1881, 1899, 1906, 1912
+    "Gehrige": "Gehrig",  # 1888, 1899
+    "Krang.": "Kramg.",
+    "Käferei": "Küferei",
+    "Korbacher": "Korbmacher",
+    "Ryffigssch.": "Ryffligssch.",
+}
+WORD_RE = re.compile(r"(?<!\w)(" + "|".join(re.escape(w) for w in WORD_AT_IMAGE) + r")")
+WORD_FIELDS = ("text", "surname", "alliance_name", "maiden_name", "occupation_raw", "street_raw")
+
+
+def fix_words(rows: list[dict]) -> list[dict]:
+    """WORD_AT_IMAGE in Text und Feldern ersetzen (qa_flags «korr_wort_bild»; «korr_wort» setzt antiqua.py)."""
+    out = []
+    for r in rows:
+        if any(WORD_RE.search(r.get(k) or "") for k in WORD_FIELDS):
+            r = dict(r)
+            for k in WORD_FIELDS:
+                if r.get(k):
+                    r[k] = WORD_RE.sub(lambda m: WORD_AT_IMAGE[m.group(1)], r[k])
+            r["qa_flags"] = ";".join(f for f in (r["qa_flags"], "korr_wort_bild") if f)
+        out.append(r)
+    return out
+
+
 def fix_at_image(volume: str, rows: list[dict]) -> list[dict]:
     """Verlesungen nach STREET_AT_IMAGE und ENTRY_AT_IMAGE berichtigen, im Feld und im Text (qa_flags «korr_bild»)."""
     streets, out = STREET_AT_IMAGE.get(volume, {}), []
@@ -418,7 +448,7 @@ def convert(volume: str, voc: antiqua.Vocabulary | None = None) -> tuple[list[di
             "residual": "", "text": r["text"], "municipality": MUNICIPALITY, "qa_flags": ";".join(flags),
         })
         stats[sec] += 1
-    return fix_at_image(volume, fix_firm_tail(fix_office_groups(out))), stats
+    return fix_at_image(volume, fix_words(fix_firm_tail(fix_office_groups(out)))), stats
 
 
 def write(path: Path, rows: list[dict], fields: list[str]) -> None:

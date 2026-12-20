@@ -2024,7 +2024,7 @@ Alle Spezialitäten für Maler",Bern,
 1911-berufe-533-032,1911,533,berufe,32,32,person,,0,Isenschmid,,,,Ros,,,,,,,1,,Länggassstrasse,53,,Geschäfts- u. Commissionsbureaus.,"qwen3.8-27b, Bild 2x",high,,"Isenschmid, Ros., Länggassstrasse 53",Bern,
 1911-berufe-533-033,1911,533,berufe,33,33,person,,0,Jost,,Bieri,,Elisab,,,,,,,1,,Berchtoldstrasse,31,,Geschäfts- u. Commissionsbureaus.,"qwen3.8-27b, Bild 2x",high,,"Jost-Bieri, Elisab., Berchtoldstrasse 31",Bern,
 1911-berufe-533-034,1911,533,berufe,34,34,person,,0,Juversini,,,,Heinr,,,,,,,1,,Mattenhofstrasse,29,,Geschäfts- u. Commissionsbureaus.,"qwen3.8-27b, Bild 2x",high,,"Juversini, Heinr., Mattenhofstrasse 29",Bern,
-1911-berufe-533-035,1911,533,berufe,35,35,person,,0,Küpper,,Rolli,,El,,,,,,,1,,Kramgasse,62,,Geschäfts- u. Commissionsbureaus.,"qwen3.8-27b, Bild 2x",high,,"Küpper-Rolli, El., Kramgasse 62 (Stand)",Bern,
+1911-berufe-533-035,1911,533,berufe,35,35,person,,0,Küpfer,,Rolli,,El,,,,,,,1,,Kramgasse,62,,Geschäfts- u. Commissionsbureaus.,"qwen3.8-27b, Bild 2x",high,,"Küpfer-Rolli, El., Kramgasse 62 (Stand)",Bern,korr_wort_bild
 1911-berufe-533-036,1911,533,berufe,36,36,firma,,0,Läderach,,,,A.-G,,,,,,,1,,Flurweg,36,,Geschäfts- u. Commissionsbureaus.,"qwen3.8-27b, Bild 2x",high,,"Läderach, A.-G., Flurweg 36",Bern,
 1911-berufe-533-037,1911,533,berufe,37,37,person,,0,Liniger,,,,Gottfr,,,,,,,1,,Hallerstrasse,21,,Geschäfts- u. Commissionsbureaus.,"qwen3.8-27b, Bild 2x",high,,"Liniger, Gottfr., Hallerstrasse 21",Bern,
 1911-berufe-533-038,1911,533,berufe,38,38,person,,0,Mannhart,,,,Fr,,,,,,,1,,Kramgasse,63,,Geschäfts- u. Commissionsbureaus.,"qwen3.8-27b, Bild 2x",high,,"Mannhart, Fr., Kramgasse 63",Bern,
@@ -4082,7 +4082,7 @@ Tausch",Bern,
 1911-berufe-566-072,1911,566,berufe,72,72,person,,0,Wyder,,Stucki,,,,,,,,,1,,Mittelstrasse,12,1,Metzger u. Fleischbanken.,"qwen3.8-27b, Bild 2x",high,,"Wyder-Stucki, Mittelstrasse 12 198",Bern,
 1911-berufe-566-073,1911,566,berufe,73,73,person,,0,Zehnder,,,,Karl,,,,,,,1,,Aarbergergasse,35,1,Metzger u. Fleischbanken.,"qwen3.8-27b, Bild 2x",high,,"Zehnder, Karl, Aarbergergasse 35 306",Bern,korr_strasse
 1911-berufe-566-074,1911,566,berufe,74,74,firma,,0,Grunder,,,,A. & Sohn,,,,,,,1,,Stalden,24,1,c. Pferdemetzger.,"qwen3.8-27b, Bild 2x",medium,,"Grunder, A. & Sohn, Stalden 24 und Brunngasse 48 2992",Bern,street_rare;korr_leerzeichen;korr_zwei_adressen
-1911-berufe-566-075,1911,566,berufe,75,75,person,,0,Küpper,,,,Friedr,,,,,,,1,,Metzgergasse,24,1,c. Pferdemetzger.,"qwen3.8-27b, Bild 2x",medium,,"Küpper, Friedr., Metzgergasse 24 2097 und Cäcilienstrasse 19",Bern,street_rare;korr_strasse;korr_zwei_adressen
+1911-berufe-566-075,1911,566,berufe,75,75,person,,0,Küpfer,,,,Friedr,,,,,,,1,,Metzgergasse,24,1,c. Pferdemetzger.,"qwen3.8-27b, Bild 2x",medium,,"Küpfer, Friedr., Metzgergasse 24 2097 und Cäcilienstrasse 19",Bern,street_rare;korr_strasse;korr_zwei_adressen;korr_wort_bild
 1911-berufe-566-076,1911,566,berufe,76,76,firma,,0,Zysset,,,,B. & Sohn,,,,,,,1,,Standweg,15,1,c. Pferdemetzger.,"qwen3.8-27b, Bild 2x",high,,"Zysset, B. & Sohn, Standweg 15 3659",Bern,triple
 1911-berufe-566-077,1911,566,berufe,77,77,person,,0,Badertscher,,,,R,,,,,,,1,,Lorrainestr,54,,d. Kuttler.,"qwen3.8-27b, Bild 2x",high,,"Badertscher, R., Lorrainestr. 54",Bern,
 1911-berufe-566-078,1911,566,berufe,78,78,person,,0,Gubler,,,,Ulr,,,,,,,1,,Brunngasse,17,1,d. Kuttler.,"qwen3.8-27b, Bild 2x",high,,"Gubler, Ulr., Brunngasse 17 2608",Bern,korr_leerzeichen
@@ -4615,7 +4615,7 @@ Tausch",Bern,
 1911-berufe-574-020,1911,574,berufe,20,20,person,,0,Hügli,,,,Rud,,Sohn,,,,,1,,Marktg,17,1,Notariats- und Sachwalterbureaus (s. auch Sachwalterbureaus).,"qwen3.8-27b, Bild 2x",high,,"Hügli, Rud., Sohn, Marktg. 17 3138",Bern,heading_carried;korr_feld
 1911-berufe-574-021,1911,574,berufe,21,21,firma,,0,Jordi & Cie.,,,,,,,,,,,1,,Münsterplatz,12,1,Notariats- und Sachwalterbureaus (s. auch Sachwalterbureaus).,"qwen3.8-27b, Bild 2x",high,,"*Jordi & Cie., Münsterplatz 12 844",Bern,heading_carried
 1911-berufe-574-022,1911,574,berufe,22,22,person,,0,Kaiser,,,,Paul,,,,,,,1,,Marktgasse,11,1,Notariats- und Sachwalterbureaus (s. auch Sachwalterbureaus).,"qwen3.8-27b, Bild 2x",high,,"*Kaiser, Paul, Marktgasse 11 1683",Bern,heading_carried
-1911-berufe-574-023,1911,574,berufe,23,23,firma,,0,Küpper & Läderach,,,,,,,,,,,1,,Spitalg,30,1,Notariats- und Sachwalterbureaus (s. auch Sachwalterbureaus).,"qwen3.8-27b, Bild 2x",high,,"*Küpper & Läderach, Spitalg. 30 607",Bern,heading_carried
+1911-berufe-574-023,1911,574,berufe,23,23,firma,,0,Küpfer & Läderach,,,,,,,,,,,1,,Spitalg,30,1,Notariats- und Sachwalterbureaus (s. auch Sachwalterbureaus).,"qwen3.8-27b, Bild 2x",high,,"*Küpfer & Läderach, Spitalg. 30 607",Bern,heading_carried;korr_wort_bild
 1911-berufe-574-024,1911,574,berufe,24,24,firma,,0,Meyer & Ramseyer,,,,,,,,,,,1,,Schauplatzg,35,1,Notariats- und Sachwalterbureaus (s. auch Sachwalterbureaus).,"qwen3.8-27b, Bild 2x",high,,"Meyer & Ramseyer, Schauplatzg. 35 755",Bern,heading_carried
 1911-berufe-574-025,1911,574,berufe,25,25,firma,,0,Müller,,,,F. & Söhne,,,,,,,1,,Spitalg,36,1,Notariats- und Sachwalterbureaus (s. auch Sachwalterbureaus).,"qwen3.8-27b, Bild 2x",high,,"*Müller, F. & Söhne, Spitalg. 36 2263",Bern,heading_carried
 1911-berufe-574-026,1911,574,berufe,26,26,person,,0,Münch,,,,G,,,,,,,1,,Schwanengasse,8,1,Notariats- und Sachwalterbureaus (s. auch Sachwalterbureaus).,"qwen3.8-27b, Bild 2x",high,,"Münch, G., Schwanengasse 8 3565",Bern,heading_carried
@@ -5820,7 +5820,7 @@ Tausch",Bern,
 1911-berufe-602-063,1911,602,berufe,63,63,person,,0,Kündig,,,,L,,,,,,,1,,Thunstrasse,18,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Kündig, L., Thunstrasse 18",Bern,heading_carried
 1911-berufe-602-064,1911,602,berufe,64,64,person,,0,Küng,,,,Rosa,,,,,,,1,,Brunnmattstrasse,21,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Küng, Rosa, Brunnmattstrasse 21",Bern,heading_carried
 1911-berufe-602-065,1911,602,berufe,65,65,person,,0,Kunz,,Vetter,,Hermine,,,,,,,1,,Brunngasse,62,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Kunz-Vetter, Hermine, Brunngasse 62",Bern,triple;heading_carried
-1911-berufe-602-066,1911,602,berufe,66,66,person,,0,Küpper,,,,Berta,,,,,,,1,,Predigergasse,4,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Küpper, Berta, Predigergasse 4",Bern,heading_carried
+1911-berufe-602-066,1911,602,berufe,66,66,person,,0,Küpfer,,,,Berta,,,,,,,1,,Predigergasse,4,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Küpfer, Berta, Predigergasse 4",Bern,heading_carried;korr_wort_bild
 1911-berufe-602-067,1911,602,berufe,67,67,person,,0,Landolt,,Stöcklin,,Albertine,,,,,,,1,,Neueng,38,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Landolt-Stöcklin, Albertine, Neueng. 38",Bern,heading_carried;korr_strasse
 1911-berufe-602-068,1911,602,berufe,68,68,person,,0,Langhard,,,,El,,,,,,,1,,Cäcilienstrasse,31,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Langhard, El., Cäcilienstrasse 31",Bern,heading_carried;korr_strasse
 1911-berufe-602-069,1911,602,berufe,69,69,person,,0,Lanz,,,,El,,,,,,,1,,"Schossh., Bantigerstrasse",10,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Lanz, El., Schossh., Bantigerstrasse 10",Bern,heading_carried
