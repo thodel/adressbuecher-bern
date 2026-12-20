@@ -317,7 +317,7 @@ NO_RUBRIC = re.compile(r"^\(.*\)\W*$|Tele(?:ph|f)on |Teleph\.|empfiehlt|BERN\b| 
 
 # Inserate und Fussnoten ohne Adresse, 1904–1914 als Rubrik gelesen
 AD_RUBRIC = re.compile(
-    r"Gutsmolkerei H[oa]fwyl|^Otto Blunier|^EMIL BRAND|praktiziert nicht|^Installations-Geschäft$|^Architektur- und Baubureau$|"
+    r"Gutsmolkerei H[oa]fwyl|^Buchdruckerei Fritz Käser|^Haller'sche Buchdruckerei|^Otto Blunier|^EMIL BRAND|praktiziert nicht|^Installations-Geschäft$|^Architektur- und Baubureau$|"
     r"^\*? ?(?:Fr\. Probst|H\. Bodmer-Bühl|A\. Willimann|Baugesellschaft Holli|Bern$|Blumengeschäft A|Buchbinderei E|Buchdruckerei H|"
     r"C\. Siegerist|Centralbadanstalt Bains|Charles Muheim|Chemisches Laboratorium Dr|E\. (?:Körner|Girard)-|Etude de Ma|Felix Schenk|"
     r"Frau L\. Host|G\. Münch, N|G\. Spring-|Gediegenste|Generaldepot|Gerold Seiler|Gipser- und Malergenossen|H\. & M\. Leuen|"
@@ -407,6 +407,9 @@ def running_heads(rows: list[dict]) -> list[dict]:
             n = drops[0] if len(drops) == 1 and drops[0] > 1 and len(ks) - drops[0] > 1 else 0
         if not n and i < last_of[page] and same(runs[i + 1][1], prev) and ks[-1] <= abc(runs[i + 1][2][0]):
             n = len(g)                                           # Inserat mitten in der Rubrik
+        if not n and i < last_of[page]:                         # Titel und gedruckte Überschrift in einem Lauf:
+            drops = [j for j in range(1, len(ks)) if ks[j] < ks[j - 1]]   # «Korkzapfen.» Grand Bazar … Züllig | Strahm
+            n = drops[0] if len(drops) == 1 and drops[0] > 1 else 0      # (1899 S. 395, adressbuecher-bern#4)
         for r in g[:n]:
             r["heading"] = prev
             flag(r, "korr_rubrik")

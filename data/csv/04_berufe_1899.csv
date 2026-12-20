@@ -1704,12 +1704,12 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1899-berufe-386-055,1899,386,berufe,55,55,person,,0,Meyer,,,,Theodor,,,,,,,1,,Marktg,34,,Haus- und Küchengeräte.,"qwen3.8-27b, Bild 2x",high,,"Meyer, Theodor, Marktg. 34; Engros-Lager Metzgergasse 42",Bern,
 1899-berufe-386-056,1899,386,berufe,56,56,firma,,0,Meyer & Cie.,,,,,,,,Engros,,,1,,bei d. Station Ostermundigen,,,Haus- und Küchengeräte.,"qwen3.8-27b, Bild 2x",high,,"Meyer & Cie. (Engros), bei d. Station Ostermundigen",Bern,
 1899-berufe-386-057,1899,386,berufe,57,57,person,,0,Rämi,,,,A,,,,,,,1,,"Längg., Seidenweg",15,,Haus- und Küchengeräte.,"qwen3.8-27b, Bild 2x",high,,"Rämi, A., Längg., Seidenweg 15",Bern,
-1899-berufe-387-001,1899,387,berufe,1,1,firma,,0,Ruef,,,,J,,,,(Fabrik),,,1,,"Muesmatt, Fabrikstrasse",12,,Haustelegraphenbauer.,"qwen3.8-27b, Bild 2x",high,,"Ruef, J. (Fabrik), Muesmatt, Fabrikstrasse 12; Verkaufsgesch.: Schauplatzgasse 1 (siehe Inseratenteil, pag. 59)",Bern,
-1899-berufe-387-002,1899,387,berufe,2,2,person,,0,Sahli,,,,E,,Wwe.,,,,,1,,Aarbergergasse,9,,Haustelegraphenbauer.,"qwen3.8-27b, Bild 2x",high,,"Sahli, E., Wwe., Aarbergergasse 9",Bern,korr_strasse
-1899-berufe-387-003,1899,387,berufe,3,3,person,,0,Schmid,,Ebersold,,Rud,,,,,,,1,,Lorrainestr,21,,Haustelegraphenbauer.,"qwen3.8-27b, Bild 2x",high,,"Schmid-Ebersold, Rud., Lorrainestr. 21",Bern,
-1899-berufe-387-004,1899,387,berufe,4,4,person,,0,Siegerist,,Gloor,,C,,,,,,,1,,Neuengasse,24,,Haustelegraphenbauer.,"qwen3.8-27b, Bild 2x",high,,"Siegerist-Gloor, C., Neuengasse 24",Bern,korr_strasse
-1899-berufe-387-005,1899,387,berufe,5,5,firma,,0,Turtchany,,,,,,,,,,,1,,Dalmaziweg,78,,Haustelegraphenbauer.,"qwen3.8-27b, Bild 2x",high,,"Turtchany & Cie., Dalmaziweg 78",Bern,
-1899-berufe-387-006,1899,387,berufe,6,6,person,,0,Zbinden,,,,Bertha,,,,,,,1,,Marktgasse,65,,Haustelegraphenbauer.,"qwen3.8-27b, Bild 2x",high,,"Zbinden, Bertha, Marktgasse 65",Bern,
+1899-berufe-387-001,1899,387,berufe,1,1,firma,,0,Ruef,,,,J,,,,(Fabrik),,,1,,"Muesmatt, Fabrikstrasse",12,,Haus- und Küchengeräte.,"qwen3.8-27b, Bild 2x",high,,"Ruef, J. (Fabrik), Muesmatt, Fabrikstrasse 12; Verkaufsgesch.: Schauplatzgasse 1 (siehe Inseratenteil, pag. 59)",Bern,korr_rubrik
+1899-berufe-387-002,1899,387,berufe,2,2,person,,0,Sahli,,,,E,,Wwe.,,,,,1,,Aarbergergasse,9,,Haus- und Küchengeräte.,"qwen3.8-27b, Bild 2x",high,,"Sahli, E., Wwe., Aarbergergasse 9",Bern,korr_strasse;korr_rubrik
+1899-berufe-387-003,1899,387,berufe,3,3,person,,0,Schmid,,Ebersold,,Rud,,,,,,,1,,Lorrainestr,21,,Haus- und Küchengeräte.,"qwen3.8-27b, Bild 2x",high,,"Schmid-Ebersold, Rud., Lorrainestr. 21",Bern,korr_rubrik
+1899-berufe-387-004,1899,387,berufe,4,4,person,,0,Siegerist,,Gloor,,C,,,,,,,1,,Neuengasse,24,,Haus- und Küchengeräte.,"qwen3.8-27b, Bild 2x",high,,"Siegerist-Gloor, C., Neuengasse 24",Bern,korr_strasse;korr_rubrik
+1899-berufe-387-005,1899,387,berufe,5,5,firma,,0,Turtchany,,,,,,,,,,,1,,Dalmaziweg,78,,Haus- und Küchengeräte.,"qwen3.8-27b, Bild 2x",high,,"Turtchany & Cie., Dalmaziweg 78",Bern,korr_rubrik
+1899-berufe-387-006,1899,387,berufe,6,6,person,,0,Zbinden,,,,Bertha,,,,,,,1,,Marktgasse,65,,Haus- und Küchengeräte.,"qwen3.8-27b, Bild 2x",high,,"Zbinden, Bertha, Marktgasse 65",Bern,korr_rubrik
 1899-berufe-387-007,1899,387,berufe,7,7,person,,0,Büchi,,,,F,,,,,,,1,,Spitalgasse,34,,Haustelegraphenbauer.,"qwen3.8-27b, Bild 2x",high,,"Büchi, F., Spitalgasse 34",Bern,
 1899-berufe-387-008,1899,387,berufe,8,8,person,,0,Mani,,,,F. W,,,,,,,1,,"Längg., Landweg",1,,Haustelegraphenbauer.,"qwen3.8-27b, Bild 2x",high,,"Mani, F. W., Längg., Landweg 1 (siehe Inseratenteil, pag. 68)",Bern,
 1899-berufe-387-009,1899,387,berufe,9,9,firma,,0,Messerli,,,,,,,,,,,1,,"Lorr., Jurastr",6,,Haustelegraphenbauer.,"qwen3.8-27b, Bild 2x",high,,"Messerli & Moser, Lorr., Jurastr. 6",Bern,
@@ -2264,17 +2264,17 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1899-berufe-394-075,1899,394,berufe,75,75,person,,0,Bazar Nissen,,Schneiter,,,,,,,,,1,,Marktgasse,19,,Korbwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Bazar Nissen-Schneiter, Marktgasse 19",Bern,
 1899-berufe-394-076,1899,394,berufe,76,76,firma,,0,Küpfer,,,,Fr,,,,Nachfolger d. Gesellschaft f. Kleinindustrie,,,1,,Kramg,19,,Korbwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Küpfer, Fr., Nachfolger d. Gesellschaft f. Kleinindustrie, Kramg. 19 (siehe Inseratenteil, pag. 57)",Bern,
 1899-berufe-394-077,1899,394,berufe,77,77,person,,0,Gräber,,,,K. L,,,,,,,1,,Kramgasse,56,,Korbwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Gräber, K. L., Kramgasse 56",Bern,
-1899-berufe-395-001,1899,395,berufe,1,1,person,,0,Grand Bazar de Berne,,,,,,,,,,,1,,Bärenpl,2,,Korkzapfen.,"qwen3.8-27b, Bild 2x",high,,"Grand Bazar de Berne (Frau Fischli-Adam), Bärenpl. 2 u. Spitalg. 1",Bern,korr_zwei_adressen
-1899-berufe-395-002,1899,395,berufe,2,2,person,,0,Hummel,,,,Ad,,,,,,,1,,Spitalgasse,19,,Korkzapfen.,"qwen3.8-27b, Bild 2x",high,,"Hummel, Ad., Spitalgasse 19",Bern,
-1899-berufe-395-003,1899,395,berufe,3,3,person,,0,Marbach,,,,L,,Frl.,,,,,1,,Kramgasse,59,,Korkzapfen.,"qwen3.8-27b, Bild 2x",high,,"Marbach, L., Frl., Kramgasse 59",Bern,
-1899-berufe-395-004,1899,395,berufe,4,4,person,,0,Messerli,,Schuhmacher,,El,,Wwe.,,,,,1,,Zeughausgasse,37,,Korkzapfen.,"qwen3.8-27b, Bild 2x",high,,"Messerli-Schuhmacher, El., Wwe., Zeughausgasse 37",Bern,
-1899-berufe-395-005,1899,395,berufe,5,5,person,,0,Riesterer,,,,F. W,,Wwe.,,,,,1,,Aarbergerg,21,,Korkzapfen.,"qwen3.8-27b, Bild 2x",high,,"Riesterer, F. W., Wwe., Aarbergerg. 21",Bern,
-1899-berufe-395-006,1899,395,berufe,6,6,person,,0,Ringier,,,,E,,,,en gros,,,1,,Amthausgasse,3,,Korkzapfen.,"qwen3.8-27b, Bild 2x",high,,"Ringier, E. (en gros), Amthausgasse 3",Bern,
-1899-berufe-395-007,1899,395,berufe,7,7,person,,0,Ris,,,,L,,,,,,,1,,Schwanengasse,13,,Korkzapfen.,"qwen3.8-27b, Bild 2x",high,,"Ris, L., Schwanengasse 13",Bern,
-1899-berufe-395-008,1899,395,berufe,8,8,person,,0,Rüegsegger,,,,C. E.'s,,Witwe,,,,,1,,Marktg,13,,Korkzapfen.,"qwen3.8-27b, Bild 2x",medium,,"Rüegsegger, C. E.'s Witwe, Marktg. 13 und Amthausgasse 3 (siehe Inseratenteil, pag. 28)",Bern,street_rare;korr_zwei_adressen
-1899-berufe-395-009,1899,395,berufe,9,9,person,,0,Schärer,,,,Rahel,,,,,,,1,,Amthausgasse,11,,Korkzapfen.,"qwen3.8-27b, Bild 2x",high,,"Schärer, Rahel, Amthausgasse 11",Bern,
-1899-berufe-395-010,1899,395,berufe,10,10,firma,,0,Trinler & Graf,,,,,,,,,,,1,,Kramgasse,43,,Korkzapfen.,"qwen3.8-27b, Bild 2x",high,,"Trinler & Graf, Kramgasse 43",Bern,
-1899-berufe-395-011,1899,395,berufe,11,11,person,,0,Züllig,,,,P,,,,,,,1,,Waghausg,2,,Korkzapfen.,"qwen3.8-27b, Bild 2x",high,,"Züllig, P., Waghausg. 2",Bern,korr_strasse
+1899-berufe-395-001,1899,395,berufe,1,1,person,,0,Grand Bazar de Berne,,,,,,,,,,,1,,Bärenpl,2,,Korbwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Grand Bazar de Berne (Frau Fischli-Adam), Bärenpl. 2 u. Spitalg. 1",Bern,korr_zwei_adressen;korr_rubrik
+1899-berufe-395-002,1899,395,berufe,2,2,person,,0,Hummel,,,,Ad,,,,,,,1,,Spitalgasse,19,,Korbwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Hummel, Ad., Spitalgasse 19",Bern,korr_rubrik
+1899-berufe-395-003,1899,395,berufe,3,3,person,,0,Marbach,,,,L,,Frl.,,,,,1,,Kramgasse,59,,Korbwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Marbach, L., Frl., Kramgasse 59",Bern,korr_rubrik
+1899-berufe-395-004,1899,395,berufe,4,4,person,,0,Messerli,,Schuhmacher,,El,,Wwe.,,,,,1,,Zeughausgasse,37,,Korbwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Messerli-Schuhmacher, El., Wwe., Zeughausgasse 37",Bern,korr_rubrik
+1899-berufe-395-005,1899,395,berufe,5,5,person,,0,Riesterer,,,,F. W,,Wwe.,,,,,1,,Aarbergerg,21,,Korbwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Riesterer, F. W., Wwe., Aarbergerg. 21",Bern,korr_rubrik
+1899-berufe-395-006,1899,395,berufe,6,6,person,,0,Ringier,,,,E,,,,en gros,,,1,,Amthausgasse,3,,Korbwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Ringier, E. (en gros), Amthausgasse 3",Bern,korr_rubrik
+1899-berufe-395-007,1899,395,berufe,7,7,person,,0,Ris,,,,L,,,,,,,1,,Schwanengasse,13,,Korbwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Ris, L., Schwanengasse 13",Bern,korr_rubrik
+1899-berufe-395-008,1899,395,berufe,8,8,person,,0,Rüegsegger,,,,C. E.'s,,Witwe,,,,,1,,Marktg,13,,Korbwarenhandlungen.,"qwen3.8-27b, Bild 2x",medium,,"Rüegsegger, C. E.'s Witwe, Marktg. 13 und Amthausgasse 3 (siehe Inseratenteil, pag. 28)",Bern,street_rare;korr_zwei_adressen;korr_rubrik
+1899-berufe-395-009,1899,395,berufe,9,9,person,,0,Schärer,,,,Rahel,,,,,,,1,,Amthausgasse,11,,Korbwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schärer, Rahel, Amthausgasse 11",Bern,korr_rubrik
+1899-berufe-395-010,1899,395,berufe,10,10,firma,,0,Trinler & Graf,,,,,,,,,,,1,,Kramgasse,43,,Korbwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Trinler & Graf, Kramgasse 43",Bern,korr_rubrik
+1899-berufe-395-011,1899,395,berufe,11,11,person,,0,Züllig,,,,P,,,,,,,1,,Waghausg,2,,Korbwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Züllig, P., Waghausg. 2",Bern,korr_strasse;korr_rubrik
 1899-berufe-395-012,1899,395,berufe,12,12,person,,0,Strahm,,v. Gunten,,C,,,,,,,1,,Aarbergerg.,53,,Korkzapfen.,"qwen3.8-27b, Bild 2x",medium,,"Strahm-v. Gunten, C., Aarbergerg. 53 (v. 1. Juli 1899 an Aarbergerg. 25) sowie die meisten Colonialwarenhandlungen.",Bern,street_rare;hyphen
 1899-berufe-395-015,1899,395,berufe,15,15,person,,0,Balz,,,,Joh. Fr,,,,,,,1,,Gerechtigkeitsg,7,,Kostpferdehalter.,"qwen3.8-27b, Bild 2x",high,,"Balz, Joh. Fr., Gerechtigkeitsg. 7 (Adler)",Bern,
 1899-berufe-395-016,1899,395,berufe,16,16,person,,0,Hostettler,,,,Christ,,,,,,,1,,"Aeuss. Wankdorf, Schermenweg",10,,Kostpferdehalter.,"qwen3.8-27b, Bild 2x",medium,,"Hostettler, Christ., Aeuss. Wankdorf, Schermenweg 10 u. Holligenstr. 52",Bern,street_rare;korr_zwei_adressen
@@ -2327,23 +2327,23 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1899-berufe-395-069,1899,395,berufe,69,69,person,,0,Friedrich,,Schlachter,,M. S,,Wwe.,,,,,1,,Aarbergerg,53,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Friedrich-Schlachter, M. S., Wwe., Aarbergerg. 53",Bern,
 1899-berufe-395-070,1899,395,berufe,70,70,person,,0,Glur,,,,Ad,,,,,,,1,,Kramgasse,7,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Glur, Ad., Kramgasse 7",Bern,
 1899-berufe-395-071,1899,395,berufe,71,71,person,,0,Graber,,,,R,,,,,,,1,,Kramgasse,14,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Graber, R., Kramgasse 14",Bern,
-1899-berufe-396-001,1899,396,berufe,1,1,person,,0,Grunder,,,,Fr,,,,,,,1,,Marktg,22,,Kunstdünger.,"qwen3.8-27b, Bild 2x",high,,"Grunder, Fr., Marktg. 22",Bern,
-1899-berufe-396-002,1899,396,berufe,2,2,person,,0,Gutjahr,,,,Jak,,,,,,,1,,"Matte, Aarstr",30,,Kunstdünger.,"qwen3.8-27b, Bild 2x",high,,"Gutjahr, Jak., Matte, Aarstr. 30",Bern,
-1899-berufe-396-003,1899,396,berufe,3,3,person,,0,Gygax,,,,Fr,,,,,,,1,,Läuferplatz,8,,Kunstdünger.,"qwen3.8-27b, Bild 2x",high,,"Gygax, Fr., Läuferplatz 8",Bern,korr_strasse
-1899-berufe-396-004,1899,396,berufe,4,4,person,,0,Hunsperger,,,,Gottfr,,,,,,,1,,Metzgerg,43,,Kunstdünger.,"qwen3.8-27b, Bild 2x",high,,"Hunsperger, Gottfr., Metzgerg. 43",Bern,
-1899-berufe-396-005,1899,396,berufe,5,5,person,,0,Jäggi,,,,J,,,,,,,1,,Marzilistr,23,,Kunstdünger.,"qwen3.8-27b, Bild 2x",high,,"Jäggi, J., Marzilistr. 23",Bern,
-1899-berufe-396-006,1899,396,berufe,6,6,person,,0,Kuhn,,,,Fr,,,,,,,1,,Junkerng,26,,Kunstdünger.,"qwen3.8-27b, Bild 2x",high,,"Kuhn, Fr., Junkerng. 26",Bern,
-1899-berufe-396-007,1899,396,berufe,7,7,person,,0,Lehle,,,,Adolf,,,,,,,1,,"Längg., Schwalbenweg",16,,Kunstdünger.,"qwen3.8-27b, Bild 2x",high,,"Lehle, Adolf, Längg., Schwalbenweg 16",Bern,
-1899-berufe-396-008,1899,396,berufe,8,8,person,,0,Lehmann,,,,J,,,,,,,1,,Tiefenaustrasse,91,,Kunstdünger.,"qwen3.8-27b, Bild 2x",high,,"Lehmann, J., Tiefenaustrasse 91",Bern,
-1899-berufe-396-009,1899,396,berufe,9,9,person,,0,Mägerle,,,,R,,,,,,,1,,"Lorr., Nordweg",6,,Kunstdünger.,"qwen3.8-27b, Bild 2x",high,,"Mägerle, R., Lorr., Nordweg 6",Bern,
-1899-berufe-396-010,1899,396,berufe,10,10,person,,0,Reber,,,,F,,,,,,,1,,"Länggasse, Bäckereiweg",21,,Kunstdünger.,"qwen3.8-27b, Bild 2x",high,,"Reber, F., Länggasse, Bäckereiweg 21",Bern,
-1899-berufe-396-011,1899,396,berufe,11,11,person,,0,Simmen,,,,Jak,,,,Wirt,,,1,,Zwiebelngässch,20,,Kunstdünger.,"qwen3.8-27b, Bild 2x",high,,"Simmen, Jak. (Wirt), Zwiebelngässch. 20",Bern,
-1899-berufe-396-012,1899,396,berufe,12,12,person,,0,Studer,,,,Jak,,,,,,,1,,Junkerngasse,63,,Kunstdünger.,"qwen3.8-27b, Bild 2x",high,,"Studer, Jak., Junkerngasse 63",Bern,
-1899-berufe-396-013,1899,396,berufe,13,13,person,,0,Tanner,,,,R,,,,,,,1,,Länggassstr,53,,Kunstdünger.,"qwen3.8-27b, Bild 2x",high,,"Tanner, R., Länggassstr. 53",Bern,
-1899-berufe-396-014,1899,396,berufe,14,14,person,,0,Wihler,,,,Karl,,,,,,,1,,Schützengässchen,4,,Kunstdünger.,"qwen3.8-27b, Bild 2x",medium,,"Wihler, Karl, Schützengässchen 4",Bern,street_rare;korr_strasse
-1899-berufe-396-015,1899,396,berufe,15,15,person,,0,Winkler,,,,Chr,,,,,,,1,,"Sulgenb., Giessereiw",18,,Kunstdünger.,"qwen3.8-27b, Bild 2x",high,,"Winkler, Chr., Sulgenb., Giessereiw. 18",Bern,
-1899-berufe-396-016,1899,396,berufe,16,16,person,,0,Zehnder,,,,B,,,,,,,1,,"Lorr., Polygonw",23,,Kunstdünger.,"qwen3.8-27b, Bild 2x",high,,"Zehnder, B., Lorr., Polygonw. 23",Bern,
-1899-berufe-396-017,1899,396,berufe,17,17,person,,0,Ziniker,,,,Jakob,,,,,,,1,,Sulgeneckstrasse,56,,Kunstdünger.,"qwen3.8-27b, Bild 2x",high,,"Ziniker, Jakob, Sulgeneckstrasse 56",Bern,
+1899-berufe-396-001,1899,396,berufe,1,1,person,,0,Grunder,,,,Fr,,,,,,,1,,Marktg,22,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Grunder, Fr., Marktg. 22",Bern,korr_rubrik
+1899-berufe-396-002,1899,396,berufe,2,2,person,,0,Gutjahr,,,,Jak,,,,,,,1,,"Matte, Aarstr",30,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Gutjahr, Jak., Matte, Aarstr. 30",Bern,korr_rubrik
+1899-berufe-396-003,1899,396,berufe,3,3,person,,0,Gygax,,,,Fr,,,,,,,1,,Läuferplatz,8,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Gygax, Fr., Läuferplatz 8",Bern,korr_strasse;korr_rubrik
+1899-berufe-396-004,1899,396,berufe,4,4,person,,0,Hunsperger,,,,Gottfr,,,,,,,1,,Metzgerg,43,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Hunsperger, Gottfr., Metzgerg. 43",Bern,korr_rubrik
+1899-berufe-396-005,1899,396,berufe,5,5,person,,0,Jäggi,,,,J,,,,,,,1,,Marzilistr,23,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Jäggi, J., Marzilistr. 23",Bern,korr_rubrik
+1899-berufe-396-006,1899,396,berufe,6,6,person,,0,Kuhn,,,,Fr,,,,,,,1,,Junkerng,26,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Kuhn, Fr., Junkerng. 26",Bern,korr_rubrik
+1899-berufe-396-007,1899,396,berufe,7,7,person,,0,Lehle,,,,Adolf,,,,,,,1,,"Längg., Schwalbenweg",16,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Lehle, Adolf, Längg., Schwalbenweg 16",Bern,korr_rubrik
+1899-berufe-396-008,1899,396,berufe,8,8,person,,0,Lehmann,,,,J,,,,,,,1,,Tiefenaustrasse,91,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Lehmann, J., Tiefenaustrasse 91",Bern,korr_rubrik
+1899-berufe-396-009,1899,396,berufe,9,9,person,,0,Mägerle,,,,R,,,,,,,1,,"Lorr., Nordweg",6,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Mägerle, R., Lorr., Nordweg 6",Bern,korr_rubrik
+1899-berufe-396-010,1899,396,berufe,10,10,person,,0,Reber,,,,F,,,,,,,1,,"Länggasse, Bäckereiweg",21,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Reber, F., Länggasse, Bäckereiweg 21",Bern,korr_rubrik
+1899-berufe-396-011,1899,396,berufe,11,11,person,,0,Simmen,,,,Jak,,,,Wirt,,,1,,Zwiebelngässch,20,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Simmen, Jak. (Wirt), Zwiebelngässch. 20",Bern,korr_rubrik
+1899-berufe-396-012,1899,396,berufe,12,12,person,,0,Studer,,,,Jak,,,,,,,1,,Junkerngasse,63,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Studer, Jak., Junkerngasse 63",Bern,korr_rubrik
+1899-berufe-396-013,1899,396,berufe,13,13,person,,0,Tanner,,,,R,,,,,,,1,,Länggassstr,53,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Tanner, R., Länggassstr. 53",Bern,korr_rubrik
+1899-berufe-396-014,1899,396,berufe,14,14,person,,0,Wihler,,,,Karl,,,,,,,1,,Schützengässchen,4,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",medium,,"Wihler, Karl, Schützengässchen 4",Bern,street_rare;korr_strasse;korr_rubrik
+1899-berufe-396-015,1899,396,berufe,15,15,person,,0,Winkler,,,,Chr,,,,,,,1,,"Sulgenb., Giessereiw",18,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Winkler, Chr., Sulgenb., Giessereiw. 18",Bern,korr_rubrik
+1899-berufe-396-016,1899,396,berufe,16,16,person,,0,Zehnder,,,,B,,,,,,,1,,"Lorr., Polygonw",23,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Zehnder, B., Lorr., Polygonw. 23",Bern,korr_rubrik
+1899-berufe-396-017,1899,396,berufe,17,17,person,,0,Ziniker,,,,Jakob,,,,,,,1,,Sulgeneckstrasse,56,,Küfer und Kübler.,"qwen3.8-27b, Bild 2x",high,,"Ziniker, Jakob, Sulgeneckstrasse 56",Bern,korr_rubrik
 1899-berufe-396-018,1899,396,berufe,18,18,person,,0,Kramer,,,,M,,,,,,,1,,Murtenstrasse,2,,Kunstdünger.,"qwen3.8-27b, Bild 2x",high,,"Kramer, M., Murtenstrasse 2",Bern,
 1899-berufe-396-019,1899,396,berufe,19,19,person,,0,Vatter,,,,G. F,,,,,,,1,,Marktgasse,10,,Kunstdünger.,"qwen3.8-27b, Bild 2x",high,,"Vatter, G. F., Marktgasse 10",Bern,
 1899-berufe-396-020,1899,396,berufe,20,20,person,,0,Walther,,,,Arn,,,,,,,1,,Spitalgasse,10,,Kunstdünger.,"qwen3.8-27b, Bild 2x",high,,"Walther, Arn., Spitalgasse 10",Bern,
@@ -4397,15 +4397,15 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1899-berufe-422-084,1899,422,berufe,84,84,person,,0,Trachsel,,,,Sam,,,,,,,1,,Ahornweg,3,,Schnitzler.,"qwen3.8-27b, Bild 2x",high,,"Trachsel, Sam., Längg., Ahornweg 3",Bern,
 1899-berufe-422-085,1899,422,berufe,85,85,person,,0,Allemann,,,,Elise,,,,,,,1,,Kramg,79,,Schnitzlerwaren.,"qwen3.8-27b, Bild 2x",high,,"Allemann, Elise, Kramg. 79",Bern,
 1899-berufe-422-086,1899,422,berufe,86,86,person,,0,Bazar bernois,,,,,,,,,,,1,,Marktg,13,,Schnitzlerwaren.,"qwen3.8-27b, Bild 2x",high,,"Bazar bernois (☎ C. E. Rüegsegger's Witwe), Marktg. 13 u. Amthausg. 8 (siehe Inseratenteil, pag. 28)",Bern,korr_zwei_adressen
-1899-berufe-423-001,1899,423,berufe,1,1,person,,0,Bazar Nissen,,Schneiter,,,,,,,,,1,,Marktgasse,19,,Schokoladefabrik.,"qwen3.8-27b, Bild 2x",medium,,"Bazar Nissen-Schneiter, Marktgasse 19",Bern,surname_split
-1899-berufe-423-002,1899,423,berufe,2,2,person,,0,Bohnenblust,,Herzog,,El,,Wwe.,,,,,1,,Marktgasse,48,,Schokoladefabrik.,"qwen3.8-27b, Bild 2x",medium,,"Bohnenblust-Herzog, El., Wwe., Marktgasse 48",Bern,surname_split
-1899-berufe-423-003,1899,423,berufe,3,3,person,,0,Heller,,,,J. H,,,,,,,1,,Bundesgasse,20,,Schokoladefabrik.,"qwen3.8-27b, Bild 2x",high,,"Heller, J. H., Bundesgasse 20",Bern,
-1899-berufe-423-004,1899,423,berufe,4,4,firma,,0,Hügli,,,,Gebr,,,,,,,1,,Spitalgasse,22,,Schokoladefabrik.,"qwen3.8-27b, Bild 2x",high,,"Hügli, Gebr., Spitalgasse 22",Bern,
-1899-berufe-423-005,1899,423,berufe,5,5,person,,0,Kaiser,,,,W,,,,,,,1,,Spitalgasse,31,,Schokoladefabrik.,"qwen3.8-27b, Bild 2x",high,,"Kaiser, W., Spitalgasse 31",Bern,
-1899-berufe-423-006,1899,423,berufe,6,6,person,,0,Kuhn,,,,J,,,,,,,1,,Aeuss. Bollw,5 a,,Schokoladefabrik.,"qwen3.8-27b, Bild 2x",high,,"Kuhn, J., Aeuss. Bollw. 5 a",Bern,
-1899-berufe-423-007,1899,423,berufe,7,7,person,,0,Meyer,,Dummermuth,,Sus,,,,,,,1,,b. d. Kleinen Schanze,,,Schokoladefabrik.,"qwen3.8-27b, Bild 2x",medium,,"Meyer-Dummermuth, Sus., b. d. Kleinen Schanze",Bern,street_rare;surname_split
-1899-berufe-423-008,1899,423,berufe,8,8,person,,0,Schmid,,,,S,,,,,,,1,,beim Bärengaben,,,Schokoladefabrik.,"qwen3.8-27b, Bild 2x",medium,,"Schmid, S., beim Bärengaben",Bern,street_rare
-1899-berufe-423-009,1899,423,berufe,9,9,person,,0,Schoch,,,,J. J,,,,,,,1,,Kramgasse,51,,Schokoladefabrik.,"qwen3.8-27b, Bild 2x",high,,"Schoch, J. J., Kramgasse 51",Bern,
+1899-berufe-423-001,1899,423,berufe,1,1,person,,0,Bazar Nissen,,Schneiter,,,,,,,,,1,,Marktgasse,19,,Schnitzlerwaren.,"qwen3.8-27b, Bild 2x",medium,,"Bazar Nissen-Schneiter, Marktgasse 19",Bern,surname_split;korr_rubrik
+1899-berufe-423-002,1899,423,berufe,2,2,person,,0,Bohnenblust,,Herzog,,El,,Wwe.,,,,,1,,Marktgasse,48,,Schnitzlerwaren.,"qwen3.8-27b, Bild 2x",medium,,"Bohnenblust-Herzog, El., Wwe., Marktgasse 48",Bern,surname_split;korr_rubrik
+1899-berufe-423-003,1899,423,berufe,3,3,person,,0,Heller,,,,J. H,,,,,,,1,,Bundesgasse,20,,Schnitzlerwaren.,"qwen3.8-27b, Bild 2x",high,,"Heller, J. H., Bundesgasse 20",Bern,korr_rubrik
+1899-berufe-423-004,1899,423,berufe,4,4,firma,,0,Hügli,,,,Gebr,,,,,,,1,,Spitalgasse,22,,Schnitzlerwaren.,"qwen3.8-27b, Bild 2x",high,,"Hügli, Gebr., Spitalgasse 22",Bern,korr_rubrik
+1899-berufe-423-005,1899,423,berufe,5,5,person,,0,Kaiser,,,,W,,,,,,,1,,Spitalgasse,31,,Schnitzlerwaren.,"qwen3.8-27b, Bild 2x",high,,"Kaiser, W., Spitalgasse 31",Bern,korr_rubrik
+1899-berufe-423-006,1899,423,berufe,6,6,person,,0,Kuhn,,,,J,,,,,,,1,,Aeuss. Bollw,5 a,,Schnitzlerwaren.,"qwen3.8-27b, Bild 2x",high,,"Kuhn, J., Aeuss. Bollw. 5 a",Bern,korr_rubrik
+1899-berufe-423-007,1899,423,berufe,7,7,person,,0,Meyer,,Dummermuth,,Sus,,,,,,,1,,b. d. Kleinen Schanze,,,Schnitzlerwaren.,"qwen3.8-27b, Bild 2x",medium,,"Meyer-Dummermuth, Sus., b. d. Kleinen Schanze",Bern,street_rare;surname_split;korr_rubrik
+1899-berufe-423-008,1899,423,berufe,8,8,person,,0,Schmid,,,,S,,,,,,,1,,beim Bärengaben,,,Schnitzlerwaren.,"qwen3.8-27b, Bild 2x",medium,,"Schmid, S., beim Bärengaben",Bern,street_rare;korr_rubrik
+1899-berufe-423-009,1899,423,berufe,9,9,person,,0,Schoch,,,,J. J,,,,,,,1,,Kramgasse,51,,Schnitzlerwaren.,"qwen3.8-27b, Bild 2x",high,,"Schoch, J. J., Kramgasse 51",Bern,korr_rubrik
 1899-berufe-423-010,1899,423,berufe,10,10,person,,0,Lindt,,,,Rud,,,,,,,1,,Wasserwerkg,20,,Schokoladefabrik.,"qwen3.8-27b, Bild 2x",high,,"Lindt, Rud., Matte, Wasserwerkg. 20",Bern,
 1899-berufe-423-011,1899,423,berufe,11,11,person,,0,Herren,,,,A,,Frl.,,,,,1,,Kornhausplatz,3,,Schokoladehandlungen.,"qwen3.8-27b, Bild 2x",high,,"Herren, A., Frl., Kornhausplatz 3",Bern,
 1899-berufe-423-012,1899,423,berufe,12,12,person,,0,Scheidegger,,,,E,,Frl.,,,,,1,,Spitalgasse,38,,Schokoladehandlungen.,"qwen3.8-27b, Bild 2x",high,,"Scheidegger, E., Frl., Spitalgasse 38",Bern,
@@ -5180,8 +5180,8 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1899-berufe-433-032,1899,433,berufe,32,32,person,,0,Etienne,,,,L. H,,,,,,,1,,"Längg., Falkenhöhew",8,,Uebersetzer.,"qwen3.8-27b, Bild 2x",high,,"Etienne, L. H., Längg., Falkenhöhew. 8",Bern,
 1899-berufe-433-033,1899,433,berufe,33,33,person,,0,Gigandet,,,,Ch. J,,,,,,,1,,"Lgg., Falkenhöhew",16,,Uebersetzer.,"qwen3.8-27b, Bild 2x",high,,"Gigandet, Ch. J., Lgg., Falkenhöhew. 16",Bern,
 1899-berufe-433-034,1899,433,berufe,34,34,person,,0,Graber,,,,K. A,,,,(Französisch),,,1,,"Länggasse, Alpeneckstrasse",7,,Uebersetzer.,"qwen3.8-27b, Bild 2x",high,,"Graber, K. A. (Französisch), Länggasse, Alpeneckstrasse 7",Bern,
-1899-berufe-433-035,1899,433,berufe,35,35,person,,0,Gubler,,,,J,,,,"(Deutsch, Französ., Englisch, Italien., Spanisch u. Portugiesisch)",,,1,,Amthausgasse,3,,Uhrmacher u. Uhrenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Gubler, J. (Deutsch, Französ., Englisch, Italien., Spanisch u. Portugiesisch), Amthausgasse 3",Bern,
-1899-berufe-433-036,1899,433,berufe,36,36,person,,0,Kofmel,,,,E. O,Dr.,,,"(Französ., Englisch u. Ital.)",,,1,,"Lorraine, Schulweg",6,,Uhrmacher u. Uhrenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Kofmel, E. O., Dr. (Französ., Englisch u. Ital.), Lorraine, Schulweg 6",Bern,
+1899-berufe-433-035,1899,433,berufe,35,35,person,,0,Gubler,,,,J,,,,"(Deutsch, Französ., Englisch, Italien., Spanisch u. Portugiesisch)",,,1,,Amthausgasse,3,,Uebersetzer.,"qwen3.8-27b, Bild 2x",high,,"Gubler, J. (Deutsch, Französ., Englisch, Italien., Spanisch u. Portugiesisch), Amthausgasse 3",Bern,korr_rubrik
+1899-berufe-433-036,1899,433,berufe,36,36,person,,0,Kofmel,,,,E. O,Dr.,,,"(Französ., Englisch u. Ital.)",,,1,,"Lorraine, Schulweg",6,,Uebersetzer.,"qwen3.8-27b, Bild 2x",high,,"Kofmel, E. O., Dr. (Französ., Englisch u. Ital.), Lorraine, Schulweg 6",Bern,korr_rubrik
 1899-berufe-433-037,1899,433,berufe,37,37,person,,0,Koerber,,,,Hans,,,,"(Dänisch, Englisch, Französisch, Holländisch, Italien., Norwegisch, Portugiesisch, Spanisch)",,,1,,Kramgasse,78,,Uhrmacher u. Uhrenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Koerber, Hans (Dänisch, Englisch, Französisch, Holländisch, Italien., Norwegisch, Portugiesisch, Spanisch), Kramgasse 78",Bern,dehyphen
 1899-berufe-433-038,1899,433,berufe,38,38,person,,0,Mendel,,,,Emma,,,,(Französisch),,,1,,Schanzenstrasse,7,,Uhrmacher u. Uhrenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Mendel, Emma (Französisch), Schanzenstrasse 7",Bern,dehyphen
 1899-berufe-433-039,1899,433,berufe,39,39,person,,0,Oehl,,,,Cäsar,,,,,,,1,,"Gryphenhübeli, Grüneckweg",10 a,,Uhrmacher u. Uhrenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Oehl, Cäsar, Gryphenhübeli, Grüneckweg 10 a",Bern,dehyphen
@@ -5422,13 +5422,13 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1899-berufe-436-083,1899,436,berufe,83,83,person,,0,Fentzling,,,,A. E,,Frau,,,,,1,,"Längg., Ahornw",3,,b) Chemischwaschen.,"qwen3.8-27b, Bild 2x",high,,"Fentzling, A. E., Frau, Längg., Ahornw. 3",Bern,
 1899-berufe-436-084,1899,436,berufe,84,84,person,,0,Fortmann,,,,Karl,,,,,,,1,,"Matte, Gerberg",19,1,b) Chemischwaschen.,"qwen3.8-27b, Bild 2x",high,,"☎ Fortmann, Karl, Matte, Gerberg. 19; Laden: ☎ Aarbergerg. 20 und Amthausg. 3",Bern,korr_strasse;telefonzeichen
 1899-berufe-436-085,1899,436,berufe,85,85,firma,,0,"Fraisie, Brugger & Cie.",,,,,,,,,in Murten,,1,,Filiale Kesslerg,14,,b) Chemischwaschen.,"qwen3.8-27b, Bild 2x",medium,,"Fraisie, Brugger & Cie., in Murten, Filiale Kesslerg. 14 u. Kramg. 51 (siehe Inseratenteil, pag. 77)",Bern,street_rare
-1899-berufe-437-001,1899,437,berufe,1,1,person,,0,Fügler,,,,Max,,,,,,,1,,Kramgasse,10,,Wascheinrichtungen.,"qwen3.8-27b, Bild 2x",high,,"Fügler, Max, Kramgasse 10 (Galerie Rebold)",Bern,
-1899-berufe-437-002,1899,437,berufe,2,2,person,,0,Geipel,,,,C. A,,,,,,,1,,Hôtelgasse,6,,Wascheinrichtungen.,"qwen3.8-27b, Bild 2x",high,,"Geipel, C. A., Hôtelgasse 6",Bern,
-1899-berufe-437-003,1899,437,berufe,3,3,person,,0,Hintermeister,,,,H,,,,,,,1,,Christoffelg,3,,Wascheinrichtungen.,"qwen3.8-27b, Bild 2x",high,,"Hintermeister, H., Christoffelg. 3",Bern,
-1899-berufe-437-004,1899,437,berufe,4,4,person,,0,Lüthy,,Frey,,E,,Frau,,,,,1,,Lorrainestr,6 a,,Wascheinrichtungen.,"qwen3.8-27b, Bild 2x",high,,"Lüthy-Frey, E., Frau, Lorrainestr. 6 a",Bern,
-1899-berufe-437-005,1899,437,berufe,5,5,person,,0,Niklaus,,,,E,,Fr.,,,,,1,,Kramgasse,73,,Wascheinrichtungen.,"qwen3.8-27b, Bild 2x",high,,"Niklaus, E., Fr. (Abl. von A. Wittnauer in Neuenburg), Kramgasse 73",Bern,
-1899-berufe-437-006,1899,437,berufe,6,6,person,,0,Scherz,,,,E,,Frau,,,,,1,,Kramg,58,,Wascheinrichtungen.,"qwen3.8-27b, Bild 2x",high,,"Scherz, E., Frau, Kramg. 58",Bern,
-1899-berufe-437-007,1899,437,berufe,7,7,person,,0,Zoss,,Müller,,F,,,,Hutfedern und Handschuhe,,,1,,Kornhauspl,3,,Wascheinrichtungen.,"qwen3.8-27b, Bild 2x",high,,"Zoss-Müller, F. (Hutfedern und Handschuhe), Kornhauspl. 3 u. Kramg. 71",Bern,
+1899-berufe-437-001,1899,437,berufe,1,1,person,,0,Fügler,,,,Max,,,,,,,1,,Kramgasse,10,,b) Chemischwaschen.,"qwen3.8-27b, Bild 2x",high,,"Fügler, Max, Kramgasse 10 (Galerie Rebold)",Bern,korr_rubrik
+1899-berufe-437-002,1899,437,berufe,2,2,person,,0,Geipel,,,,C. A,,,,,,,1,,Hôtelgasse,6,,b) Chemischwaschen.,"qwen3.8-27b, Bild 2x",high,,"Geipel, C. A., Hôtelgasse 6",Bern,korr_rubrik
+1899-berufe-437-003,1899,437,berufe,3,3,person,,0,Hintermeister,,,,H,,,,,,,1,,Christoffelg,3,,b) Chemischwaschen.,"qwen3.8-27b, Bild 2x",high,,"Hintermeister, H., Christoffelg. 3",Bern,korr_rubrik
+1899-berufe-437-004,1899,437,berufe,4,4,person,,0,Lüthy,,Frey,,E,,Frau,,,,,1,,Lorrainestr,6 a,,b) Chemischwaschen.,"qwen3.8-27b, Bild 2x",high,,"Lüthy-Frey, E., Frau, Lorrainestr. 6 a",Bern,korr_rubrik
+1899-berufe-437-005,1899,437,berufe,5,5,person,,0,Niklaus,,,,E,,Fr.,,,,,1,,Kramgasse,73,,b) Chemischwaschen.,"qwen3.8-27b, Bild 2x",high,,"Niklaus, E., Fr. (Abl. von A. Wittnauer in Neuenburg), Kramgasse 73",Bern,korr_rubrik
+1899-berufe-437-006,1899,437,berufe,6,6,person,,0,Scherz,,,,E,,Frau,,,,,1,,Kramg,58,,b) Chemischwaschen.,"qwen3.8-27b, Bild 2x",high,,"Scherz, E., Frau, Kramg. 58",Bern,korr_rubrik
+1899-berufe-437-007,1899,437,berufe,7,7,person,,0,Zoss,,Müller,,F,,,,Hutfedern und Handschuhe,,,1,,Kornhauspl,3,,b) Chemischwaschen.,"qwen3.8-27b, Bild 2x",high,,"Zoss-Müller, F. (Hutfedern und Handschuhe), Kornhauspl. 3 u. Kramg. 71",Bern,korr_rubrik
 1899-berufe-437-008,1899,437,berufe,8,8,person,,0,Dünner,,,,J,,,,,,,1,,Murtenstrasse,36,,Wascheinrichtungen.,"qwen3.8-27b, Bild 2x",high,,"Dünner, J., Linde, Murtenstrasse 36",Bern,
 1899-berufe-437-009,1899,437,berufe,9,9,person,,0,Krebs,,,,Jak,,,,,,,1,,Quartiergasse,25,,Wascheinrichtungen.,"qwen3.8-27b, Bild 2x",high,,"Krebs, Jak., Lorr., Quartiergasse 25",Bern,
 1899-berufe-437-010,1899,437,berufe,10,10,person,,0,Ruef,,,,J,,,,,,,1,,Fabrikstrasse,12,,Wascheinrichtungen.,"qwen3.8-27b, Bild 2x",high,,"Ruef, J., Muesmatt, Fabrikstrasse 12. Ablage Schauplatzgasse 1 (siehe Inseratenteil, pag. 10)",Bern,

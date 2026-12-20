@@ -520,19 +520,19 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1891-berufe-302-079,1891,302,berufe,79,79,person,,0,Jost,,Gautschi,,F,,,,,,,1,,Spitalgasse,29,,c) Torf.,"qwen3.8-27b, Bild 2x",high,,"*Jost-Gautschi, F., Spitalgasse 29",Bern,
 1891-berufe-302-080,1891,302,berufe,80,80,person,,0,Kähr,,Moser,,S,,,,,,,1,,Kramgasse,80,,c) Torf.,"qwen3.8-27b, Bild 2x",high,,"*Kähr-Moser, S., Kramgasse 80",Bern,
 1891-berufe-302-081,1891,302,berufe,81,81,person,,0,Kienast,,,,J,,,,,,,1,,Kirchgasse,4,,c) Torf.,"qwen3.8-27b, Bild 2x",high,,"*Kienast, J., Kirchgasse 4",Bern,
-1891-berufe-303-001,1891,303,berufe,1,1,person,,0,Knörr,,,,C,,,,Tuchhandlg.,,,1,,Marktg,2,,Briefcouvertverfertigerin.,"qwen3.8-27b, Bild 2x",high,,"* Knörr, C., Tuchhandlg., Marktg. 2",Bern,
-1891-berufe-303-002,1891,303,berufe,2,2,person,,0,Lüscher,,,,Ernst,,,,,,,1,,"Längg., Hochfeldw",21,,Briefcouvertverfertigerin.,"qwen3.8-27b, Bild 2x",high,,"Lüscher, Ernst, Längg., Hochfeldw. 21",Bern,
-1891-berufe-303-003,1891,303,berufe,3,3,firma,,0,Meyer & Tritschler,,,,,,,,,,,1,,Kramgasse,60,,Briefcouvertverfertigerin.,"qwen3.8-27b, Bild 2x",high,,"* Meyer & Tritschler, Kramgasse 60",Bern,
-1891-berufe-303-004,1891,303,berufe,4,4,person,,0,Pfeifer,,,,J. H,,,,,,,1,,Waaghausgasse,20,,Briefcouvertverfertigerin.,"qwen3.8-27b, Bild 2x",high,,"* Pfeifer, J. H., Waaghausgasse 20 und Lorraine, Lagerweg 2",Bern,
-1891-berufe-303-005,1891,303,berufe,5,5,person,,0,Ruch,,,,Ferd,,,,,,,1,,Metzgergasse,51,,Briefcouvertverfertigerin.,"qwen3.8-27b, Bild 2x",high,,"* Ruch, Ferd., Metzgergasse 51",Bern,
-1891-berufe-303-006,1891,303,berufe,6,6,person,,0,Ruchti,,,,A,,,,Spezierer,,,1,,Aarbergerg,19,,Briefcouvertverfertigerin.,"qwen3.8-27b, Bild 2x",high,,"* Ruchti, A., Spezierer, Aarbergerg. 19",Bern,korr_leerzeichen
-1891-berufe-303-007,1891,303,berufe,7,7,person,,0,Rymann,,Schori,,,,Frau,,,,,1,,Aarbergerg,21,,Briefcouvertverfertigerin.,"qwen3.8-27b, Bild 2x",medium,,"* Rymann-Schori, Frau, Aarbergerg. 21",Bern,surname_split;korr_leerzeichen
-1891-berufe-303-008,1891,303,berufe,8,8,person,,0,Schumacher,,,,R,,,,,,,1,,Kramgasse,87,,Briefcouvertverfertigerin.,"qwen3.8-27b, Bild 2x",high,,"* Schumacher, R., Kramgasse 87",Bern,
-1891-berufe-303-009,1891,303,berufe,9,9,person,,0,Stalder,,,,J,,,,,,,1,,Metzgergasse,34,,Briefcouvertverfertigerin.,"qwen3.8-27b, Bild 2x",high,,"Stalder, J., Metzgergasse 34",Bern,
-1891-berufe-303-010,1891,303,berufe,10,10,person,,0,Uhlmann,,Tritten,,H,,,,,,,1,,Aarbergerg,42,,Briefcouvertverfertigerin.,"qwen3.8-27b, Bild 2x",medium,,"* Uhlmann-Tritten, H., Aarbergerg. 42",Bern,surname_split;korr_leerzeichen
-1891-berufe-303-011,1891,303,berufe,11,11,person,,0,Werren,,Heller,,M,,Wwe.,,,,,1,,Kramg,6,,Briefcouvertverfertigerin.,"qwen3.8-27b, Bild 2x",medium,,"* Werren-Heller, M., Wwe., Kramg. 6",Bern,surname_split
-1891-berufe-303-012,1891,303,berufe,12,12,person,,0,Wüthrich,,,,Andr,,,,,,,1,,Aarbergerg,29,,Briefcouvertverfertigerin.,"qwen3.8-27b, Bild 2x",high,,"* Wüthrich, Andr., Aarbergerg. 29",Bern,korr_leerzeichen
-1891-berufe-303-013,1891,303,berufe,13,13,person,,0,Zimmermann,,,,Karl,,,,,,,1,,Marktgasse,4,,Briefcouvertverfertigerin.,"qwen3.8-27b, Bild 2x",high,,"* Zimmermann, Karl, Marktgasse 4",Bern,
+1891-berufe-303-001,1891,303,berufe,1,1,person,,0,Knörr,,,,C,,,,Tuchhandlg.,,,1,,Marktg,2,,c) Torf.,"qwen3.8-27b, Bild 2x",high,,"* Knörr, C., Tuchhandlg., Marktg. 2",Bern,korr_rubrik
+1891-berufe-303-002,1891,303,berufe,2,2,person,,0,Lüscher,,,,Ernst,,,,,,,1,,"Längg., Hochfeldw",21,,c) Torf.,"qwen3.8-27b, Bild 2x",high,,"Lüscher, Ernst, Längg., Hochfeldw. 21",Bern,korr_rubrik
+1891-berufe-303-003,1891,303,berufe,3,3,firma,,0,Meyer & Tritschler,,,,,,,,,,,1,,Kramgasse,60,,c) Torf.,"qwen3.8-27b, Bild 2x",high,,"* Meyer & Tritschler, Kramgasse 60",Bern,korr_rubrik
+1891-berufe-303-004,1891,303,berufe,4,4,person,,0,Pfeifer,,,,J. H,,,,,,,1,,Waaghausgasse,20,,c) Torf.,"qwen3.8-27b, Bild 2x",high,,"* Pfeifer, J. H., Waaghausgasse 20 und Lorraine, Lagerweg 2",Bern,korr_rubrik
+1891-berufe-303-005,1891,303,berufe,5,5,person,,0,Ruch,,,,Ferd,,,,,,,1,,Metzgergasse,51,,c) Torf.,"qwen3.8-27b, Bild 2x",high,,"* Ruch, Ferd., Metzgergasse 51",Bern,korr_rubrik
+1891-berufe-303-006,1891,303,berufe,6,6,person,,0,Ruchti,,,,A,,,,Spezierer,,,1,,Aarbergerg,19,,c) Torf.,"qwen3.8-27b, Bild 2x",high,,"* Ruchti, A., Spezierer, Aarbergerg. 19",Bern,korr_leerzeichen;korr_rubrik
+1891-berufe-303-007,1891,303,berufe,7,7,person,,0,Rymann,,Schori,,,,Frau,,,,,1,,Aarbergerg,21,,c) Torf.,"qwen3.8-27b, Bild 2x",medium,,"* Rymann-Schori, Frau, Aarbergerg. 21",Bern,surname_split;korr_leerzeichen;korr_rubrik
+1891-berufe-303-008,1891,303,berufe,8,8,person,,0,Schumacher,,,,R,,,,,,,1,,Kramgasse,87,,c) Torf.,"qwen3.8-27b, Bild 2x",high,,"* Schumacher, R., Kramgasse 87",Bern,korr_rubrik
+1891-berufe-303-009,1891,303,berufe,9,9,person,,0,Stalder,,,,J,,,,,,,1,,Metzgergasse,34,,c) Torf.,"qwen3.8-27b, Bild 2x",high,,"Stalder, J., Metzgergasse 34",Bern,korr_rubrik
+1891-berufe-303-010,1891,303,berufe,10,10,person,,0,Uhlmann,,Tritten,,H,,,,,,,1,,Aarbergerg,42,,c) Torf.,"qwen3.8-27b, Bild 2x",medium,,"* Uhlmann-Tritten, H., Aarbergerg. 42",Bern,surname_split;korr_leerzeichen;korr_rubrik
+1891-berufe-303-011,1891,303,berufe,11,11,person,,0,Werren,,Heller,,M,,Wwe.,,,,,1,,Kramg,6,,c) Torf.,"qwen3.8-27b, Bild 2x",medium,,"* Werren-Heller, M., Wwe., Kramg. 6",Bern,surname_split;korr_rubrik
+1891-berufe-303-012,1891,303,berufe,12,12,person,,0,Wüthrich,,,,Andr,,,,,,,1,,Aarbergerg,29,,c) Torf.,"qwen3.8-27b, Bild 2x",high,,"* Wüthrich, Andr., Aarbergerg. 29",Bern,korr_leerzeichen;korr_rubrik
+1891-berufe-303-013,1891,303,berufe,13,13,person,,0,Zimmermann,,,,Karl,,,,,,,1,,Marktgasse,4,,c) Torf.,"qwen3.8-27b, Bild 2x",high,,"* Zimmermann, Karl, Marktgasse 4",Bern,korr_rubrik
 1891-berufe-303-014,1891,303,berufe,14,14,firma,,0,Kissling,,,,,,Frau,,,,,1,,Aeuss. Bollwerk,23,,Briefcouvertverfertigerin.,"qwen3.8-27b, Bild 2x",high,,"Kissling, Frau, Aeuss. Bollwerk 23",Bern,
 1891-berufe-303-015,1891,303,berufe,15,15,firma,,0,Deyhle & Comp.,,,,Rob,,,,,,,1,,Schermenw,10,,Briefmarkenhandlung.,"qwen3.8-27b, Bild 2x",medium,,"Deyhle & Comp., Rob., Schermenw. 10 (Aeuss. Wankdorf); Ablage b. Hrn. Osk. Knörri, Kramgasse 29",Bern,street_rare
 1891-berufe-303-016,1891,303,berufe,16,16,person,,0,Burri,,,,J,,,,,,,1,,Aarbergergasse,49,,Broderie-Handlungen.,"qwen3.8-27b, Bild 2x",high,,"Burri, J., Aarbergergasse 49",Bern,korr_leerzeichen
@@ -1748,16 +1748,16 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1891-berufe-319-096,1891,319,berufe,96,96,person,,0,Neuhaus,,Ducart,,Fran,,,,,,,1,,"Sulgenbach, Giessereiweg",14,,Honighandlungen.,"qwen3.8-27b, Bild 2x",high,,"Neuhaus-Ducart, Fran, Sulgenbach, Giessereiweg 14",Bern,
 1891-berufe-319-097,1891,319,berufe,97,97,person,,0,Probst,,,,E,,,,,,,1,,Waaghausgasse,4,,Honighandlungen.,"qwen3.8-27b, Bild 2x",high,,"Probst, E., Waaghausgasse 4",Bern,
 1891-berufe-319-098,1891,319,berufe,98,98,person,,0,Roth,,Ochsenbein,,R,,,,,,,1,,Theaterplatz,4,,Honighandlungen.,"qwen3.8-27b, Bild 2x",high,,"Roth-Ochsenbein, R., Theaterplatz 4",Bern,
-1891-berufe-320-001,1891,320,berufe,1,1,person,,0,Rüetschi,,,,Ed,,,,Hufschmiede,,,1,,Kramgasse,67,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Rüetschi, Ed., Kramgasse 67",Bern,
-1891-berufe-320-002,1891,320,berufe,2,2,person,,0,Scheidegger,,Werthmüller,,F,,,,Hufschmiede,,,1,,Brunngasse,22,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Scheidegger- Werthmüller, F., Brunngasse 22",Bern,
-1891-berufe-320-003,1891,320,berufe,3,3,person,,0,Scherz,,,,S,,,,Hufschmiede,,,1,,Altenbergstrasse,100,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Scherz, S., Altenbergstrasse 100",Bern,
-1891-berufe-320-004,1891,320,berufe,4,4,person,,0,Schmutz,,,,K,,,,Hufschmiede,,,1,,Kesslergasse,20,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Schmutz, K., Kesslergasse 20",Bern,
-1891-berufe-320-005,1891,320,berufe,5,5,person,,0,Schneider,,,,F. F,,,,Hufschmiede,,,1,,Jurastrasse,9,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Schneider, F. F., Lorr., Jurastrasse 9",Bern,
-1891-berufe-320-006,1891,320,berufe,6,6,person,,0,Schulthess,,,,Emil,,,,Hufschmiede,,,1,,Kornhausplatz,13,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Schulthess, Emil, Kornhausplatz 13",Bern,
-1891-berufe-320-007,1891,320,berufe,7,7,person,,0,Tschanz,,Hirsbrunner,,L,,Wwe.,,Hufschmiede,,,1,,Murtenstrasse,9,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Tschanz-Hirsbrunner, L., Wwe., Murtenstrasse 9",Bern,
-1891-berufe-320-008,1891,320,berufe,8,8,firma,,0,Winter,,,,G,,,,Hufschmiede,,,1,,Gesellschaftsstr,22,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Winter, G., Längg., Gesellschaftsstr. 22",Bern,
-1891-berufe-320-009,1891,320,berufe,9,9,person,,0,Würgler,,,,J. J,,,,Hufschmiede,,,1,,Länggasse,62,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Würgler, J. J., Länggasse 62",Bern,
-1891-berufe-320-010,1891,320,berufe,10,10,person,,0,Wyder,,Stucki,,El,,,,Hufschmiede,,,1,,Mittelstr,26,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Wyder-Stucki, El., Längg., Mittelstr. 26",Bern,
+1891-berufe-320-001,1891,320,berufe,1,1,person,,0,Rüetschi,,,,Ed,,,,Honighandlungen,,,1,,Kramgasse,67,,Honighandlungen.,"qwen3.8-27b, Bild 2x",high,,"Rüetschi, Ed., Kramgasse 67",Bern,korr_rubrik
+1891-berufe-320-002,1891,320,berufe,2,2,person,,0,Scheidegger,,Werthmüller,,F,,,,Honighandlungen,,,1,,Brunngasse,22,,Honighandlungen.,"qwen3.8-27b, Bild 2x",high,,"Scheidegger- Werthmüller, F., Brunngasse 22",Bern,korr_rubrik
+1891-berufe-320-003,1891,320,berufe,3,3,person,,0,Scherz,,,,S,,,,Honighandlungen,,,1,,Altenbergstrasse,100,,Honighandlungen.,"qwen3.8-27b, Bild 2x",high,,"Scherz, S., Altenbergstrasse 100",Bern,korr_rubrik
+1891-berufe-320-004,1891,320,berufe,4,4,person,,0,Schmutz,,,,K,,,,Honighandlungen,,,1,,Kesslergasse,20,,Honighandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schmutz, K., Kesslergasse 20",Bern,korr_rubrik
+1891-berufe-320-005,1891,320,berufe,5,5,person,,0,Schneider,,,,F. F,,,,Honighandlungen,,,1,,Jurastrasse,9,,Honighandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schneider, F. F., Lorr., Jurastrasse 9",Bern,korr_rubrik
+1891-berufe-320-006,1891,320,berufe,6,6,person,,0,Schulthess,,,,Emil,,,,Honighandlungen,,,1,,Kornhausplatz,13,,Honighandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schulthess, Emil, Kornhausplatz 13",Bern,korr_rubrik
+1891-berufe-320-007,1891,320,berufe,7,7,person,,0,Tschanz,,Hirsbrunner,,L,,Wwe.,,Honighandlungen,,,1,,Murtenstrasse,9,,Honighandlungen.,"qwen3.8-27b, Bild 2x",high,,"Tschanz-Hirsbrunner, L., Wwe., Murtenstrasse 9",Bern,korr_rubrik
+1891-berufe-320-008,1891,320,berufe,8,8,firma,,0,Winter,,,,G,,,,Honighandlungen,,,1,,Gesellschaftsstr,22,,Honighandlungen.,"qwen3.8-27b, Bild 2x",high,,"Winter, G., Längg., Gesellschaftsstr. 22",Bern,korr_rubrik
+1891-berufe-320-009,1891,320,berufe,9,9,person,,0,Würgler,,,,J. J,,,,Honighandlungen,,,1,,Länggasse,62,,Honighandlungen.,"qwen3.8-27b, Bild 2x",high,,"Würgler, J. J., Länggasse 62",Bern,korr_rubrik
+1891-berufe-320-010,1891,320,berufe,10,10,person,,0,Wyder,,Stucki,,El,,,,Honighandlungen,,,1,,Mittelstr,26,,Honighandlungen.,"qwen3.8-27b, Bild 2x",high,,"Wyder-Stucki, El., Längg., Mittelstr. 26",Bern,korr_rubrik
 1891-berufe-320-011,1891,320,berufe,11,11,person,,0,Baumann,,,,Rud,,,,Hufschmiede,,,1,,Stalden,22,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Baumann, Rud., Stalden 22",Bern,
 1891-berufe-320-012,1891,320,berufe,12,12,person,,0,Eichenberger,,,,J. F,,,,"prakt. Hufbeschlaglehrer, Thierarzneyschule",,,1,,,,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Eichenberger, J. F., prakt. Hufbeschlaglehrer, Thierarzneyschule",Bern,
 1891-berufe-320-013,1891,320,berufe,13,13,person,,0,Fehlmann,,,,Joh,,,,Hufschmiede,,,1,,Schifflaube,2 a,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Fehlmann, Joh., Matte, Schifflaube 2 a",Bern,
@@ -5595,10 +5595,10 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1891-berufe-367-070,1891,367,berufe,70,70,person,,0,Pittet,,,,S,,,,,,,1,,Seftigenstrasse,99,,Zimmermeister.,"qwen3.8-27b, Bild 2x",high,,"Pittet, S., Seftigenstrasse 99",Bern,
 1891-berufe-367-071,1891,367,berufe,71,71,firma,,0,Röthlisberger,,,,Joh,,,,,,,1,,"Länggasse, Gesellschaftsstrasse",33,,Zimmermeister.,"qwen3.8-27b, Bild 2x",medium,,"Röthlisberger, Joh., Länggasse, Gesellschaftsstrasse 33",Bern,hyphen;korr_trennstrich
 1891-berufe-367-072,1891,367,berufe,72,72,person,,0,Schmid,,,,Rud,,Sohn,,,,,1,,"Matte, Gerberg",30,,Zimmermeister.,"qwen3.8-27b, Bild 2x",high,,"Schmid, Rud., Sohn, Matte, Gerberg. 30",Bern,
-1891-berufe-368-001,1891,368,berufe,1,1,person,,0,Schori,,,,Rud,,,,,,,1,,"Weissenbühl, Zimmerw",17,,Zinkotypie-Atelier.,"qwen3.8-27b, Bild 2x",high,,"Schori, Rud., Weissenbühl, Zimmerw. 17",Bern,
-1891-berufe-368-002,1891,368,berufe,2,2,person,,0,Schulthess,,,,P,,,,,,,1,,"Holligen, Weyermannsweg",36,,Zinkotypie-Atelier.,"qwen3.8-27b, Bild 2x",high,,"Schulthess, P., Holligen, Weyermannsweg 36",Bern,dehyphen
-1891-berufe-368-003,1891,368,berufe,3,3,person,,0,Stämpfli,,,,Karl,,,,,,,1,,"Weissenbühl, Seftigenstrasse",75,,Zinkotypie-Atelier.,"qwen3.8-27b, Bild 2x",high,,"Stämpfli, Karl, Weissenbühl, Seftigenstrasse 75; Aufträge durch d. Telephonstation Weissenbühl",Bern,dehyphen
-1891-berufe-368-004,1891,368,berufe,4,4,person,,0,Wyder,,,,N,,Sohn,,,,,1,,"Längg., Neufeldstr",29,,Zinkotypie-Atelier.,"qwen3.8-27b, Bild 2x",high,,"Wyder, N., Sohn, Längg., Neufeldstr. 29",Bern,korr_feld
+1891-berufe-368-001,1891,368,berufe,1,1,person,,0,Schori,,,,Rud,,,,,,,1,,"Weissenbühl, Zimmerw",17,,Zimmermeister.,"qwen3.8-27b, Bild 2x",high,,"Schori, Rud., Weissenbühl, Zimmerw. 17",Bern,korr_rubrik
+1891-berufe-368-002,1891,368,berufe,2,2,person,,0,Schulthess,,,,P,,,,,,,1,,"Holligen, Weyermannsweg",36,,Zimmermeister.,"qwen3.8-27b, Bild 2x",high,,"Schulthess, P., Holligen, Weyermannsweg 36",Bern,dehyphen;korr_rubrik
+1891-berufe-368-003,1891,368,berufe,3,3,person,,0,Stämpfli,,,,Karl,,,,,,,1,,"Weissenbühl, Seftigenstrasse",75,,Zimmermeister.,"qwen3.8-27b, Bild 2x",high,,"Stämpfli, Karl, Weissenbühl, Seftigenstrasse 75; Aufträge durch d. Telephonstation Weissenbühl",Bern,dehyphen;korr_rubrik
+1891-berufe-368-004,1891,368,berufe,4,4,person,,0,Wyder,,,,N,,Sohn,,,,,1,,"Längg., Neufeldstr",29,,Zimmermeister.,"qwen3.8-27b, Bild 2x",high,,"Wyder, N., Sohn, Längg., Neufeldstr. 29",Bern,korr_feld;korr_rubrik
 1891-berufe-368-005,1891,368,berufe,5,5,firma,,0,Schüler & Balmer,,,,,,,,,,,1,,"Mattenhof, Philosophenweg",39 a,,Zinkotypie-Atelier.,"qwen3.8-27b, Bild 2x",high,,"Schüler & Balmer, Mattenhof, Philosophenweg 39 a",Bern,dehyphen
 1891-berufe-368-006,1891,368,berufe,6,6,person,,0,Borocco,,,,Karl,,,,,,,1,,Marktg,47,,Zinngiesser.,"qwen3.8-27b, Bild 2x",high,,"Borocco, Karl, Marktg. 47",Bern,
 1891-berufe-368-007,1891,368,berufe,7,7,firma,,0,Balzli & Lüthi,,,,,,,,,,,1,,"Frauen, Mattenh., Belpstrasse",43,,Zucker- und Pastetenbäcker.,"qwen3.8-27b, Bild 2x",high,,"Balzli & Lüthi, Frauen, Mattenh., Belpstrasse 43",Bern,dehyphen

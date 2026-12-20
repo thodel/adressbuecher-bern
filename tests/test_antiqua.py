@@ -229,3 +229,24 @@ class Rubriken(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class KolumnentitelImLauf(unittest.TestCase):
+    """1899 S. 395: «Korkzapfen.» über Grand Bazar … Züllig (noch Korbwaren) und Strahm (gedruckt unter Korkzapfen)."""
+
+    def row(self, page, heading, surname):
+        return {"page": page, "heading": heading, "surname": surname, "text": f"{surname}, X., Gasse 1",
+                "qa_flags": "", "occupation": ""}
+
+    def test_bis_zum_rueckfall_vorige_rubrik(self):
+        rows = [self.row("394", "Korbwarenhandlungen.", n) for n in ("Baumann", "Gräber")] + \
+               [self.row("395", "Korkzapfen.", n) for n in ("Hummel", "Marbach", "Züllig", "Strahm")] + \
+               [self.row("395", "Kostpferdehalter.", n) for n in ("Balz", "Merstetter")]
+        out = antiqua.running_heads(rows)
+        self.assertEqual([r["heading"] for r in out[2:6]], ["Korbwarenhandlungen."] * 3 + ["Korkzapfen."])
+
+    def test_zwei_rueckfaelle_bleiben(self):  # ungeordnet gelesen: nicht sicher, nichts ändern
+        rows = [self.row("394", "Korbwarenhandlungen.", "Gräber")] + \
+               [self.row("395", "Korkzapfen.", n) for n in ("Hummel", "Züllig", "Marbach", "Zbinden", "Strahm")] + \
+               [self.row("395", "Kostpferdehalter.", "Balz")]
+        self.assertEqual({r["heading"] for r in antiqua.running_heads(rows)[1:6]}, {"Korkzapfen."})

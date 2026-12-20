@@ -2946,11 +2946,11 @@ Käfiggässchen 5",Bern,
 1893-berufe-345-066,1893,345,berufe,66,66,person,,0,Küenzi,,,,G,,,,Oefen,,,1,,Kramgasse,30,,Oefen.,"qwen3.8-27b, Bild 2x",high,,"Küenzi, G., Kramgasse 30",Bern,
 1893-berufe-345-067,1893,345,berufe,67,67,person,,0,Lauterburg,,,,G,,,,Oefen,,,1,,Marktgasse,9,,Oefen.,"qwen3.8-27b, Bild 2x",high,,"Lauterburg, G. (amerikanische Systeme),
 Marktgasse 9",Bern,
-1893-berufe-346-001,1893,346,berufe,1,1,person,,0,Meyer,,,,Rob,,,,Oeler,,,1,,Aarbergerg,56,,Oeler.,"qwen3.8-27b, Bild 2x",high,,"Meyer, Rob., Aarbergerg. 56",Bern,korr_leerzeichen
-1893-berufe-346-002,1893,346,berufe,2,2,person,,0,Pfeifer,,,,J. H,,,,Oeler,,,1,,Wagh. ausg,20,,Oeler.,"qwen3.8-27b, Bild 2x",medium,,"Pfeifer, J. H., Wagh. ausg. 20",Bern,street_rare
-1893-berufe-346-003,1893,346,berufe,3,3,person,,0,Räber,,,,J,,,,Oeler,,,1,,Kramgasse,66,,Oeler.,"qwen3.8-27b, Bild 2x",high,,"Räber, J., Kramgasse 66",Bern,
-1893-berufe-346-004,1893,346,berufe,4,4,firma,,0,Schürch & Bähler,,,,,,,,Oeler,,,1,,Zeughausgasse,16,,Oeler.,"qwen3.8-27b, Bild 2x",high,,"Schürch & Bähler, Zeughausgasse 16",Bern,
-1893-berufe-346-005,1893,346,berufe,5,5,person,,0,Weber,,,,J,,,,Oeler,,,1,,Schauplatzg,23,,Oeler.,"qwen3.8-27b, Bild 2x",high,,"Weber, J., Schauplatzg. 23",Bern,
+1893-berufe-346-001,1893,346,berufe,1,1,person,,0,Meyer,,,,Rob,,,,Oefen,,,1,,Aarbergerg,56,,Oefen.,"qwen3.8-27b, Bild 2x",high,,"Meyer, Rob., Aarbergerg. 56",Bern,korr_leerzeichen;korr_rubrik
+1893-berufe-346-002,1893,346,berufe,2,2,person,,0,Pfeifer,,,,J. H,,,,Oefen,,,1,,Wagh. ausg,20,,Oefen.,"qwen3.8-27b, Bild 2x",medium,,"Pfeifer, J. H., Wagh. ausg. 20",Bern,street_rare;korr_rubrik
+1893-berufe-346-003,1893,346,berufe,3,3,person,,0,Räber,,,,J,,,,Oefen,,,1,,Kramgasse,66,,Oefen.,"qwen3.8-27b, Bild 2x",high,,"Räber, J., Kramgasse 66",Bern,korr_rubrik
+1893-berufe-346-004,1893,346,berufe,4,4,firma,,0,Schürch & Bähler,,,,,,,,Oefen,,,1,,Zeughausgasse,16,,Oefen.,"qwen3.8-27b, Bild 2x",high,,"Schürch & Bähler, Zeughausgasse 16",Bern,korr_rubrik
+1893-berufe-346-005,1893,346,berufe,5,5,person,,0,Weber,,,,J,,,,Oefen,,,1,,Schauplatzg,23,,Oefen.,"qwen3.8-27b, Bild 2x",high,,"Weber, J., Schauplatzg. 23",Bern,korr_rubrik
 1893-berufe-346-006,1893,346,berufe,6,6,person,,0,Messerli,,,,Joh,,,,Oeler,,,1,,Felsenauweg,20,,Oeler.,"qwen3.8-27b, Bild 2x",high,,"Messerli, Joh., Felsenauweg 20",Bern,
 1893-berufe-346-007,1893,346,berufe,7,7,person,,0,Küpfer,,Haag,,G,,,,Oel- und Fettwaren,,,1,,Inselg,24,,Oel- und Fettwaren.,"qwen3.8-27b, Bild 2x",medium,,"Küpfer-Haag, G. (en gros), Inselg. 24; Bureau Marktgasse 13",Bern,surname_split
 1893-berufe-346-008,1893,346,berufe,8,8,person,,0,Büchi,,,,F,,,,Optiker,,,1,,Spitalgasse,34,,Optiker.,"qwen3.8-27b, Bild 2x",high,,"Büchi, F., Spitalgasse 34",Bern,
@@ -4450,41 +4450,41 @@ Marktgasse 9",Bern,
 1893-berufe-362-116,1893,362,berufe,116,116,person,,0,Spühler,,,,K,,,,,,,1,,Brunngasse,48,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Spühler, K., Brunngasse 48",Bern,korr_strasse
 1893-berufe-362-117,1893,362,berufe,117,117,person,,0,Stalder,,,,Joh,,,,,,,1,,Spitalg,33,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Stalder, Joh., Spitalg. 33",Bern,
 1893-berufe-362-118,1893,362,berufe,118,118,person,,0,Steinmann,,,,Jak,,,,,,,1,,Altenbergstrasse,43,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Steinmann, Jak., Altenbergstrasse 43",Bern,
-1893-berufe-363-001,1893,363,berufe,1,1,person,,0,Stettler,,,,Jak,,,,,,,1,,Neuengasse,6,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Stettler, Jak., Neuengasse 6",Bern,
-1893-berufe-363-002,1893,363,berufe,2,2,person,,0,Streit,,,,Ferd. Fr,,,,,,,1,,"Längg., Schreinerw",4,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Streit, Ferd. Fr., Längg., Schreinerw. 4",Bern,
-1893-berufe-363-003,1893,363,berufe,3,3,person,,0,Streit,,,,Fr,,,,,,,1,,"Lorraine, Jurastrasse",77,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Streit, Fr., Lorraine, Jurastrasse 77",Bern,
-1893-berufe-363-004,1893,363,berufe,4,4,person,,0,Stuhlträger,,,,J,,,,,,,1,,Länggasse,21 a,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Stuhlträger, J., Länggasse 21 a",Bern,
-1893-berufe-363-005,1893,363,berufe,5,5,person,,0,Tanner,,,,H. J,,,,,,,1,,"Lgg., Seidenweg",11,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Tanner, H. J., Lgg., Seidenweg 11",Bern,
-1893-berufe-363-006,1893,363,berufe,6,6,person,,0,Tellenbach,,,,Wilh,,,,,,,1,,"Matte, Gerberg",14,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Tellenbach, Wilh., Matte, Gerberg. 14",Bern,
-1893-berufe-363-007,1893,363,berufe,7,7,person,,0,Tschanne,,,,Nikl,,,,,,,1,,Nydeckg,15,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Tschanne, Nikl., Nydeckg. 15",Bern,
-1893-berufe-363-008,1893,363,berufe,8,8,person,,0,Tschumi,,,,Urs,,,,,,,1,,Engestrasse,15,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Tschumi, Urs., Engestrasse 15",Bern,
-1893-berufe-363-009,1893,363,berufe,9,9,person,,0,Vetter,,,,Ph. Jb,,,,,,,1,,"Lorr., Quartierhof",5,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Vetter, Ph. Jb., Lorr., Quartierhof 5",Bern,
-1893-berufe-363-010,1893,363,berufe,10,10,person,,0,Vögeli,,,,Joh,,,,,,,1,,"Wyler, Steinweg",9,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Vögeli, Joh., Wyler, Steinweg 9",Bern,
-1893-berufe-363-011,1893,363,berufe,11,11,person,,0,Vogler,,,,Castor,,,,,,,1,,Metzgergasse,51,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Vogler, Castor, Metzgergasse 51",Bern,
-1893-berufe-363-012,1893,363,berufe,12,12,person,,0,Wahli,,,,Fr,,,,,,,1,,Münzgraben,9,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Wahli, Fr., Münzgraben 9",Bern,
-1893-berufe-363-013,1893,363,berufe,13,13,person,,0,Weber,,,,Anna,,,,,,,1,,Metzgergasse,39,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Weber, Anna, Metzgergasse 39",Bern,
-1893-berufe-363-014,1893,363,berufe,14,14,person,,0,Weber,,,,Johann,,,,,,,1,,"Längg., Druckereiw",1,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Weber, Johann, Längg., Druckereiw. 1",Bern,
-1893-berufe-363-015,1893,363,berufe,15,15,person,,0,Weisskopf,,,,J. J,,,,,,,1,,Gerechtigkeitsgasse,50,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Weisskopf, J. J., Gerechtigkeitsgasse 50",Bern,
-1893-berufe-363-016,1893,363,berufe,16,16,person,,0,Wenger,,,,G,,,,,,,1,,Münzgraben,5,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Wenger, G., Münzgraben 5",Bern,
-1893-berufe-363-017,1893,363,berufe,17,17,person,,0,Wenger,,,,Joh,,,,,,,1,,Altenbergstrasse,36,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Wenger, Joh., Altenbergstrasse 36",Bern,
-1893-berufe-363-018,1893,363,berufe,18,18,person,,0,Windler,,,,J,,,,,,,1,,Aarbergergasse,38,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Windler, J., Aarbergergasse 38",Bern,korr_strasse
-1893-berufe-363-019,1893,363,berufe,19,19,person,,0,Winkler,,,,J,,,,,,,1,,Metzgergasse,10,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Winkler, J., Metzgergasse 10",Bern,
-1893-berufe-363-020,1893,363,berufe,20,20,person,,0,Wittwer,,,,Ad,,,,,,,1,,Brunngasse,20,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Wittwer, Ad., Brunngasse 20",Bern,korr_strasse
-1893-berufe-363-021,1893,363,berufe,21,21,person,,0,Wüthrich,,,,Andr,,,,,,,1,,Aarbergerg,29,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Wüthrich, Andr., Aarbergerg. 29",Bern,
-1893-berufe-363-022,1893,363,berufe,22,22,person,,0,Wüthrich,,,,Fr,,,,,,,1,,Kesslerg,19,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Wüthrich, Fr., Kesslerg. 19",Bern,
-1893-berufe-363-023,1893,363,berufe,23,23,person,,0,Wüthrich,,,,F,,,,,,,1,,Stalden,34,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Wüthrich, F., Stalden 34",Bern,
-1893-berufe-363-024,1893,363,berufe,24,24,person,,0,Wüthrich,,,,J,,,,,,,1,,Postgasse,24,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Wüthrich, J., Postgasse 24",Bern,
-1893-berufe-363-025,1893,363,berufe,25,25,person,,0,Wyss,,,,K,,,,,,,1,,Schauplatzgasse,5,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Wyss, K., Schauplatzgasse 5",Bern,
-1893-berufe-363-026,1893,363,berufe,26,26,person,,0,Wyss,,,,Ulr,,,,,,,1,,Metzgergasse,14,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Wyss, Ulr., Metzgergasse 14",Bern,
-1893-berufe-363-027,1893,363,berufe,27,27,person,,0,Zahnd,,,,Chr,,,,,,,1,,Lorrainestr,71,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Zahnd, Chr., Lorrainestr. 71",Bern,
-1893-berufe-363-028,1893,363,berufe,28,28,person,,0,Zaugg,,,,Adolf,,,,,,,1,,"Sandr., Schönaauweg",3,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Zaugg, Adolf, Sandr., Schönaauweg 3",Bern,
-1893-berufe-363-029,1893,363,berufe,29,29,person,,0,Zehnder,,,,Chr,,,,,,,1,,Neueng,33,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Zehnder, Chr., Neueng. 33",Bern,korr_strasse
-1893-berufe-363-030,1893,363,berufe,30,30,person,,0,Zeller,,,,A,,,,,,,1,,Freiburgstrasse,72,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Zeller, A., Freiburgstrasse 72",Bern,
-1893-berufe-363-031,1893,363,berufe,31,31,person,,0,Zimmermann,,,,U,,,,,,,1,,"Längg., Conradweg",1,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Zimmermann, U., Längg., Conradweg 1",Bern,
-1893-berufe-363-032,1893,363,berufe,32,32,person,,0,Zuckschwerdt,,,,B,,,,,,,1,,Brunnmattstrasse,23a,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Zuckschwerdt, B., Brunnmattstrasse 23a",Bern,
-1893-berufe-363-033,1893,363,berufe,33,33,person,,0,Zumstein,,,,F,,,,,,,1,,Gerechtigkeitsg,23,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Zumstein, F., Gerechtigkeitsg. 23",Bern,
-1893-berufe-363-034,1893,363,berufe,34,34,person,,0,Zurbrügg,,,,P,,,,,,,1,,Brunng,20,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Zurbrügg, P., Brunng. 20",Bern,korr_strasse
-1893-berufe-363-035,1893,363,berufe,35,35,person,,0,Zürcher,,,,J. M,,,,,,,1,,Gerechtigkeitsgasse,52,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Zürcher, J. M., Gerechtigkeitsgasse 52",Bern,
+1893-berufe-363-001,1893,363,berufe,1,1,person,,0,Stettler,,,,Jak,,,,,,,1,,Neuengasse,6,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Stettler, Jak., Neuengasse 6",Bern,korr_rubrik
+1893-berufe-363-002,1893,363,berufe,2,2,person,,0,Streit,,,,Ferd. Fr,,,,,,,1,,"Längg., Schreinerw",4,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Streit, Ferd. Fr., Längg., Schreinerw. 4",Bern,korr_rubrik
+1893-berufe-363-003,1893,363,berufe,3,3,person,,0,Streit,,,,Fr,,,,,,,1,,"Lorraine, Jurastrasse",77,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Streit, Fr., Lorraine, Jurastrasse 77",Bern,korr_rubrik
+1893-berufe-363-004,1893,363,berufe,4,4,person,,0,Stuhlträger,,,,J,,,,,,,1,,Länggasse,21 a,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Stuhlträger, J., Länggasse 21 a",Bern,korr_rubrik
+1893-berufe-363-005,1893,363,berufe,5,5,person,,0,Tanner,,,,H. J,,,,,,,1,,"Lgg., Seidenweg",11,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Tanner, H. J., Lgg., Seidenweg 11",Bern,korr_rubrik
+1893-berufe-363-006,1893,363,berufe,6,6,person,,0,Tellenbach,,,,Wilh,,,,,,,1,,"Matte, Gerberg",14,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Tellenbach, Wilh., Matte, Gerberg. 14",Bern,korr_rubrik
+1893-berufe-363-007,1893,363,berufe,7,7,person,,0,Tschanne,,,,Nikl,,,,,,,1,,Nydeckg,15,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Tschanne, Nikl., Nydeckg. 15",Bern,korr_rubrik
+1893-berufe-363-008,1893,363,berufe,8,8,person,,0,Tschumi,,,,Urs,,,,,,,1,,Engestrasse,15,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Tschumi, Urs., Engestrasse 15",Bern,korr_rubrik
+1893-berufe-363-009,1893,363,berufe,9,9,person,,0,Vetter,,,,Ph. Jb,,,,,,,1,,"Lorr., Quartierhof",5,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Vetter, Ph. Jb., Lorr., Quartierhof 5",Bern,korr_rubrik
+1893-berufe-363-010,1893,363,berufe,10,10,person,,0,Vögeli,,,,Joh,,,,,,,1,,"Wyler, Steinweg",9,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Vögeli, Joh., Wyler, Steinweg 9",Bern,korr_rubrik
+1893-berufe-363-011,1893,363,berufe,11,11,person,,0,Vogler,,,,Castor,,,,,,,1,,Metzgergasse,51,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Vogler, Castor, Metzgergasse 51",Bern,korr_rubrik
+1893-berufe-363-012,1893,363,berufe,12,12,person,,0,Wahli,,,,Fr,,,,,,,1,,Münzgraben,9,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Wahli, Fr., Münzgraben 9",Bern,korr_rubrik
+1893-berufe-363-013,1893,363,berufe,13,13,person,,0,Weber,,,,Anna,,,,,,,1,,Metzgergasse,39,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Weber, Anna, Metzgergasse 39",Bern,korr_rubrik
+1893-berufe-363-014,1893,363,berufe,14,14,person,,0,Weber,,,,Johann,,,,,,,1,,"Längg., Druckereiw",1,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Weber, Johann, Längg., Druckereiw. 1",Bern,korr_rubrik
+1893-berufe-363-015,1893,363,berufe,15,15,person,,0,Weisskopf,,,,J. J,,,,,,,1,,Gerechtigkeitsgasse,50,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Weisskopf, J. J., Gerechtigkeitsgasse 50",Bern,korr_rubrik
+1893-berufe-363-016,1893,363,berufe,16,16,person,,0,Wenger,,,,G,,,,,,,1,,Münzgraben,5,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Wenger, G., Münzgraben 5",Bern,korr_rubrik
+1893-berufe-363-017,1893,363,berufe,17,17,person,,0,Wenger,,,,Joh,,,,,,,1,,Altenbergstrasse,36,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Wenger, Joh., Altenbergstrasse 36",Bern,korr_rubrik
+1893-berufe-363-018,1893,363,berufe,18,18,person,,0,Windler,,,,J,,,,,,,1,,Aarbergergasse,38,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Windler, J., Aarbergergasse 38",Bern,korr_strasse;korr_rubrik
+1893-berufe-363-019,1893,363,berufe,19,19,person,,0,Winkler,,,,J,,,,,,,1,,Metzgergasse,10,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Winkler, J., Metzgergasse 10",Bern,korr_rubrik
+1893-berufe-363-020,1893,363,berufe,20,20,person,,0,Wittwer,,,,Ad,,,,,,,1,,Brunngasse,20,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Wittwer, Ad., Brunngasse 20",Bern,korr_strasse;korr_rubrik
+1893-berufe-363-021,1893,363,berufe,21,21,person,,0,Wüthrich,,,,Andr,,,,,,,1,,Aarbergerg,29,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Wüthrich, Andr., Aarbergerg. 29",Bern,korr_rubrik
+1893-berufe-363-022,1893,363,berufe,22,22,person,,0,Wüthrich,,,,Fr,,,,,,,1,,Kesslerg,19,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Wüthrich, Fr., Kesslerg. 19",Bern,korr_rubrik
+1893-berufe-363-023,1893,363,berufe,23,23,person,,0,Wüthrich,,,,F,,,,,,,1,,Stalden,34,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Wüthrich, F., Stalden 34",Bern,korr_rubrik
+1893-berufe-363-024,1893,363,berufe,24,24,person,,0,Wüthrich,,,,J,,,,,,,1,,Postgasse,24,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Wüthrich, J., Postgasse 24",Bern,korr_rubrik
+1893-berufe-363-025,1893,363,berufe,25,25,person,,0,Wyss,,,,K,,,,,,,1,,Schauplatzgasse,5,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Wyss, K., Schauplatzgasse 5",Bern,korr_rubrik
+1893-berufe-363-026,1893,363,berufe,26,26,person,,0,Wyss,,,,Ulr,,,,,,,1,,Metzgergasse,14,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Wyss, Ulr., Metzgergasse 14",Bern,korr_rubrik
+1893-berufe-363-027,1893,363,berufe,27,27,person,,0,Zahnd,,,,Chr,,,,,,,1,,Lorrainestr,71,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Zahnd, Chr., Lorrainestr. 71",Bern,korr_rubrik
+1893-berufe-363-028,1893,363,berufe,28,28,person,,0,Zaugg,,,,Adolf,,,,,,,1,,"Sandr., Schönaauweg",3,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Zaugg, Adolf, Sandr., Schönaauweg 3",Bern,korr_rubrik
+1893-berufe-363-029,1893,363,berufe,29,29,person,,0,Zehnder,,,,Chr,,,,,,,1,,Neueng,33,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Zehnder, Chr., Neueng. 33",Bern,korr_strasse;korr_rubrik
+1893-berufe-363-030,1893,363,berufe,30,30,person,,0,Zeller,,,,A,,,,,,,1,,Freiburgstrasse,72,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Zeller, A., Freiburgstrasse 72",Bern,korr_rubrik
+1893-berufe-363-031,1893,363,berufe,31,31,person,,0,Zimmermann,,,,U,,,,,,,1,,"Längg., Conradweg",1,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Zimmermann, U., Längg., Conradweg 1",Bern,korr_rubrik
+1893-berufe-363-032,1893,363,berufe,32,32,person,,0,Zuckschwerdt,,,,B,,,,,,,1,,Brunnmattstrasse,23a,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Zuckschwerdt, B., Brunnmattstrasse 23a",Bern,korr_rubrik
+1893-berufe-363-033,1893,363,berufe,33,33,person,,0,Zumstein,,,,F,,,,,,,1,,Gerechtigkeitsg,23,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Zumstein, F., Gerechtigkeitsg. 23",Bern,korr_rubrik
+1893-berufe-363-034,1893,363,berufe,34,34,person,,0,Zurbrügg,,,,P,,,,,,,1,,Brunng,20,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Zurbrügg, P., Brunng. 20",Bern,korr_strasse;korr_rubrik
+1893-berufe-363-035,1893,363,berufe,35,35,person,,0,Zürcher,,,,J. M,,,,,,,1,,Gerechtigkeitsgasse,52,,Schuhmacher.,"qwen3.8-27b, Bild 2x",high,,"Zürcher, J. M., Gerechtigkeitsgasse 52",Bern,korr_rubrik
 1893-berufe-363-036,1893,363,berufe,36,36,person,,0,Dilger,,,,A,,,,,,,1,,Schauplatzg,5,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Dilger, A., Schauplatzg. 5",Bern,
 1893-berufe-363-037,1893,363,berufe,37,37,firma,,0,Lüscher,,,,Gebr,,,,,,,1,,Zeughausg,22,,Schuhmacher-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Lüscher, Gebr., Zeughausg. 22",Bern,
 1893-berufe-363-038,1893,363,berufe,38,38,firma,,0,Küenzi & Söhne,,,,Sam,,,,,,,1,,"Matte, Wasserwerksgasse",14,,Schuhmacher-Werkzeugfabrikanten.,"qwen3.8-27b, Bild 2x",high,,"Küenzi & Söhne, Sam., Matte, Wasserwerksgasse 14",Bern,

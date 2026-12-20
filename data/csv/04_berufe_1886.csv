@@ -3930,12 +3930,12 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1886-berufe-252-074,1886,252,berufe,74,74,person,,0,Wallach,,,,Leop,,,,,,,1,,Ryffligässch,15,,Viehhändler.,"qwen3.8-27b, Bild 2x",high,,"Wallach, Leop., Ryffligässch. 15",Bern,triple
 1886-berufe-252-075,1886,252,berufe,75,75,person,,0,Weil,,,,E,,,,,,,1,,Schauplatzg,5,,Viehhändler.,"qwen3.8-27b, Bild 2x",high,,"Weil, E., Schauplatzg. 5",Bern,
 1886-berufe-252-076,1886,252,berufe,76,76,person,,0,Weil,,,,Jak,,,,,,,1,,"Stadtbach, Wildhainweg",8,,Viehhändler.,"qwen3.8-27b, Bild 2x",high,,"Weil, Jak., Stadtbach, Wildhainweg 8",Bern,
-1886-berufe-253-001,1886,253,berufe,1,1,person,,0,Weil,,,,Isak,,,,Vogelhändler,,,1,,Hirschengraben,10,,Vogelhändler.,"qwen3.8-27b, Bild 2x",high,,"Weil, Isak, Hirschengraben 10",Bern,
-1886-berufe-253-002,1886,253,berufe,2,2,person,,0,Weil,,,,Moriz,,,,Vogelhändler,,,1,,Gerechtigkeitsg,50,,Vogelhändler.,"qwen3.8-27b, Bild 2x",high,,"Weil, Moriz, Gerechtigkeitsg. 50",Bern,
-1886-berufe-253-003,1886,253,berufe,3,3,person,,0,Weil,,,,Seraph,,,,Vogelhändler,,,1,,Christoffelg,4,,Vogelhändler.,"qwen3.8-27b, Bild 2x",high,,"Weil, Seraph., Christoffelg. 4",Bern,
-1886-berufe-253-004,1886,253,berufe,4,4,person,,0,Weil,,,,Sim,,,,Vogelhändler,,,1,,Kramg,7,,Vogelhändler.,"qwen3.8-27b, Bild 2x",high,,"Weil, Sim., Kramg. 7",Bern,
-1886-berufe-253-005,1886,253,berufe,5,5,person,,0,Weil,,Rueff,,Fanny,,,,Vogelhändler,,,1,,Gerechtigkeitsg,61,,Vogelhändler.,"qwen3.8-27b, Bild 2x",high,,"Weil-Rueff, Fanny, Gerechtigkeitsg. 61",Bern,
-1886-berufe-253-006,1886,253,berufe,6,6,person,,0,Wolf,,,,J,,,,Vogelhändler,,,1,,Speichergasse,39,,Vogelhändler.,"qwen3.8-27b, Bild 2x",high,,"Wolf, J., Speichergasse 39",Bern,
+1886-berufe-253-001,1886,253,berufe,1,1,person,,0,Weil,,,,Isak,,,,Viehhändler,,,1,,Hirschengraben,10,,Viehhändler.,"qwen3.8-27b, Bild 2x",high,,"Weil, Isak, Hirschengraben 10",Bern,korr_rubrik
+1886-berufe-253-002,1886,253,berufe,2,2,person,,0,Weil,,,,Moriz,,,,Viehhändler,,,1,,Gerechtigkeitsg,50,,Viehhändler.,"qwen3.8-27b, Bild 2x",high,,"Weil, Moriz, Gerechtigkeitsg. 50",Bern,korr_rubrik
+1886-berufe-253-003,1886,253,berufe,3,3,person,,0,Weil,,,,Seraph,,,,Viehhändler,,,1,,Christoffelg,4,,Viehhändler.,"qwen3.8-27b, Bild 2x",high,,"Weil, Seraph., Christoffelg. 4",Bern,korr_rubrik
+1886-berufe-253-004,1886,253,berufe,4,4,person,,0,Weil,,,,Sim,,,,Viehhändler,,,1,,Kramg,7,,Viehhändler.,"qwen3.8-27b, Bild 2x",high,,"Weil, Sim., Kramg. 7",Bern,korr_rubrik
+1886-berufe-253-005,1886,253,berufe,5,5,person,,0,Weil,,Rueff,,Fanny,,,,Viehhändler,,,1,,Gerechtigkeitsg,61,,Viehhändler.,"qwen3.8-27b, Bild 2x",high,,"Weil-Rueff, Fanny, Gerechtigkeitsg. 61",Bern,korr_rubrik
+1886-berufe-253-006,1886,253,berufe,6,6,person,,0,Wolf,,,,J,,,,Viehhändler,,,1,,Speichergasse,39,,Viehhändler.,"qwen3.8-27b, Bild 2x",high,,"Wolf, J., Speichergasse 39",Bern,korr_rubrik
 1886-berufe-253-007,1886,253,berufe,7,7,person,,0,Berger,,,,J,,,,Vogelhändler,,,1,,"Lorr., Thalweg",12,,Vogelhändler.,"qwen3.8-27b, Bild 2x",high,,"Berger, J., Lorr., Thalweg 12",Bern,
 1886-berufe-253-008,1886,253,berufe,8,8,person,,0,Grossenbacher,,,,Joh,,,,Vogelhändler,,,1,,Metzgerg,64,,Vogelhändler.,"qwen3.8-27b, Bild 2x",high,,"Grossenbacher, Joh., Metzgerg. 64",Bern,
 1886-berufe-253-009,1886,253,berufe,9,9,person,,0,Sinner,,,,Wilh,,,,Vogelhändler,,,1,,"Matte, Badgasse",31,,Vogelhändler.,"qwen3.8-27b, Bild 2x",high,,"Sinner, Wilh., Matte, Badgasse 31",Bern,
