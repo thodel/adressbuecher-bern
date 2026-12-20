@@ -293,6 +293,29 @@ def fix_words(rows: list[dict]) -> list[dict]:
     return out
 
 
+# Häuser und Institutionen, die qwen als Person mit Allianznamen liest: «Rebold-Galerie», «Jenner-Spital»,
+# «Bernische Maschinen-Strickschule» (#4). Der zweite Teil ist ein Gattungswort, ein Vorname fehlt.
+# Nicht «-heim», «-hof», «-haus» (Guggenheim, Hemmerling-Heim, Imhof, Althaus sind Namen). Der verbundene Name muss so
+# im Text stehen («— Postbureau, Bümpliz» unter Jufer ist eine Fortsetzung, keine Institution «Jufer-Postbureau»).
+INSTITUTION_TAIL = re.compile(
+    r"(?:galerie|schule|spital|friedhof|anstalt|gesellschaft|verein|fabrik|bureau|magazin|handlung|geschäft|werkstätte|"
+    r"druckerei|brauerei|kasse|bank|institut|museum|kirche|kapelle|asyl|stift|stiftung|kaserne|apotheke|bahn)$", re.I)
+
+
+def fix_institutions(rows: list[dict]) -> list[dict]:
+    """Institution statt Person mit Allianznamen: ganzer Name im Familiennamen, Typ «firma» (qa_flags «institution»)."""
+    out = []
+    for r in rows:
+        a = r["alliance_name"]
+        sn = r["surname"].rstrip(" -")
+        if a[:1].isupper() and r["entry_type"] == "person" and not r["forename"].strip() and INSTITUTION_TAIL.search(a) \
+                and re.search(re.escape(sn) + r"\s*[-=]+\s*" + re.escape(a), r["text"]):
+            r = {**r, "surname": f"{sn}-{a}", "alliance_name": "", "entry_type": "firma",
+                 "qa_flags": ";".join(f for f in (r["qa_flags"], "institution") if f)}
+        out.append(r)
+    return out
+
+
 def fix_at_image(volume: str, rows: list[dict]) -> list[dict]:
     """Verlesungen nach STREET_AT_IMAGE und ENTRY_AT_IMAGE berichtigen, im Feld und im Text (qa_flags «korr_bild»)."""
     streets, out = STREET_AT_IMAGE.get(volume, {}), []
@@ -448,7 +471,7 @@ def convert(volume: str, voc: antiqua.Vocabulary | None = None) -> tuple[list[di
             "residual": "", "text": r["text"], "municipality": MUNICIPALITY, "qa_flags": ";".join(flags),
         })
         stats[sec] += 1
-    return fix_at_image(volume, fix_words(fix_firm_tail(fix_office_groups(out)))), stats
+    return fix_at_image(volume, fix_institutions(fix_words(fix_firm_tail(fix_office_groups(out))))), stats
 
 
 def write(path: Path, rows: list[dict], fields: list[str]) -> None:

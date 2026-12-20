@@ -1,11 +1,11 @@
 band,jahr,gruppe,zaehler,zaehler_was,nenner,nenner_art,nenner_herleitung,quote_prozent,bemerkung
 1883–84,1883,Einträge im Einwohnerverzeichnis,8223,alle Zeilen,44252,interpoliert,"Volkszählungen 1880 und 1888, linear auf 1883",18.6,"mit Firmen, Ämtern und Verweisen"
-1883–84,1883,Personen je Einwohner,7969,Einträge von Personen,44252,interpoliert,"Volkszählungen 1880 und 1888, linear auf 1883",18.0,"Untergrenze: genannt sind Erwachsene mit eigener Adresse, nicht Köpfe"
-1883–84,1883,Personen je Haushalt,7969,Einträge von Personen,9552,geschätzt,Bevölkerung 1883 durch die Haushaltsgrösse von 1888 (4.63 Personen),83.4,über 100 heisst: mehr als eine genannte Person je Haushalt
+1883–84,1883,Personen je Einwohner,7967,Einträge von Personen,44252,interpoliert,"Volkszählungen 1880 und 1888, linear auf 1883",18.0,"Untergrenze: genannt sind Erwachsene mit eigener Adresse, nicht Köpfe"
+1883–84,1883,Personen je Haushalt,7967,Einträge von Personen,9552,geschätzt,Bevölkerung 1883 durch die Haushaltsgrösse von 1888 (4.63 Personen),83.4,über 100 heisst: mehr als eine genannte Person je Haushalt
 1883–84,1883,Firmen,151,"Personenfirmen (&, Cie., Gebr., Söhne, Erben)",,,,,
-1883–84,1883,"Ämter, Vereine, Betriebe",96,Einträge ohne Personenname,,,,,
+1883–84,1883,"Ämter, Vereine, Betriebe",98,Einträge ohne Personenname,,,,,
 1883–84,1883,Verweise,7,«s. auch …» ohne Adresse,,,,,kein Eintrag im eigentlichen Sinn
-1883–84,1883,Verschiedene Namen,7412,"Name, Vorname und Allianzname verschieden",44252,interpoliert,"Volkszählungen 1880 und 1888, linear auf 1883",16.7,"Untergrenze der Personenzahl: «Müller, Joh.» steht für mehrere Personen"
+1883–84,1883,Verschiedene Namen,7410,"Name, Vorname und Allianzname verschieden",44252,interpoliert,"Volkszählungen 1880 und 1888, linear auf 1883",16.7,"Untergrenze der Personenzahl: «Müller, Joh.» steht für mehrere Personen"
 1883–84,1883,Frauen,1617,"Witwe, Fräulein, Frau oder weiblicher Vorname oder Beruf",24331,geschätzt,"Bevölkerung mal Frauenanteil, zwischen 1856 und 1930 interpoliert",6.6,Untergrenze: viele Vornamen sind abgekürzt
 1883–84,1883,Witwen,425,"«Wwe.», «Wittwe», «Witwe»",2090,geschätzt,geschätzte Verwitwete mal Frauenanteil der Verwitweten 1846 (einziges Jahr mit Zivilstand nach Geschlecht),20.3,
 1883–84,1883,Fräulein,166,"«Frl.», «Jgfr.», «Schwestern»",,,,,kein Nenner: ledige Frauen sind in BERNHIST nur 1846 ausgewiesen
@@ -30,23 +30,23 @@ band,jahr,gruppe,zaehler,zaehler_was,nenner,nenner_art,nenner_herleitung,quote_p
 1883–84,1883,Dienstboten,16,"Magd, Knecht, Köchin, Diener, Haushälterin",5061,geschätzt,Bevölkerung mal Anteil der Dienstboten 1856 (der Wert von 1910 ist anders abgegrenzt),0.3,
 1883–84,1883,Taglöhner und Handlanger,44,"«Taglöhner», «Handlanger»",2794,geschätzt,Bevölkerung mal Anteil der Taglöhner 1856 (kein späterer Wert),1.6,
 1900,1900,Einträge im Einwohnerverzeichnis,14910,alle Zeilen,64227,direkt,Volkszählung 1900,23.2,"mit Firmen, Ämtern und Verweisen"
-1900,1900,Personen je Einwohner,14186,Einträge von Personen,64227,direkt,Volkszählung 1900,22.1,"Untergrenze: genannt sind Erwachsene mit eigener Adresse, nicht Köpfe"
-1900,1900,Personen je Haushalt,14186,Einträge von Personen,13863,geschätzt,Bevölkerung 1900 durch die Haushaltsgrösse von 1888 (4.63 Personen),102.3,über 100 heisst: mehr als eine genannte Person je Haushalt
+1900,1900,Personen je Einwohner,14183,Einträge von Personen,64227,direkt,Volkszählung 1900,22.1,"Untergrenze: genannt sind Erwachsene mit eigener Adresse, nicht Köpfe"
+1900,1900,Personen je Haushalt,14183,Einträge von Personen,13863,geschätzt,Bevölkerung 1900 durch die Haushaltsgrösse von 1888 (4.63 Personen),102.3,über 100 heisst: mehr als eine genannte Person je Haushalt
 1900,1900,Firmen,263,"Personenfirmen (&, Cie., Gebr., Söhne, Erben)",,,,,
-1900,1900,"Ämter, Vereine, Betriebe",451,Einträge ohne Personenname,,,,,
+1900,1900,"Ämter, Vereine, Betriebe",454,Einträge ohne Personenname,,,,,
 1900,1900,Verweise,10,«s. auch …» ohne Adresse,,,,,kein Eintrag im eigentlichen Sinn
-1900,1900,Verschiedene Namen,13198,"Name, Vorname und Allianzname verschieden",64227,direkt,Volkszählung 1900,20.5,"Untergrenze der Personenzahl: «Müller, Joh.» steht für mehrere Personen"
+1900,1900,Verschiedene Namen,13195,"Name, Vorname und Allianzname verschieden",64227,direkt,Volkszählung 1900,20.5,"Untergrenze der Personenzahl: «Müller, Joh.» steht für mehrere Personen"
 1900,1900,Frauen,3211,"Witwe, Fräulein, Frau oder weiblicher Vorname oder Beruf",35316,geschätzt,"Bevölkerung mal Frauenanteil, zwischen 1856 und 1930 interpoliert",9.1,Untergrenze: viele Vornamen sind abgekürzt
 1900,1900,Witwen,1217,"«Wwe.», «Wittwe», «Witwe»",2721,geschätzt,geschätzte Verwitwete mal Frauenanteil der Verwitweten 1846 (einziges Jahr mit Zivilstand nach Geschlecht),44.7,
 1900,1900,Fräulein,399,"«Frl.», «Jgfr.», «Schwestern»",,,,,kein Nenner: ledige Frauen sind in BERNHIST nur 1846 ausgewiesen
-1900,1900,Personen mit Erwerb,12342,Berufsangabe in Sektor 1–3 oder unbestimmt,26816,geschätzt,"Bevölkerung 1900 mal Erwerbsquote, zwischen 1856 und 1910 interpoliert (41.8 %)",46.0,
+1900,1900,Personen mit Erwerb,12341,Berufsangabe in Sektor 1–3 oder unbestimmt,26816,geschätzt,"Bevölkerung 1900 mal Erwerbsquote, zwischen 1856 und 1910 interpoliert (41.8 %)",46.0,
 1900,1900,Frauen mit Erwerb,1905,erkannte Frauen mit Berufsangabe,8147,geschätzt,geschätzte Erwerbstätige mal Frauenanteil der Erwerbstätigen 1910,23.4,Untergrenze
 1900,1900,1. Sektor,221,Personen nach erster Berufsangabe,514,geschätzt,geschätzte Erwerbstätige mal Anteil des 1. Sektors 1910,43.0,Nenner mit der Struktur von 1910
-1900,1900,2. Sektor,5157,Personen nach erster Berufsangabe,13143,geschätzt,geschätzte Erwerbstätige mal Anteil des 2. Sektors 1910,39.2,Nenner mit der Struktur von 1910
+1900,1900,2. Sektor,5156,Personen nach erster Berufsangabe,13143,geschätzt,geschätzte Erwerbstätige mal Anteil des 2. Sektors 1910,39.2,Nenner mit der Struktur von 1910
 1900,1900,3. Sektor,6681,Personen nach erster Berufsangabe,13158,geschätzt,geschätzte Erwerbstätige mal Anteil des 3. Sektors 1910,50.8,Nenner mit der Struktur von 1910
 1900,1900,Berufsregister: Einheiten,6182,verschiedene Namen mit Adresse im Berufsregister,8068,geschätzt,"Bevölkerung mal Anteil der Selbständigen, zwischen 1856 und 1930 interpoliert",76.6,eine Einheit kann in mehreren Rubriken stehen
-1900,1900,Berufsregister: im Einwohnerverzeichnis wiedergefunden,6319,gleicher Name mit gleicher Adresse oder gleichem ersten Buchstaben des Vornamens,7087,direkt,Einträge im Berufsregister ohne Verweise,89.2,grosszügig: häufige Namen treffen auch Fremde
-1900,1900,Berufsregister: mit gleicher Adresse wiedergefunden,2869,"gleicher Name, gleiche Strasse und Hausnummer",7087,direkt,Einträge im Berufsregister ohne Verweise,40.5,streng: Geschäfts- und Wohnadresse weichen oft ab
+1900,1900,Berufsregister: im Einwohnerverzeichnis wiedergefunden,6320,gleicher Name mit gleicher Adresse oder gleichem ersten Buchstaben des Vornamens,7087,direkt,Einträge im Berufsregister ohne Verweise,89.2,grosszügig: häufige Namen treffen auch Fremde
+1900,1900,Berufsregister: mit gleicher Adresse wiedergefunden,2870,"gleicher Name, gleiche Strasse und Hausnummer",7087,direkt,Einträge im Berufsregister ohne Verweise,40.5,streng: Geschäfts- und Wohnadresse weichen oft ab
 1900,1900,Ärzte (Beruf nennt «Arzt»),83,"erste Berufsangabe mit «Arzt», ohne Zahn- und Tierärzte",103,interpoliert,"Zahl der Ärzte 1856 und 1910, linear",80.4,
 1900,1900,Ärzte (dazu Titel «Dr. med.»),121,"wie oben, dazu alle mit «med.» im Titel",103,interpoliert,"Zahl der Ärzte 1856 und 1910, linear",117.2,"mit Professoren, Beamten und Assistenten"
 1900,1900,"Ärzte (dazu Titel «Dr. med.», gegen Ärztedichte)",121,wie oben,92,geschätzt,"Bevölkerung mal Ärztedichte, zwischen 1856 und 1910 interpoliert",131.4,

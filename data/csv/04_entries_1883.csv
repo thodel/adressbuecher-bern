@@ -1063,7 +1063,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-096-066,1883,96,einwohner,66,66,person,,1,Burger,1,,,R. F,,,,Bureau-Abwart,,,1,,Quartiergasse,3,,,"qwen3.8-27b, Bild 2x",high,,"— R. F., Bureau-Abwart, Lorraine, Quartiergasse 3",Bern,
 1883-einwohner-096-067,1883,96,einwohner,67,67,person,,0,Burgermeister,,,,J. F,,,,Negot.,,,1,,Münzgraben,26,,,"qwen3.8-27b, Bild 2x",high,,"Burgermeister, J. F., Negot. (Kramg. 4), Münzgraben 26",Bern,
 1883-einwohner-096-068,1883,96,einwohner,68,68,firma,,1,Burgermeister,1,,,Konrad,,,,Schneider (Associé von Häuptli & Burgermeister),,,1,,Marktg,18,,,"qwen3.8-27b, Bild 2x",high,,"— Konrad, Schneider (Associé von Häuptli & Burgermeister), Marktg. 18",Bern,
-1883-einwohner-097-001,1883,97,einwohner,1,1,person,,0,Burger,,Spital,,,,,,,,,1,,Christoffelplatz,,,,"qwen3.8-27b, Bild 2x",medium,,"Burger-Spital, Christoffelplatz",Bern,surname_split
+1883-einwohner-097-001,1883,97,einwohner,1,1,firma,,0,Burger-Spital,,,,,,,,,,,1,,Christoffelplatz,,,,"qwen3.8-27b, Bild 2x",medium,,"Burger-Spital, Christoffelplatz",Bern,surname_split;institution
 1883-einwohner-097-002,1883,97,einwohner,2,2,person,,0,Bürgi,,,,Andr,,,,Schuhmacher,,,1,,Länggasse Felsenauweg,16,,,"qwen3.8-27b, Bild 2x",medium,,"Bürgi, Andr., Schuhmacher, Länggasse Felsenauweg 16",Bern,street_rare
 1883-einwohner-097-003,1883,97,einwohner,3,3,firma,,1,Bürgi,1,,,B,,,,Käshändler (Gerber & Bürgi),,,1,,"Länggasse, Sennweg",4,,,"qwen3.8-27b, Bild 2x",high,,"— B., Käshändler (Gerber & Bürgi), Länggasse, Sennweg 4",Bern,
 1883-einwohner-097-004,1883,97,einwohner,4,4,person,,1,Bürgi,1,,,Fr,,,,Bauunternehmer,Grossrath,,1,,"Länggasse, Mittelstrasse",10,,,"qwen3.8-27b, Bild 2x",high,,"— Fr., Bauunternehmer, Grossrath, Länggasse, Mittelstrasse 10",Bern,
@@ -4220,7 +4220,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-139-006,1883,139,einwohner,6,6,person,,0,Lepold,,,,Jos. Ant,,,,Spengler,,,1,,Zeughausgasse,9,,,"qwen3.8-27b, Bild 2x",high,,"Lepold, Jos. Ant., Spengler, Zeughausgasse 9",Bern,
 1883-einwohner-139-007,1883,139,einwohner,7,7,person,,0,Leporowsky,,,,,,,,Photograph,,,1,,Zeughausg,20,,,"qwen3.8-27b, Bild 2x",high,,"Leporowsky, Photograph, Zeughausg. 20",Bern,
 1883-einwohner-139-008,1883,139,einwohner,8,8,person,,0,Lequin,,,,F. A,,,,Gärtner,,,1,,Holligenstr,24,,,"qwen3.8-27b, Bild 2x",high,,"Lequin, F. A., Gärtner, Holligenstr. 24",Bern,
-1883-einwohner-139-009,1883,139,einwohner,9,9,person,,0,Lerber,,Schule,,,,,,,,,1,,Predigergasse,,,,"qwen3.8-27b, Bild 2x",medium,,"Lerber-Schule, Predigergasse",Bern,surname_split
+1883-einwohner-139-009,1883,139,einwohner,9,9,firma,,0,Lerber-Schule,,,,,,,,,,,1,,Predigergasse,,,,"qwen3.8-27b, Bild 2x",medium,,"Lerber-Schule, Predigergasse",Bern,surname_split;institution
 1883-einwohner-139-010,1883,139,einwohner,10,10,person,,0,von Lerber,,,,"F., Theodor",,,,Schuldirektor,,,1,,Sulgeneckstrasse,44,,,"qwen3.8-27b, Bild 2x",high,,"von Lerber, F., Theodor, Schuldirektor, Sulgeneckstrasse 44",Bern,
 1883-einwohner-139-011,1883,139,einwohner,11,11,person,,1,von Lerber,1,,,Arth,,,,Gymnasiallehrer,,,1,,Gerechtigkeitsgasse,32,,,"qwen3.8-27b, Bild 2x",high,,"— Arth., Gymnasiallehrer, Gerechtigkeitsgasse 32",Bern,
 1883-einwohner-139-012,1883,139,einwohner,12,12,person,,1,von Lerber,1,Jenny,,,,,,Privatière,,,1,,Sulgeneckstr,44,,,"qwen3.8-27b, Bild 2x",high,,"— -Jenny, Privatière, Sulgeneckstr. 44",Bern,

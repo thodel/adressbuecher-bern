@@ -1203,7 +1203,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-einwohner-094-020,1881,94,einwohner,20,20,person,,1,Burger,1,,,R. F,,,,Bureau-Abwart,,,1,,Lorraine,164,,,"qwen3.8-27b, Bild 2x",high,,"— R. F., Bureau-Abwart, Lorraine 164",Bern,
 1881-einwohner-094-021,1881,94,einwohner,21,21,person,,0,Burgermeister,,,,J. F,,,,Negotiant,,,1,,Marktgasse,52,,,"qwen3.8-27b, Bild 2x",high,,"Burgermeister, J. F., Negotiant, Marktgasse 52 und Altenberg 169",Bern,
 1881-einwohner-094-022,1881,94,einwohner,22,22,firma,,1,Burgermeister,1,,,Konrad,,,,Schneider,,,1,,Marktg,52,,,"qwen3.8-27b, Bild 2x",high,,"— Konrad, Schneider (Associé von Anker & Burgermeister), Marktg. 52",Bern,
-1881-einwohner-094-023,1881,94,einwohner,23,23,person,,0,Burger,,Spital,,,,,,,,,1,,Roth Quartier,276/277,,,"qwen3.8-27b, Bild 2x",medium,,"Burger-Spital, Roth Quartier, Zwischen den Thoren 276/277",Bern,street_rare
+1881-einwohner-094-023,1881,94,einwohner,23,23,firma,,0,Burger-Spital,,,,,,,,,,,1,,Roth Quartier,276/277,,,"qwen3.8-27b, Bild 2x",medium,,"Burger-Spital, Roth Quartier, Zwischen den Thoren 276/277",Bern,street_rare;institution
 1881-einwohner-094-024,1881,94,einwohner,24,24,person,,0,Bürgi,,,,Andr,,,,Schuhmacher,,,1,,Längg,326,,,"qwen3.8-27b, Bild 2x",high,,"Bürgi, Andr., Schuhmacher, Längg. 326",Bern,
 1881-einwohner-094-025,1881,94,einwohner,25,25,firma,,1,Bürgi,1,,,B,,,,Käsehändler,,,1,,Längg,211 e,,,"qwen3.8-27b, Bild 2x",high,,"— B., Käsehändler (Gerber & Bürgi), Längg. 211 e",Bern,
 1881-einwohner-094-026,1881,94,einwohner,26,26,person,,1,Bürgi,1,,,Fr,,,,Bauunternehmer,,,1,,Längg,211,,,"qwen3.8-27b, Bild 2x",high,,"— Fr., Bauunternehmer, Längg. 211 (209 c)",Bern,
@@ -4696,7 +4696,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-einwohner-137-029,1881,137,einwohner,29,29,person,,0,Léonie,,,,Mme,,,,magasin de modes,,,1,,Bundesgasse,187 d,,,"qwen3.8-27b, Bild 2x",high,,"Léonie, Mme, magasin de modes, Bundesgasse 187 d",Bern,
 1881-einwohner-137-030,1881,137,einwohner,30,30,person,,0,Lepold,,,,Jos. Ant,,,,Spengler,,,1,,Zeughausgasse,9,,,"qwen3.8-27b, Bild 2x",high,,"Lepold, Jos. Ant., Spengler, Zeughausgasse 9",Bern,
 1881-einwohner-137-031,1881,137,einwohner,31,31,person,,0,Lequin,,,,F. A,,,,Gärtner,,,1,,Holligen,148,,,"qwen3.8-27b, Bild 2x",high,,"Lequin, F. A., Gärtner, Holligen 148",Bern,
-1881-einwohner-137-032,1881,137,einwohner,32,32,person,,0,Lerber,,Schule,,,,,,,,,1,,Predigergasse,,,,"qwen3.8-27b, Bild 2x",high,,"Lerber-Schule, Predigergasse",Bern,
+1881-einwohner-137-032,1881,137,einwohner,32,32,firma,,0,Lerber-Schule,,,,,,,,,,,1,,Predigergasse,,,,"qwen3.8-27b, Bild 2x",high,,"Lerber-Schule, Predigergasse",Bern,institution
 1881-einwohner-137-033,1881,137,einwohner,33,33,person,,0,von Lerber,,,,F. Theodor,,,,Schuldirektor,,,1,,Aarz.-Dr,74,,,"qwen3.8-27b, Bild 2x",high,,"von Lerber, F. Theodor, Schuldirektor, Aarz.-Dr. 74 (Sulgeneck)",Bern,
 1881-einwohner-137-034,1881,137,einwohner,34,34,person,,1,von Lerber,1,,,Arthur,,,,Sekundarlehrer,,,1,,Aarz.-Dr,74,,,"qwen3.8-27b, Bild 2x",high,,"— Arthur, Sekundarlehrer, Aarz.-Dr. 74",Bern,
 1881-einwohner-137-035,1881,137,einwohner,35,35,person,,1,von Lerber,1,,,Jenny,,,,Privatière,,,1,,Aarz.-Dr,74,,,"qwen3.8-27b, Bild 2x",high,,"— Jenny, Privatière, Aarz.-Dr. 74",Bern,

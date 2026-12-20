@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from convert import SAME, carry_heading, clean_street, fix_at_image, fix_firm_tail, fix_office_groups, fix_words, fix_rubrics, fix_tz, own_surname, section_of, split_run_in  # noqa: E402
+from convert import SAME, carry_heading, clean_street, fix_at_image, fix_firm_tail, fix_institutions, fix_office_groups, fix_words, fix_rubrics, fix_tz, own_surname, section_of, split_run_in  # noqa: E402
 
 
 class Street(unittest.TestCase):
@@ -221,3 +221,22 @@ class WortAmBild(unittest.TestCase):
     def test_nur_ganze_woerter(self):  # «Krang.» in «Ankrang.» oder ohne Punkt bleibt
         r = self.row(text="Ankrang. 3, Krangasse")
         self.assertEqual(fix_words([r]), [r])
+
+
+class Institution(unittest.TestCase):
+    """«Rebold-Galerie» ist kein Rebold mit Allianznamen Galerie (convert.fix_institutions)."""
+
+    def row(self, surname, alliance, text, forename=""):
+        return {"surname": surname, "alliance_name": alliance, "forename": forename, "text": text,
+                "entry_type": "person", "qa_flags": ""}
+
+    def test_institution(self):
+        r = fix_institutions([self.row("Rebold", "Galerie", "Rebold-Galerie, Kramgasse 10")])[0]
+        self.assertEqual((r["surname"], r["alliance_name"], r["entry_type"]), ("Rebold-Galerie", "", "firma"))
+
+    def test_namen_bleiben(self):
+        for r in (self.row("Hemmerling", "Heim", "Hemmerling-Heim u. Comp., Marktg. 57"),
+                  self.row("Imhof", "Althaus", "— -Althaus, Wwe."),
+                  self.row("Jufer", "Postbureau", "— Postbureau, Bümpliz"),        # Fortsetzung, nicht verbunden gedruckt
+                  self.row("Müller", "Schule", "Müller-Schule, Anna, Lehrerin", "Anna")):
+            self.assertEqual(fix_institutions([r]), [r])

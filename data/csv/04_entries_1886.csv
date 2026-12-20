@@ -4414,7 +4414,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1886-einwohner-146-006,1886,146,einwohner,6,6,person,,0,Leonhard,,,,Ros,,,,Lehrerin,,,1,,Gerechtigkeitsgasse,64,,,"qwen3.8-27b, Bild 2x",high,,"Leonhard, Ros., Lehrerin, Gerechtigkeitsgasse 64",Bern,
 1886-einwohner-146-007,1886,146,einwohner,7,7,person,,0,Léonie,,,,,,Mme,,Magasin de modes,,,1,,Christoffelgasse,7,,,"qwen3.8-27b, Bild 2x",high,,"Léonie, Mme, Magasin de modes, Christoffelgasse 7",Bern,
 1886-einwohner-146-008,1886,146,einwohner,8,8,person,,0,Lequin,,,,F. A,,,,gew. Handels Gärtner,,,1,,Weissensteinstrasse,42,,,"qwen3.8-27b, Bild 2x",high,,"Lequin, F. A., gew. Handels Gärtner, Weissensteinstrasse 42",Bern,
-1886-einwohner-146-009,1886,146,einwohner,9,9,person,,0,Lerber,,Schule,,,,,,,,,1,,Predigergasse,12,,,"qwen3.8-27b, Bild 2x",high,,"Lerber-Schule, Predigergasse 12",Bern,
+1886-einwohner-146-009,1886,146,einwohner,9,9,firma,,0,Lerber-Schule,,,,,,,,,,,1,,Predigergasse,12,,,"qwen3.8-27b, Bild 2x",high,,"Lerber-Schule, Predigergasse 12",Bern,institution
 1886-einwohner-146-010,1886,146,einwohner,10,10,person,,0,von Lerber,,,,F. Theodor,,,,Schuldirektor,,,1,,Sulgeneckstrasse,44,,,"qwen3.8-27b, Bild 2x",high,,"von Lerber, F. Theodor, Schuldirektor, Sulgeneckstrasse 44",Bern,
 1886-einwohner-146-011,1886,146,einwohner,11,11,person,,1,von Lerber,1,,,J,,Frl.,,Privatière,,,1,,Sulgenrain,11,,,"qwen3.8-27b, Bild 2x",high,,"— J., Frl., Privatière, Sulgenrain 11",Bern,
 1886-einwohner-146-012,1886,146,einwohner,12,12,person,,1,von Lerber,1,Lauterburg,,Arth,,,,Gymnasiallehrer,,,1,,Gerechtigkeitsgasse,2,,,"qwen3.8-27b, Bild 2x",high,,"— -Lauterburg, Arth., Gymnasiallehrer, Gerechtigkeitsgasse 2",Bern,
