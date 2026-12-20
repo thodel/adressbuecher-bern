@@ -202,6 +202,9 @@ ENTRY_AT_IMAGE = {
     "1860-einwohner-103-039": {"building_no": ("224C", "224c")},
     "1860-einwohner-134-007": {"forename": ("E. J", "C. J")},     # Rohr, Med. Dr. (Fraktur C/E)
     "1861-einwohner-135-056": {"forename": ("E", "C")},           # Sulger, Buchbinder, Schauplatzgasse 229
+    # 1899 (#4): gedruckt «Schneiter» (Bild 310 mit drei Fortsetzungen, Bild 377 Drogueriewaren)
+    **{f"1899-einwohner-310-{n:03d}": {"surname": ("Schniter", "Schneiter")} for n in range(33, 37)},
+    "1899-berufe-377-038": {"surname": ("Schneider", "Schneiter")},
 }
 
 

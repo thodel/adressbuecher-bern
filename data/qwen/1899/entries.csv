@@ -2150,7 +2150,7 @@ bern1899-179-001,bern1899,179,1,,"Courant, Schwestern, Villette, Schlössli-stra
 bern1899-179-002,bern1899,179,2,,"- Marbach, E., Buchdruckerei-Fakt., Sandrain, Schönauweg 1",1,Courant,Marbach,E.,,,Buchdruckerei-Fakt.,,"Sandrain, Schönauweg",1,,,,,
 bern1899-179-003,bern1899,179,3,,"Courvoisier, H., Reiter, Wylerstr. 41",0,Courvoisier,,H.,,,Reiter,,Wylerstr.,41,,,,,
 bern1899-179-004,bern1899,179,4,,"Croisé, M., Typogr., Längg., Buchen-weg 20",0,Croisé,,M.,,,Typogr.,,"Längg., Buchen-weg",20,,,,,street_rare hyphen
-bern1899-179-005,bern1899,179,5,,"Crombac, Fernand, Vereinigte Magazine, Warenabzahlungsgeschäft, Zeug-hausgasse 27",0,Crombac,,Fernand,,,"Vereinigte Magazine, Warenabzahlungsgeschäft",,Zeug-hausgasse,27,,,,,street_rare hyphen
+bern1899-179-005,bern1899,179,5,,"Crombac, Fernand, Vereinigte Magazine, Warenabzahlungsgeschäft, Zeug-hausgasse 27",0,Crombac,,Fernand,,,"Vereinigte Magazine, Warenabzahlungsgeschäft",,Zeug-hausgasse,27,,,,,hyphen
 bern1899-179-006,bern1899,179,6,,"de Crousaz, W., Oberst, Kreisinstruktor, Breitenrainstrasse 12",0,de Crousaz,,W.,Oberst,,Kreisinstruktor,,Breitenrainstrasse,12,,,,,
 bern1899-179-007,bern1899,179,7,,"Cruchon, H. J. S., Sekretär b. General-Sekretariat d. J. S., Lgg., Malerw. 7",0,Cruchon,,H. J. S.,,,Sekretär b. General-Sekretariat d. J. S.,,"Lgg., Malerw.",7,,,,,
 bern1899-179-008,bern1899,179,8,,"Cueni, s. auch Kühne und Kühni",0,Cueni,,,,,,,,,,,,,
@@ -6833,7 +6833,7 @@ bern1899-251-056,bern1899,251,56,,"— Ulrich, Schreiner, Aarbergerg. 29",1,Lehm
 bern1899-251-057,bern1899,251,57,,"— -Dick, A. M., Privatière, Marktg. 84",1,Lehmann,Dick,A. M.,,,Privatière,,Marktg.,84,,,,,alliance_from_forename
 bern1899-251-058,bern1899,251,58,,"— -Gross, Marg., Wwe., Junkerng. 26",1,Lehmann,Gross,Marg.,,Wwe.,,,Junkerng.,26,,,,,alliance_from_forename
 bern1899-251-059,bern1899,251,59,,"— -Hegg, L., Frau, Musiklehrerin, Kramgasse 32",1,Lehmann,Hegg,L.,,Frau,Musiklehrerin,,Kramgasse,32,,,,,alliance_from_forename
-bern1899-251-060,bern1899,251,60,,"— Hofer, Emma, Lehrerin a. d. Matten-schule, Gryphenhübeli, Grüneckw. 8",1,Lehmann,,"Hofer, Emma",,,Lehrerin a. d. Matten-schule,,"Gryphenhübeli, Grüneckw.",8,,,,,street_rare hyphen
+bern1899-251-060,bern1899,251,60,,"— Hofer, Emma, Lehrerin a. d. Matten-schule, Gryphenhübeli, Grüneckw. 8",1,Lehmann,,"Hofer, Emma",,,Lehrerin a. d. Matten-schule,,"Gryphenhübeli, Grüneckw.",8,,,,,hyphen
 bern1899-251-061,bern1899,251,61,,"— -Rohrer, Therese, Wwe., Bundesg. 8",1,Lehmann,Rohrer,Therese,,Wwe.,,,Bundesg.,8,,,,,alliance_from_forename
 bern1899-251-062,bern1899,251,62,,"— -Sommer, A. M., Wwe., Privatière, Länggasse, Erlachstr. 3",1,Lehmann,Sommer,A. M.,,Wwe.,Privatière,,"Länggasse, Erlachstr.",3,,,,,alliance_from_forename
 bern1899-251-063,bern1899,251,63,,"— -Wägli, Anna, Wwe., Länggasse, Schanzeneckstrasse 11",1,Lehmann,Wägli,Anna,,Wwe.,,,"Länggasse, Schanzeneckstrasse",11,,,,,alliance_from_forename
@@ -8085,6 +8085,69 @@ bern1899-270-063,bern1899,270,63,,"— Nikl., Bäckermeister, Metzgerg. 37",1,Mo
 bern1899-270-064,bern1899,270,64,,"— P., Verwalter d. Hypothekarkasse, Bubenbergplatz 13",1,Moser,,P.,,,Verwalter d. Hypothekarkasse,,Bubenbergplatz,13,,,,,
 bern1899-270-065,bern1899,270,65,,"— Ph., Drechsler u. Säger, Dalmaziweg 80",1,Moser,,Ph.,,,Drechsler u. Säger,,Dalmaziweg,80,,,,,dehyphen
 bern1899-270-066,bern1899,270,66,,"— Rosa, Frau, Kleinkinderlehrerin, Mattenhof, Brunnmattstr. 39",1,Moser,,Rosa,,Frau,Kleinkinderlehrerin,,Brunnmattstr.,39,,,,,
+bern1899-271-001,bern1899,271,1,,"Moser, Rosa, Frl., Arbeitslehrerin, Brunnengasse 52",0,Moser,,Rosa,,Frl.,Arbeitslehrerin,,Brunnengasse,52,,,,,
+bern1899-271-002,bern1899,271,2,,"— Rud., Unterförster, Papiermühlestrasse 120",1,Moser,,Rud.,,,Unterförster,,Papiermühlestrasse,120,,,,,
+bern1899-271-003,bern1899,271,3,,"— Rud. G., Brieftr., Wylerringstr. 54",1,Moser,,Rud. G.,,,Brieftr.,,Wylerringstr.,54,,,,,
+bern1899-271-004,bern1899,271,4,,"— S., in Fa. † Streckeisen & Moser, Schlachthofweg 10",1,Moser,,S.,,,in Fa. † Streckeisen & Moser,,Schlachthofweg,10,,,,,
+bern1899-271-005,bern1899,271,5,,"— Sam., Schuhmachermeister, Sandrain 78",1,Moser,,Sam.,,,Schuhmachermeister,,Sandrain,78,,,,,
+bern1899-271-006,bern1899,271,6,,"— Sam., Quartieraufseher, Kesslergasse 3",1,Moser,,Sam.,,,Quartieraufseher,,Kesslergasse,3,,,,,
+bern1899-271-007,bern1899,271,7,,"— U., Zimmermann, Holligen, Freiburgstrasse 68",1,Moser,,U.,,,Zimmermann,,Freiburgstrasse,68,,,,,
+bern1899-271-008,bern1899,271,8,,"— V., Schlosser, Lorr., Polygonw. 13",1,Moser,,V.,,,Schlosser,,Polygonw.,13,,,,,
+bern1899-271-009,bern1899,271,9,,"— Walt., Ausläufer d. eidg. Baudirekt., Matte, Mühlenpl. 12",1,Moser,,Walt.,,,Ausläufer d. eidg. Baudirekt.,,Mühlenpl.,12,,,,,
+bern1899-271-010,bern1899,271,10,,"— Wilh. Arn., Buchhalter, Neueng. 9",1,Moser,,Wilh. Arn.,,,Buchhalter,,Neueng.,9,,,,,
+bern1899-271-011,bern1899,271,11,,"— -Balsiger, Marg., Stroh- u. Filzhut rüsterin, Sandrain 78",1,Moser,Balsiger,Marg.,,,Stroh- u. Filzhut rüsterin,,Sandrain,78,,,,,
+bern1899-271-012,bern1899,271,12,,"— -Burkhalter, M., Frau, Schneiderin, Waisenhausstrasse 20",1,Moser,Burkhalter,M.,,Frau,Schneiderin,,Waisenhausstrasse,20,,,,,
+bern1899-271-013,bern1899,271,13,,"— Burri, Marie, Frau, Calandrier., Lorr., Jurastr. 37",1,Moser,,"Burri, Marie",,Frau,Calandrier.,,Jurastr.,37,,,,,
+bern1899-271-014,bern1899,271,14,,"— -Graf, E., Lingère und Broderiehandlung, Kesslergasse 3",1,Moser,Graf,E.,,,Lingère und Broderiehandlung,,Kesslergasse,3,,,,,dehyphen
+bern1899-271-015,bern1899,271,15,,"— -Habegger, Anna, Wittwe, Matte, Badgasse 39",1,Moser,Habegger,Anna,,Wittwe,,,Badgasse,39,,,,,
+bern1899-271-016,bern1899,271,16,,"— -Herren, Anna Mar., Wwe. d. Müllers, Mattenhof, Brunnmattstr. 30",1,Moser,Herren,Anna Mar.,,Wwe. d. Müllers,,,Brunnmattstr.,30,,,,,
+bern1899-271-017,bern1899,271,17,,"☎ — -Kneubühler, R., Schmied, Mattenh., Belpstrasse 61",1,Moser,Kneubühler,R.,,,Schmied,,Belpstrasse,61,,1,,,
+bern1899-271-018,bern1899,271,18,,"— -Leemann, A. M., Witwe, Dählhölzliweg 3",1,Moser,Leemann,A. M.,,Witwe,,,Dählhölzliweg,3,,,,,dehyphen
+bern1899-271-019,bern1899,271,19,,"— -Reusser, Anna, Wwe., Weissenbühl, Zimmerweg 17",1,Moser,Reusser,Anna,,Wwe.,,,Zimmerweg,17,,,,,dehyphen
+bern1899-271-020,bern1899,271,20,,"— -Soltermann, Wilh., Prokurist der Schweiz. Volksbank, Marzili, Ländteweg 5",1,Moser,Soltermann,Wilh.,,,Prokurist der Schweiz. Volksbank,,Ländteweg,5,,,,,dehyphen
+bern1899-271-021,bern1899,271,21,,"— -Stähli, M., Wwe., Spitalgasse 14",1,Moser,Stähli,M.,,Wwe.,,,Spitalgasse,14,,,,,
+bern1899-271-022,bern1899,271,22,,"— -Streit, El., Privatière, Altenbergstrasse 53",1,Moser,Streit,El.,,Privatière,,,Altenbergstrasse,53,,,,,dehyphen
+bern1899-271-023,bern1899,271,23,,"Mosimann, Arn. Gottl., Revisor d. Oberkriegskommissariats, Kramg. 76",0,Mosimann,,Arn. Gottl.,,,Revisor d. Oberkriegskommissariats,,Kramg.,76,,,,,dehyphen
+bern1899-271-024,bern1899,271,24,,"— Alb., Sohn, Commis b. d. J. S., Längg., Falkenweg 3",1,Mosimann,,Alb.,,Sohn,Commis b. d. J. S.,,Falkenweg,3,,,,,
+bern1899-271-025,bern1899,271,25,,"— Chr., Buchhalter des Kant.-Kriegs- Kommiss., Gryphenh., Grüneckw. 3",1,Mosimann,,Chr.,,,Buchhalter des Kant.-Kriegs- Kommiss.,,Grüneckw.,3,,,,,
+bern1899-271-026,bern1899,271,26,,"— Chr., Schneider, Brunng. 38",1,Mosimann,,Chr.,,,Schneider,,Brunng.,38,,,,,triple
+bern1899-271-027,bern1899,271,27,,"— Chr., Billetdrucker d. J. S., Schwarzthorstrasse 57",1,Mosimann,,Chr.,,,Billetdrucker d. J. S.,,Schwarzthorstrasse,57,,,,,dehyphen
+bern1899-271-028,bern1899,271,28,,"— Chr. G., Sekr. d. † kant. Finanzdirekt., Mattenhof, Effingerstr. 55",1,Mosimann,,Chr. G.,,,Sekr. d. † kant. Finanzdirekt.,,Effingerstr.,55,,,,,
+bern1899-271-029,bern1899,271,29,,"— E. F., Schlosser, Matte, Wasserwerkstrasse 2",1,Mosimann,,E. F.,,,Schlosser,,Wasserwerkstrasse,2,,,,,dehyphen
+bern1899-271-030,bern1899,271,30,,"— Ernst, Wärter, Freiburgstrasse 18 (Inselspital)",1,Mosimann,,Ernst,,,Wärter,,Freiburgstrasse,18,,,,,
+bern1899-271-031,bern1899,271,31,,"— Fr., Fischer, Neubrückstrasse 97",1,Mosimann,,Fr.,,,Fischer,,Neubrückstrasse,97,,,,,
+bern1899-271-032,bern1899,271,32,,"— Fritz, Spinner, Felsenaustr. 18",1,Mosimann,,Fritz,,,Spinner,,Felsenaustr.,18,,,,,
+bern1899-271-033,bern1899,271,33,,"— Hans, Kanzlist b. d. eidg. Baudirektion, Kirchenf., Luisenstr. 6",1,Mosimann,,Hans,,,Kanzlist b. d. eidg. Baudirektion,,Luisenstr.,6,,,,,dehyphen
+bern1899-271-034,bern1899,271,34,,"Mosimann, Mina, Frl., Damenschneiderin, Marzilistrasse 30",0,Mosimann,,Mina,,Frl.,Damenschneiderin,,Marzilistrasse,30,,,,,
+bern1899-271-035,bern1899,271,35,,"— Sam., Bureauchef d. J. S., Längg., Falkenweg 3",1,Mosimann,,Sam.,,,Bureauchef d. J. S.,,Falkenweg,3,,,,,
+bern1899-271-036,bern1899,271,36,,"— -Bolliger, E., Angest. d. J. S., Lgg., Fichtenweg 15",1,Mosimann,Bolliger,E.,,,Angest. d. J. S.,,Fichtenweg,15,,,,,
+bern1899-271-037,bern1899,271,37,,"— -Jordi, Rudolf, Notar, Kontrolchef d. städt. Polizeidirekt., Länggasse, Vereinsweg 12",1,Mosimann,Jordi,Rudolf,,,"Notar, Kontrolchef d. städt. Polizeidirekt.",,Vereinsweg,12,,,,,
+bern1899-271-038,bern1899,271,38,,"Mosse, Rud., Annoncen-Exp. (Repräsentant: Hr. † C. Tenger, Amtsnotar), Waisenhausplatz 21",0,Mosse,,Rud.,,,Annoncen-Exp.,,Waisenhausplatz,21,,,,,dehyphen
+bern1899-271-039,bern1899,271,39,,"Motte, J. F., Jäger, Schauplatzgasse 17",0,Motte,,J. F.,,,Jäger,,Schauplatzgasse,17,,,,,
+bern1899-271-040,bern1899,271,40,,"Mottet, Arnold, Bureauchef der J. S., Beundenfeld, Militärstrasse 62",0,Mottet,,Arnold,,,Bureauchef der J. S.,,Militärstrasse,62,,,,,
+bern1899-271-041,bern1899,271,41,,"— -Bilat, V., Frau, Privatière, Grosse Schanze, Kanonenweg 18",1,Mottet,Bilat,V.,,Frau,Privatière,,Kanonenweg,18,,,,,
+bern1899-271-042,bern1899,271,42,,"Moulinier, Wilh., Gehülfe der J. S., Spitalgasse 18",0,Moulinier,,Wilh.,,,Gehülfe der J. S.,,Spitalgasse,18,,,,,
+bern1899-271-043,bern1899,271,43,,"☎ Muchau-Bigler, Ch., Wirt z. Café des Alpes, Längg., Zähringerstrasse 15",0,Muchau,Bigler,Ch.,,,Wirt z. Café des Alpes,,Zähringerstrasse,15,,1,,,
+bern1899-271-044,bern1899,271,44,,"Mues-Anstalt, Zeughausgasse 6",0,Mues-Anstalt,,,,,,,Zeughausgasse,6,,,,,
+bern1899-271-045,bern1899,271,45,,"Muggli, Arn., Angestellter b. Hrn. Hirter, Sandrain, Schönaauweg 6",0,Muggli,,Arn.,,,Angestellter b. Hrn. Hirter,,Schönaauweg,6,,,,,
+bern1899-271-046,bern1899,271,46,,"— J. J., Coiffeur, Matte, Gerberg. 38; Hohl- und Feinschleiferei, Matte, Wasserwerksgasse 25",1,Muggli,,J. J.,,,Coiffeur,,Gerberg.,38,,,,,
+bern1899-271-047,bern1899,271,47,,"— K. H., Dr., Sekretär-Adjkt. d. Eisenbahndeparts., Ob.-Beaumontweg 17",1,Muggli,,K. H.,Dr.,,Sekretär-Adjkt. d. Eisenbahndeparts.,,Ob.-Beaumontweg,17,,,,,street_rare dehyphen
+bern1899-271-048,bern1899,271,48,,"Mugglin-Mieriker, Leo, Revisor d. Oberkriegskommissariates, Kirchenfeld, Luisenstrasse 14",0,Mugglin,Mieriker,Leo,,,Revisor d. Oberkriegskommissariates,,Luisenstrasse,14,,,,,dehyphen
+bern1899-271-049,bern1899,271,49,,"Mühlegg-Kehrli, Richard, Direktor der Maschinenstrickschule, Junkerng. 3",0,Mühlegg,Kehrli,Richard,,,Direktor der Maschinenstrickschule,,Junkerng.,3,,,,,
+bern1899-271-050,bern1899,271,50,,"Mühlemann, Ad., Oekonom d. internat. Bureaus d. Weltpostvereins, Matte, Gerberg. 43",0,Mühlemann,,Ad.,,,Oekonom d. internat. Bureaus d. Weltpostvereins,,Gerberg.,43,,,,,
+bern1899-271-051,bern1899,271,51,,"— Chr., Schuhm., Matte, Mühlenpl. 2",1,Mühlemann,,Chr.,,,Schuhm.,,Mühlenpl.,2,,,,,
+bern1899-271-052,bern1899,271,52,,"— Chr., Vorsteher des kant. statist. Bureau, Kirchenf., Luisenstr. 31",1,Mühlemann,,Chr.,,,Vorsteher des kant. statist. Bureau,,Luisenstr.,31,,,,,
+bern1899-271-053,bern1899,271,53,,"— E., Wirt z. unt. Juker, Kesslerg. 12 und Kramgasse 49",1,Mühlemann,,E.,,,Wirt z. unt. Juker,,Kesslerg.,12,,,,,
+bern1899-271-054,bern1899,271,54,,"— El., Frau, Postbureau Matte, Mühlenplatz 1",1,Mühlemann,,El.,,Frau,Postbureau Matte,,Mühlenplatz,1,,,,,dehyphen
+bern1899-271-055,bern1899,271,55,,"— J., Steinhauer, Längg., Seidenw. 28",1,Mühlemann,,J.,,,Steinhauer,,Seidenw.,28,,,,,
+bern1899-271-056,bern1899,271,56,,"— Joh., Spezereihändler, Länggasse, Schwalbenweg 14",1,Mühlemann,,Joh.,,,Spezereihändler,,Schwalbenweg,14,,,,,
+bern1899-271-057,bern1899,271,57,,"— Jos., Dienstmann, Lgg., Schreinerweg 19",1,Mühlemann,,Jos.,,,Dienstmann,,Schreinerweg,19,,,,,dehyphen
+bern1899-271-058,bern1899,271,58,,"— M., Wwe., Buchbinderei, Marktg. 37",1,Mühlemann,,M.,,Wwe.,Buchbinderei,,Marktg.,37,,,,,
+bern1899-271-059,bern1899,271,59,,"— Rud., Revisor des kant. Kriegskommissariates, Gerechtigkg. 16",1,Mühlemann,,Rud.,,,Revisor des kant. Kriegskommissariates,,Gerechtigkg.,16,,,,,dehyphen
+bern1899-271-060,bern1899,271,60,,"— -Schoufelberger, Eduard, Architekt b. Stadtbauamt, Ob. Beaumontw. 22",1,Mühlemann,Schoufelberger,Eduard,,,Architekt b. Stadtbauamt,,Ob. Beaumontw.,22,,,,,
+bern1899-271-061,bern1899,271,61,,"Mühlestein, Mgdll., Näherin, Brunng. 60",0,Mühlestein,,Mgdll.,,,Näherin,,Brunng.,60,,,,,triple
+bern1899-271-062,bern1899,271,62,,"☎ Mühlethaler, E., Bäckerstr., Metzgergasse 76",0,Mühlethaler,,E.,,,Bäckerstr.,,Metzgergasse,76,,1,,,dehyphen
+bern1899-271-063,bern1899,271,63,,"— Gottfr., Buchhalter u. Kassier der ☎ Schweiz. Uniformenfabr., Predigergasse 2",1,Mühlethaler,,Gottfr.,,,Buchhalter u. Kassier der Schweiz. Uniformenfabr.,,Predigergasse,2,,1,,,dehyphen
 bern1899-272-001,bern1899,272,1,,"Mühlehaler, Joh., Schuhm., Brunneg. 40",0,Mühlehaler,,Joh.,,,Schuhm.,,Brunneg.,40,,,,,
 bern1899-272-002,bern1899,272,2,,"— Joh., Zuschneider, Wyler, Wankdorfweg 50",1,Mühlehaler,,Joh.,,,Zuschneider,,"Wyler, Wankdorfweg",50,,,,,
 bern1899-272-003,bern1899,272,3,,"— L., Damenschneiderin, Länggasse, Seidenweg 14",1,Mühlehaler,,L.,,,Damenschneiderin,,"Länggasse, Seidenweg",14,,,,,
@@ -9359,7 +9422,7 @@ bern1899-291-029,bern1899,291,29,,"Ringier, A., Topograph, Kirchenfeld, Thunstra
 bern1899-291-030,bern1899,291,30,,"— A., Wwe., Lithographie (Schauplatzgasse 27), Aarberggasse 13",1,Ringier,,A.,,Wwe.,Lithographie,,Aarberggasse,13,,,,,
 bern1899-291-031,bern1899,291,31,,"— E., Quincaillerie- u. Merceriehandlg., en gros (Mattenhof, Effingerstr. 54), Amthausgasse 3",1,Ringier,,E.,,,"Quincaillerie- u. Merceriehandlg., en gros",,Amthausgasse,3,,,,,
 bern1899-291-032,bern1899,291,32,,"— G., eidg. Kanzler, Rabbenthal, Oberweg 1",1,Ringier,,G.,,,eidg. Kanzler,,Oberweg,1,,,,,
-bern1899-291-033,bern1899,291,33,,"— -Thomas, Klara, Wwe., Schanzen-eckstrasse 11",1,Ringier,Thomas,Klara,,Wwe.,,,Schanzen-eckstrasse,11,,,,,street_rare hyphen alliance_from_forename
+bern1899-291-033,bern1899,291,33,,"— -Thomas, Klara, Wwe., Schanzen-eckstrasse 11",1,Ringier,Thomas,Klara,,Wwe.,,,Schanzen-eckstrasse,11,,,,,hyphen alliance_from_forename
 bern1899-291-034,bern1899,291,34,,"Ris, Elise, Sekundarlehrerin, Kirchenf., Thunstrasse 9",0,Ris,,Elise,,,Sekundarlehrerin,,Thunstrasse,9,,,,,
 bern1899-291-035,bern1899,291,35,,"— Ernst, Klaviermacher, Metzgerg. 63",1,Ris,,Ernst,,,Klaviermacher,,Metzgerg.,63,,,,,
 bern1899-291-036,bern1899,291,36,,"— Fr., Bäckermeister, Altenbergstr. 50",1,Ris,,Fr.,,,Bäckermeister,,Altenbergstr.,50,,,,,
@@ -9383,7 +9446,7 @@ bern1899-291-053,bern1899,291,53,,"— Marie, Damenschneiderin, Wyler, Scheibenw
 bern1899-291-054,bern1899,291,54,,"— Phil., sen., Archivar, Junkerg. 43",1,Ritter,,"Phil., sen.",,,Archivar,,Junkerg.,43,,,,,
 bern1899-291-055,bern1899,291,55,,"— Phil., jun., Zeichnungslehrer und Kunstmaler, Junkergasse 43",1,Ritter,,"Phil., jun.",,,Zeichnungslehrer und Kunstmaler,,Junkergasse,43,,,,,
 bern1899-291-056,bern1899,291,56,,"— Th., Schreiner, Lorr., Jurastr. 42",1,Ritter,,Th.,,,Schreiner,,Jurastr.,42,,,,,
-bern1899-291-057,bern1899,291,57,,"— -Burri, M., Länggasse, Forstweg 71",1,Ritter,Burri,M.,,,,,Forstweg,71,,,,,alliance_from_forename
+bern1899-291-057,bern1899,291,57,,"— Burri, M., Länggasse, Forstweg 71",1,Ritter,,"Burri, M.",,,,,Forstweg,71,,,,,
 bern1899-291-058,bern1899,291,58,,"Ritz, s. auch Rytz",0,Ritz,,,,,,,,,,,,,
 bern1899-291-059,bern1899,291,59,,"— -Borel, Otto, Sekretär der eidg. Baudirektion, Mattenh., Seilerstr. 7",1,Ritz,Borel,Otto,,,Sekretär der eidg. Baudirektion,,Seilerstr.,7,,,,,alliance_from_forename
 bern1899-291-060,bern1899,291,60,,"Ritzenthaler - Kegreiss, Osk., Beamter d. Kantonalbank, Marzilistrasse 18a",0,Ritzenthaler,Kegreiss,Osk.,,,Beamter d. Kantonalbank,,Marzilistrasse,18a,,,,,
@@ -10580,6 +10643,70 @@ bern1899-309-064,bern1899,309,64,,"— Ludw., Schreinermeister, Lorrainestrasse 
 bern1899-309-065,bern1899,309,65,,"— Luise, Lingère, Sulgeneckstrasse 4",1,Schneider,,Luise,,,Lingère,,Sulgeneckstrasse,4,,,,,
 bern1899-309-066,bern1899,309,66,,"— M., Frl., Nudelfabrikantin, Altenbergstrasse 19",1,Schneider,,M.,,Frl.,Nudelfabrikantin,,Altenbergstrasse,19,,,,,
 bern1899-309-067,bern1899,309,67,,"— M., gew. Speziererin, Weissensteinstrasse 35",1,Schneider,,M.,,,gew. Speziererin,,Weissensteinstrasse,35,,,,,
+bern1899-310-001,bern1899,310,1,,"Schneider, Matth., Zuschneider bei HH. Schneider & Lang, Postgasse 46",0,Schneider,,Matth.,,,Zuschneider bei HH. Schneider & Lang,,Postgasse,46,,,,,
+bern1899-310-002,bern1899,310,2,,"— P., Münzkommissär, Schwaneng. 4",1,Schneider,,P.,,,Münzkommissär,,Schwaneng.,4,,,,,
+bern1899-310-003,bern1899,310,3,,"— P., Vorsteher d. § Bächtelen-Anstalt",1,Schneider,,P.,,,Vorsteher d. § Bächtelen-Anstalt,,,,,,,,
+bern1899-310-004,bern1899,310,4,,"— R., Uhrenmacher (Käfiggssch. 10), Bärenplatz 9",1,Schneider,,R.,,,Uhrenmacher,,Bärenplatz,9,,,,,
+bern1899-310-005,bern1899,310,5,,"— W., Planton b. kantl. Polizei-Inspektorat, Kramgasse 24",1,Schneider,,W.,,,Planton b. kantl. Polizei-Inspektorat,,Kramgasse,24,,,,,
+bern1899-310-006,bern1899,310,6,,"— W., Angest., Lorraine, Centralweg 21",1,Schneider,,W.,,,Angest.,,Centralweg,21,,,,,
+bern1899-310-007,bern1899,310,7,,"— Wilh. Gottl., Commis, Kirchenfeld, Helvetiastrasse 13",1,Schneider,,Wilh. Gottl.,,,Commis,,Helvetiastrasse,13,,,,,
+bern1899-310-008,bern1899,310,8,,"— Wilh. Hch. Rud., Bankangestellter, Länggasse, Erlachstrasse 20",1,Schneider,,Wilh. Hch. Rud.,,,Bankangestellter,,Erlachstrasse,20,,,,,
+bern1899-310-009,bern1899,310,9,,"— -Burkhardt, K., Wagenbauer., Sulgeneckstrasse 56",1,Schneider,Burkhardt,K.,,,Wagenbauer.,,Sulgeneckstrasse,56,,,,,
+bern1899-310-010,bern1899,310,10,,"— -Fetscherin, Rud., Prokurist der Berner Handelsbank, Längg., Erlacherstrasse 20",1,Schneider,Fetscherin,Rud.,,,Prokurist der Berner Handelsbank,,Erlacherstrasse,20,,,,,street_rare
+bern1899-310-011,bern1899,310,11,,"— -Gutmann, P., Witwe, Linde, Murtenstrasse 21",1,Schneider,Gutmann,P.,,Witwe,,,Murtenstrasse,21,,,,,
+bern1899-310-012,bern1899,310,12,,"— -Kocher, Rud. Arn., Kaufmann, Länggasse, Erlachstrasse 26",1,Schneider,Kocher,Rud. Arn.,,,Kaufmann,,Erlachstrasse,26,,,,,
+bern1899-310-013,bern1899,310,13,,"— Kupferschmied, P. H., Ingenieur, Sulgenauweg 8",1,Schneider,,P. H.,,,Ingenieur,,Sulgenauweg,8,,,,,
+bern1899-310-014,bern1899,310,14,,"— -Meyer, Ida, Wwe., Damenschneid., Mattenhof, Brunnhofweg 26",1,Schneider,Meyer,Ida,,Wwe.,Damenschneid.,,Brunnhofweg,26,,,,,
+bern1899-310-015,bern1899,310,15,,"— -Rauchenstein, Sophie, Wwe., Merceriehandlung, Kramgasse 53",1,Schneider,Rauchenstein,Sophie,,Wwe.,Merceriehandlung,,Kramgasse,53,,,,,
+bern1899-310-016,bern1899,310,16,,"— -Ruch, G., Bazargeschäft, Brunn g. 54",1,Schneider,Ruch,G.,,,Bazargeschäft,,Brunn g.,54,,,,,
+bern1899-310-017,bern1899,310,17,,"— -Scheidegger, El., Geschirrhändlerin (Münzgraben 3), Stand Kornhausplatz 4",1,Schneider,Scheidegger,El.,,,Geschirrhändlerin,,Kornhausplatz,4,,,,,
+bern1899-310-018,bern1899,310,18,,"— Strauss, Leo, in Fa. Lang & Schneider, Längg., Hallerstrasse 39",1,Schneider,,Leo,,,in Fa. Lang & Schneider,,Hallerstrasse,39,,,,,
+bern1899-310-019,bern1899,310,19,,"— -Vogel, Fr., Zuckerbäcker, Spitalackerstrasse 49",1,Schneider,Vogel,Fr.,,,Zuckerbäcker,,Spitalackerstrasse,49,,,,,
+bern1899-310-020,bern1899,310,20,,"— -Wagner, M. Magd., Wwe., Mattenhof, Zieglerstrasse 35",1,Schneider,Wagner,M. Magd.,,Wwe.,,,Zieglerstrasse,35,,,,,
+bern1899-310-021,bern1899,310,21,,"Schneider, s. a. Schneider u. Schnyder",0,Schneider,,,,,,,,,,,,,
+bern1899-310-022,bern1899,310,22,"Schneider, s. a. Schneider u. Schnyder","— Ad., Briefträger, Beaumont, Steinauweg 12",1,Schneider,,Ad.,,,Briefträger,,Steinauweg,12,,,,,
+bern1899-310-023,bern1899,310,23,"Schneider, s. a. Schneider u. Schnyder","— Bab., Wwe., Weissnäherin, Matte, Badgasse 57",1,Schneider,,Bab.,,Wwe.,Weissnäherin,,Badgasse,57,,,,,
+bern1899-310-024,bern1899,310,24,"Schneider, s. a. Schneider u. Schnyder","— Chr., Schuhm., Schosshaldenstr. 38",1,Schneider,,Chr.,,,Schuhm.,,Schosshaldenstr.,38,,,,,
+bern1899-310-025,bern1899,310,25,"Schneider, s. a. Schneider u. Schnyder","— Ed. Gottf., Druckerei-Angestellter, Aarberggasse 44",1,Schneider,,Ed. Gottf.,,,Druckerei-Angestellter,,Aarberggasse,44,,,,,
+bern1899-310-026,bern1899,310,26,"Schneider, s. a. Schneider u. Schnyder","— Fr., Kanzlist b. eidg. Auswanderungs-Bureau, Beaumont, Steinauweg 12",1,Schneider,,Fr.,,,Kanzlist b. eidg. Auswanderungs-Bureau,,Steinauweg,12,,,,,
+bern1899-310-027,bern1899,310,27,"Schneider, s. a. Schneider u. Schnyder","— Franz Fr., Droguerie-, Colonialw., Conserven- u. Weinhandlg., Lorr., Jurastrasse 9",1,Schneider,,Franz Fr.,,,"Droguerie-, Colonialw., Conserven- u. Weinhandlg.",,Jurastrasse,9,,,,,
+bern1899-310-028,bern1899,310,28,"Schneider, s. a. Schneider u. Schnyder","— Joh., Oberwärter beim Remonten-Depot, Beundenweg 22 (Beundenh.)",1,Schneider,,Joh.,,,Oberwärter beim Remonten-Depot,,Beundenweg,22,,,,,
+bern1899-310-029,bern1899,310,29,"Schneider, s. a. Schneider u. Schnyder","— Joh., Wegmeister, Mattenhofstr. 25",1,Schneider,,Joh.,,,Wegmeister,,Mattenhofstr.,25,,,,,
+bern1899-310-030,bern1899,310,30,"Schneider, s. a. Schneider u. Schnyder","— Johann, Postpackerchef, Linde, Murtenstrasse 64",1,Schneider,,Johann,,,Postpackerchef,,Murtenstrasse,64,,,,,
+bern1899-310-031,bern1899,310,31,"Schneider, s. a. Schneider u. Schnyder","— Ludw., Pächter, Schosshalde, Egelgasse 32",1,Schneider,,Ludw.,,,Pächter,,Egelgasse,32,,,,,street_rare
+bern1899-310-032,bern1899,310,32,"Schneider, s. a. Schneider u. Schnyder","— Paul Alb., Spezerei- u. Weinhandlg., Beaumont, Steinauweg 12",1,Schneider,,Paul Alb.,,,Spezerei- u. Weinhandlg.,,Steinauweg,12,,,,,
+bern1899-310-033,bern1899,310,33,,"Schniter, Rosa, Damenschneid., Beaumont, Steinauweg 12",0,Schniter,,Rosa,,,Damenschneid.,,Steinauweg,12,,,,,
+bern1899-310-034,bern1899,310,34,,"— R. J., Wegknecht, Holligenstr. 76 (Fischermätteli)",1,Schniter,,R. J.,,,Wegknecht,,Holligenstr.,76,,,,,
+bern1899-310-035,bern1899,310,35,,"— Rud., Zuschneider, Lgg., Schreinerweg 3",1,Schniter,,Rud.,,,Zuschneider,,Schreinerweg,3,,,,,
+bern1899-310-036,bern1899,310,36,,"— -Zbinden, Jos., Tapezierermeister, Längg., Hallerstrasse 12a",1,Schniter,Zbinden,Jos.,,,Tapezierermeister,,Hallerstrasse,12a,,,,,
+bern1899-310-037,bern1899,310,37,,"Schnell, Fr. Ferd., Schreiner, Matte, Gerbergasse 18",0,Schnell,,Fr. Ferd.,,,Schreiner,,Gerbergasse,18,,,,,
+bern1899-310-038,bern1899,310,38,,"— Julie, Privatière, Gerechtigkeitsgasse 2",1,Schnell,,Julie,,,Privatière,,Gerechtigkeitsgasse,2,,,,,
+bern1899-310-039,bern1899,310,39,,"— K., jun., Buchhalter d. städt. Lehrwerkstätten, Länggasse, Schanzen-eckstrasse 19",1,Schnell,,"K., jun.",,,Buchhalter d. städt. Lehrwerkstätten,,Schanzen-eckstrasse,19,,,,,hyphen
+bern1899-310-040,bern1899,310,40,,"— Ph., Wagen-Schmiedmeister, Hol-ligenstr. (22) 25",1,Schnell,,Ph.,,,Wagen-Schmiedmeister,,Hol-ligenstr.,25,,,,,street_rare hyphen
+bern1899-310-041,bern1899,310,41,,"☎ — Sigm., Herren- u. Knaben-Kleider-geschäft (Kirchenf., Marienstr. 10), Theaterpl. 1",1,Schnell,,Sigm.,,,Herren- u. Knaben-Kleider-geschäft,,Theaterpl.,1,,1,,,hyphen
+bern1899-310-042,bern1899,310,42,,"☎ — -Grimm, Karl, Bierdepothalter, (Längg., Schanzenekstr. 19), Keller Kramgasse 53",1,Schnell,Grimm,Karl,,,Bierdepothalter,,Keller Kramgasse,53,,1,,,street_rare
+bern1899-310-043,bern1899,310,43,,"— -Rindlisbacher, Wwe., Kostgeberei u. Kaffeewirtschaft, Kramgasse 70",1,Schnell,Rindlisbacher,Wwe.,,Wwe.,Kostgeberei u. Kaffeewirtschaft,,Kramgasse,70,,,,,
+bern1899-310-044,bern1899,310,44,,"Schnitzler-Stauffer, J. Mich., Buchhändl., Mattenhof, Effingerstrasse 51",0,Schnitzler,Stauffer,J. Mich.,,,Buchhändl.,,Effingerstrasse,51,,,,,
+bern1899-310-045,bern1899,310,45,,"Schnorf, J., jgr., Colonialwarenhandlg. († Ad. Quintal Nachfolger), Zeug-hausgasse 14 u. Speichergasse 35",0,Schnorf,,"J., jgr.",,,Colonialwarenhandlg. († Ad. Quintal Nachfolger),,Zeug-hausgasse,14,,,,,hyphen
+bern1899-310-046,bern1899,310,46,,"Schnyder, s. a. Schneider u. Schniter",0,Schnyder,,,,,,,,,,,,,
+bern1899-310-047,bern1899,310,47,"Schnyder, s. a. Schneider u. Schniter","— Alfr., Kanzleidienner, Amthausg. 14",1,Schnyder,,Alfr.,,,Kanzleidienner,,Amthausg.,14,,,,,
+bern1899-310-048,bern1899,310,48,"Schnyder, s. a. Schneider u. Schniter","— Aug., Wirtz. Wyler egg, Wylerstr. 45",1,Schnyder,,Aug.,,,Wirtz.,,Wylerstr.,45,,,,,
+bern1899-310-049,bern1899,310,49,"Schnyder, s. a. Schneider u. Schniter","☎ — -König, Ludwig, Dr. med., Arzt, Bundesgasse 38",1,Schnyder,König,Ludwig,Dr. med.,,Arzt,,Bundesgasse,38,,1,,,
+bern1899-310-050,bern1899,310,50,"Schnyder, s. a. Schneider u. Schniter","— -Roth, Fr., Schreiner, Länggasse, Lerchenweg 30",1,Schnyder,Roth,Fr.,,,Schreiner,,Lerchenweg,30,,,,,
+bern1899-310-051,bern1899,310,51,"Schnyder, s. a. Schneider u. Schniter","— -Schittenhelm, Emil, Telegraphist, Kesslergasse 39",1,Schnyder,Schittenhelm,Emil,,,Telegraphist,,Kesslergasse,39,,,,,
+bern1899-310-052,bern1899,310,52,,"Schöb-Verdat, F., Adjunkt d. Kreispост-direktion, Stadtbach, Terrassenw. 12",0,Schöb,Verdat,F.,,,Adjunkt d. Kreispост-direktion,,Terrassenw.,12,,,,,
+bern1899-310-053,bern1899,310,53,,"Schober, Chr., Bahnarbeiter, Marktg. 43",0,Schober,,Chr.,,,Bahnarbeiter,,Marktg.,43,,,,,
+bern1899-310-054,bern1899,310,54,,"— Joh., Gasarbeiter, Postgasse 24",1,Schober,,Joh.,,,Gasarbeiter,,Postgasse,24,,,,,
+bern1899-310-055,bern1899,310,55,,"Schoch, Eug. A., Geschäftsführer der Firma J. J. Schoch, Münzrain 1",0,Schoch,,Eug. A.,,,Geschäftsführer der Firma J. J. Schoch,,Münzrain,1,,,,,
+bern1899-310-056,bern1899,310,56,,"— Heinr., Rentier, Laupenstrasse 3",1,Schoch,,Heinr.,,,Rentier,,Laupenstrasse,3,,,,,
+bern1899-310-057,bern1899,310,57,,"☎ — Jak., Cement-Geschäft, Bureau und Wohnung Lorr., Nordweg 12; Maga-zin Läuferplatz 8",1,Schoch,,Jak.,,,Cement-Geschäft,,Nordweg,12,,1,,,hyphen
+bern1899-310-058,bern1899,310,58,,"— Jak., Coiffeur, Länggasse, Freie Strasse 22",1,Schoch,,Jak.,,,Coiffeur,,Freie Strasse,22,,,,,
+bern1899-310-059,bern1899,310,59,,"☎ — Jak., Fuhrhalter, Längg., Forstw. 65",1,Schoch,,Jak.,,,Fuhrhalter,,Forstw.,65,,1,,,
+bern1899-310-060,bern1899,310,60,,"— J. J., Musikinstrumente, Schnitzler-waren- u. Uhrenhandlg., Kramg. 51",1,Schoch,,J. J.,,,"Musikinstrumente, Schnitzler-waren- u. Uhrenhandlg.",,Kramg.,51,,,,,hyphen
+bern1899-310-061,bern1899,310,61,,"— Kasp., Schriftsetzer, Längg., Neu-feldstrasse 11",1,Schoch,,Kasp.,,,Schriftsetzer,,Neu-feldstrasse,11,,,,,street_rare hyphen
+bern1899-310-062,bern1899,310,62,,"— L., Pensionshalterin, Schauplatzg. 35",1,Schoch,,L.,,,Pensionshalterin,,Schauplatzg.,35,,,,,
+bern1899-310-063,bern1899,310,63,,"— -Grimm, M. Karol., Wwe., Zeug-hausg. 26",1,Schoch,Grimm,M. Karol.,,Wwe.,,,Zeug-hausg.,26,,,,,street_rare hyphen
+bern1899-310-064,bern1899,310,64,,"Schödl, Joh, Musiker, Längg., Sodw. 13",0,Schödl,,Joh,,,Musiker,,Sodw.,13,,,,,
 bern1899-311-001,bern1899,311,1,,"Scholl, E., Kaufmann, Bubenbergplatz 7",0,Scholl,,E.,,,Kaufmann,,Bubenbergplatz,7,,,,,
 bern1899-311-002,bern1899,311,2,,"— F., Coiffeur (Kirchenfeldstrasse 20), Thunstrasse 2",1,Scholl,,F.,,,Coiffeur,,Thunstrasse,2,,,,,
 bern1899-311-003,bern1899,311,3,,"— F., Karrer, Weissenb., Morillonw. 40",1,Scholl,,F.,,,Karrer,,Morillonw.,40,,,,,street_rare
@@ -12225,7 +12352,7 @@ bern1899-336-006,bern1899,336,6,,"— Fr., Aufseher der Arbeitshütte, Sulgenrai
 bern1899-336-007,bern1899,336,7,,"— Fr., Schmid, Sandrain, Schöneckw. 10",1,Uhlmann,,Fr.,,,Schmid,,"Sandrain, Schöneckw.",10,,,,,
 bern1899-336-008,bern1899,336,8,,"— Fr., Angest., Längg., Freie Str. 24 a",1,Uhlmann,,Fr.,,,Angest.,,"Längg., Freie Str.",24 a,,,,,
 bern1899-336-009,bern1899,336,9,,"— Joh. F., Abw. d. J. S. B., Schanzenstrasse 22",1,Uhlmann,,Joh. F.,,,Abw. d. J. S. B.,,Schanzenstrasse,22,,,,,
-bern1899-336-010,bern1899,336,10,,"— -Burri, B., Wwe., Längg., Freie Str. 24",1,Uhlmann,Burri,B.,,Wwe.,,,"Längg., Freie Str.",24,,,,,alliance_from_forename
+bern1899-336-010,bern1899,336,10,,"— Burri, B., Wwe., Längg., Freie Str. 24",1,Uhlmann,,"Burri, B.",,Wwe.,,,"Längg., Freie Str.",24,,,,,
 bern1899-336-011,bern1899,336,11,,"— -Jenni, Jak., Metzger (Metzgerg. 41), Grosse Schal",1,Uhlmann,Jenni,Jak.,,,Metzger,,Grosse Schal,,,,,,alliance_from_forename
 bern1899-336-012,bern1899,336,12,,"Ulbrich, Karl, Ingenieur, Längg. (Mittelstrasse 12), Erlachstrasse 5",0,Ulbrich,,Karl,,,Ingenieur,,"Längg. (Mittelstrasse 12), Erlachstrasse",5,,,,,
 bern1899-336-013,bern1899,336,13,,"Ulli, Emil, Heizer, Längg., Forstw. 46",0,Ulli,,Emil,,,Heizer,,"Längg., Forstw.",46,,,,,
