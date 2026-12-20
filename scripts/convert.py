@@ -205,6 +205,64 @@ ENTRY_AT_IMAGE = {
 }
 
 
+# Gruppen unter einem Amt (Feuerwehr 1893–1914): «Feuerwehr-Kommandant Ernst Kuenzi, …», darunter
+# «— -Adjutant K. Mischler, …». qwen erbt den ganzen Kopf als Familiennamen. Eine Gruppe ist es nur, wenn mindestens
+# ein Eintrag mit «— -<Rang>» darunter steht. Nur die Feuerwehr: eine allgemeine Regel träfe Doppelnamen («Lüthi-Meier»
+# mit «— -Moser, Anna») und Firmen («Telegraphen-Werkstätte v. G. Hasler»). Der Kopf heisst auch nur
+# «Feuerwehr-Commandant» (1891 ff.); der Name steht dann im Text.
+OFFICE_HEAD = re.compile(r"^(Feuerwehr)-([A-ZÄÖÜ][a-zäöü]+\.?)(?: (.+))?$")
+OFFICE_MEMBER = re.compile(r"^[^\w—]*— ?-?([A-ZÄÖÜ][\w.-]+?(?: - [A-ZÄÖÜ][\w.]+)?),? +(?:Dr\. +)?([^,]+)")  # «— -Hauptmann, Rud. v. Tavel, …», 1896s ohne «-»
+NAME_TAIL = re.compile(r"^(?:(.*?)\s+)?((?:v\.|von|de) )?([A-ZÄÖÜ][\w-]+)$")
+
+
+def split_name(name: str) -> tuple[str, str]:
+    """«K. Mischler» → («Mischler», «K.»); «C. v. Steiger» → («v. Steiger», «C.»); «Egger» → («Egger», «»)."""
+    m = NAME_TAIL.match(name.strip(" ,"))
+    if not m:
+        return name.strip(" ,"), ""
+    return (m.group(2) or "") + m.group(3), (m.group(1) or "").strip(" ,")
+
+
+def fix_office_groups(rows: list[dict]) -> list[dict]:
+    """Amtsgruppe: Name aus dem Text, Amt in den Beruf («Feuerwehr-Hauptmann»; qa_flags «amtsgruppe»)."""
+    heads = {r["surname"] for r in rows if OFFICE_HEAD.match(r["surname"]) and OFFICE_MEMBER.match(r["text"])}
+    out = []
+    for r in rows:
+        if r["surname"] in heads:
+            org, office, head = OFFICE_HEAD.match(r["surname"]).groups()
+            m = OFFICE_MEMBER.match(r["text"])
+            if m:
+                office, name = m.groups()
+            elif r["text"].lstrip("☎*| ").startswith(r["surname"]):
+                name = head or r["text"].lstrip("☎*| ")[len(r["surname"]):].split(",")[0]
+            else:  # «— Derselbe, Zimmer Nr. 113», «— Furier A. König-Simmen»: nicht sicher, wie gelesen
+                out.append(r)
+                continue
+            surname, forename = split_name(name)
+            r = {**r, "surname": surname, "forename": forename, "surname_inherited": "",
+                 "occupation_raw": f"{org}-{office}", "qa_flags": ";".join(f for f in (r["qa_flags"], "amtsgruppe") if f)}
+        out.append(r)
+    return out
+
+
+# Firmen als Fortsetzung eines Namens: «Aebi» … «— & Hänni, Advokaturbureau»; qwen setzt «& Hänni» in den Vornamen
+# (1899: 88 Einträge). Im Druck heisst die Firma «Aebi & Hänni», wie in den anderen Bänden im Familiennamen.
+FIRM_TAIL = re.compile(r"^[\s☎—–-]*(&[^,]*)")
+
+
+def fix_firm_tail(rows: list[dict]) -> list[dict]:
+    out = []
+    for r in rows:
+        if r["forename"].startswith("&") and r["surname"][:1].isalpha():  # «{— & Cie»: Name verlesen, bleibt
+            m = FIRM_TAIL.match(r["text"])
+            tail = (m.group(1) if m else r["forename"]).strip(" .,")
+            name = r["surname"] if tail.split(" (")[0] in r["surname"] else f"{r['surname']} {tail}"
+            r = {**r, "surname": name, "forename": "", "entry_type": "firma",
+                 "qa_flags": ";".join(f for f in (r["qa_flags"], "firma_fortsetzung") if f)}
+        out.append(r)
+    return out
+
+
 def fix_at_image(volume: str, rows: list[dict]) -> list[dict]:
     """Verlesungen nach STREET_AT_IMAGE und ENTRY_AT_IMAGE berichtigen, im Feld und im Text (qa_flags «korr_bild»)."""
     streets, out = STREET_AT_IMAGE.get(volume, {}), []
@@ -360,7 +418,7 @@ def convert(volume: str, voc: antiqua.Vocabulary | None = None) -> tuple[list[di
             "residual": "", "text": r["text"], "municipality": MUNICIPALITY, "qa_flags": ";".join(flags),
         })
         stats[sec] += 1
-    return fix_at_image(volume, out), stats
+    return fix_at_image(volume, fix_firm_tail(fix_office_groups(out))), stats
 
 
 def write(path: Path, rows: list[dict], fields: list[str]) -> None:

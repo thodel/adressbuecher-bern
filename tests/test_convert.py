@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from convert import SAME, carry_heading, clean_street, fix_at_image, fix_rubrics, fix_tz, own_surname, section_of, split_run_in  # noqa: E402
+from convert import SAME, carry_heading, clean_street, fix_at_image, fix_firm_tail, fix_office_groups, fix_rubrics, fix_tz, own_surname, section_of, split_run_in  # noqa: E402
 
 
 class Street(unittest.TestCase):
@@ -149,3 +149,54 @@ class AtImage(unittest.TestCase):
     def test_changed_reading_is_an_error(self):  # neue Lesung: die Korrektur passt nicht mehr und muss neu geprüft werden
         with self.assertRaises(ValueError):
             fix_at_image("1861", [self.row(entry_id="1861-einwohner-135-056", forename="F")])
+
+
+class FeuerwehrGruppe(unittest.TestCase):
+    """Feuerwehr unter einem Kopf: Name aus dem Text, Rang in den Beruf (convert.fix_office_groups)."""
+
+    def row(self, text, forename="", surname="Feuerwehr-Kommandant Ernst Kuenzi", occ=""):
+        return {"surname": surname, "forename": forename, "occupation_raw": occ, "text": text,
+                "surname_inherited": "1", "qa_flags": "", "entry_type": "person"}
+
+    def test_1899(self):
+        rows = fix_office_groups([self.row("Feuerwehr-Kommandant Ernst Kuenzi, Matte, Gerbergasse 3"),
+                                  self.row("— -Adjutant K. Mischler, Stadtbachstrasse 8", "K. Mischler", occ="Adjutant"),
+                                  self.row("— -Hauptmann, Rud. v. Tavel, Schosshaldenstrasse 22", "Rud. v. Tavel"),
+                                  self.row("— -Arzt Dr. H. Seiler, Marktg. 10")])
+        self.assertEqual([(r["surname"], r["forename"], r["occupation_raw"]) for r in rows],
+                         [("Kuenzi", "Ernst", "Feuerwehr-Kommandant"), ("Mischler", "K.", "Feuerwehr-Adjutant"),
+                          ("v. Tavel", "Rud.", "Feuerwehr-Hauptmann"), ("Seiler", "H.", "Feuerwehr-Arzt")])
+
+    def test_kopf_ohne_namen_und_rang_ohne_strich(self):  # 1891 «Feuerwehr-Commandant A. Thormann»; 1896s «— Major …»
+        rows = fix_office_groups([self.row("Feuerwehr-Commandant A. Thormann, Muristrasse 28", surname="Feuerwehr-Commandant"),
+                                  self.row("— Major H. Scheuchzer, Zeughg. 20", surname="Feuerwehr-Commandant")])
+        self.assertEqual([(r["surname"], r["forename"]) for r in rows], [("Thormann", "A."), ("Scheuchzer", "H.")])
+
+    def test_ohne_gruppe_bleibt(self):  # Kopf ohne Mitglieder (1912) und andere Doppelwörter
+        for r in (self.row("Feuerwehr-Wachtmeister Chr. Blaser, Ryffligässchen 16", surname="Feuerwehr-Wachtmeister"),
+                  self.row("Telegraphen-Werkstätte v. G. Hasler, Mattenhof", surname="Telegraphen-Werkstätte"),
+                  self.row("— -Moser, Anna, Privatière", surname="Lüthi-Meier")):
+            self.assertEqual(fix_office_groups([r]), [r])
+
+
+class FirmaFortsetzung(unittest.TestCase):
+    """«Aebi» … «— & Hänni, Advokaturbureau»: die Firma heisst «Aebi & Hänni» (convert.fix_firm_tail)."""
+
+    def row(self, surname, forename, text):
+        return {"surname": surname, "forename": forename, "text": text, "entry_type": "person", "qa_flags": ""}
+
+    def test_firma(self):
+        r = fix_firm_tail([self.row("Aebi", "& Hänni", "— & Hänni, Advokaturbureau, Bärenplatz 21")])[0]
+        self.assertEqual((r["surname"], r["forename"], r["entry_type"]), ("Aebi & Hänni", "", "firma"))
+
+    def test_nur_strich_im_vornamen(self):  # qwen gab nur «&»; der Rest steht im Text
+        r = fix_firm_tail([self.row("Böhme", "&", "— & Schindler, Bauglaserei, Aarbergerg. 61")])[0]
+        self.assertEqual(r["surname"], "Böhme & Schindler")
+
+    def test_schon_im_namen(self):
+        r = fix_firm_tail([self.row("Tobler & Cie.", "& Cie.", "— & Cie. (A.-G.), Chocoladefabrik")])[0]
+        self.assertEqual((r["surname"], r["forename"]), ("Tobler & Cie.", ""))
+
+    def test_verlesener_name_bleibt(self):
+        r = self.row("{— ", "& Cie", "{— & Cie, Bankgeschäft")
+        self.assertEqual(fix_firm_tail([r]), [r])

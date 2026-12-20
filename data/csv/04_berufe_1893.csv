@@ -1765,7 +1765,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1893-berufe-329-058,1893,329,berufe,58,58,person,,0,Hilfiker,,,,Samuel,,,,,,,1,,Stalden,1,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Hilfiker, Samuel, Stalden 1",Bern,
 1893-berufe-329-059,1893,329,berufe,59,59,person,,0,Hodel,,,,Joh,,,,,,,1,,Giessereiw,24,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Hodel, Joh., Sulgenb., Giessereiw. 24",Bern,
 1893-berufe-329-060,1893,329,berufe,60,60,person,,0,Hürzeler,,,,Jak,,,,,,,1,,Murtenstr,43,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Hürzeler, Jak., Murtenstr. 43",Bern,
-1893-berufe-329-061,1893,329,berufe,61,61,person,,0,Marti,,,,& Sohn,,Wwe.,,,,,1,,Belpstrasse,63,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Marti, Wwe. & Sohn, Sulgenbach, Belpstrasse 63",Bern,korr_zivilstand
+1893-berufe-329-061,1893,329,berufe,61,61,firma,,0,Marti & Sohn,,,,,,Wwe.,,,,,1,,Belpstrasse,63,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Marti, Wwe. & Sohn, Sulgenbach, Belpstrasse 63",Bern,korr_zivilstand;firma_fortsetzung
 1893-berufe-329-062,1893,329,berufe,62,62,person,,1,Marti,1,,,Joh. Jak,,,,,,,1,,Seftigenstrasse,99,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"— Joh. Jak., Seftigenstrasse 99",Bern,
 1893-berufe-329-063,1893,329,berufe,63,63,person,,0,Moser,,,,Joh,,,,,,,1,,Belpstr,35 a,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Moser, Joh., Mattenhof, Belpstr. 35 a",Bern,
 1893-berufe-329-064,1893,329,berufe,64,64,person,,0,Siegfried,,,,A. J,,,,,,,1,,Schmidweg,6,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Siegfried, A. J., Lorraine, Schmidweg 6",Bern,
@@ -4739,7 +4739,7 @@ Marktgasse 9",Bern,
 1893-berufe-366-037,1893,366,berufe,37,37,person,,0,Wyder,,Stucki,,R,,,,,,,1,,"Längg., Mittelstr",26,,Spezeriehandlungen.,"qwen3.8-27b, Bild 2x",high,,"Wyder-Stucki, R., Längg., Mittelstr. 26",Bern,heading_carried
 1893-berufe-366-038,1893,366,berufe,38,38,person,,0,Zehnder,,,,Marie,,,,,,,1,,Länggasse,60,,Spezeriehandlungen.,"qwen3.8-27b, Bild 2x",high,,"Zehnder, Marie, Länggasse 60",Bern,heading_carried
 1893-berufe-366-039,1893,366,berufe,39,39,firma,,0,Ludwig,,,,Schopfer & Cie,,,,,,,1,,Schwaneng,8,,Spezialbahnen.,"qwen3.8-27b, Bild 2x",high,,"Ludwig, Schopfer & Cie., Schwaneng. 8 (siehe Inseratenteil, pag 34 und 35)",Bern,
-1893-berufe-366-040,1893,366,berufe,40,40,firma,,0,Pümpin,,,,& Herzog,,,,,,,1,,"Stadtbach, Terrassenweg",6,,Spezialbahnen.,"qwen3.8-27b, Bild 2x",high,,"Pümpin & Herzog, Stadtbach, Terrassenweg 6",Bern,
+1893-berufe-366-040,1893,366,berufe,40,40,firma,,0,Pümpin & Herzog,,,,,,,,,,,1,,"Stadtbach, Terrassenweg",6,,Spezialbahnen.,"qwen3.8-27b, Bild 2x",high,,"Pümpin & Herzog, Stadtbach, Terrassenweg 6",Bern,firma_fortsetzung
 1893-berufe-366-041,1893,366,berufe,41,41,person,,0,Böhme,,,,Fritz,,,,,,,1,,Aarbergergasse,61,,Spiegelhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Böhme, Fritz, Aarbergergasse 61",Bern,korr_strasse
 1893-berufe-366-042,1893,366,berufe,42,42,person,,0,Ebersold,,,,Ad,,,,,,,1,,Lorrainestrasse,32,,Spiegelhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Ebersold, Ad., Lorrainestrasse 32 (vom 1. Nov. 1893 an Länggasse, Gesellschaftsstrasse 32) (siehe Inseratenteil, pag 7)",Bern,
 1893-berufe-366-043,1893,366,berufe,43,43,person,,0,Forster,,,,F,,,,,,,1,,Neuengasse,18,,Spiegelhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Forster, F., Neuengasse 18",Bern,korr_strasse
@@ -4748,14 +4748,14 @@ Marktgasse 9",Bern,
 1893-berufe-366-046,1893,366,berufe,46,46,person,,0,Meyer,,,,Th,,,,,,,1,,Marktgasse,34,,Spiegelhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Meyer, Th., Marktgasse 34",Bern,korr_rubrik
 1893-berufe-366-047,1893,366,berufe,47,47,person,,0,Nüesch,,,,K. Ad,,,,,,,1,,Kesslergasse,31,,Spiegelhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Nüesch, K. Ad., Kesslergasse 31",Bern,korr_rubrik
 1893-berufe-366-048,1893,366,berufe,48,48,person,,0,Pétion,,,,C,,Witwe,,,,,1,,Spitalg,14,,Spiegelhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Pétion, C., Witwe, Spitalg. 14",Bern,korr_rubrik
-1893-berufe-366-049,1893,366,berufe,49,49,firma,,0,Ringier,,,,& Staub,,,,en gros,,,1,,Amthausg,3,,Spiegelhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Ringier & Staub (en gros), Amthausg. 3",Bern,korr_rubrik
+1893-berufe-366-049,1893,366,berufe,49,49,firma,,0,Ringier & Staub,,,,,,,,en gros,,,1,,Amthausg,3,,Spiegelhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Ringier & Staub (en gros), Amthausg. 3",Bern,korr_rubrik;firma_fortsetzung
 1893-berufe-366-050,1893,366,berufe,50,50,person,,0,Baur,,,,Jakob,,,,Notar,,,1,,Marktgasse,50,,Steigerungsübernehmer.,"qwen3.8-27b, Bild 2x",high,,"Baur, Jakob, Notar, Marktgasse 50",Bern,
 1893-berufe-366-051,1893,366,berufe,51,51,person,,0,Herzog,,,,Karl,,,,Betreibungsg ehülfe,,,1,,Rabbenenthalstrasse,41,,Steigerungsübernehmer.,"qwen3.8-27b, Bild 2x",high,,"Herzog, Karl, Betreibungsg ehülfe, Rabbenenthalstrasse 41",Bern,
 1893-berufe-366-052,1893,366,berufe,52,52,person,,0,Hirsbrunner,,,,R. W,,,,Amtsgerichtsweibel und Betreibungsg ehülfe,,,1,,Holligenstrasse,30,,Steigerungsübernehmer.,"qwen3.8-27b, Bild 2x",high,,"Hirsbrunner, R. W., Amtsgerichtsweibel und Betreibungsg ehülfe, Holligenstrasse 30",Bern,
 1893-berufe-366-053,1893,366,berufe,53,53,person,,0,Jenzer,,,,Gottlieb,,,,Betreibungsg ehülfe,,,1,,"Lorraine, Randweg",1,,Steigerungsübernehmer.,"qwen3.8-27b, Bild 2x",high,,"Jenzer, Gottlieb, Betreibungsg ehülfe, Lorraine, Randweg 1",Bern,
 1893-berufe-366-054,1893,366,berufe,54,54,person,,0,Leuenberger,,Meister,,Anna,,,,Schätzerin,,,1,,Kramgasse,32,,Steigerungsübernehmer.,"qwen3.8-27b, Bild 2x",high,,"Leuenberger-Meister, Anna, Schätzerin, Kramgasse 32",Bern,
 1893-berufe-366-055,1893,366,berufe,55,55,person,,0,Lingenhel,,Stucki,,M,,Frau,,Schätzerin,,,1,,Kesslergasse,2,,Steigerungsübernehmer.,"qwen3.8-27b, Bild 2x",high,,"Lingenhel-Stucki, M., Frau, Schätzerin, Kesslergasse 2",Bern,
-1893-berufe-366-056,1893,366,berufe,56,56,firma,,0,Kündig,,,,& Weber,,,,,,,1,,Postgasshalde,6 a,,Steindreher.,"qwen3.8-27b, Bild 2x",high,,"Kündig & Weber, Postgasshalde 6 a",Bern,
+1893-berufe-366-056,1893,366,berufe,56,56,firma,,0,Kündig & Weber,,,,,,,,,,,1,,Postgasshalde,6 a,,Steindreher.,"qwen3.8-27b, Bild 2x",high,,"Kündig & Weber, Postgasshalde 6 a",Bern,firma_fortsetzung
 1893-berufe-366-057,1893,366,berufe,57,57,person,,0,Weber,,,,J,,,,,,,1,,Langmauerweg,17,,Steindreher.,"qwen3.8-27b, Bild 2x",high,,"Weber, J., Langmauerweg 17",Bern,
 1893-berufe-367-002,1893,367,berufe,2,2,firma,,0,Brunschwyler,,,,,,,,,,,1,,Neuengasse,32,,Steingutröhren.,"qwen3.8-27b, Bild 2x",high,,"Brunschwyler & Herzog, Neuengasse 32",Bern,korr_strasse
 1893-berufe-367-003,1893,367,berufe,3,3,person,,0,Pfeifer,,,,J. H,,,,,,,1,,"Lorraine, Lagerweg",2,,Steingutröhren.,"qwen3.8-27b, Bild 2x",high,,"Pfeifer, J. H., Lorraine, Lagerweg 2 u. Wagh. 26",Bern,
@@ -4808,7 +4808,7 @@ Marktgasse 9",Bern,
 1893-berufe-367-059,1893,367,berufe,59,59,person,,0,Meyer,,Hofer,,Bertha,,,,,,,1,,Schauplatzg,23,,Strick- und Strumpfwaren.,"qwen3.8-27b, Bild 2x",high,,"Meyer-Hofer, Bertha, Schauplatzg. 23",Bern,
 1893-berufe-367-060,1893,367,berufe,60,60,person,,0,Nähanstalt für arme Frauen,,,,,,,,,,,1,,Brunng,62,,Strick- und Strumpfwaren.,"qwen3.8-27b, Bild 2x",high,,"Nähanstalt für arme Frauen, Brunng. 62",Bern,korr_strasse
 1893-berufe-367-061,1893,367,berufe,61,61,person,,0,Schneider,,,,G,,,,,,,1,,Brunngasse,54,,Strick- und Strumpfwaren.,"qwen3.8-27b, Bild 2x",high,,"Schneider, G., Brunngasse 54",Bern,korr_strasse
-1893-berufe-368-001,1893,368,berufe,1,1,firma,,0,Wiesmann,,,,& Ryff,,,,Strickwarenfabrik,,,1,,Sandrainstrasse,3,,Strickwarenfabrik.,"qwen3.8-27b, Bild 2x",high,,"Wiesmann & Ryff, Sandrainstrasse 3 (Häckelarbeiten-Dépôt: Inselgässchen 3)",Bern,
+1893-berufe-368-001,1893,368,berufe,1,1,firma,,0,Wiesmann & Ryff,,,,,,,,Strickwarenfabrik,,,1,,Sandrainstrasse,3,,Strickwarenfabrik.,"qwen3.8-27b, Bild 2x",high,,"Wiesmann & Ryff, Sandrainstrasse 3 (Häckelarbeiten-Dépôt: Inselgässchen 3)",Bern,firma_fortsetzung
 1893-berufe-368-002,1893,368,berufe,2,2,person,,0,Feller,,,,Joh,,,,Strohhutbleicher,,,1,,Marzilistrasse,26,,Strohhutbleicher.,"qwen3.8-27b, Bild 2x",high,,"Feller, Joh., Marzilistrasse 26",Bern,
 1893-berufe-368-003,1893,368,berufe,3,3,person,,0,Gerber,,,,F. E,,,,Strohhutbleicher,,,1,,Münzgraben,6,,Strohhutbleicher.,"qwen3.8-27b, Bild 2x",high,,"Gerber, F. E., Münzgraben 6",Bern,
 1893-berufe-368-004,1893,368,berufe,4,4,person,,0,Hefti,,Hofmann,,El,,Frau,,Strohhutbleicher,,,1,,Kramg,28,,Strohhutbleicher.,"qwen3.8-27b, Bild 2x",high,,"Hefti-Hofmann, El., Frau, Kramg. 28",Bern,
@@ -4816,7 +4816,7 @@ Marktgasse 9",Bern,
 1893-berufe-368-006,1893,368,berufe,6,6,person,,0,Gerber,,,,F. E,,,,Strohhut-Fabriken,,,1,,Münzgraben,6,,Strohhut-Fabriken.,"qwen3.8-27b, Bild 2x",high,,"Gerber, F. E., Münzgraben 6",Bern,
 1893-berufe-368-007,1893,368,berufe,7,7,person,,0,Lenzinger,,,,J. slg,,Witwe,,Strumpfwarenfabrikant,,,1,,Spitalg,53,,Strumpfwarenfabrikant.,"qwen3.8-27b, Bild 2x",high,,"Lenzinger, J. slg. Witwe, Spitalg. 53 u. Schauplatzgasse 42",Bern,
 1893-berufe-368-008,1893,368,berufe,8,8,person,,0,Oppliger,,Grossglauser,,S,,,,Tabak- und Cigarrenfabrikant,,,1,,Länggasse,61,,Tabak- und Cigarrenfabrikant.,"qwen3.8-27b, Bild 2x",high,,"Oppliger-Grossglauser, S., Länggasse 61",Bern,
-1893-berufe-368-009,1893,368,berufe,9,9,firma,,0,Schärer,,,,& Ritz,,,,Tabak- und Cigarrenhandlungen,,,1,,Amthausgasse,20,,Tabak- und Cigarrenhandlungen. Engros-Verkauf für Magazine:,"qwen3.8-27b, Bild 2x",high,,"Schärer & Ritz, Amthausgasse 20",Bern,
+1893-berufe-368-009,1893,368,berufe,9,9,firma,,0,Schärer & Ritz,,,,,,,,Tabak- und Cigarrenhandlungen,,,1,,Amthausgasse,20,,Tabak- und Cigarrenhandlungen. Engros-Verkauf für Magazine:,"qwen3.8-27b, Bild 2x",high,,"Schärer & Ritz, Amthausgasse 20",Bern,firma_fortsetzung
 1893-berufe-368-010,1893,368,berufe,10,10,person,,0,Althaus,,Hofer,,Elise,,,,Tabak- und Cigarrenhandlungen,,,1,,Bärenplatz,15,,Detailverkauf:,"qwen3.8-27b, Bild 2x",high,,"Althaus-Hofer, Elise, Bärenplatz 15",Bern,
 1893-berufe-368-011,1893,368,berufe,11,11,person,,0,Christen,,,,J,,,,Tabak- und Cigarrenhandlungen,,,1,,Christoffelplatz,11 a,,Detailverkauf:,"qwen3.8-27b, Bild 2x",high,,"Christen, J., Christoffelplatz 11 a",Bern,
 1893-berufe-368-012,1893,368,berufe,12,12,firma,,0,Flury,,,,Emil,,,,Tabak- und Cigarrenhandlungen,,,1,,Aeuss. Bollwerk,5b,,Detailverkauf:,"qwen3.8-27b, Bild 2x",high,,"Flury, Emil, Aeuss. Bollwerk 5b (Bahnhofplatz)",Bern,
@@ -4834,10 +4834,10 @@ Marktgasse 9",Bern,
 1893-berufe-368-024,1893,368,berufe,24,24,firma,,0,Steffen,,,,Gebr,,,,Detailverkauf:,,,1,,Schauplatzgasse,40,,Detailverkauf:,"qwen3.8-27b, Bild 2x",high,,"Steffen, Gebr. (gros & détail), Schauplatzgasse 40 u. Mattenhof, Seilerstrasse 6",Bern,korr_rubrik
 1893-berufe-368-025,1893,368,berufe,25,25,person,,0,Steiger,,Tanner,,Fr,,,,Detailverkauf:,,,1,,Marktgasse,48,,Detailverkauf:,"qwen3.8-27b, Bild 2x",high,,"Steiger-Tanner, Fr., Marktgasse 48",Bern,korr_rubrik
 1893-berufe-368-026,1893,368,berufe,26,26,person,,0,Streit,,Hänz,,J,,,,Detailverkauf:,,,1,,Metzgergasse,80,,Detailverkauf:,"qwen3.8-27b, Bild 2x",high,,"Streit-Hänz, J., Metzgergasse 80",Bern,korr_rubrik
-1893-berufe-368-027,1893,368,berufe,27,27,firma,,0,Stucker,,,,& Bieri,,,,Detailverkauf:,,,1,,Waisenhausplatz,29,,Detailverkauf:,"qwen3.8-27b, Bild 2x",high,,"Stucker & Bieri (gros & détail), Waisenhausplatz 29",Bern,korr_rubrik
+1893-berufe-368-027,1893,368,berufe,27,27,firma,,0,Stucker & Bieri,,,,,,,,Detailverkauf:,,,1,,Waisenhausplatz,29,,Detailverkauf:,"qwen3.8-27b, Bild 2x",high,,"Stucker & Bieri (gros & détail), Waisenhausplatz 29",Bern,korr_rubrik;firma_fortsetzung
 1893-berufe-368-028,1893,368,berufe,28,28,person,,0,Vivis,,Otz,,R,,Frau,,Detailverkauf:,,,1,,Schauplatzgasse,1,,Detailverkauf:,"qwen3.8-27b, Bild 2x",high,,"Vivis-Otz, R., Frau, Schauplatzgasse 1 und die meisten Spezeriehandlungen.",Bern,korr_rubrik
 1893-berufe-368-029,1893,368,berufe,29,29,person,,0,Brunner,,Muralt,,J,,,,Tapetenhandlungen,,,1,,Schauplatzg,37,,Tapetenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Brunner-Muralt, J. (H. Brunner, Sohn, Nachfolger), Schauplatzg. 37",Bern,
-1893-berufe-368-030,1893,368,berufe,30,30,firma,,0,Giobbe,,,,& Cie,,,,Tapetenhandlungen,,,1,,Schauplatzgasse,25,,Tapetenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Giobbe & Cie., Schauplatzgasse 25 (siehe Inseratenteil, pag. 45)",Bern,
+1893-berufe-368-030,1893,368,berufe,30,30,firma,,0,Giobbe & Cie,,,,,,,,Tapetenhandlungen,,,1,,Schauplatzgasse,25,,Tapetenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Giobbe & Cie., Schauplatzgasse 25 (siehe Inseratenteil, pag. 45)",Bern,firma_fortsetzung
 1893-berufe-368-031,1893,368,berufe,31,31,person,,0,Hug,,,,F,,,,Tapetenhandlungen,,,1,,Aarbergerg,14,,Tapetenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Hug, F. (Musterdepôt), Aarbergerg. 14",Bern,korr_strasse
 1893-berufe-368-032,1893,368,berufe,32,32,person,,0,Münger,,,,Jak,,Vater,,Tapetenhandlungen,,,1,,Spitalg,16,,Tapetenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Münger, Jak., Vater, Spitalg. 16 (siehe Inseratenteil, pag. 17)",Bern,
 1893-berufe-368-033,1893,368,berufe,33,33,person,,0,Plüss,,,,A,,,,Tapetenhandlungen,,,1,,Brunngasse,24,,Tapetenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Plüss, A., Brunngasse 24",Bern,korr_leerzeichen
@@ -5240,7 +5240,7 @@ Marktgasse 9",Bern,
 1893-berufe-374-009,1893,374,berufe,9,9,person,,0,Blunier,,,,O,,,,,,,1,,Brunngasse,70,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Blunier, O., Brunngasse 70",Bern,korr_strasse
 1893-berufe-374-010,1893,374,berufe,10,10,firma,,0,Boneff,,,,M,,,,Inn.,,,1,,Bollwerk,8,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",medium,,"Boneff, M., Inn. Bollwerk 8",Bern,street_rare
 1893-berufe-374-011,1893,374,berufe,11,11,person,,0,Cardoner,,,,José,,,,(Span. Weine),,,1,,Waghausgasse,10,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Cardoner, José (Span. Weine), Waghausgasse 10",Bern,korr_strasse
-1893-berufe-374-012,1893,374,berufe,12,12,firma,,0,Coopmans,,,,"& Cie., A",,,,,,,1,,Schauplatzg,33,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Coopmans & Cie., A., Schauplatzg. 33",Bern,
+1893-berufe-374-012,1893,374,berufe,12,12,firma,,0,"Coopmans & Cie., A",,,,,,,,,,,1,,Schauplatzg,33,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Coopmans & Cie., A., Schauplatzg. 33",Bern,firma_fortsetzung
 1893-berufe-374-013,1893,374,berufe,13,13,person,,0,Cottier,,,,G,,,,,,,1,,Bundesgasse,14,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Cottier, G., Bundesgasse 14",Bern,
 1893-berufe-374-014,1893,374,berufe,14,14,firma,,0,Fischer,,,,Vassali & Mauch,,,,(Nachf. von D. Platel),,,1,,Kesslergasse,24,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Fischer, Vassali & Mauch (Nachf. von D. Platel), Kesslergasse 24 (siehe Inseratenteil, pag. 21)",Bern,
 1893-berufe-374-015,1893,374,berufe,15,15,person,,0,Fontanellaz,,,,Chs,,,,"Wein-, Spirituosen- und Liqueurhandlung",,,1,,Kramg,46,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Fontanellaz, Chs., Wein-, Spirituosen- und Liqueurhandlung, Kramg. 46 (siehe Inseratenteil, pag. 19)",Bern,
@@ -5249,7 +5249,7 @@ Marktgasse 9",Bern,
 1893-berufe-374-018,1893,374,berufe,18,18,person,,0,Haag,,,,E,,,,,,,1,,Kramg,54,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Haag, E., Kramg. 54",Bern,
 1893-berufe-374-019,1893,374,berufe,19,19,person,,0,Hofer,,Bigler,,Sam,,,,,,,1,,Aarbergerg,26,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Hofer-Bigler, Sam., Aarbergerg. 26",Bern,
 1893-berufe-374-020,1893,374,berufe,20,20,firma,,0,Hostettler,,,,Gebr,,,,,,,1,,Aarbergergasse,10,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Hostettler, Gebr., Aarbergergasse 10",Bern,korr_strasse
-1893-berufe-374-021,1893,374,berufe,21,21,firma,,0,Imboden,,,,& Cie,,,,(Inh. Frau Imboden-Ammann und G. Widmer-Kohler),,,1,,Schauplatzg,39,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Imboden & Cie. (Inh. Frau Imboden-Ammann und G. Widmer-Kohler), Schauplatzg. 39",Bern,
+1893-berufe-374-021,1893,374,berufe,21,21,firma,,0,Imboden & Cie,,,,,,,,(Inh. Frau Imboden-Ammann und G. Widmer-Kohler),,,1,,Schauplatzg,39,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Imboden & Cie. (Inh. Frau Imboden-Ammann und G. Widmer-Kohler), Schauplatzg. 39",Bern,firma_fortsetzung
 1893-berufe-374-022,1893,374,berufe,22,22,person,,0,Knapp,,,,Chr,,,,,,,1,,Kornhausplatz,17,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Knapp, Chr., Kornhausplatz 17",Bern,
 1893-berufe-374-023,1893,374,berufe,23,23,person,,0,Knechtli,,Knoblauch,,S,,,,,,,1,,Kramgasse,19,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Knechtli-Knoblauch, S., Kramgasse 19",Bern,
 1893-berufe-374-024,1893,374,berufe,24,24,person,,0,Läderach,,,,Ernst,,,,,,,1,,Spitalgasse,14,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Läderach, Ernst, Spitalgasse 14",Bern,
@@ -5257,11 +5257,11 @@ Marktgasse 9",Bern,
 1893-berufe-374-026,1893,374,berufe,26,26,person,,0,Mäder,,,,,,Witwe,,,,,1,,Neuengasse,43,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Mäder, Witwe, Neuengasse 43",Bern,korr_strasse
 1893-berufe-374-027,1893,374,berufe,27,27,person,,0,Moret,,,,Lorenzo,,,,,,,1,,Waghausgasse,16,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Moret, Lorenzo, Waghausgasse 16",Bern,korr_strasse
 1893-berufe-374-028,1893,374,berufe,28,28,firma,,0,Osterrieth,,,,A. & Cie,,,,,,,1,,Junkerng,32,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Osterrieth, A. & Cie., Junkerng. 32 (siehe Inseratenteil, pag. 32)",Bern,
-1893-berufe-374-029,1893,374,berufe,29,29,firma,,0,Roth,,,,"& Comp., Leo",,,,,,,1,,Aeuss. Bollw,21,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Roth & Comp., Leo, Aeuss. Bollw. 21",Bern,
+1893-berufe-374-029,1893,374,berufe,29,29,firma,,0,"Roth & Comp., Leo",,,,,,,,,,,1,,Aeuss. Bollw,21,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Roth & Comp., Leo, Aeuss. Bollw. 21",Bern,firma_fortsetzung
 1893-berufe-374-030,1893,374,berufe,30,30,person,,0,Rubin,,,,Gottl,,Vater,,,,,1,,Marktg,21,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Rubin, Gottl., Vater, Marktg. 21",Bern,korr_feld
-1893-berufe-374-031,1893,374,berufe,31,31,firma,,0,Rüfenacht,,,,& Comp,,,,(Inh.: Emil Rüfenacht u. Th. Kunz),,,1,,Marktg,39,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Rüfenacht & Comp. (Inh.: Emil Rüfenacht u. Th. Kunz), Marktg. 39",Bern,
+1893-berufe-374-031,1893,374,berufe,31,31,firma,,0,Rüfenacht & Comp,,,,,,,,(Inh.: Emil Rüfenacht u. Th. Kunz),,,1,,Marktg,39,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Rüfenacht & Comp. (Inh.: Emil Rüfenacht u. Th. Kunz), Marktg. 39",Bern,firma_fortsetzung
 1893-berufe-374-032,1893,374,berufe,32,32,person,,0,Ruprecht,,,,A,,,,,,,1,,Gerechtigkeitsgasse,28,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Ruprecht, A., Gerechtigkeitsgasse 28",Bern,
-1893-berufe-374-033,1893,374,berufe,33,33,firma,,0,Sommer,,,,& Wäber,,,,,,,1,,Zeughausgasse,31,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Sommer & Wäber, Zeughausgasse 31",Bern,
+1893-berufe-374-033,1893,374,berufe,33,33,firma,,0,Sommer & Wäber,,,,,,,,,,,1,,Zeughausgasse,31,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Sommer & Wäber, Zeughausgasse 31",Bern,firma_fortsetzung
 1893-berufe-374-034,1893,374,berufe,34,34,person,,0,Staufer,,Jutzi,,,,,,,,,1,,Spitalgasse,6,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Staufer-Jutzi, Spitalgasse 6",Bern,
 1893-berufe-374-035,1893,374,berufe,35,35,person,,0,Streit,,,,Friedr,,,,,,,1,,Schauplatzgasse,28,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Streit, Friedr., Schauplatzgasse 28",Bern,
 1893-berufe-374-036,1893,374,berufe,36,36,person,,0,Trüssl,,Grossenbacher,,Hans,,,,,,,1,,Bärenplatz,33,,Weinhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Trüssl-Grossenbacher, Hans, Bärenplatz 33",Bern,korr_rubrik

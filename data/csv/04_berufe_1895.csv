@@ -1637,7 +1637,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-342-040,1895,342,berufe,40,40,person,,0,Hodel,,,,Joh,,,,,,,1,,"Sulgenb., Giessereiw",24,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Hodel, Joh., Sulgenb., Giessereiw. 24",Bern,
 1895-berufe-342-041,1895,342,berufe,41,41,person,,0,Hürzeler,,,,Jak,,,,,,,1,,Murtenstr,43,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Hürzeler, Jak., Murtenstr. 43",Bern,
 1895-berufe-342-042,1895,342,berufe,42,42,person,,0,Liniger,,,,Bend,,,,,,,1,,"Weissenb., Seftigenstrasse",99,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Liniger, Bend., Weissenb., Seftigenstrasse 99 (Schönegg)",Bern,
-1895-berufe-342-043,1895,342,berufe,43,43,person,,0,Marti,,,,& Sohn,,Wwe.,,,,,1,,"Sulgenbach, Belpstrasse",63,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Marti, Wwe. & Sohn, Sulgenbach, Belpstrasse 63",Bern,korr_zivilstand
+1895-berufe-342-043,1895,342,berufe,43,43,firma,,0,Marti & Sohn,,,,,,Wwe.,,,,,1,,"Sulgenbach, Belpstrasse",63,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Marti, Wwe. & Sohn, Sulgenbach, Belpstrasse 63",Bern,korr_zivilstand;firma_fortsetzung
 1895-berufe-342-044,1895,342,berufe,44,44,firma,,0,Meister & Rufer,,,,,,,,,,,1,,Speichergasse,25,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Meister & Rufer, Speichergasse 25",Bern,
 1895-berufe-342-045,1895,342,berufe,45,45,person,,0,Moser,,,,Joh,,,,,,,1,,"Mattenhof, Belpstr",35 a,,Hufschmiede.,"qwen3.8-27b, Bild 2x",high,,"Moser, Joh., Mattenhof, Belpstr. 35 a",Bern,
 1895-berufe-342-046,1895,342,berufe,46,46,person,,0,Hofmann,,,,R,,,,,,,1,,Marktgasse,7,,Hühneraugenopérateur.,"qwen3.8-27b, Bild 2x",high,,"Hofmann, R., Marktgasse 7",Bern,

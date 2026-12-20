@@ -868,12 +868,12 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1897-berufe-366-027,1897,366,berufe,27,27,person,,0,Barfuss,,,,Fr,,,,,,,1,,Spitalgasse,14,,a) Von Modekleidern und Nouveautés für Damen.,"qwen3.8-27b, Bild 2x",high,,"Barfuss, Fr., Spitalgasse 14, I",Bern,
 1897-berufe-366-028,1897,366,berufe,28,28,person,,0,Bernheim,,,,Salomon,,,,"Nouveautés, Confections, Damenschneiderei",,,1,,Christoffelgasse,2,,a) Von Modekleidern und Nouveautés für Damen.,"qwen3.8-27b, Bild 2x",high,,"Bernheim, Salomon, Nouveautés, Confections, Damenschneiderei, Christoffelgasse 2",Bern,
 1897-berufe-366-029,1897,366,berufe,29,29,person,,0,Blumenstein,,,,Schwestern,,,,Trauer u. Halbtrauer,,,1,,Marktg,12,,a) Von Modekleidern und Nouveautés für Damen.,"qwen3.8-27b, Bild 2x",high,,"Blumenstein, Schwestern (Trauer u. Halbtrauer), Marktg. 12",Bern,
-1897-berufe-366-030,1897,366,berufe,30,30,firma,,0,Ciolina,,,,& Comp,,,,,,,1,,Marktgasse,51,,a) Von Modekleidern und Nouveautés für Damen.,"qwen3.8-27b, Bild 2x",high,,"Ciolina & Comp., Marktgasse 51",Bern,
+1897-berufe-366-030,1897,366,berufe,30,30,firma,,0,Ciolina & Comp,,,,,,,,,,,1,,Marktgasse,51,,a) Von Modekleidern und Nouveautés für Damen.,"qwen3.8-27b, Bild 2x",high,,"Ciolina & Comp., Marktgasse 51",Bern,firma_fortsetzung
 1897-berufe-366-031,1897,366,berufe,31,31,person,,0,Ciolina's Söhne,,,,J. B,,,,,,,1,,Marktgasse,60,,a) Von Modekleidern und Nouveautés für Damen.,"qwen3.8-27b, Bild 2x",high,,"Ciolina's Söhne, J. B., Marktgasse 60 und Waghausgasse 1",Bern,korr_strasse
 1897-berufe-366-032,1897,366,berufe,32,32,person,,0,Crombac,,,,Fernand,,,,Vereinigte Magazine,,,1,,Zeughausgasse,27,,a) Von Modekleidern und Nouveautés für Damen.,"qwen3.8-27b, Bild 2x",high,,"Crombac, Fernand, Vereinigte Magazine, Zeughausgasse 27",Bern,
 1897-berufe-366-033,1897,366,berufe,33,33,person,,0,Geelhaar,,,,Phil,,,,,,,1,,Spitalgasse,40,,a) Von Modekleidern und Nouveautés für Damen.,"qwen3.8-27b, Bild 2x",high,,"Geelhaar, Phil., Spitalgasse 40",Bern,
 1897-berufe-366-034,1897,366,berufe,34,34,person,,0,Grünberg,,,,Ad,,,,,,,1,,Marktg,42,,a) Von Modekleidern und Nouveautés für Damen.,"qwen3.8-27b, Bild 2x",high,,"Grünberg, Ad., Marktg. 42",Bern,
-1897-berufe-366-035,1897,366,berufe,35,35,firma,,0,Hermann,,,,& Cie,,,,Nachfolger v. Wagner Sohn,,,1,,Marktg,40,,a) Von Modekleidern und Nouveautés für Damen.,"qwen3.8-27b, Bild 2x",high,,"Hermann & Cie. (Nachfolger v. Wagner Sohn), Marktg. 40",Bern,
+1897-berufe-366-035,1897,366,berufe,35,35,firma,,0,Hermann & Cie,,,,,,,,Nachfolger v. Wagner Sohn,,,1,,Marktg,40,,a) Von Modekleidern und Nouveautés für Damen.,"qwen3.8-27b, Bild 2x",high,,"Hermann & Cie. (Nachfolger v. Wagner Sohn), Marktg. 40",Bern,firma_fortsetzung
 1897-berufe-366-036,1897,366,berufe,36,36,person,,0,Hofer,,Lüthy,,J,,Frau,,,,,1,,Bundesgasse,2,,Confection.,"qwen3.8-27b, Bild 2x",medium,,"Hofer-Lüthy, J., Frau, Bundesgasse 2",Bern,surname_split
 1897-berufe-366-037,1897,366,berufe,37,37,person,,0,Hofmann,,,,A,,,,,,,1,,Marktg,28,,Confection.,"qwen3.8-27b, Bild 2x",high,,"Hofmann, A., Marktg. 28",Bern,
 1897-berufe-366-038,1897,366,berufe,38,38,firma,,0,Katz,,,,Chr. & Cie,,,,,,,1,,Spitalg,37,,Confection.,"qwen3.8-27b, Bild 2x",high,,"Katz, Chr. & Cie., Spitalg. 37",Bern,
@@ -882,7 +882,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1897-berufe-366-041,1897,366,berufe,41,41,person,,0,Madowsky,,,,Ad,,,,,,,1,,Marktgasse,6,,Confection.,"qwen3.8-27b, Bild 2x",high,,"Madowsky, Ad., Marktgasse 6",Bern,
 1897-berufe-366-042,1897,366,berufe,42,42,person,,0,Schmid,,Lüscher,,G,,,,z. alten Zeughaus,,,1,,Zeughausg,22,,Confection.,"qwen3.8-27b, Bild 2x",medium,,"Schmid-Lüscher, G. (z. alten Zeughaus), Zeughausg. 22",Bern,surname_split
 1897-berufe-366-043,1897,366,berufe,43,43,person,,0,Zurkinden,,,,M,,Frl.,,,,,1,,Gurtengasse,4,,Confection.,"qwen3.8-27b, Bild 2x",high,,"Zurkinden, M., Frl., Gurtengasse 4",Bern,
-1897-berufe-366-044,1897,366,berufe,44,44,firma,,0,Aegerter,,,,& Spiess,,,,,,,1,,Bärenpl,4,,b) Von Männer-Garderobe. (Siehe auch Marchands-Tailleurs).,"qwen3.8-27b, Bild 2x",high,,"Aegerter & Spiess, Bärenpl. 4",Bern,
+1897-berufe-366-044,1897,366,berufe,44,44,firma,,0,Aegerter & Spiess,,,,,,,,,,,1,,Bärenpl,4,,b) Von Männer-Garderobe. (Siehe auch Marchands-Tailleurs).,"qwen3.8-27b, Bild 2x",high,,"Aegerter & Spiess, Bärenpl. 4",Bern,firma_fortsetzung
 1897-berufe-366-045,1897,366,berufe,45,45,person,,0,Barfuss,,,,Fr,,,,,,,1,,Spitalgasse,14,,b) Von Männer-Garderobe. (Siehe auch Marchands-Tailleurs).,"qwen3.8-27b, Bild 2x",high,,"Barfuss, Fr., Spitalgasse 14, I.",Bern,
 1897-berufe-366-046,1897,366,berufe,46,46,person,,0,Beck,,,,Peter,,,,,,,1,,Aarbergerg,45,,b) Von Männer-Garderobe. (Siehe auch Marchands-Tailleurs).,"qwen3.8-27b, Bild 2x",high,,"Beck, Peter, Aarbergerg. 45",Bern,korr_strasse
 1897-berufe-366-047,1897,366,berufe,47,47,person,,0,Bolliger,,Merz,,J,,,,,,,1,,Lorrainestr,10,,b) Von Männer-Garderobe. (Siehe auch Marchands-Tailleurs).,"qwen3.8-27b, Bild 2x",medium,,"Bolliger-Merz, J., Lorrainestr. 10",Bern,surname_split
@@ -907,7 +907,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1897-berufe-366-066,1897,366,berufe,66,66,person,,0,Zeindler,,,,Kasp,,,,,,,1,,"Längg., Bühlstr",53 b,,b) Von Männer-Garderobe. (Siehe auch Marchands-Tailleurs).,"qwen3.8-27b, Bild 2x",high,,"Zeindler, Kasp., Längg., Bühlstr. 53 b",Bern,korr_strasse
 1897-berufe-366-067,1897,366,berufe,67,67,person,,0,A la Tricoteuse,,,,,,,,,,,1,,Marktgasse,16,,c) Von Knaben- und Kinder-Garderobe.,"qwen3.8-27b, Bild 2x",high,,"A la Tricoteuse (Ingold-Dürger), Marktgasse 16",Bern,
 1897-berufe-366-068,1897,366,berufe,68,68,person,,0,Abyss,,,,Luise,,Wwe.,,,,,1,,Spitalgasse,38,,c) Von Knaben- und Kinder-Garderobe.,"qwen3.8-27b, Bild 2x",high,,"Abyss, Luise, Wwe., Spitalgasse 38",Bern,
-1897-berufe-366-069,1897,366,berufe,69,69,firma,,0,Aegerter,,,,& Spiess,,,,,,,1,,Bärenpl,4,,c) Von Knaben- und Kinder-Garderobe.,"qwen3.8-27b, Bild 2x",high,,"Aegerter & Spiess, Bärenpl. 4",Bern,
+1897-berufe-366-069,1897,366,berufe,69,69,firma,,0,Aegerter & Spiess,,,,,,,,,,,1,,Bärenpl,4,,c) Von Knaben- und Kinder-Garderobe.,"qwen3.8-27b, Bild 2x",high,,"Aegerter & Spiess, Bärenpl. 4",Bern,firma_fortsetzung
 1897-berufe-366-070,1897,366,berufe,70,70,person,,0,Au Bon marché,,,,,,,,,,,1,,Marktgasse,52,,c) Von Knaben- und Kinder-Garderobe.,"qwen3.8-27b, Bild 2x",high,,"Au Bon marché, Marktgasse 52",Bern,
 1897-berufe-366-071,1897,366,berufe,71,71,person,,0,Barfuss,,,,Fr,,,,,,,1,,Spitalgasse,14,,c) Von Knaben- und Kinder-Garderobe.,"qwen3.8-27b, Bild 2x",high,,"Barfuss, Fr., Spitalgasse 14, I.",Bern,
 1897-berufe-366-072,1897,366,berufe,72,72,person,,0,Bein,,,,G.'s,,Witwe,,,,,1,,Kramgasse,10,,c) Von Knaben- und Kinder-Garderobe.,"qwen3.8-27b, Bild 2x",high,,"Bein, G.'s Witwe, Kramgasse 10",Bern,
@@ -1288,22 +1288,22 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1897-berufe-373-019,1897,373,berufe,19,19,person,,0,Wiedmer,,,,Fr,,,,,,,1,,Mattenhofstrasse,38,,Gemüse- und Obsthändler.,"qwen3.8-27b, Bild 2x",high,,"Wiedmer, Fr., Mattenhofstrasse 38",Bern,heading_carried
 1897-berufe-373-020,1897,373,berufe,20,20,person,,0,Zaugg,,,,,,Wwe.,,,,,1,,Zähringerstr,59,,Gemüse- und Obsthändler.,"qwen3.8-27b, Bild 2x",high,,"Zaugg, Wwe., Längg., Zähringerstr. 59",Bern,heading_carried
 1897-berufe-373-021,1897,373,berufe,21,21,person,,0,Müllhaupt,,,,F,,,,,,,1,,Niesenw,3,,Geographische Anstalt.,"qwen3.8-27b, Bild 2x",high,,"Müllhaupt, F., Obere Villette, Niesenw. 3",Bern,
-1897-berufe-373-023,1897,373,berufe,23,23,firma,,0,Allemann,,,,& Cie,,,,,,,1,,Gerberg,9,,Gerber.,"qwen3.8-27b, Bild 2x",high,,"Allemann & Cie., Matte, Gerberg. 9, Compt. Metzgergasse 24 (siehe Inseratenteil, pag. 59)",Bern,korr_leerzeichen
+1897-berufe-373-023,1897,373,berufe,23,23,firma,,0,Allemann & Cie,,,,,,,,,,,1,,Gerberg,9,,Gerber.,"qwen3.8-27b, Bild 2x",high,,"Allemann & Cie., Matte, Gerberg. 9, Compt. Metzgergasse 24 (siehe Inseratenteil, pag. 59)",Bern,korr_leerzeichen;firma_fortsetzung
 1897-berufe-373-024,1897,373,berufe,24,24,person,,0,Büchi,,,,Joh,,,,,,,1,,Gerberg,33,,Gerber.,"qwen3.8-27b, Bild 2x",high,,"Büchi, Joh., Matte, Gerberg. 33",Bern,
 1897-berufe-373-025,1897,373,berufe,25,25,person,,0,Schalch,,,,H. B,,,,,,,1,,Philosophw,39,,Gerber.,"qwen3.8-27b, Bild 2x",medium,,"Schalch, H. B., Mattenh., Philosophw. 39",Bern,street_rare
 1897-berufe-373-027,1897,373,berufe,27,27,person,,0,Baur,,Wyss,,C,,,,,,,1,,Zeughausgasse,26,,Geschäftsbücherfabrikanten.,"qwen3.8-27b, Bild 2x",high,,"Baur-Wyss, C., Zeughausgasse 26",Bern,
-1897-berufe-373-028,1897,373,berufe,28,28,firma,,0,Müller,,,,& Cie,,,,Schreibbücher-Fabrik,,,1,,Länggassstrasse,7,,Geschäftsbücherfabrikanten.,"qwen3.8-27b, Bild 2x",high,,"Schreibbücher-Fabrik Müller & Cie., Länggassstrasse 7",Bern,
+1897-berufe-373-028,1897,373,berufe,28,28,firma,,0,Müller & Cie,,,,,,,,Schreibbücher-Fabrik,,,1,,Länggassstrasse,7,,Geschäftsbücherfabrikanten.,"qwen3.8-27b, Bild 2x",high,,"Schreibbücher-Fabrik Müller & Cie., Länggassstrasse 7",Bern,firma_fortsetzung
 1897-berufe-373-029,1897,373,berufe,29,29,firma,,0,Neher,,,,J. M. & Söhne,,,,Schreibbücher-Fabrik,,,1,,Belpstrasse,20,,Geschäftsbücherfabrikanten.,"qwen3.8-27b, Bild 2x",high,,"Schreibbücher-Fabrik J. M. Neher & Söhne, Mattenh., Belpstrasse 20",Bern,
 1897-berufe-373-030,1897,373,berufe,30,30,person,,0,Tanner,,,,Ant,,,,,,,1,,Thunstr,20,,Geschäftsbücherfabrikanten.,"qwen3.8-27b, Bild 2x",high,,"Tanner, Ant., Kirchenf., Thunstr. 20 (siehe Inseratenteil, pag. 18)",Bern,
 1897-berufe-373-031,1897,373,berufe,31,31,person,,0,Baur,,,,Jak,,,,,,,1,,Marktgasse,50,,Geschäfts- und Kommissionsbureaux.,"qwen3.8-27b, Bild 2x",high,,"Baur, Jak., Marktgasse 50",Bern,
 1897-berufe-373-032,1897,373,berufe,32,32,person,,0,Frey,,,,E,,,,,,,1,,Marktg,33,,Geschäfts- und Kommissionsbureaux.,"qwen3.8-27b, Bild 2x",high,,"Frey, E., Marktg. 33",Bern,
 1897-berufe-373-033,1897,373,berufe,33,33,person,,0,Gubler,,,,J. H,,,,,,,1,,Zeughausg,7,,Geschäfts- und Kommissionsbureaux.,"qwen3.8-27b, Bild 2x",high,,"Gubler, J. H., Zeughausg. 7",Bern,
-1897-berufe-373-034,1897,373,berufe,34,34,firma,,0,Jäggi,,,,"& Cie., F",,,,,,,1,,Bundesg,10,,Geschäfts- und Kommissionsbureaux.,"qwen3.8-27b, Bild 2x",high,,"Jäggi & Cie., F., Bundesg. 10 (siehe Inseratenteil, pag. 64)",Bern,
+1897-berufe-373-034,1897,373,berufe,34,34,firma,,0,"Jäggi & Cie., F",,,,,,,,,,,1,,Bundesg,10,,Geschäfts- und Kommissionsbureaux.,"qwen3.8-27b, Bild 2x",high,,"Jäggi & Cie., F., Bundesg. 10 (siehe Inseratenteil, pag. 64)",Bern,firma_fortsetzung
 1897-berufe-373-035,1897,373,berufe,35,35,person,,0,Kocher,,,,Herm,,,,,,,1,,Bundesgasse,18,,Geschäfts- und Kommissionsbureaux.,"qwen3.8-27b, Bild 2x",high,,"Kocher, Herm., Bundesgasse 18",Bern,
 1897-berufe-373-036,1897,373,berufe,36,36,person,,0,Krebs,,,,Otto,,,,"Spez., Wohnungsvermittlung",,,1,,Christoffelgasse,7,,Geschäfts- und Kommissionsbureaux.,"qwen3.8-27b, Bild 2x",high,,"Krebs, Otto, Spez., Wohnungsvermittlung, Christoffelgasse 7",Bern,
 1897-berufe-373-037,1897,373,berufe,37,37,person,,0,Liniger,,,,Joh,,,,,,,1,,Jurastrasse,35,,Geschäfts- und Kommissionsbureaux.,"qwen3.8-27b, Bild 2x",high,,"Liniger, Joh., Lorr., Jurastrasse 35",Bern,
 1897-berufe-373-038,1897,373,berufe,38,38,person,,0,Schüpbach,,,,F,,,,,,,1,,Metzgerg,12,,Gipser u. Maler.,"qwen3.8-27b, Bild 2x",high,,"Schüpbach, F., Metzgerg. 12",Bern,
-1897-berufe-373-039,1897,373,berufe,39,39,firma,,0,Tanner,,,,& Arn,,,,,,,1,,Käfiggässchen,16,,Gipser u. Maler.,"qwen3.8-27b, Bild 2x",high,,"Tanner & Arn, Käfiggässchen 16",Bern,
+1897-berufe-373-039,1897,373,berufe,39,39,firma,,0,Tanner & Arn,,,,,,,,,,,1,,Käfiggässchen,16,,Gipser u. Maler.,"qwen3.8-27b, Bild 2x",high,,"Tanner & Arn, Käfiggässchen 16",Bern,firma_fortsetzung
 1897-berufe-373-040,1897,373,berufe,40,40,person,,0,v. Wattenwyl,,,,H,,,,,,,1,,Amthausg,3,,Gipser u. Maler.,"qwen3.8-27b, Bild 2x",high,,"v. Wattenwyl, H., Amthausg. 3 (siehe Inseratenteil, pag. 43)",Bern,
 1897-berufe-373-041,1897,373,berufe,41,41,person,,0,Zulliger,,,,J. U,,,,,,,1,,Spitalg,35,,Gipser u. Maler.,"qwen3.8-27b, Bild 2x",high,,"Zulliger, J. U., Spitalg. 35",Bern,
 1897-berufe-373-044,1897,373,berufe,44,44,person,,0,Bär,,,,Bernh,,,,,,,1,,Christoffelgasse,6,,Getreidehändler.,"qwen3.8-27b, Bild 2x",high,,"Bär, Bernh., Christoffelgasse 6",Bern,
@@ -1312,7 +1312,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1897-berufe-373-047,1897,373,berufe,47,47,person,,0,Niederhäuser,,,,R,,,,,,,1,,Laubeckstr,60,,Getreidehändler.,"qwen3.8-27b, Bild 2x",high,,"Niederhäuser, R., Schossh., Laubeckstr. 60",Bern,
 1897-berufe-373-048,1897,373,berufe,48,48,person,,0,Rellstab,,,,M,,Wwe.,,,,,1,,Stadtbachstr,44,,Getreidehändler.,"qwen3.8-27b, Bild 2x",high,,"Rellstab, M., Wwe., Stadtbachstr. 44",Bern,
 1897-berufe-373-049,1897,373,berufe,49,49,firma,,0,Schoop,,,,J,,,,,,,1,,Gesellschaftsstr,7,,Getreidehändler.,"qwen3.8-27b, Bild 2x",high,,"Schoop, J., Längg., Gesellschaftsstr. 7",Bern,
-1897-berufe-373-050,1897,373,berufe,50,50,firma,,0,v. Stürler,,,,& Cie,,,,en gros,,,1,,Ae. Bollw,19,,Getreidehändler.,"qwen3.8-27b, Bild 2x",medium,,"v. Stürler & Cie. (en gros), Ae. Bollw. 19",Bern,street_rare
+1897-berufe-373-050,1897,373,berufe,50,50,firma,,0,v. Stürler & Cie,,,,,,,,en gros,,,1,,Ae. Bollw,19,,Getreidehändler.,"qwen3.8-27b, Bild 2x",medium,,"v. Stürler & Cie. (en gros), Ae. Bollw. 19",Bern,street_rare;firma_fortsetzung
 1897-berufe-373-051,1897,373,berufe,51,51,person,,0,Wälti,,,,Sam,,,,,,,1,,Postgasse,58,,Getreidehändler.,"qwen3.8-27b, Bild 2x",high,,"Wälti, Sam., Postgasse 58",Bern,
 1897-berufe-373-052,1897,373,berufe,52,52,person,,0,Zaugg,,,,Ernst,,,,,,,1,,Schauplatzg,33,,Getreidehändler.,"qwen3.8-27b, Bild 2x",high,,"Zaugg, Ernst, Schauplatzg. 33",Bern,
 1897-berufe-373-054,1897,373,berufe,54,54,person,,0,Ambs,,Jaussi,,,,Frau,,,,,1,,Brunngasse,16,,Giletmacherinnen.,"qwen3.8-27b, Bild 2x",high,,"Ambs-Jaussi, Frau, Brunngasse 16",Bern,
@@ -1330,7 +1330,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1897-berufe-373-067,1897,373,berufe,67,67,person,,0,Bilgeri,,,,Hans,,,,,,,1,,Schwarzthorstrasse,27,,Gipser und Maler.,"qwen3.8-27b, Bild 2x",high,,"Bilgeri, Hans, Schwarzthorstrasse 27",Bern,
 1897-berufe-373-068,1897,373,berufe,68,68,person,,0,Bodini,,Ingold,,J,,,,,,,1,,Hallerstr,24,,Gipser und Maler.,"qwen3.8-27b, Bild 2x",high,,"Bodini-Ingold, J., Längg., Hallerstr. 24",Bern,
 1897-berufe-373-069,1897,373,berufe,69,69,person,,0,Brechbühler,,,,J,,,,,,,1,,Aarbergerg,11,,Gipser und Maler.,"qwen3.8-27b, Bild 2x",high,,"Brechbühler, J., Aarbergerg. 11",Bern,korr_leerzeichen
-1897-berufe-373-070,1897,373,berufe,70,70,firma,,0,Cavelti,,,,& Lier,,,,,,,1,,Predigerg,3,,Gipser und Maler.,"qwen3.8-27b, Bild 2x",high,,"Cavelti & Lier, Predigerg. 3",Bern,
+1897-berufe-373-070,1897,373,berufe,70,70,firma,,0,Cavelti & Lier,,,,,,,,,,,1,,Predigerg,3,,Gipser und Maler.,"qwen3.8-27b, Bild 2x",high,,"Cavelti & Lier, Predigerg. 3",Bern,firma_fortsetzung
 1897-berufe-373-071,1897,373,berufe,71,71,person,,0,Faist,,,,Anton,,,,,,,1,,Brunnmattstr,23,,Gipser und Maler.,"qwen3.8-27b, Bild 2x",high,,"Faist, Anton, Mattenh., Brunnmattstr. 23",Bern,
 1897-berufe-373-072,1897,373,berufe,72,72,person,,0,Fink,,,,P,,,,,,,1,,Finkenrain,6,,Gipser und Maler.,"qwen3.8-27b, Bild 2x",high,,"Fink, P., Längg., Finkenrain 6",Bern,
 1897-berufe-373-073,1897,373,berufe,73,73,person,,0,Frick,,,,Karl,,,,,,,1,,Könizstrasse,64,,Gipser und Maler.,"qwen3.8-27b, Bild 2x",high,,"Frick, Karl, Sulgenb., Könizstrasse 64",Bern,
@@ -4197,7 +4197,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1897-berufe-411-018,1897,411,berufe,18,18,person,,0,Bucher,,,,F,,,,,,,1,,"Matte, Gerbergasse",8,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Bucher, F., Matte, Gerbergasse 8",Bern,
 1897-berufe-411-019,1897,411,berufe,19,19,person,,0,Burkhardt,,,,Fr,,,,,,,1,,Speichergasse,13,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Burkhardt, Fr., Speichergasse 13",Bern,
 1897-berufe-411-020,1897,411,berufe,20,20,person,,0,Danz,,,,J,,,,,,,1,,Postgasshalde,35,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Danz, J., Postgasshalde 35",Bern,
-1897-berufe-411-021,1897,411,berufe,21,21,firma,,0,Dill,,,,& Sohn,,,,,,,1,,"Matte, Wasserwerkg",21,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Dill & Sohn, Matte, Wasserwerkg. 21",Bern,
+1897-berufe-411-021,1897,411,berufe,21,21,firma,,0,Dill & Sohn,,,,,,,,,,,1,,"Matte, Wasserwerkg",21,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Dill & Sohn, Matte, Wasserwerkg. 21",Bern,firma_fortsetzung
 1897-berufe-411-022,1897,411,berufe,22,22,person,,0,Dubach,,,,Fr,,,,,,,1,,Hirschengraben,16 a,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Dubach, Fr., Hirschengraben 16 a",Bern,
 1897-berufe-411-023,1897,411,berufe,23,23,person,,0,Ecaubert,,,,Ad,,,,,,,1,,Postg,31,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Ecaubert, Ad., Postg. 31",Bern,
 1897-berufe-411-024,1897,411,berufe,24,24,person,,0,Eckstein,,,,B,,,,,,,1,,"Mattenh., Brunnhofweg",31,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Eckstein, B., Mattenh., Brunnhofweg 31",Bern,
@@ -4218,7 +4218,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1897-berufe-411-039,1897,411,berufe,39,39,firma,,0,Geyser,,,,Gebr. (J. u. F.),,,,,,,1,,Amthausg,9,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Geyser, Gebr. (J. u. F.), Amthausg. 9",Bern,
 1897-berufe-411-040,1897,411,berufe,40,40,person,,0,Graf,,,,J,,,,,,,1,,Bundesrain,16,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Graf, J., Bundesrain 16",Bern,
 1897-berufe-411-041,1897,411,berufe,41,41,person,,0,Grogg,,,,S,,,,,,,1,,Postgasse,63,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Grogg, S., Postgasse 63",Bern,
-1897-berufe-411-042,1897,411,berufe,42,42,firma,,0,Grundmann,,,,& Stuber,,,,,,,1,,"Längg., Genossenweg",5,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Grundmann & Stuber, Längg., Genossenweg 5",Bern,
+1897-berufe-411-042,1897,411,berufe,42,42,firma,,0,Grundmann & Stuber,,,,,,,,,,,1,,"Längg., Genossenweg",5,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Grundmann & Stuber, Längg., Genossenweg 5",Bern,firma_fortsetzung
 1897-berufe-411-043,1897,411,berufe,43,43,person,,0,Guggisberg,,,,Joh,,,,,,,1,,"Lgg., Mittelstrasse",51,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Guggisberg, Joh., Lgg., Mittelstrasse 51",Bern,
 1897-berufe-411-044,1897,411,berufe,44,44,person,,0,Guggisberg,,,,N,,,,,,,1,,Mattenhofstrasse,15,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Guggisberg, N., Mattenhofstrasse 15",Bern,
 1897-berufe-411-045,1897,411,berufe,45,45,person,,0,Guggisberg,,,,Rud,,,,,,,1,,"Lorr., Quartierh",10 a,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Guggisberg, Rud., Lorr., Quartierh. 10 a",Bern,
@@ -4227,7 +4227,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1897-berufe-411-048,1897,411,berufe,48,48,person,,0,Hafner,,,,Th,,,,,,,1,,"Längg., Zähringerstr",9,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Hafner, Th., Längg., Zähringerstr. 9",Bern,
 1897-berufe-411-049,1897,411,berufe,49,49,person,,0,Hegg,,,,Gottl,,,,,,,1,,Brunngasse,10,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Hegg, Gottl., Brunngasse 10",Bern,korr_strasse
 1897-berufe-411-050,1897,411,berufe,50,50,person,,0,Hegwein,,,,Alb,,,,,,,1,,"Marzili, Brückenstr",1 a,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Hegwein, Alb., Marzili, Brückenstr. 1 a",Bern,
-1897-berufe-411-051,1897,411,berufe,51,51,firma,,0,Herren,,,,& Hauri,,,,,,,1,,Postgasse u. Postgasshalde,48 u. 35,,Schreiner.,"qwen3.8-27b, Bild 2x",medium,,"Herren & Hauri, Postgasse 48 u. Postgasshalde 35",Bern,street_rare
+1897-berufe-411-051,1897,411,berufe,51,51,firma,,0,Herren & Hauri,,,,,,,,,,,1,,Postgasse u. Postgasshalde,48 u. 35,,Schreiner.,"qwen3.8-27b, Bild 2x",medium,,"Herren & Hauri, Postgasse 48 u. Postgasshalde 35",Bern,street_rare;firma_fortsetzung
 1897-berufe-411-052,1897,411,berufe,52,52,person,,0,Hochstrasser,,,,Joh,,,,,,,1,,Junkerng,7,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Hochstrasser, Joh., Junkerng. 7",Bern,
 1897-berufe-411-053,1897,411,berufe,53,53,person,,0,Hofmann,,,,Friedr,,,,,,,1,,Wylerringstr,75,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Hofmann, Friedr., Wylerringstr. 75",Bern,
 1897-berufe-411-054,1897,411,berufe,54,54,person,,0,Hofmann,,,,J,,,,,,,1,,"Längg., Freie Strasse",20,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Hofmann, J., Längg., Freie Strasse 20",Bern,

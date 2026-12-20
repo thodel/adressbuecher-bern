@@ -217,7 +217,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-196-091,1881,196,berufe,91,91,firma,,0,Bernheim,,,,S,,,,,,,1,,Christoffelg. eidg. Bank,,,Bandwaaren.,"qwen3.8-27b, Bild 2x",medium,,"Bernheim, S., Christoffelg. eidg. Bank",Bern,street_rare
 1881-berufe-196-092,1881,196,berufe,92,92,person,,0,Bernheim,,,,Eman,,,,,,,1,,Zeughausg,157 b,,Bandwaaren.,"qwen3.8-27b, Bild 2x",high,,"Bernheim, Eman., Zeughausg. 157 b",Bern,
 1881-berufe-196-093,1881,196,berufe,93,93,person,,0,Diedisheimer,,,,,,,,,,,1,,Marktgasse,42,,Bandwaaren.,"qwen3.8-27b, Bild 2x",high,,"Diedisheimer, Marktgasse 42",Bern,
-1881-berufe-196-094,1881,196,berufe,94,94,firma,,0,Fankhauser,,,,& Comp,,,,,,,1,,Spitalg,127,,Bandwaaren.,"qwen3.8-27b, Bild 2x",high,,"Fankhauser & Comp., Spitalg. 127",Bern,
+1881-berufe-196-094,1881,196,berufe,94,94,firma,,0,Fankhauser & Comp,,,,,,,,,,,1,,Spitalg,127,,Bandwaaren.,"qwen3.8-27b, Bild 2x",high,,"Fankhauser & Comp., Spitalg. 127",Bern,firma_fortsetzung
 1881-berufe-196-095,1881,196,berufe,95,95,person,,0,Nordmann,,,,Isaak,,,,en gros,,,1,,Schauplg,221,,Bandwaaren.,"qwen3.8-27b, Bild 2x",high,,"Nordmann, Isaak (en gros), Schauplg. 221 (Bernerhalle), Detailgesch. „A la ville de Lyon“, Christoffelg. 186 f",Bern,
 1881-berufe-196-096,1881,196,berufe,96,96,person,,0,Nordmann,,,,Th,,,,,,,1,,Kramg,199,,Bandwaaren.,"qwen3.8-27b, Bild 2x",high,,"Nordmann, Th., Kramg. 199, Antheilh.: Sam. u. Moses Nordmann",Bern,
 1881-berufe-196-097,1881,196,berufe,97,97,person,,0,Nordmann,,Weil,,,,,,en gros,,,1,,Kramg,221,,Bandwaaren.,"qwen3.8-27b, Bild 2x",high,,"Nordmann-Weil, (en gros), Kramg. 221",Bern,
@@ -715,7 +715,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-204-046,1881,204,berufe,46,46,person,,0,Wolff,,,,Felix,,,,Hemden und Lingerie-Artikel,,,1,,Marktgasse,71,,d) Von Hemden und Lingerie-Artikeln.,"qwen3.8-27b, Bild 2x",medium,,"Wolff, Felix, Marktgasse 71 und Neuengasse 93",Bern,hyphen;korr_trennstrich
 1881-berufe-204-047,1881,204,berufe,47,47,firma,,0,Wüthrich & Müller,,,,Frauen,,,,Hemden und Lingerie-Artikel,,,1,,Kramg,208,,d) Von Hemden und Lingerie-Artikeln.,"qwen3.8-27b, Bild 2x",high,,"Wüthrich & Müller, Frauen, Kramg. 208",Bern,
 1881-berufe-204-048,1881,204,berufe,48,48,firma,,0,Bay & Comp.,,,,,,,,Militär-Uniformirungs- und Ausrüstungseffekte,,,1,,Käfichg,19 c,,e) Von Militär-Uniformirungs- und Ausrüstungseffekten.,"qwen3.8-27b, Bild 2x",high,,"Bay & Comp., Käfichg. 19 c",Bern,korr_strasse
-1881-berufe-204-049,1881,204,berufe,49,49,firma,,0,Blum,,Javal,,& Söhne,,,,Militär-Uniformirungs- und Ausrüstungseffekte,,,1,,Bärenpl,146/147,,e) Von Militär-Uniformirungs- und Ausrüstungseffekten.,"qwen3.8-27b, Bild 2x",high,,"Blum-Javal & Söhne, Bärenpl. 146/147",Bern,
+1881-berufe-204-049,1881,204,berufe,49,49,firma,,0,Blum & Söhne,,Javal,,,,,,Militär-Uniformirungs- und Ausrüstungseffekte,,,1,,Bärenpl,146/147,,e) Von Militär-Uniformirungs- und Ausrüstungseffekten.,"qwen3.8-27b, Bild 2x",high,,"Blum-Javal & Söhne, Bärenpl. 146/147",Bern,firma_fortsetzung
 1881-berufe-204-050,1881,204,berufe,50,50,person,,0,Küpfel,,,,Charles,,,,Militär-Uniformirungs- und Ausrüstungseffekte,,,1,,Marktg,93,,e) Von Militär-Uniformirungs- und Ausrüstungseffekten.,"qwen3.8-27b, Bild 2x",high,,"Küpfel, Charles, Marktg. 93",Bern,
 1881-berufe-204-051,1881,204,berufe,51,51,person,,0,Mäder,,,,Rud,,,,Militär-Uniformirungs- und Ausrüstungseffekte,,,1,,Marktg,55,,e) Von Militär-Uniformirungs- und Ausrüstungseffekten.,"qwen3.8-27b, Bild 2x",high,,"Mäder, Rud., Marktg. 55",Bern,
 1881-berufe-204-052,1881,204,berufe,52,52,firma,,0,Mohr & Speyer,,,,,,,,Militär-Uniformirungs- und Ausrüstungseffekte,,,1,,Bundesg,187 a,,e) Von Militär-Uniformirungs- und Ausrüstungseffekten.,"qwen3.8-27b, Bild 2x",medium,,"Mohr & Speyer, Bundesg. 187 a (Anteilhaber: Alb. Behm-Brune)",Bern,hyphen;korr_trennstrich
@@ -965,7 +965,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-208-045,1881,208,berufe,45,45,person,,0,Schär,,,,J,,,,Geschäfts- und Commissionsbureaux,,,1,,Bundesrain,20,,Geschäfts- und Commissionsbureaux.,"qwen3.8-27b, Bild 2x",high,,"Schär, J., Bundesrain 20",Bern,
 1881-berufe-208-046,1881,208,berufe,46,46,person,,0,Scholl,,,,J. D,,,,Geschäfts- und Commissionsbureaux,,,1,,Mattenhof,312 f,,Geschäfts- und Commissionsbureaux.,"qwen3.8-27b, Bild 2x",high,,"Scholl, J. D., Mattenhof 312 f, Ablage Gasthof z. goldenen Löwen, Spitalgasse 171",Bern,
 1881-berufe-208-047,1881,208,berufe,47,47,firma,,0,Baur,,,,C,,,,Geschäftsbücher,,,1,,Zeughausg,157 f,,Geschäftsbücher.,"qwen3.8-27b, Bild 2x",high,,"Baur, C. (C. A. Wyss), Zeughausg. 157 f Schreibbücherfabrik Bern (S. M. Neher u. G. Müller), Länggasse 212 f",Bern,
-1881-berufe-208-048,1881,208,berufe,48,48,firma,,0,Steiger,,,,& Comp,,,,Geschäftsbücher,,,1,,Postgasse,44,,Geschäftsbücher.,"qwen3.8-27b, Bild 2x",high,,"Steiger & Comp., Postgasse 44",Bern,
+1881-berufe-208-048,1881,208,berufe,48,48,firma,,0,Steiger & Comp,,,,,,,,Geschäftsbücher,,,1,,Postgasse,44,,Geschäftsbücher.,"qwen3.8-27b, Bild 2x",high,,"Steiger & Comp., Postgasse 44",Bern,firma_fortsetzung
 1881-berufe-208-049,1881,208,berufe,49,49,person,,0,Wyss,,,,C. A,,,,Geschäftsbücher,,,1,,,,,Geschäftsbücher.,"qwen3.8-27b, Bild 2x",high,,"Wyss, C. A. (s. Baur)",Bern,
 1881-berufe-208-050,1881,208,berufe,50,50,person,,0,Bergdorf,,,,H,,,,Geschirrhandlung,,,1,,Lorraine,52 b,,Geschirrhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Bergdorf, H., Lorraine 52 b",Bern,
 1881-berufe-208-051,1881,208,berufe,51,51,person,,0,Bollinger,,,,R,,,,Hafner,,,1,,Lorraine,58 b,,Geschirrhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Bollinger, R., Hafner, Lorraine 58 b",Bern,
@@ -975,7 +975,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-208-055,1881,208,berufe,55,55,person,,0,Fetscherin,,,,Alb,,,,Hafner,,,1,,Aarbg,68,,Geschirrhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Fetscherin, Alb., Hafner, Aarbg. 68",Bern,
 1881-berufe-208-056,1881,208,berufe,56,56,person,,0,Kehrer,,,,J. J,,,,Geschirrhandlung,,,1,,Kramgasse,152,,Geschirrhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Kehrer, J. J., Kramgasse 152",Bern,korr_leerzeichen
 1881-berufe-208-057,1881,208,berufe,57,57,person,,0,Körner,,,,Karl,,,,Geschirrhandlung,,,1,,Kornhausplatz,47,,Geschirrhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Körner, Karl, Kornhausplatz 47",Bern,
-1881-berufe-208-058,1881,208,berufe,58,58,firma,,0,Meyer,,,,& Tritschler,,,,Geschirrhandlung,,,1,,Kramgasse,152,,Geschirrhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Meyer & Tritschler, Kramgasse 152",Bern,
+1881-berufe-208-058,1881,208,berufe,58,58,firma,,0,Meyer & Tritschler,,,,,,,,Geschirrhandlung,,,1,,Kramgasse,152,,Geschirrhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Meyer & Tritschler, Kramgasse 152",Bern,firma_fortsetzung
 1881-berufe-208-059,1881,208,berufe,59,59,person,,0,Moser,,Krebs,,,,,,Geschirrhandlung,,,1,,Länggasse,282 a,,Geschirrhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Moser-Krebs, Länggasse 282 a",Bern,
 1881-berufe-208-060,1881,208,berufe,60,60,person,,0,Nussbaum,,,,,,,,Hafner,,,1,,Lorraine,147,,Geschirrhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Nussbaum, Hafner, Lorraine 147",Bern,
 1881-berufe-208-061,1881,208,berufe,61,61,person,,0,Räder,,,,,,,,Geschirrhandlung,,,1,,Neuengasse,122 a,,Geschirrhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Räder, Neuengasse 122 a",Bern,
@@ -1435,7 +1435,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-214-067,1881,214,berufe,67,67,person,,0,Fetscherin,,,,Franz,,,,,,,1,,Käfichg,20,,Kochherde und Kochapparate.,"qwen3.8-27b, Bild 2x",high,,"Fetscherin, Franz, Käfichg. 20",Bern,korr_strasse
 1881-berufe-214-068,1881,214,berufe,68,68,person,,0,Filippini,,Pedrazzi,,,,,,,,,1,,Gerechtigkeitsg,110,,Kochherde und Kochapparate.,"qwen3.8-27b, Bild 2x",high,,"Filippini-Pedrazzi, Gerechtigkeitsg. 110",Bern,
 1881-berufe-214-069,1881,214,berufe,69,69,person,,0,Kropfli,,,,Theodor,,,,,,,1,,Nydecklaube,197,,Kochherde und Kochapparate.,"qwen3.8-27b, Bild 2x",high,,"Kropfli, Theodor, Nydecklaube 197",Bern,
-1881-berufe-214-070,1881,214,berufe,70,70,firma,,0,Lauterburg,,,,& Comp,,,,,,,1,,Zeughausg,18 a,,Kochherde und Kochapparate.,"qwen3.8-27b, Bild 2x",high,,"Lauterburg & Comp., Zeughausg. 18 a",Bern,
+1881-berufe-214-070,1881,214,berufe,70,70,firma,,0,Lauterburg & Comp,,,,,,,,,,,1,,Zeughausg,18 a,,Kochherde und Kochapparate.,"qwen3.8-27b, Bild 2x",high,,"Lauterburg & Comp., Zeughausg. 18 a",Bern,firma_fortsetzung
 1881-berufe-214-071,1881,214,berufe,71,71,person,,0,Lauterburg,,Jäggi,,,,,,,,,1,,Marktg,35,,Kochherde und Kochapparate.,"qwen3.8-27b, Bild 2x",high,,"Lauterburg-Jäggi, Marktg. 35",Bern,
 1881-berufe-214-072,1881,214,berufe,72,72,person,,0,Simmen,,,,Karl,,,,Bau- u. Kunstschlosser,,,1,,beim Stadtwerkhof,,,Kochherde und Kochapparate.,"qwen3.8-27b, Bild 2x",high,,"Simmen, Karl, Bau- u. Kunstschlosser, beim Stadtwerkhof",Bern,
 1881-berufe-214-074,1881,214,berufe,74,74,person,,0,Berrer,,,,,,,,,,,1,,Metzgergasse,80,,Korbmacher und Korbflechter.,"qwen3.8-27b, Bild 2x",high,,"Berrer, Metzgergasse 80",Bern,
@@ -2180,15 +2180,15 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-224-003,1881,224,berufe,3,3,person,,0,v. Büren,,v. Effinger,,Eugen,,,,,,,1,,Käfichgässchen,111,,Notariats- und Sachwalterbureaux.,"qwen3.8-27b, Bild 2x",high,,"v. Büren - v. Effinger, Eugen (Associé: Eugen v. Büren - v. Salis; Procuraträger: Franz v. Büren v. Salis und Ludwig Stooss), Bureau: Käfichgässchen 111",Bern,korr_strasse
 1881-berufe-224-004,1881,224,berufe,4,4,person,,0,Gerster,,,,M. und G,,,,,,,1,,Amthausg,115,,Notariats- und Sachwalterbureaux.,"qwen3.8-27b, Bild 2x",high,,"Gerster, M. und G., Amthausg. 115",Bern,
 1881-berufe-224-005,1881,224,berufe,5,5,person,,0,Hahn,,,,L,,,,,,,1,,Kornhauspl,48,,Notariats- und Sachwalterbureaux.,"qwen3.8-27b, Bild 2x",high,,"Hahn, L., Kornhauspl. 48",Bern,
-1881-berufe-224-006,1881,224,berufe,6,6,firma,,0,Heimel,,,,& Sohn,,,,,,,1,,Spitalg,128,,Notariats- und Sachwalterbureaux.,"qwen3.8-27b, Bild 2x",high,,"Heimel & Sohn, Spitalg. 128",Bern,
+1881-berufe-224-006,1881,224,berufe,6,6,firma,,0,Heimel & Sohn,,,,,,,,,,,1,,Spitalg,128,,Notariats- und Sachwalterbureaux.,"qwen3.8-27b, Bild 2x",high,,"Heimel & Sohn, Spitalg. 128",Bern,firma_fortsetzung
 1881-berufe-224-007,1881,224,berufe,7,7,person,,0,Jäggi,,,,F. und A,,,,Not.,,,1,,Bundesg,225,,Notariats- und Sachwalterbureaux.,"qwen3.8-27b, Bild 2x",high,,"Jäggi, F. und A., Not., Bundesg. 225",Bern,
 1881-berufe-224-008,1881,224,berufe,8,8,person,,0,König,,,,Alb,,,,,,,1,,Kramg,203,,Notariats- und Sachwalterbureaux.,"qwen3.8-27b, Bild 2x",high,,"König, Alb., Kramg. 203",Bern,
 1881-berufe-224-009,1881,224,berufe,9,9,person,,0,Lutz,,,,Ad. Eug,,,,,,,1,,Neueng,88 a,,Notariats- und Sachwalterbureaux.,"qwen3.8-27b, Bild 2x",high,,"Lutz, Ad. Eug., Neueng. 88 a",Bern,korr_strasse
-1881-berufe-224-010,1881,224,berufe,10,10,firma,,0,v. May,,,,"& Simon, A",,,,,,,1,,Spitalg,130,,Notariats- und Sachwalterbureaux.,"qwen3.8-27b, Bild 2x",high,,"v. May & Simon, A., Spitalg. 130",Bern,
+1881-berufe-224-010,1881,224,berufe,10,10,firma,,0,"v. May & Simon, A",,,,,,,,,,,1,,Spitalg,130,,Notariats- und Sachwalterbureaux.,"qwen3.8-27b, Bild 2x",high,,"v. May & Simon, A., Spitalg. 130",Bern,firma_fortsetzung
 1881-berufe-224-011,1881,224,berufe,11,11,person,,0,Niehans,,,,,,,,,,,1,,Junkerng,189,,Notariats- und Sachwalterbureaux.,"qwen3.8-27b, Bild 2x",high,,"Niehans, Junkerng. 189",Bern,korr_strasse
-1881-berufe-224-012,1881,224,berufe,12,12,firma,,0,Stettler,,,,& v. Fischer,,,,,,,1,,Marktg,84,,Notariats- und Sachwalterbureaux.,"qwen3.8-27b, Bild 2x",high,,"Stettler & v. Fischer, Marktg. 84",Bern,
-1881-berufe-224-013,1881,224,berufe,13,13,firma,,0,Lauterburg,,,,& Comp,,,,,,,1,,Zeughausg,18 a,,Oefen.,"qwen3.8-27b, Bild 2x",high,,"Lauterburg & Comp., Zeughausg. 18 a",Bern,
-1881-berufe-224-014,1881,224,berufe,14,14,firma,,0,Schürch,,,,& Bähler,,,,,,,1,,Zeughausgasse,157 a,,Oefen.,"qwen3.8-27b, Bild 2x",high,,"Schürch & Bähler, Zeughausgasse 157 a (Calorifères v. Schnell & Schneckenburger in Oberburg)",Bern,
+1881-berufe-224-012,1881,224,berufe,12,12,firma,,0,Stettler & v. Fischer,,,,,,,,,,,1,,Marktg,84,,Notariats- und Sachwalterbureaux.,"qwen3.8-27b, Bild 2x",high,,"Stettler & v. Fischer, Marktg. 84",Bern,firma_fortsetzung
+1881-berufe-224-013,1881,224,berufe,13,13,firma,,0,Lauterburg & Comp,,,,,,,,,,,1,,Zeughausg,18 a,,Oefen.,"qwen3.8-27b, Bild 2x",high,,"Lauterburg & Comp., Zeughausg. 18 a",Bern,firma_fortsetzung
+1881-berufe-224-014,1881,224,berufe,14,14,firma,,0,Schürch & Bähler,,,,,,,,,,,1,,Zeughausgasse,157 a,,Oefen.,"qwen3.8-27b, Bild 2x",high,,"Schürch & Bähler, Zeughausgasse 157 a (Calorifères v. Schnell & Schneckenburger in Oberburg)",Bern,firma_fortsetzung
 1881-berufe-224-015,1881,224,berufe,15,15,person,,0,Kählin,,,,J. B,,,,Fabrikant,,,1,,Inselg,131 d,,Oel- und Fettwaaren.,"qwen3.8-27b, Bild 2x",high,,"Kählin, J. B., Fabrikant, Inselg. 131 d",Bern,
 1881-berufe-224-016,1881,224,berufe,16,16,person,,0,Büchi,,,,F,,,,physikal. Werkstatt,,,1,,Spitalgasse,127,,Optiker.,"qwen3.8-27b, Bild 2x",high,,"Büchi, F., physikal. Werkstatt, Spitalgasse 127",Bern,
 1881-berufe-224-017,1881,224,berufe,17,17,person,,0,Engel,,,,W. A. D,,,,,,,1,,Kramg,198,,Optiker.,"qwen3.8-27b, Bild 2x",high,,"Engel, W. A. D., Kramg. 198",Bern,
@@ -2224,7 +2224,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-224-047,1881,224,berufe,47,47,person,,0,Daugé,,,,,,,,,,,1,,Schauplatzg,,,Parfumerie.,"qwen3.8-27b, Bild 2x",high,,"Daugé, Schauplatzg. (Museum)",Bern,
 1881-berufe-224-048,1881,224,berufe,48,48,person,,0,Ferrand,,König,,,,Witwe,,,,,1,,Kramg,214,,Parfumerie.,"qwen3.8-27b, Bild 2x",high,,"Ferrand-König, Witwe, Kramg. 214",Bern,
 1881-berufe-224-049,1881,224,berufe,49,49,person,,0,Fischer,,,,J,,,,,,,1,,Christoffelg,235 c,,Parfumerie.,"qwen3.8-27b, Bild 2x",high,,"Fischer, J., Christoffelg. 235 c",Bern,
-1881-berufe-224-050,1881,224,berufe,50,50,firma,,0,Genequand,,,,& Comp,,,,,,,1,,Marktg,76,,Parfumerie.,"qwen3.8-27b, Bild 2x",high,,"Genequand & Comp., Marktg. 76",Bern,
+1881-berufe-224-050,1881,224,berufe,50,50,firma,,0,Genequand & Comp,,,,,,,,,,,1,,Marktg,76,,Parfumerie.,"qwen3.8-27b, Bild 2x",high,,"Genequand & Comp., Marktg. 76",Bern,firma_fortsetzung
 1881-berufe-224-051,1881,224,berufe,51,51,person,,0,Hefti,,Hofmann,,,,,,,,,1,,Kesslerg,246,,Parfumerie.,"qwen3.8-27b, Bild 2x",high,,"Hefti-Hofmann, Kesslerg. 246",Bern,
 1881-berufe-224-052,1881,224,berufe,52,52,person,,0,Matz,,,,,,,,Coiffeur,,,1,,Marktg,58,,Parfumerie.,"qwen3.8-27b, Bild 2x",high,,"Matz, Coiffeur, Marktg. 58",Bern,
 1881-berufe-224-053,1881,224,berufe,53,53,person,,0,Michel,,,,Franz,,,,,,,1,,Käfichg,26,,Parfumerie.,"qwen3.8-27b, Bild 2x",high,,"Michel, Franz, Käfichg. 26",Bern,korr_strasse
@@ -2237,7 +2237,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-224-060,1881,224,berufe,60,60,person,,0,Wyss,,Wyss,,F,,,,,,,1,,Kramg,140,,Parfumerie.,"qwen3.8-27b, Bild 2x",high,,"Wyss-Wyss, F., Kramg. 140",Bern,
 1881-berufe-224-061,1881,224,berufe,61,61,person,,0,Zimmerli,,,,Jak,,,,,,,1,,Kesslerg,289,,Parfumerie.,"qwen3.8-27b, Bild 2x",high,,"Zimmerli, Jak., Kesslerg. 289",Bern,
 1881-berufe-224-062,1881,224,berufe,62,62,person,,0,Brechbühl,,,,Andr,,,,,,,1,,Aarziele,22 a,,Parqueterie.,"qwen3.8-27b, Bild 2x",high,,"Brechbühl, Andr., Aarziele 22 a",Bern,
-1881-berufe-224-063,1881,224,berufe,63,63,firma,,0,Bucher,,,,& Durrer,,,,Vertreter,,,1,,Spitalg,143,,Parqueterie.,"qwen3.8-27b, Bild 2x",high,,"Bucher & Durrer in Kerns, Vertreter: Alfred W. Jöhr, Spitalg. 143",Bern,
+1881-berufe-224-063,1881,224,berufe,63,63,firma,,0,Bucher & Durrer,,,,,,,,Vertreter,,,1,,Spitalg,143,,Parqueterie.,"qwen3.8-27b, Bild 2x",high,,"Bucher & Durrer in Kerns, Vertreter: Alfred W. Jöhr, Spitalg. 143",Bern,firma_fortsetzung
 1881-berufe-224-064,1881,224,berufe,64,64,person,,0,Tour-de-Trême,,,,,,,,Vertreter,,,1,,Käfichgässchen,111,,Parqueterie.,"qwen3.8-27b, Bild 2x",medium,,"Tour-de-Trême, Freiburg; Vertreter in Bern: Frz. v. Büren - v. Salis, Käfichgässchen 111 und W. Graf, Bodenleger, Speichergasse 7",Bern,hyphen;korr_strasse
 1881-berufe-224-065,1881,224,berufe,65,65,person,,0,Interlaken,,,,,,,,Vertreter,,,1,,Spitalgasse,163,,Parqueterie.,"qwen3.8-27b, Bild 2x",high,,"Interlaken: Vertreter: G. Schärer, Spitalgasse 163",Bern,
 1881-berufe-224-066,1881,224,berufe,66,66,person,,0,Rüfli,,,,Rud,,,,,,,1,,Sulgenbach,104 a,,Parqueterie.,"qwen3.8-27b, Bild 2x",high,,"Rüfli, Rud., Sulgenbach 104 a",Bern,
@@ -3344,7 +3344,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-236-060,1881,236,berufe,60,60,person,,0,Straub,,,,,,Wittwe,,,,,1,,Brunng,9,,Sesselflechter.,"qwen3.8-27b, Bild 2x",high,,"Straub, Wittwe, Brunng. 9",Bern,korr_strasse
 1881-berufe-236-061,1881,236,berufe,61,61,person,,0,Zeender,,,,,,Wittwe,,,,,1,,Lorraine,70,,Sesselflechter.,"qwen3.8-27b, Bild 2x",high,,"Zeender, Wittwe, Lorraine 70",Bern,
 1881-berufe-236-062,1881,236,berufe,62,62,person,,0,Zeller,,,,Nikl,,,,,,,1,,Lorraine,54,,Siebmacher.,"qwen3.8-27b, Bild 2x",high,,"Zeller, Nikl., Lorraine 54",Bern,
-1881-berufe-236-064,1881,236,berufe,64,64,firma,,0,Balsiger,,,,& Sohn,,,,,,,1,,Zeughausg,10 b,,"Spedition, Commission u. Camionage.","qwen3.8-27b, Bild 2x",high,,"Balsiger & Sohn, Zeughausg. 10 b",Bern,
+1881-berufe-236-064,1881,236,berufe,64,64,firma,,0,Balsiger & Sohn,,,,,,,,,,,1,,Zeughausg,10 b,,"Spedition, Commission u. Camionage.","qwen3.8-27b, Bild 2x",high,,"Balsiger & Sohn, Zeughausg. 10 b",Bern,firma_fortsetzung
 1881-berufe-236-065,1881,236,berufe,65,65,firma,,0,Bauer,,,,A. & Comp,,,,,,,1,,Schauplatzg,200,,"Spedition, Commission u. Camionage.","qwen3.8-27b, Bild 2x",high,,"Bauer, A. & Comp., Schauplatzg. 200",Bern,
 1881-berufe-236-066,1881,236,berufe,66,66,firma,,0,Schegg,,,,J. & Comp,,,,,,,1,,Gurteng,222,,"Spedition, Commission u. Camionage.","qwen3.8-27b, Bild 2x",high,,"Schegg, J. & Comp., Gurteng. 222",Bern,
 1881-berufe-236-067,1881,236,berufe,67,67,firma,,0,Spielmann,,,,Gebr,,,,,,,1,,Stadtbach,176 c,,"Spedition, Commission u. Camionage.","qwen3.8-27b, Bild 2x",high,,"Spielmann, Gebr., Stadtbach 176 c und Neueng. 90",Bern,
