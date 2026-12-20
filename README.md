@@ -36,7 +36,7 @@ die Seite im PDF, bei den übrigen Bänden die Bildnummer bei e-rara.
 | Adressbuch der Stadt Bern 1895–1896 | 600 | 12 283 (Bild 134–317) | 5 247 (Bild 318–390) | qwen3.8 | 65/80 |
 | Adressbuch der Stadt Bern 1896–1897, Supplement | 288 | 13 393 (Bild 11–209) | – | qwen3.8 | 67/80 |
 | Adressbuch der Stadt Bern 1897–1898 | 637 | 14 225 (Bild 133–352) | 5 964 (Bild 353–434) | qwen3.8 | 64/80 |
-| Adressbuch der Stadt Bern 1899 | 667 | 13 379 (Bild 146–359) | 6 114 (Bild 360–446) | qwen3.8 | 62/80 |
+| Adressbuch der Stadt Bern 1899 | 667 | 13 504 (Bild 146–359) | 6 114 (Bild 360–446) | qwen3.8 | 70/80 |
 | Adressbuch der Stadt Bern 1900 | 677 | 14 910 (S. 142–385) | 7 094 (S. 386–491) | qwen3.8 | 121/146 |
 | Adressbuch der Stadt Bern 1901–1902 | 721 | 15 573 (Bild 155–409) | 7 265 (Bild 413–523) | qwen3.8 | 64/80 |
 | Adressbuch der Stadt Bern 1902–1903 | 686 | 14 713 (Bild 151–427) | 7 357 (Bild 431–542) | qwen3.8 | 70/80 |
@@ -159,7 +159,9 @@ Schema wie [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau),
 - **Stichproben 1881–1901** (15.12.2026, je 80 Einträge, Regeln vorher festgelegt, `data/review/weekly_<Band>.csv`): 1881 74,
   1886 71, 1888 73, 1891 68, 1893 64, 1893 Supplement 67, 1895 65, 1897 64, 1901 64. 1896 Supplement zuerst 63, mit frischen 80
   Einträgen nach weiteren Regeln 67. **1899:** 61, mit frischen 80 Einträgen
-  62 von 80 (77 %), unter der Schwelle von 80 %; auf Entscheid von Tobias am 16.12.2026 trotzdem übernommen (Issue #4). Nicht als Fehler gezählt, aber in `getrennt`
+  62 von 80 (77 %), unter der Schwelle von 80 %; auf Entscheid von Tobias am 16.12.2026 trotzdem übernommen (Issue #4). Nach der
+  Nachbesserung (20.12.2026: Bild 271 und 310 aus der Nachlese, Feuerwehr, Firmen, gleich verlesene Wörter, Rubriken am Spaltenanfang,
+  Institutionen) 70 von 80 frischen Einträgen (88 %, `data/review/weekly_1899_nachbesserung.csv`). Nicht als Fehler gezählt, aber in `getrennt`
   vermerkt: ein gedrucktes Hörerzeichen fehlt in `phone_flag` (48 von 800), oder die zweite Adresse steht nur in `text` (35 von 800).
   Häufigste Fehler sonst: einzelne Buchstaben in Namen («Schneider» für «Schneiter»), eine falsche Rubrik am Spaltenanfang,
   angeglichene Schreibweise («Aushilfe» für «Aushülfe»).

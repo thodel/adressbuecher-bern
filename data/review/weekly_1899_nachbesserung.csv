@@ -1,0 +1,81 @@
+nr,entry_id,page,text,voll_korrekt,fehler,getrennt,bemerkung
+1,1899-berufe-402-030,402,"Glur, C., Frl., Gerechtigkeitsg. 57",ja,,,Rubrik im Druck «Merceriehandlungen.» (Schlusspunkt fehlt im Feld)
+2,1899-einwohner-315-027,315,"Schweneke, Aug., Wirt, Lorrainestr. 9",ja,,,"Hörerzeichen gedruckt, phone_flag leer"
+3,1899-einwohner-275-020,275,"Münzstätte, eidgen., Münzgraben 8",nein,"beruf: gelesen «eidgen.», Druck «Münzstätte, eidgen.» – Namenszusatz der Institution, kein Beruf",,"Hörerzeichen gedruckt, phone_flag leer"
+4,1899-einwohner-176-048,176,"☎ Castan, Mor., Major, Spitalackerstr. 38",ja,,,
+5,1899-berufe-383-048,383,"Scheidegger, K. J., Altenbergstr. 10",ja,,,"Rubrik Gipser und Maler. (Spaltenanfang, Rubrik in linker Spalte)"
+6,1899-einwohner-265-044,265,"— Em. Gottfr., Reisender, Mattenhofstrasse 8",ja,,,
+7,1899-einwohner-263-026,263,"— Ludw., Milchhändler, Länggasse, Sodweg 3",ja,,,
+8,1899-berufe-421-094,421,"Vogel, J., Wwe., Weissenb., Holzikofenweg 24",ja,,,
+9,1899-einwohner-261-027,261,"— Fr., Maschinenhandlung (Winterthur), Depot Weyermannshaus, Baubureau der Gürtenbahn, Linde, Wohlenstrasse 3",ja,,,"Quartier «Linde» nicht im Strassenfeld; Hörerzeichen gedruckt, phone_flag leer"
+10,1899-einwohner-339-008,339,"Volkshaus, Zeughausgasse 9",ja,,,"Hörerzeichen gedruckt, phone_flag leer"
+11,1899-einwohner-195-059,195,"— Ernst, Hauptmann, Kasernenverwalter, Beundenfeld, Papiermühlestrasse 13 d",ja,,,Hauptmann im Beruf statt Titel (vgl. Nr. 4 Major als Titel)
+12,1899-einwohner-276-053,276,"— Fr., Schreiner, Metzgergasse 44",nein,"familienname: gelesen Neuenchwander, Druck Neuenschwander",,
+13,1899-einwohner-346-011,346,"— Fritz, Buchbind., Bubenbergplatz 11",ja,,,
+14,1899-einwohner-254-031,254,"— Ch., Giesser, Ausserholligen 13",ja,,,
+15,1899-einwohner-192-058,192,"Fornerod, C., Angest. d. J. S., Kramg. 49",ja,,,
+16,1899-einwohner-183-060,183,"Dutoit, Eugen, Dr. med., Arzt a. Burgerhospital und Privatdocent, Gurteng. 3",nein,"beruf: gelesen «Arzt a. Burgerhospital und Privatdocent», Druck «Arzt a. Burgerspital und Privatdocent»",,auch text betroffen
+17,1899-einwohner-291-017,291,"— Fr., Droschkenhalter, Sulgenrain 16",ja,,,
+18,1899-berufe-437-034,437,"Berthoud, Ls. & Cie., Schauplatzg. 4",nein,"vorname: gelesen «Ls. & Cie», Druck Vorname Ls., «& Cie.» ist Firmenzusatz; rubrik: gelesen «Wein- u. Liqueurhandlungen.», Druck «Wein- u. Liqueurshandlungen.»",,"Auslegungsfall Rubrik: Kolumnentitel ohne s, Rubrikkopf mit s; Hörerzeichen gedruckt, phone_flag leer"
+19,1899-berufe-411-048,411,"Gerber, Luise, Längg., Gewerbestr. 12",ja,,,
+20,1899-einwohner-276-035,276,"Neher, Ernst Jul., in Fa. J. M. Neher & Söhne, Mattenhof, Zieglerstrasse 34",ja,,,Hörerzeichen vor J. M. Neher im text nicht wiedergegeben
+21,1899-einwohner-193-052,193,"— Chr., Privatier, Länggassstr. 21",ja,,,
+22,1899-einwohner-272-023,272,"— Ad., Adjunkt der chem. Versuchstation, Längg., Erlachstrasse 26",ja,,,
+23,1899-einwohner-147-019,147,"Abt-Eggenschwyler, M. A., Wwe., Privatière, Mattenhof, Könizstrasse 61",ja,,,
+24,1899-berufe-373-075,373,"Scholl, F., Kirchenfeld, Thunstrasse 2",ja,,,Quartier Kirchenfeld nicht im Strassenfeld
+25,1899-berufe-381-071,381,"Ramseyer & Cie., Kornhauspl. 19 a",ja,,,«& Cie.» nur in text
+26,1899-einwohner-237-013,237,"— K., Posamentier, Altenbergstr. 14",nein,"beruf: gelesen Posamentier, Druck Posamenter",,
+27,1899-einwohner-217-064,217,"- Wilh., Schneider, Stalden 18",ja,,,
+28,1899-einwohner-319-046,319,"☎ — -Blatter, A. Rud., in Fa. ☎ Joh. Sommer & Cie., Kirchenf., Bubenbergstrasse 25",ja,,,
+29,1899-einwohner-296-007,296,"— Fr., Postangestellter, Kirchenfeld, Florastrasse 6",ja,,,
+30,1899-berufe-433-016,433,"Otte, Heinr., Metzgergasse 54",ja,,,
+31,1899-berufe-402-045,402,"Jeangros, A., Lorr., Schmiedweg 7",ja,,,Rubrik im Druck «Merceriehandlungen.» (Schlusspunkt fehlt im Feld)
+32,1899-einwohner-177-042,177,"— J., Droschkenführer, Dalmaziw. 112",ja,,,
+33,1899-berufe-363-057,363,"Lehmann, Jb., Matte, Schifflaube 22",ja,,,Beruf Bäcker aus Rubrik übernommen; Quartier Matte nicht im Strassenfeld
+34,1899-einwohner-180-017,180,"☎ De la Tour, J., Comte, Sekret. d. ital. Gesandtsch., Kirchenf., Marienstr. 18",ja,,,Quartier Kirchenf. nicht im Strassenfeld
+35,1899-berufe-436-015,436,"Haldimann, Kath., Matte, Mühlenpl. 6",ja,,,Rubrik: Waschanstalten. / a) Fein- und Lohnwaschen. auf S. 419 (Bild 435)
+36,1899-einwohner-316-057,316,"— Franz, Konzertsänger, Lorraine, Jurastrasse 59",ja,,,Quartier Lorraine nicht im Strassenfeld
+37,1899-einwohner-332-064,332,"— - v. Graffenried, E. S., Witwe des Ingenieurs, Kramgasse 66",ja,,,
+38,1899-berufe-380-020,380,"Grimm, Fr., Wyler, Wankdorfweg 35",ja,,,"Hörerzeichen gedruckt, phone_flag leer"
+39,1899-berufe-411-004,411,"Deppeler, J., Marktg. 46",ja,,,"Hörerzeichen gedruckt, phone_flag leer"
+40,1899-einwohner-328-002,328,"— Joh. Rud., Brunnengräber, Lorraine, Jurastrasse 77",ja,,,
+41,1899-einwohner-181-043,181,"— Friedr., Druckereiangeest., Marzilistrasse 30",nein,"beruf: gelesen Druckereiangeest., Druck Druckereiangest.",,
+42,1899-einwohner-250-041,250,"— Fr., Zimmermann, Länggassstr. 87",ja,,,
+43,1899-einwohner-192-056,192,"— H., Postcommis, Breitenrain, Zaunweg 20",ja,,,
+44,1899-berufe-372-035,372,"Wüthrich & Cie., Ed., Herzogenbuchsee, (Associé: Hr. Kramer, Peter; Bureau: Obere Villette, Niesenweg 8",ja,,,«& Cie.» im Familiennamen (Firma); Quartier Obere Villette nicht im Strassenfeld
+45,1899-berufe-425-047,425,"Burkhardt, Joh., Metzgergasse 5",ja,,,
+46,1899-einwohner-346-037,346,"— Rud., Schuhmacher, Längg., Gesellschaftsstrasse 33",ja,,,
+47,1899-berufe-413-008,413,"Kraft, Henr., Frl., (Französisch u. Englisch), Bundesgasse 34",ja,,,Rubrik i) Sprachlehrer. auf Vorseite (Bild 412)
+48,1899-einwohner-344-048,344,"— Sam., Privatier, Kramgasse 71",ja,,,
+49,1899-einwohner-187-012,187,"— Jak., Kanzlist beim eidg. Amt für geistiges Eigentum, Länggasse, Neufeldstrasse 39",ja,,,
+50,1899-berufe-439-026,439,"Schneider, A., Mattenh., Cäcilienstr. 31",ja,,,
+51,1899-einwohner-209-020,209,"— -Schneider, Anna, Frau, Modiste, Lorr., Quartierh. 13",ja,,,
+52,1899-einwohner-332-004,332,"Teubner, Th., Buchbinder (Kirchenfeld, Feldeckweg 1), Metzgergasse, 26",ja,,,"Zweitadresse (Kirchenfeld, Feldeckweg 1) nur in text"
+53,1899-einwohner-152-036,152,"— Joh., Droschkenhalter, Lorraine, Polygonweg 4.",ja,,,
+54,1899-einwohner-196-006,196,"— -Egger, Marie, Witwe des Arztes Aeusseres Bollwerk 17",ja,,,
+55,1899-einwohner-272-044,272,"— Elise, Wwe., Speziererin, Brunng. 28",ja,,,"Hörerzeichen gedruckt, phone_flag leer"
+56,1899-berufe-400-064,400,"Joho, G., Zeughausgasse 20",ja,,,"Rubrik ist Unterrubrik unter «Maschinenhandlungen.»; Hörerzeichen gedruckt, phone_flag leer"
+57,1899-einwohner-215-028,215,"— E., Architekt, Altenbergstrasse 100",ja,,,"Feld heading (Einwohnerteil) enthält «Heilsarmeelokal, Gerechtigkeitsgasse 64», nicht beurteilt"
+58,1899-einwohner-298-004,298,"— J. U., Schneider, Lgg., Mittelstr. 16",ja,,,Quartier Lgg. nicht im Strassenfeld
+59,1899-einwohner-314-025,314,"— -Wenger, Wwe., Aarbergerg. 51",ja,,,
+60,1899-einwohner-353-041,353,"— -König, Ida, Feinwäscherin, Längg. Fellenbergstrasse 13",nein,"beruf: gelesen Feinwäscherin, Druck Feinwascherin",,
+61,1899-berufe-420-105,420,"Mühlethaler, L., Längg., Seidenweg 14",ja,,,
+62,1899-einwohner-321-043,321,"— & Cie., Buchdruckerei, Länggasse, Hallerstr. 7/9; Ablagen: Buchhandlung Schmid & Francke, Aeusseres Bollw. 5, und Hutm. Stauffer, Kramgasse 81",ja,,,Ablagen nur in text; «& Cie.» nur in text
+63,1899-berufe-386-009,386,"Lutz, Max, Längg., Hallerstr. 12",ja,,,"Rubrik im Druck «Hafner und Fumisten.» auf Vorseite (Bild 385), Schlusspunkt fehlt im Feld"
+64,1899-einwohner-218-058,218,"Hilty, Karl, Dr. jur., Professor, Postg. 68",nein,"titel: gelesen «Dr. jur., Professor», Druck «Dr. jur.» – Professor steht doppelt in titel und beruf",,
+65,1899-einwohner-163-069,163,"Blau, Alb., Privatier, Kramgasse 30",ja,,,
+66,1899-einwohner-289-026,289,"— Sam., Postangest., Lorrainestr. 51",ja,,,
+67,1899-berufe-408-056,408,"Rufli, J. (Luxuspapiere en gros u. illustr. Postkarten-Verlag), Lgg., Finkenrain 3",ja,,,"Hörerzeichen gedruckt, phone_flag leer"
+68,1899-berufe-410-044,410,"Lenz, E., Frl., Lehrerin, Aarbergerg. 35",ja,,,
+69,1899-einwohner-348-050,348,"— -Engel, Emma, Frau, Privatière, Kramg. 69",nein,"beruf: gelesen Privatière, Druck Privatiére",,
+70,1899-einwohner-193-054,193,"— Joh. Alfred, Bahnangest., Längg., Mittelstrasse 19",ja,,,
+71,1899-berufe-439-062,439,"Berger-Ellenberg, A., Wwe., Aarbergergasse 50, III",ja,,,Stockwerk III nur in text
+72,1899-einwohner-255-046,255,"Lips, E., Frl., Sprachlehrerin, Kramg. 8",ja,,,
+73,1899-einwohner-348-023,348,"— S., Frau, Wollen- u. Schürzenhandlg., Neuengasse 1",ja,,,"Leerzeichen «Wollen- u.», Druck «Wollen-u.»"
+74,1899-einwohner-148-043,148,"— Fr., Gipser und Maler, Lorr., Jurastrasse 55",ja,,,Quartier Lorr. nicht im Strassenfeld
+75,1899-einwohner-262-048,262,"— Th., Adjunkt d. Kantonsgeometers, Länggasse, Vereinsweg 12",ja,,,
+76,1899-berufe-428-010,428,"Nägeli, Louis, Gerechtigkeitsgasse 49",ja,,,Beruf aus Rubrik übernommen
+77,1899-einwohner-177-005,177,"— Ls., Schriftsetzer, Lorr., Quartierg. 23",ja,,,
+78,1899-einwohner-160-037,160,"— Joh. E., Schreiner, Obere Villette, Niesenweg 10",ja,,,
+79,1899-berufe-412-030,412,"Jeangros, X. (Mandoline), Lorr., Schmiedeweg 7",nein,"strasse: gelesen Schmiedeweg, Druck Schmiedweg (Schmied-/weg getrennt)",,
+80,1899-einwohner-210-015,210,"— -Bürki, V., Witwe des Oberrichters, Mattenhof, Belpstrasse 35",ja,,,
