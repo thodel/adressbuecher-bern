@@ -4525,6 +4525,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1899-einwohner-270-012,geprüft,Albert von Morlot,1846–1931,027792,Q78067051,1068610972,fonctionnaire|Beamter|ingénieur civil|Bauingenieur,hls,"bestätigt: Ingenieur, dann eidgenössischer Oberbauinspektor, Junkerngasse 32"
 1899-einwohner-270-029,geprüft,Christian Moser,1861–1935,031895,Q33012657,116937211,professeur d'université|Hochschullehrer|mathématicien ou mathématicienne|Mathema,hls,"bestätigt: Mathematiker im Industriedepartement, Direktor des Versicherungsamtes; Privatdozent und Mathematiker im Industriedepartement"
 1899-einwohner-270-034,möglich,Franz Moser-Schär,1872–1935,004190,Q1448317,141060379,Politiker,wikidata,
+1899-einwohner-271-047,möglich,Kaspar Heinrich Muggli,1866–1906,027052,Q110551631,1068611022,Politik,hls,
 1899-einwohner-272-042,geprüft,Eduard Müller,1848–1919,004619,Q115616,136655750,Journalist|journaliste|juriste|Jurist|personnalité politique|Politiker|avocat ou,hls,"bestätigt: Fürsprech, Nationalrat, Stadtpräsident, dann Bundesrat; Falkenplatz 14; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1899-einwohner-272-056,geprüft,Franz Müller,1845–1934,017346,Q98920622,1068611057,,hls,bestätigt: Leiter der Abteilung Landwirtschaft im eidg. Departement
 1899-einwohner-273-005,geprüft,Gustav Müller,1860–1921,004620,Q1556222,1052428959,personnalité politique|Politiker,hls,"bestätigt: Notar, Adjunkt Eisenbahndepartement, Gemeinderat und Finanzdirektor"
@@ -4713,6 +4714,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1900-berufe-401-021,geprüft,Paul Simons,1854–1903,031657,Q136639246,1070943231,ingénieur ou ingénieure|Ingenieur,hls,"bestätigt: Ingenieur und Bauunternehmer, Rabbental und Spitalgasse 30"
 1900-berufe-401-045,geprüft,Christian Rüfenacht,1836–1902,048780,Q78070400,108116140X,,hls,"bestätigt: Manufakturwaren, Warenhaus an der Spitalgasse; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1900-berufe-402-025,geprüft,Christian Rüfenacht,1836–1902,048780,Q78070400,108116140X,,hls,"bestätigt: Manufakturwaren, Warenhaus an der Spitalgasse; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1900-berufe-404-004,möglich,Eusebius Vogt,1849–1917,032134,Q78077210,1070953040,Politik|Wirtschaft und Beruf|Ingenieur,hls,
 1900-berufe-404-053,geprüft,Johann Hirter,1855–1926,004531,Q1641554,1052288634,personnalité politique|Politiker,hls,"bestätigt: Ehefrauen Böhlen und Weber, Spedition und Kohlenhandlung Gurtengasse 3; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1900-berufe-406-061,möglich,Catharina Sturzenegger,1854–1929,019337,Q1050807,104044578,Bildung und Wissenschaft|Künste und Literaturen|Politik|Soziale Bewegungen|Wirts,hls,
 1900-berufe-407-022,möglich,Catharina Sturzenegger,1854–1929,019337,Q1050807,104044578,Bildung und Wissenschaft|Künste und Literaturen|Politik|Soziale Bewegungen|Wirts,hls,
@@ -4724,7 +4726,6 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1900-berufe-418-026,möglich,Michael Hofer,1851–1922,032765,Q1927851,1052912761,personnalité politique,wikidata,
 1900-berufe-420-003,geprüft,Otto Haberer,1866–1941,022428,Q3357808,116349417,artiste peintre|Maler,hls,"bestätigt: Kunst- und Dekorationsmaler, 1894–1902 in Bern"
 1900-berufe-422-070,wahrscheinlich,Franz Homberg,1851–1922,,Q132230216,1151049182,orfèvre graveur ou graveuse,wikidata,
-1900-berufe-426-010,möglich,Johannes Moser,1839–1900,003667,Q58159460,1051653320,Politiker,wikidata,
 1900-berufe-426-053,geprüft,Hermann von Bonstetten,1866–1932,031311,Q136639241,107058472X,ingénieur civil|Bauingenieur,hls,"bestätigt: Ehefrau von Wattenwyl, Ingenieur"
 1900-berufe-426-061,geprüft,Franz Joseph Epper,1855–1924,031332,Q55842757,135910366,ingénieur hydraulicien ou ingénieure hydraulicienne|Wasserbauingenieur,hls,"bestätigt: Ingenieur, Chef des hydrometrischen Bureaus, Bühlstrasse 31"
 1900-berufe-426-073,möglich,Hans Herzog,1846–1913,045964,Q112918939,107060013X,Politik|Wirtschaft und Beruf|Bauingenieur,hls,
