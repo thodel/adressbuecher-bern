@@ -15,6 +15,7 @@ from __future__ import annotations
 import csv
 import re
 from collections import Counter
+from difflib import SequenceMatcher
 from pathlib import Path
 
 import antiqua
@@ -319,6 +320,49 @@ def fix_institutions(rows: list[dict]) -> list[dict]:
     return out
 
 
+SUBHEADING = re.compile(r"^\s*(?:[a-z]|[IVX]+|\d+)[).]\s+")
+PAREN = re.compile(r"\s*\(.*$")
+
+
+def parent_headings(path: Path = ROOT / "data" / "review" / "oberrubriken.csv") -> dict[str, tuple[str, str, str]]:
+    """Am Bild gelesene Oberrubriken (adressbuecher-bern#4): je erster Zeile eines Laufs von Unterrubriken die gedruckte
+    Oberrubrik, die Unterrubrik der Daten und die gedruckte. Ein Abschnittstitel («XI. Gasthöfe und Wirtschaften.»)
+    gilt ohne seine Nummer."""
+    if not path.exists():
+        return {}
+    return {r["entry_id"]: (re.sub(r"^[IVX]+\.\s+", "", r["parent"]), r["subheading"], r["printed_subheading"])
+            for r in csv.DictReader(path.open(encoding="utf-8"))}
+
+
+def same_heading(a: str, b: str) -> bool:
+    """«Privatelehrer u. -Lehrerinnen.» ist «Privatlehrer und -Lehrerinnen.» (Verlesung, «u.» für «und»)."""
+    norm = lambda s: re.sub(r"\W", "", re.sub(r"\bu\.", "und", re.sub(r"^[IVX]+\.\s+", "", s))).lower()
+    return SequenceMatcher(None, norm(a), norm(b)).ratio() >= 0.9
+
+
+def fix_parent_headings(rows: list[dict], parents: dict[str, tuple[str, str, str]] | None = None) -> list[dict]:
+    """Berufsregister: die Lesung kennt bei «a) Holz u. Wedelen.» nur die Unterrubrik, die Oberrubrik («Brennmaterialien.»)
+    hat keine eigenen Einträge und fehlt. Ab der ersten Zeile eines Laufs (Tabelle `parent_headings`) erhalten alle Zeilen
+    mit Unterrubrik die Oberrubrik vorangestellt, bis eine Rubrik ohne Buchstaben kommt; die Unterrubrik des Laufbeginns
+    wird dabei nach dem Druck berichtigt («Noweautés» → «Nouveautés»). qa_flags «oberrubrik»."""
+    parents = parent_headings() if parents is None else parents
+    out, cur = [], None
+    for r in rows:
+        h = r["heading"]
+        if r["entry_id"] in parents:
+            cur = parents[r["entry_id"]]
+        if r["section"] == "berufe" and cur and SUBHEADING.match(h):
+            parent, data_sub, printed = cur
+            sub = h
+            if h == data_sub and PAREN.sub("", h) != printed:     # Verlesung der Unterrubrik, Zusatz «(Siehe …)» bleibt
+                sub = printed + (PAREN.search(h).group(0) if PAREN.search(h) and "(" not in printed else "")
+            r = {**r, "heading": f"{parent} {sub}", "qa_flags": ";".join(f for f in (r["qa_flags"], "oberrubrik") if f)}
+        elif r["section"] == "berufe" and h.strip() and not (cur and same_heading(h, cur[0])):
+            cur = None        # Rubrik ohne Buchstaben beendet den Lauf, ausser es ist die Oberrubrik selbst (Kolumnentitel)
+        out.append(r)
+    return out
+
+
 def fix_at_image(volume: str, rows: list[dict]) -> list[dict]:
     """Verlesungen nach STREET_AT_IMAGE und ENTRY_AT_IMAGE berichtigen, im Feld und im Text (qa_flags «korr_bild»)."""
     streets, out = STREET_AT_IMAGE.get(volume, {}), []
@@ -474,7 +518,7 @@ def convert(volume: str, voc: antiqua.Vocabulary | None = None) -> tuple[list[di
             "residual": "", "text": r["text"], "municipality": MUNICIPALITY, "qa_flags": ";".join(flags),
         })
         stats[sec] += 1
-    return fix_at_image(volume, fix_institutions(fix_words(fix_firm_tail(fix_office_groups(out))))), stats
+    return fix_at_image(volume, fix_parent_headings(fix_institutions(fix_words(fix_firm_tail(fix_office_groups(out)))))), stats
 
 
 def write(path: Path, rows: list[dict], fields: list[str]) -> None:

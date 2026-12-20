@@ -189,6 +189,12 @@ Schema wie [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau),
   Alphabetfolge der Familiennamen und setzt die vorige Rubrik ein; ebenso bei Inseraten mitten in einer Rubrik. 5 719 Einträge in den
   Berufsregistern 1881–1914, `qa_flags` «korr_rubrik» (das Feld steht auch bei den älteren Rubrikregeln). Beginnt die nächste Rubrik zufällig im Alphabet nach der vorigen,
   kann die Regel einzelne Einträge falsch zuordnen; der Fall ist nicht ausgezählt.
+- **Oberrubriken** (seit 20.12.2026, alle Bände, Issue #4): Bei «Brennmaterialien. a) Holz u. Wedelen.» hat die Lesung nur die
+  Unterrubrik behalten; die Oberrubrik hat keine eigenen Einträge und fehlte. An allen 372 Stellen, an denen ein Lauf von Unterrubriken
+  beginnt, ist die gedruckte Oberrubrik am Bild gelesen (`data/review/oberrubriken.csv`, alle sicher); `convert.fix_parent_headings`
+  stellt sie allen 21 668 Einträgen mit Unterrubrik voran, bis eine Rubrik ohne Buchstaben folgt (`qa_flags` «oberrubrik»).
+  Abschnittstitel («XI. Gasthöfe und Wirtschaften.») gelten ohne Nummer; verlesene Unterrubriken («Noweautés») stehen nach dem Druck.
+  Das Quartier vor der Strasse («Kirchenfeld, Thunstrasse 2») bleibt wie bisher nur in `text`; das Format hat kein Feld dafür.
 - **Supplemente:** «1893–1894, Supplement» und «1896–1897, Supplement» sind vollständige Einwohnerverzeichnisse ohne Berufsregister,
   abgeschlossen auf den 15. Juni 1894 und den 15. November 1896 (Titelblatt); Vernetzte Schweiz führt sie als 1894 und 1896.
 - **Stichprobe, von Hand am Seitenbild:** 1883–84 61 von 73 Einträgen voll korrekt (84 %), 1900 121 von

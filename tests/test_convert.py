@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from convert import SAME, carry_heading, clean_street, fix_at_image, fix_firm_tail, fix_institutions, fix_office_groups, fix_words, fix_rubrics, fix_tz, own_surname, section_of, split_run_in  # noqa: E402
+from convert import SAME, carry_heading, clean_street, fix_at_image, fix_firm_tail, fix_institutions, fix_parent_headings, fix_office_groups, fix_words, fix_rubrics, fix_tz, own_surname, section_of, split_run_in  # noqa: E402
 
 
 class Street(unittest.TestCase):
@@ -240,3 +240,35 @@ class Institution(unittest.TestCase):
                   self.row("Jufer", "Postbureau", "— Postbureau, Bümpliz"),        # Fortsetzung, nicht verbunden gedruckt
                   self.row("Müller", "Schule", "Müller-Schule, Anna, Lehrerin", "Anna")):
             self.assertEqual(fix_institutions([r]), [r])
+
+
+class Oberrubrik(unittest.TestCase):
+    """«a) Holz u. Wedelen.» steht unter «Brennmaterialien.», die Oberrubrik fehlt in der Lesung (adressbuecher-bern#4)."""
+
+    PARENTS = {"1899-berufe-369-006": ("Brennmaterialien.", "a) Holz u. Wedelen.", "a) Holz u. Wedelen."),
+               "1888-berufe-266-043": ("Confection.", "a) Von Modekleidern und Noweautés für Damen.",
+                                       "a) Von Modekleidern und Nouveautés für Damen.")}
+
+    def row(self, eid, heading):
+        return {"entry_id": eid, "section": "berufe", "heading": heading, "qa_flags": ""}
+
+    def heads(self, rows):
+        return [r["heading"] for r in fix_parent_headings(rows, self.PARENTS)]
+
+    def test_lauf_bis_zur_naechsten_rubrik(self):
+        rows = [self.row("1899-berufe-369-005", "Brenner."), self.row("1899-berufe-369-006", "a) Holz u. Wedelen."),
+                self.row("1899-berufe-369-007", "a) Holz u. Wedelen."), self.row("1899-berufe-369-020", "c) Torf."),
+                self.row("1899-berufe-369-021", "Briefmarkenhandlungen."), self.row("1899-berufe-369-022", "a) Fabrikation.")]
+        self.assertEqual(self.heads(rows), ["Brenner.", "Brennmaterialien. a) Holz u. Wedelen.",
+                                            "Brennmaterialien. a) Holz u. Wedelen.", "Brennmaterialien. c) Torf.",
+                                            "Briefmarkenhandlungen.", "a) Fabrikation."])
+
+    def test_unterrubrik_nach_druck(self):
+        rows = [self.row("1888-berufe-266-043", "a) Von Modekleidern und Noweautés für Damen."),
+                self.row("1888-berufe-266-044", "a) Von Modekleidern und Noweautés für Damen.")]
+        self.assertEqual(self.heads(rows), ["Confection. a) Von Modekleidern und Nouveautés für Damen."] * 2)
+
+    def test_kolumnentitel_unterbricht_nicht(self):
+        rows = [self.row("1888-berufe-266-043", "a) Von Modekleidern und Noweautés für Damen."),
+                self.row("1888-berufe-267-001", "Confection."), self.row("1888-berufe-267-002", "b) Von Männer-Garderobe.")]
+        self.assertEqual(self.heads(rows)[1:], ["Confection.", "Confection. b) Von Männer-Garderobe."])

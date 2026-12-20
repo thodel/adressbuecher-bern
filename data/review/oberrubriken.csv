@@ -1,0 +1,373 @@
+volume,entry_id,parent,subheading,printed_subheading,bemerkung
+1864,1864-berufe-208-039,Trödler.,a) Eisentrödler.,a) Eisentrödler.,Daten-Vorgänger ist Nachbarrubrik
+1865,1865-berufe-213-039,Trödler.,a) Eisentrödler.,a) Eisentrödler.,parent differs from the data's heading «Torfverkäufer.»
+1866,1866-berufe-233-043,Trödler.,a) Eisentrödler.,a) Eisentrödler.,
+1867,1867-berufe-250-045,Trödler.,a) Eisentrödler.,a) Eisentrödler.,Daten-Vorgänger ist Nachbarrubrik
+1868,1868-berufe-268-015,Trödler.,a) Eisentrödler.,a) Eisentrödler.,parent differs from the data's heading «Torfverkäufer.»
+1870,1870-berufe-290-024,Trödler.,a) Eisentrödler.,a) Eisentrödler.,
+1871,1871-berufe-296-009,Trödler.,a) Eisentrödler.,a) Eisentrödler.,Daten-Vorgänger ist Nachbarrubrik
+1873,1873-berufe-302-038,Trödler.,a) Eisentrödler.,a) Eisentrödler.,parent differs from the data's heading «Torfverkäufer.»
+1875,1875-berufe-336-034,Trödler.,a) Eisentrödler.,a) Eisentrödler.,
+1877,1877-berufe-347-018,Trödler.,a) Eisentrödler.,a) Eisentrödler.,Daten-Vorgänger ist Nachbarrubrik
+1879,1879-berufe-278-003,Agenturen.,a) Für Handel und Industrie.,a) Für Handel und Industrie.,parent differs from the data's heading «Afficheuse.»
+1879,1879-berufe-286-012,Brennmaterialien:,a) Holz.,a) Holz.,
+1879,1879-berufe-292-011,Confektion und Lager.,b) Von Männer-Garderobe (Marchands-tailleurs),b) Von Männer-Garderobe (Marchands-tailleurs),Lauf beginnt schon mit a) Von Modekleidern und Nouveautés für Damen. direkt unter der Hauptrubrik
+1879,1879-berufe-315-004,Maschinenhandlungen.,b) Für Näh = u. Strick-apparate.,b) Für Näh- u. Strick-apparate.,main heading and a) at foot of previous page (p. 304); b) at top of p. 305; parent differs from the data's heading «Maschinenhandlungen. a) Für Industrie und Landwirthschaft.»; data's sub-heading reads «b) Für Näh = u. Strick-apparate.»
+1879,1879-berufe-325-009,Privatlehrer und Lehrerinnen:,a) Arbeitslehrerinnen.,a) Arbeitslehrerinnen.,
+1879,1879-berufe-331-060,Schneiderinnen:,a) Damenschneiderinnen.,a) Damenschneiderinnen.,Hauptrubrik mit Doppelpunkt statt Punkt gedruckt
+1879,1879-berufe-340-020,Sensale.,a. Liegenschaftssensale.,a. Liegenschaftssensale.,parent differs from the data's heading «Seiler u. Seilerwaaren.»
+1879,1879-berufe-346-021,Trödler:,a) Eisen- und Möbeltrödler.,a) Eisen- und Möbeltrödler.,
+1879,1879-berufe-349-001,Waschanstalten.,a) Chemischwaschen.,a) Chemischwaschen.,
+1881,1881-berufe-194-003,Agenturen.,"a) für Handel-, Industrie- u. Weine.","a) für Handel-, Industrie- u. Weine.",parent differs from the data's heading «Afficheuse.»
+1881,1881-berufe-200-002,Brennmaterialien:,a) Holz.,a) Holz.,
+1881,1881-berufe-203-066,Confection:,b) Von Männer-Garderobe (Marchandtailleurs).,b) Von Männer-Garderobe (Marchand-tailleurs).,Hauptrubrik mit Doppelpunkt gedruckt; Lauf beginnt mit a) Von Modekleidern und Nouveautés für Damen.
+1881,1881-berufe-219-035,Maschinenhandlungen.,a) Für Industrie und Landwirthschaft.,a) Für Industrie und Landwirthschaft.,parent differs from the data's heading «Marmor- u. Grabsteinwerkstätten.»
+1881,1881-berufe-226-019,Privatlehrer und Lehrerinnen.,a) Arbeitslehrerin.,a) Arbeitslehrerin.,
+1881,1881-berufe-230-059,Schneiderinnen.,a) Damenschneiderinnen.,a) Damenschneiderinnen.,
+1881,1881-berufe-236-052,Sensale.,a) Liegenschaftssensale.,a) Liegenschaftssensale.,parent differs from the data's heading «Seiler und Seilerwaren.»
+1881,1881-berufe-241-010,Trödler.,a) Eisen- und Möbeltrödler.,a) Eisen- und Möbeltrödler.,
+1881,1881-berufe-243-001,Waschanstalten.,a) Chemischwaschen.,a) Chemischwaschen.,
+1881,1881-berufe-247-022,X. Wirthschaften.,a. Gasthäuser.,a. Gasthäuser.,"parent is a section title (chapter X), not a rubric of the occupation register; parent differs from the data's heading «Zuschneider.»"
+1883,1883-berufe-193-004,Agenturen.,"a) für Handel-, Industrie- u. Weine.","a) für Handel-, Industrie- u. Weine.",
+1883,1883-berufe-198-040,Brennmaterialien:,a) Holz.,a) Holz.,Hauptrubrik mit Doppelpunkt (Leerzeichen davor) gedruckt
+1883,1883-berufe-202-003,Confection:,a) Von Modekleidern und Nowweautés für Damen.,a) Von Modekleidern und Nouveautés für Damen.,main heading printed with colon; parent differs from the data's heading «Comestibles- und Delicatessenhandlungen.»; data's sub-heading reads «a) Von Modekleidern und Nowweautés für Damen.»
+1883,1883-berufe-218-006,Maschinenhandlungen.,a) Für Industrie und Landwirthschaft.,a) Für Industrie und Landwirthschaft.,
+1883,1883-berufe-224-029,Privatlehrer und Lehrerinnen.,a) Arbeitslehrerin.,a) Arbeitslehrerin.,
+1883,1883-berufe-228-074,Schneiderinnen.,a) Damenschneiderinnen.,a) Damenschneiderinnen.,parent differs from the data's heading «Schneider.»
+1883,1883-berufe-230-028,Schneiderinnen.,b) Bäurisch-Schneiderinnen.,b) Bäurisch-Schneiderinnen.,"run starts at b): main heading and a) Damenschneiderinnen. printed on p. 228 (entry 1883-berufe-228-074), b) continues on p. 230"
+1883,1883-berufe-238-039,Trödler.,a) Eisen- und Möbeltrödler.,a) Eisen- und Möbeltrödler.,
+1883,1883-berufe-240-026,Waschanstalten.,a) Chemischwaschen.,a) Chemischwaschen.,parent differs from the data's heading «Wagner.»
+1883,1883-berufe-244-047,X. Wirthschaften.,a. Gasthäuser.,a. Gasthäuser.,"parent is a section title (X. Wirthschaften.), not an occupation rubric; follows Zuschneider. at end of Berufsregister"
+1883,1883-berufe-246-081,X. Wirthschaften.,d. Kellerwirthschaften.,d. Kellerwirthschaften.,"Parent ist Abschnittstitel (S. 244, über a. Gasthäuser.); Lauf a.–d. beginnt 1883-berufe-244-047, diese Zeile ist d. (fett, nicht kursiv)"
+1886,1886-berufe-203-003,Agenturen.,a) für Handel und Industrie.,a) für Handel und Industrie.,parent differs from the data's heading «Afficheuses.»
+1886,1886-berufe-208-005,Brennmaterialien.,a) Holz.,a) Holz.,
+1886,1886-berufe-212-016,Confection.,b) Von Männer-Garderobe (Marchands-Tailleurs.),b) Von Männer-Garderobe (Marchands-Tailleurs.),Hauptrubrik und a) Von Modekleidern und Nouveautés für Damen. am Fuss der rechten Spalte S. 211; b) oben auf S. 212
+1886,1886-berufe-212-051,Confection.,c) Von Knaben- und Kinder-Garderobe.,c) Von Knaben- und Kinder-Garderobe.,main heading and a) at foot of previous page; c) at top of next page
+1886,1886-berufe-228-034,Maschinenhandlungen.,b) Für Näh- und Strickapparate.,b) Für Näh- und Strickapparate.,run starts at b): main heading with a) Für Industrie und Landwirthschaft. on previous column (entry 1886-berufe-228-028)
+1886,1886-berufe-235-056,Privatlehrer und -Lehrerinnen.,a) Arbeitslehrerin.,a) Arbeitslehrerin.,
+1886,1886-berufe-240-047,Schneiderinnen.,a) Damenschneiderinnen.,a) Damenschneiderinnen.,parent differs from the data's heading «Schneider.»
+1886,1886-berufe-242-113,Schneiderinnen.,b) Bäurisch-Schneiderinnen.,b) Bäurisch-Schneiderinnen.,run starts at b): main heading and a) Damenschneiderinnen. on p. 240 (entry 1886-berufe-240-047)
+1886,1886-berufe-251-045,Trödler.,a) Eisen- und Möbeltrödler.,a) Eisen- und Möbeltrödler.,
+1886,1886-berufe-253-038,Waschanstalten.,a) Chemischwaschen.,a) Chemischwaschen.,parent differs from the data's heading «Wagner.»
+1886,1886-berufe-259-001,XI. Wirthschaften.,a. Gasthäuser.,a. Gasthäuser.,"parent is a section title (chapter heading), not an occupation rubric; data's heading_before (Zuschneider.) is the last rubric of the occupation register"
+1888,1888-berufe-255-004,Agenturen.,a) für Handel und Industrie.,a) für Handel und Industrie.,Daten-Vorgänger Afficheurs. ist die Nachbarrubrik; unter a) steht noch (Bier-Agenturen siehe sub Bierhandel.)
+1888,1888-berufe-260-072,Bildhauer.,a) In Holz:,a) In Holz:,parent differs from the data's heading «Bijouterie.»
+1888,1888-berufe-262-006,Brennmaterialien.,"b) Holz- u. Steinkohlen, Briquettes u. Coaks.","b) Holz- u. Steinkohlen, Briquettes u. Coaks.",run starts at b): main heading and a) Holz. on p. 261 (entry 1888-berufe-261-029)
+1888,1888-berufe-266-043,Confection.,a) Von Modekleidern und Noweautés für Damen.,a) Von Modekleidern und Nouveautés für Damen.,Daten-Vorgänger Comestibles- und Delicatessenhandlungen. ist falsch (Conditoreien. Verweis dazwischen)
+1888,1888-berufe-286-058,Maschinenhandlungen.,a) Für Industrie und Landwirthschaft.,a) Für Industrie und Landwirthschaft.,parent differs from the data's heading «Marmor- u. Grabsteinwerkstätten.»
+1888,1888-berufe-295-025,Privatlehrer und -Lehrerinnen.,a) Arbeitslehrerin.,a) Arbeitslehrerin.,
+1888,1888-berufe-303-075,Schneiderinnen.,b) Bäurisch-Schneiderinnen.,b) Bäurisch-Schneiderinnen.,Hauptrubrik mit a) Damenschneiderinnen. auf S. 300 (1888-berufe-300-101); b) auf S. 303
+1888,1888-berufe-313-034,Trödler.,a) Eisen- und Möbeltrödler.,a) Eisen- und Möbeltrödler.,parent differs from the data's heading «Todtenbouquets und -Kleider.»
+1888,1888-berufe-315-068,Waschanstalten.,a) Fein- und Lohnwaschen.,a) Fein- und Lohnwaschen.,
+1888,1888-berufe-322-001,XI. Wirthschaften.,a. Gasthäuser.,a. Gasthäuser.,"Parent ist Abschnittstitel; Untertitel fett, nicht kursiv; Daten-Vorgänger Zurichter. ist die letzte Rubrik des vorigen Abschnitts"
+1891,1891-berufe-295-005,Agenturen.,a) für Handel und Industrie.,a) für Handel und Industrie.,parent differs from the data's heading «Afficheurs.»
+1891,1891-berufe-301-018,Bildhauer.,a) In Holz:,a) In Holz:,
+1891,1891-berufe-302-006,Brennmaterialien.,a) Holz.,a) Holz.,Daten-Vorgänger ist Nachbarrubrik (Brenner. Verweis dazwischen)
+1891,1891-berufe-302-044,Brennmaterialien.,"b) Holz- u. Steinkohlen, Briquettes u. Coaks.","b) Holz- u. Steinkohlen, Briquettes u. Coaks.",same page; a) Holz. under Brennmaterialien. in left column
+1891,1891-berufe-307-056,Confection.,a) Von Modekleidern und Noweautés für Damen.,a) Von Modekleidern und Nouveautés für Damen.,
+1891,1891-berufe-330-018,Maschinenhandlungen.,a) Für Industrie und Landwirthschaft.,a) Für Industrie und Landwirthschaft.,Daten-Vorgänger Marmor- u. Grabsteinwerkstätten. ist falsch
+1891,1891-berufe-339-004,Privatlehrer und -Lehrerinnen.,a) Arbeitslehrerinnen.,a) Arbeitslehrerinnen.,parent differs from the data's heading «Privat-Irrenanstalt.»
+1891,1891-berufe-345-064,Schneiderinnen.,a) Damenschneiderinnen.,a) Damenschneiderinnen.,
+1891,1891-berufe-360-028,Trödler.,a) Eisen- und Möbeltrödler.,a) Eisen- und Möbeltrödler.,
+1891,1891-berufe-364-022,Waschanstalten.,b) Chemischwaschen.,b) Chemischwaschen.,parent and a) at the foot of the page two pages earlier (p. 350)
+1891,1891-berufe-369-001,XI. Gasthöfe und Wirthschaften.,a. Gasthöfe.,a. Gasthöfe.,"parent is a section title (new section after the Berufsregister), not an occupation rubric"
+1893,1893-berufe-304-005,Agenturen.,a) für Handel und Industrie.,a) für Handel und Industrie.,Daten-Vorgänger Afficheurs. ist Nachbarrubrik
+1893,1893-berufe-310-050,Bildhauer.,a) In Holz:,a) In Holz:,parent differs from the data's heading «Bijouterie.»
+1893,1893-berufe-311-039,Brennmaterialien.,a) Holz.,a) Holz.,
+1893,1893-berufe-317-008,Confection.,a) Von Modekleidern und Nowweautés für Damen.,a) Von Modekleidern und Nouveautés für Damen.,Daten-Vorgänger Conditoreien. ist ein Verweis direkt darüber
+1893,1893-berufe-317-075,Confection.,c) Von Knaben- und Kinder-Garderobe.,c) Von Knaben- und Kinder-Garderobe.,
+1893,1893-berufe-339-066,Maschinenhandlungen.,a) Für Industrie und Landwirtschaft.,a) Für Industrie und Landwirtschaft.,
+1893,1893-berufe-349-001,Privatlehrer und -Lehrerinnen.,a) Arbeitslehrerinnen.,a) Arbeitslehrerinnen.,Daten-Vorgänger Privat-Irrenanstalt. ist falsch
+1893,1893-berufe-351-015,Roheisverkauf.,a) en gros.,a) en gros.,parent differs from the data's heading «Reparaturwerkstätte.»
+1893,1893-berufe-355-022,Schneiderinnen.,a) Damenschneiderinnen. (Siehe auch Confection lit. a.),a) Damenschneiderinnen.,below the sub-heading: «(Siehe auch Confection lit. a.)»
+1893,1893-berufe-358-046,Schneiderinnen.,b) Bäurisch-Schneiderinnen.,b) Bäurisch-Schneiderinnen.,Hauptrubrik mit a) Damenschneiderinnen. auf S. 355 (1893-berufe-355-022); b) auf S. 358
+1893,1893-berufe-369-062,Trödler.,a) Eisen- und Möbiltrödler.,a) Eisen- und Möbeltrödler.,parent differs from the data's heading «Totenbouquets und -Kleider.»; data's sub-heading reads «a) Eisen- und Möbiltrödler.»
+1893,1893-berufe-372-022,Waschanstalten.,a) Fein- und Lohnwaschen.,a) Fein- und Lohnwaschen.,
+1893,1893-berufe-378-001,XI. Gasthöfe und Wirtschaften.,a. Gasthöfe.,a. Gasthöfe.,"Parent ist Abschnittstitel; Untertitel fett, nicht kursiv"
+1895,1895-berufe-318-006,Agenturen.,a) für Handel und Industrie.,a) für Handel und Industrie.,parent differs from the data's heading «Afficheurs.»
+1895,1895-berufe-324-019,Bildhauer.,a) In Holz:,a) In Holz:,
+1895,1895-berufe-325-003,Brennmaterialien.,a) Holz.,a) Holz.,Daten-Vorgänger ist Nachbarrubrik (Brenner. Verweis dazwischen)
+1895,1895-berufe-330-024,Confection.,a) Von Modekleidern und Nouveautés für Damen.,a) Von Modekleidern und Nouveautés für Damen.,parent differs from the data's heading «Comestibles- und Delikatessen-Handlungen.»
+1895,1895-berufe-351-009,Maschinenhandlungen.,a) Für Industrie und Landwirtschaft.,a) Für Industrie und Landwirtschaft.,
+1895,1895-berufe-360-008,Privatlehrer und -Lehrerinnen.,a) Arbeitslehrerinnen.,a) Arbeitslehrerinnen.,Daten-Vorgänger Privat-Irrenanstalt. ist falsch
+1895,1895-berufe-361-036,Privatlehrer und -Lehrerinnen.,i) Tanzlehrer.,i) Tanzlehrer.,parent and a) to f) on the previous page; parent differs from the data's heading «Privatlehrer u. -Lehrerinnen.»
+1895,1895-berufe-366-020,Schneiderinnen.,a) Damenschneiderinnen. (Siehe auch Confection lit. a.),a) Damenschneiderinnen.,below the sub-heading: «(Siehe auch Confection lit. a.)»
+1895,1895-berufe-369-015,Schneiderinnen.,b) Bäurisch-Schneiderinnen.,b) Bäurisch-Schneiderinnen.,Hauptrubrik mit a) Damenschneiderinnen. auf S. 366 (1895-berufe-366-020); b) auf S. 369
+1895,1895-berufe-380-006,Trödler.,a) Eisen- und Möb eltrödler.,a) Eisen- und Möbeltrödler.,parent differs from the data's heading «Totenbouquets und -Kleider.»
+1895,1895-berufe-382-030,Waschanstalten.,a) Fein- und Lohnwaschen.,a) Fein- und Lohnwaschen.,
+1895,1895-berufe-383-050,Waschanstalten.,b) Chemischwaschen.,b) Chemischwaschen.,Hauptrubrik mit a) Fein- und Lohnwaschen. auf S. 382 (1895-berufe-382-030); b) auf S. 383
+1895,1895-berufe-388-001,XI. Gasthöfe und Wirtschaften.,a. Gasthöfe.,a. Gasthöfe.,parent is a section title; data heading Zurichter. is the last heading before the section; parent differs from the data's heading «Zurichter.»
+1897,1897-berufe-353-008,Agenturen.,a) für Handel und Industrie.,a) für Handel und Industrie.,below the sub-heading: «(Bier-Agenturen siehe sub Bierhandel.)»
+1897,1897-berufe-354-033,Agenturen.,d. Depeschenagenturen.,d. Depeschenagenturen.,Hauptrubrik mit a) für Handel und Industrie. auf S. 353 (1897-berufe-353-008); b. für Auswanderung. und c. für Versicherung. (nur Verweise) direkt vor d.; Kolumnentitel Agenturen.
+1897,1897-berufe-360-002,Bildhauer.,a) In Holz:,a) In Holz:,parent differs from the data's heading «Bierpressionen.»
+1897,1897-berufe-360-042,Brennmaterialien.,a) Holz.,a) Holz.,
+1897,1897-berufe-366-026,Confection.,a) Von Modekleidern und Nouveautés für Damen.,a) Von Modekleidern und Nouveautés für Damen.,Daten-Vorgänger Comestibles-… ist falsch (Conditoreien. Verweis dazwischen)
+1897,1897-berufe-366-044,Confection.,b) Von Männer-Garderobe. (Siehe auch Marchands-Tailleurs).,b) Von Männer-Garderobe.,the data's sub-heading includes the «(Siehe auch Marchands-Tailleurs).» line
+1897,1897-berufe-389-032,Maschinenhandlungen.,a) Für Industrie und Landwirtschaft.,a) Für Industrie und Landwirtschaft.,
+1897,1897-berufe-399-025,Privatlehrer und -Lehrerinnen.,a) Arbeitslehrerinnen.,a) Arbeitslehrerinnen.,Hauptrubrik oben in der rechten Spalte; Daten-Vorgänger Privat-Irrenanstalt. ist falsch
+1897,1897-berufe-401-057,Roheisverkauf.,a) en gros.,a) en gros.,parent differs from the data's heading «Reliefkartenfabrikant.»
+1897,1897-berufe-410-001,Schneiderinnen.,b) Bäurisch-Schneiderinnen und Confection.,b) Bäurisch-Schneiderinnen und Confection.,run starts at b) at top of p. 410: main heading and a) Damenschneiderinnen. on p. 406 (entry 1897-berufe-406-066)
+1897,1897-berufe-421-003,Tapezierer.,b. Tapezierer.,b. Tapezierer.,Hauptrubrik mit a. Ameublements. auf S. 420 (1897-berufe-420-050); b. oben auf S. 421
+1897,1897-berufe-422-009,Trödler.,a) Eisen- und Möbeltrödler.,a) Eisen- und Möbeltrödler.,parent differs from the data's heading «Trocknereinlagen f. Waschanstalten.»
+1897,1897-berufe-424-031,Waschanstalten.,a) Fein- und Lohnwaschen.,a) Fein- und Lohnwaschen.,
+1897,1897-berufe-425-028,Waschanstalten.,b) Chemischwaschen.,b) Chemischwaschen.,Hauptrubrik mit a) Fein- und Lohnwaschen. auf S. 424 (1897-berufe-424-031); b) auf S. 425
+1897,1897-berufe-431-001,XI. Gasthöfe und Wirtschaften.,a. Gasthöfe.,a. Gasthöfe.,parent is a section title; a line under it reads «Auswärtige Gasthöfe und Wirtschaften siehe sub d.»; parent differs from the data's heading «Zurichter.»
+1899,1899-berufe-360-009,Agenturen.,a) für Handel und Industrie.,a) für Handel und Industrie.,below the sub-heading: «(Bier-Agenturen siehe sub Bierhandel.)»
+1899,1899-berufe-368-009,Bildhauer.,a) In Holz:,a) In Holz:,Daten-Vorgänger Bierpressionen. ist falsch (Bijouterie. Verweis dazwischen)
+1899,1899-berufe-369-006,Brennmaterialien.,a) Holz u. Wedelen.,a) Holz u. Wedelen.,parent differs from the data's heading «Braurei- u. Brennereieinrichtungen.»
+1899,1899-berufe-374-051,Confection.,a) Von Modekleidern und Nouveautés für Damen.,a) Von Modekleidern und Nouveautés für Damen.,
+1899,1899-berufe-400-062,Maschinenhandlungen.,a) Für Industrie und Landwirtschaft.,a) Für Industrie und Landwirtschaft.,Daten-Vorgänger Marmor- u. Grabsteinwerkstätten. ist falsch
+1899,1899-berufe-411-030,Privatlehrer und -Lehrerinnen.,a) Arbeitslehrerinnen.,a) Arbeitslehrerinnen.,parent differs from the data's heading «Privatköchin.»
+1899,1899-berufe-422-030,Schneiderinnen.,b) Bäurisch-Schneiderinnen und Confection.,b) Bäurisch-Schneiderinnen und Confection.,run starts at b): main heading and a) Damenschneiderinnen. on p. 419 (entry 1899-berufe-419-009)
+1899,1899-berufe-432-059,Trödler.,a) Eisen- und Möbeltrödler.,a) Eisen- und Möbeltrödler.,Daten-Vorgänger Tröcknereianlagen für Wäsche. ist Nachbarrubrik
+1899,1899-berufe-436-082,Waschanstalten.,b) Chemischwaschen.,b) Chemischwaschen.,parent and a) at the foot of the previous page; parent differs from the data's heading «Waschanstalten. a) Fein- und Lohnwaschen.»
+1899,1899-berufe-443-001,XI. Gasthöfe und Wirtschaften.,a. Gasthöfe.,a. Gasthöfe.,parent is a section title (new section after the Berufsregister); line below it «Auswärtige Gasthöfe und Wirtschaften siehe sub d.» left out
+1900,1900-berufe-394-009,Agenturen.,a) für Handel und Industrie.,a) für Handel und Industrie.,Daten-Vorgänger Afficheurs. ist Nachbarrubrik
+1900,1900-berufe-396-001,Agenturen.,d) Depeschenagenturen.,d) Depeschenagenturen.,parent and a) two pages earlier (p. 381)
+1900,1900-berufe-403-020,Bildhauer.,a) In Holz:,a) In Holz:,
+1900,1900-berufe-404-022,Brennmaterialien.,a) Holz u. Wedelen.,a) Holz u. Wedelen.,Daten-Vorgänger ist Nachbarrubrik (Brenner. Verweis dazwischen)
+1900,1900-berufe-404-045,Brennmaterialien.,"b) Holz-, Stein- u. Würfelkohlen, Briquettes, Anthracit u. Coaks.","b) Holz-, Stein- u. Würfelkohlen, Briquettes, Anthracit u. Coaks.","a) Holz u. Wedelen. at the foot of the left column, same page"
+1900,1900-berufe-405-010,Brennmaterialien.,c) Torf.,c) Torf.,run starts at c): main heading and a) Holz u. Wedelen. on p. 404 (entry 1900-berufe-404-022); below c): «(§ Ablagen für Aufträge.)»
+1900,1900-berufe-410-039,Confection.,a) Von Modekleidern und Nouveautés für Damen.,a) Von Modekleidern und Nouveautés für Damen.,Daten-Vorgänger Comestibles-… ist falsch (Conditoreien. Verweis dazwischen)
+1900,1900-berufe-411-007,Confection.,c) Von Knaben- und Kinder-Garderobe.,c) Von Knaben- und Kinder-Garderobe.,"parent, a) and b) on the previous page"
+1900,1900-berufe-412-003,Confection.,f) Von Feuerwehr-Requisiten.,f) Von Feuerwehr-Requisiten.,run starts at f): main heading and a) Von Modekleidern und Nouveautés für Damen. on p. 410 (entry 1900-berufe-410-039); the data's «Confiseriegeschäfte.» is only the running head of p. 412
+1900,1900-berufe-440-049,Maschinenhandlungen.,a) Für Industrie und Landwirtschaft.,a) Für Industrie und Landwirtschaft.,Daten-Vorgänger Marmor- u. Grabsteinwerkstätten. ist falsch
+1900,1900-berufe-452-026,Privatlehrer und -Lehrerinnen.,a) Arbeitslehrerinnen.,a) Arbeitslehrerinnen.,parent differs from the data's heading «Privatköchinnen.»
+1900,1900-berufe-454-011,Privatlehrer und -Lehrerinnen.,h) Schreiblehrer.,h) Schreiblehrer.,run starts at h): main heading and a) Arbeitslehrerinnen. on p. 452 (entry 1900-berufe-452-026)
+1900,1900-berufe-461-007,Schneiderinnen.,a) Damenschneiderinnen.,a) Damenschneiderinnen.,Daten-Vorgänger Schneider-Fournituren. ist Nachbarrubrik
+1900,1900-berufe-464-065,Schneiderinnen.,b) Bäurisch-Schneiderinnen und Confection.,b) Bäurisch-Schneiderinnen und Confection.,parent and a) three pages earlier (p. 448)
+1900,1900-berufe-465-016,Schneiderinnen.,d) Militär-Schneiderinnen.,d) Militär-Schneiderinnen.,run starts at d): main heading and a) Damenschneiderinnen. on p. 461 (entry 1900-berufe-461-007)
+1900,1900-berufe-476-034,Trödler.,a) Eisen- und Möbeltrödler.,a) Eisen- und Möbeltrödler.,Daten-Vorgänger ist Nachbarrubrik
+1900,1900-berufe-479-053,Waschanstalten.,a) Fein- und Lohnwaschen.,a) Fein- und Lohnwaschen.,parent differs from the data's heading «Warenabzahlungsgeschäfte.»
+1900,1900-berufe-480-069,Waschanstalten.,b) Chemischwaschen.,b) Chemischwaschen.,run starts at b): main heading and a) Fein- und Lohnwaschen. on p. 479 (entry 1900-berufe-479-053)
+1900,1900-berufe-487-003,XI. Gasthöfe und Wirtschaften.,a) Gasthöfe.,a) Gasthöfe.,"Parent ist Abschnittstitel; Untertitel fett, nicht kursiv"
+1901,1901-berufe-422-003,Agenturen.,a) für Handel und Industrie.,a) für Handel und Industrie.,parent differs from the data's heading «Affichage.»
+1901,1901-berufe-432-013,Bildhauer.,a) In Holz:,a) In Holz:,
+1901,1901-berufe-433-018,Brennmaterialien.,a) Holz u. Wedelen.,a) Holz u. Wedelen.,"Daten-Vorgänger Bouillontäfelifabrikation. ist falsch (Brauerei-…, Brenner. dazwischen)"
+1901,1901-berufe-433-039,Brennmaterialien.,"b) Holz-, Stein- u. Würfelkohlen, Briquettes, Anthracit u. Coaks.","b) Holz-, Stein- u. Würfelkohlen, Briquettes, Anthracit u. Coaks.","a) Holz u. Wedelen. in the left column, same page"
+1901,1901-berufe-439-072,Confection.,a) Von Modekleidern und Nowweautés für Damen.,a) Von Modekleidern und Nouveautés für Damen.,
+1901,1901-berufe-440-041,Confection.,c) Von Knaben- und Kinder-Garderobe.,c) Von Knaben- und Kinder-Garderobe.,Hauptrubrik mit a) Von Modekleidern und Nouveautés für Damen. auf S. 439 (1901-berufe-439-072); c) oben auf S. 440; Lauf beginnt schon bei a)
+1901,1901-berufe-472-009,Maschinenhandlungen.,b) Für Näh- und Strickarbeiten.,b) Für Näh- und Strickarbeiten.,parent and a) at the foot of the previous page; parent differs from the data's heading «Maschinenhandlungen. a) Für Industrie und Landwirtschaft.»
+1901,1901-berufe-485-025,Privatlehrer und -Lehrerinnen.,a) Arbeitslehrerinnen.,a) Arbeitslehrerinnen.,
+1901,1901-berufe-487-044,Privatlehrer und -Lehrerinnen.,k) Tanzlehrer.,k) Tanzlehrer.,"Lauf a)–m) beginnt S. 485 (1901-berufe-485-025, Hauptrubrik oben rechts); k) ist Fortsetzung, keine neue Hauptrubrik dazwischen"
+1901,1901-berufe-494-016,Schneiderinnen.,a) Damenschneiderinnen.,a) Damenschneiderinnen.,parent differs from the data's heading «Schneider-Fournituren.»
+1901,1901-berufe-497-040,Schneiderinnen.,b) Bäurisch-Schneiderinnen und Confection.,b) Bäurisch-Schneiderinnen und Confection.,run starts at b): main heading and a) Damenschneiderinnen. on p. 494 (entry 1901-berufe-494-016)
+1901,1901-berufe-509-007,Trödler.,a) Eisen- und Möbeltrödler.,a) Eisen- und Möbeltrödler.,Daten-Vorgänger ist Nachbarrubrik
+1901,1901-berufe-512-017,Waschanstalten.,a) Fein- und Lohnwaschen.,a) Fein- und Lohnwaschen.,parent differs from the data's heading «Warenabzahlungsgeschäfte.»
+1901,1901-berufe-513-032,Waschanstalten.,b) Chemischwaschen.,b) Chemischwaschen.,run starts at b): main heading and a) Fein- und Lohnwaschen. on p. 512 (entry 1901-berufe-512-017)
+1901,1901-berufe-520-001,XI. Gasthöfe und Wirtschaften.,a) Gasthöfe.,a) Gasthöfe.,"Parent ist Abschnittstitel; Untertitel fett, nicht kursiv"
+1902,1902-berufe-440-003,Agenturen.,a) für Handel und Industrie.,a) für Handel und Industrie.,parent differs from the data's heading «Affichage.»
+1902,1902-berufe-450-028,Bildhauer.,a) In Holz:,a) In Holz:,
+1902,1902-berufe-452-004,Brennmaterialien.,"b) Holz-, Stein- u. Würfelkohlen, Brikette, Anthracit u. Coaks.","b) Holz-, Stein- u. Würfelkohlen, Brikette, Anthracit u. Coaks.",Hauptrubrik mit a) Holz u. Wedelen. auf S. 451 (1902-berufe-451-031); b) oben auf S. 452; Lauf beginnt schon bei a)
+1902,1902-berufe-481-001,Konfektion.,a) Von Modekleidern und Nouveautés für Damen.,a) Von Modekleidern und Nouveautés für Damen.,parent differs from the data's heading «Kolonial- und Spezereiwarenhandlungen.»
+1902,1902-berufe-489-013,Maschinenhandlungen.,a) Für Industrie und Landwirtschaft.,a) Für Industrie und Landwirtschaft.,
+1902,1902-berufe-503-017,Privatlehrer und -Lehrerinnen.,a) Arbeitslehrerinnen.,a) Arbeitslehrerinnen.,Daten-Vorgänger Privatköchinnen. ist falsch (Privatkrankenwärter. Verweis dazwischen)
+1902,1902-berufe-505-040,Privatlehrer und -Lehrerinnen.,k) Tanzlehrer.,k) Tanzlehrer.,parent and a) two pages earlier (p. 457); parent differs from the data's heading «Privatlehrer u. -Lehrerinnen.»
+1902,1902-berufe-512-085,Schneiderinnen.,a) Damenschneiderinnen.,a) Damenschneiderinnen.,"below the sub-heading: «(Siehe auch Konfektion, litt. a.)»"
+1902,1902-berufe-528-001,Trödler.,a) Eisen- und Möbetrödler.,a) Eisen- und Möbeltrödler.,Daten-Vorgänger ist Nachbarrubrik
+1902,1902-berufe-531-019,Waschanstalten.,a) Fein- und Lohnwaschen.,a) Fein- und Lohnwaschen.,parent differs from the data's heading «Warenabzahlungsgeschäfte.»
+1902,1902-berufe-532-029,Waschanstalten.,b) Chemischwaschen.,b) Chemischwaschen.,run starts at b): main heading and a) Fein- und Lohnwaschen. on p. 531 (entry 1902-berufe-531-019)
+1902,1902-berufe-539-001,XI. Gasthöfe und Wirtschaften.,a) Gasthöfe.,a) Gasthöfe.,"Parent ist Abschnittstitel; Untertitel fett, nicht kursiv"
+1903,1903-berufe-430-009,Agenturen.,a) für Handel und Industrie.,a) für Handel und Industrie.,parent differs from the data's heading «Affichage.»
+1903,1903-berufe-440-021,Bildhauer.,a) In Holz:,a) In Holz:,
+1903,1903-berufe-441-027,Brennmaterialien.,a) Holz u. Wedelen.,a) Holz u. Wedelen.,Hauptrubrik oben in der rechten Spalte; Daten-Vorgänger ist Nachbarrubrik (Brenner. Verweis dazwischen)
+1903,1903-berufe-469-039,Konfektion.,a) Modekleider und Nouveautés für Damen.,a) Modekleider und Nouveautés für Damen.,parent differs from the data's heading «Kolonial- und Spezereiwarenhandlungen.»
+1903,1903-berufe-470-067,Konfektion.,e) Militär-Uniformierungs- und Ausrüstungseffekten.,e) Militär-Uniformierungs- und Ausrüstungseffekten.,run starts at e): main heading and a) Modekleider und Nouveautés für Damen. on p. 469 (entry 1903-berufe-469-039)
+1903,1903-berufe-477-017,Maschinenhandlungen.,a) Für Industrie und Landwirtschaft.,a) Für Industrie und Landwirtschaft.,Daten-Vorgänger Marmor- u. Grabsteinwerkstätten. ist falsch
+1903,1903-berufe-490-007,Privatlehrer und -Lehrerinnen.,a) Arbeitslehrerinnen.,a) Arbeitslehrerinnen.,parent differs from the data's heading «Privatköchinnen.»
+1903,1903-berufe-499-017,Schneiderinnen.,a) Damenschneiderinnen.,a) Damenschneiderinnen.,"below the sub-heading: «(Siehe auch Konfektion, lit. a.)»"
+1903,1903-berufe-502-051,Schneiderinnen.,d) Militär-Schneiderinnen.,d) Militär-Schneiderinnen.,"Lauf a)–d): Hauptrubrik mit a) Damenschneiderinnen. auf S. 499 (1903-berufe-499-017); b), c) und d) auf S. 502 ohne neue Hauptrubrik dazwischen"
+1903,1903-berufe-503-007,Schreibmaschinen.,a) Handlungen.,a) Handlungen.,parent differs from the data's heading «Schokoladenhandlungen.»
+1903,1903-berufe-514-044,Trödler.,a) Eisen- und Möbeltrödler.,a) Eisen- und Möbeltrödler.,
+1903,1903-berufe-518-008,Waschanstalten.,a) Fein- und Lohnwaschen.,a) Fein- und Lohnwaschen.,Daten-Vorgänger Warenhäuser. ist Nachbarrubrik
+1903,1903-berufe-529-001,XI. Gasthöfe und Wirtschaften.,a) Gasthöfe.,a) Gasthöfe.,parent is a section title; a line under it reads «Kaffee- und Küchliwirtschaften siehe pag. 415 hiervor.»; parent differs from the data's heading «Zurichter.»
+1904,1904-berufe-439-007,Agenturen.,d) Depeschenagenturen.,d) Depeschenagenturen.,run starts at d): main heading and a) für Handel und Industrie. on p. 436 (entry 1904-berufe-436-005); b) für Auswanderung. and c) für Versicherung. printed above d) with cross-references only
+1904,1904-berufe-439-020,Architekten.,a. Architekturbureaux.,a. Architekturbureaux.,"Hauptrubrik in der rechten Spalte; Daten-Vorgänger Antiquare und Antiquitätenhändler. ist falsch (Apotheker., Arbeitslehrerinnen. Verweise dazwischen)"
+1904,1904-berufe-447-011,Bildhauer.,a) In Holz:,a) In Holz:,parent differs from the data's heading «Bijouteriefabrik.»
+1904,1904-berufe-448-018,Brennmaterialien.,a) Holz u. Wedelen.,a) Holz u. Wedelen.,"main heading at top of right column, p. 448"
+1904,1904-berufe-449-018,Broderien.,a) Handlungen.,a) Handlungen.,Unter der Hauptrubrik steht (Siehe auch Warenhäuser.); Daten-Vorgänger Briefmarkenhandlungen. ist falsch (Brief- und Stempelmarkenverkäufer. dazwischen)
+1904,1904-berufe-469-009,Ingenieure.,a. Ingenieure mit tech. Bureau.,a. Ingenieure mit tech. Bureau.,parent differs from the data's heading «Imprägnierungsgeschäfte.»
+1904,1904-berufe-477-048,Konfektion.,a) Modekleider und Nouveautés für Damen.,a) Modekleider und Nouveautés für Damen.,
+1904,1904-berufe-478-076,Konfektion.,e) Militär-Uniformierungs- und Ausrüstungseffekten.,e) Militär-Uniformierungs- und Ausrüstungseffekten.,"Lauf a)–e): Hauptrubrik mit a) Modekleider und Nouveautés für Damen. auf S. 477 (1904-berufe-477-048); c), d), e) auf S. 478 ohne neue Hauptrubrik"
+1904,1904-berufe-485-053,Maschinenhandlungen.,a) Für Industrie und Landwirtschaft,a) Für Industrie und Landwirtschaft,sub-heading printed without final period; parent differs from the data's heading «Marmor- u. Grabsteinwerkstätten.»
+1904,1904-berufe-488-003,Metzger und Fleischbanken.,a. Grossmetzger.,a. Grossmetzger.,
+1904,1904-berufe-488-050,Metzger und Fleischbanken.,b. Schweinemetzger.,b. Schweinemetzger.,Hauptrubrik mit a. Grossmetzger. in der linken Spalte derselben Seite (1904-berufe-488-003); b. oben in der rechten Spalte
+1904,1904-berufe-500-007,Privatlehrer und -Lehrerinnen.,a) Arbeitslehrerinnen.,a) Arbeitslehrerinnen.,parent differs from the data's heading «Privatköchinnen.»
+1904,1904-berufe-509-089,Schneiderinnen.,a) Damenschneiderinnen.,a) Damenschneiderinnen.,"below the sub-heading: «(Siehe auch Konfektion, lit. a.)»"
+1904,1904-berufe-513-039,Schreibmaschinen.,a) Handlungen.,a) Handlungen.,Daten-Vorgänger Schokoladehandlungen. ist Nachbarrubrik
+1904,1904-berufe-525-002,Trödler.,a) Eisen- und Möbeltändler.,a) Eisen- und Möbeltrödler.,data reads «Möbeltändler»; print has «Möbeltrödler»; parent differs from the data's heading «Tröcknereianlagen für Wäsche.»
+1904,1904-berufe-528-046,Waschanstalten.,a) Fein- und Lohnwaschen.,a) Fein- und Lohnwaschen.,
+1904,1904-berufe-537-001,XI. Gasthöfe und Wirtschaften.,a) Gasthöfe.,a) Gasthöfe.,"Parent ist Abschnittstitel; Untertitel fett, nicht kursiv"
+1905,1905-berufe-438-002,Agenturen.,a) für Handel und Industrie.,a) für Handel und Industrie.,parent differs from the data's heading «Affichage.»
+1905,1905-berufe-440-047,Agenturen.,d) Depeschenagenturen.,d) Depeschenagenturen.,"run starts at d): main heading and a) für Handel und Industrie. on p. 438 (entry 1905-berufe-438-002); data's «Agenturen»/«Agenten» on p. 439 come from an advertisement (Kehrli & Oeler, «Agenten des Norddeutschen Lloyd …»), not a rubric"
+1905,1905-berufe-449-017,Bildhauer.,a) In Holz:,a) In Holz:,Daten-Vorgänger Bijouteriefabrik. ist Nachbarrubrik
+1905,1905-berufe-450-044,Brennmaterialien.,a) Holz u. Wedelen.,a) Holz u. Wedelen.,parent differs from the data's heading «Brauerie- u. Brennereieinrichtungen.»
+1905,1905-berufe-451-032,Broderien.,a) Handlungen.,a) Handlungen.,data's heading_before (Briefmarkenhandlungen.) is the neighbouring rubric; parenthetical «(Siehe auch Warenhäuser.)» under main heading left out
+1905,1905-berufe-471-044,Ingenieure.,a. Ingenieure mit tech. Bureau.,a. Ingenieure mit tech. Bureau.,Daten-Vorgänger Imprägnierungsgeschäfte. ist Nachbarrubrik
+1905,1905-berufe-480-022,Konfektion.,a) Modekleider und Nouveautés für Damen.,a) Modekleider und Nouveautés für Damen.,parent differs from the data's heading «Kolonial- und Spezereiwarenhandlungen.»
+1905,1905-berufe-480-043,Konfektion.,b) Männer-Garderobe.,b) Männer-Garderobe.,run starts at b): main heading and a) Modekleider und Nouveautés für Damen. on p. 480 (entry 1905-berufe-480-022); below b): «(Siehe auch Marchands-Tailleurs).»
+1905,1905-berufe-488-035,Maschinenhandlungen.,a) Für Industrie und Landwirtschaft,a) Für Industrie und Landwirtschaft,a) ohne Schlusspunkt gedruckt; Daten-Vorgänger Marmor- u. Grabsteinwerkstätten. ist falsch (Maschinenfabriken. Verweis dazwischen)
+1905,1905-berufe-488-045,Maschinenhandlungen.,b) Für Näh- und Strickarbeiten.,b) Für Näh- und Strickarbeiten.,"parent and a) at the foot of the left column, same page; parent differs from the data's heading «Maschinenstrickerei.»"
+1905,1905-berufe-490-071,Metzger und Fleischbanken.,a. Grossmetzger.,a. Grossmetzger.,
+1905,1905-berufe-500-001,Metzger und Fleischbanken.,c. Pferdemetzger.,c. Pferdemetzger.,"Lauf a.–d.: Hauptrubrik mit a. Grossmetzger. am Fuss von S. 490 (1905-berufe-490-071), danach Inseratseiten; b. auf S. 499, c. oben auf S. 500; Kolumnentitel kürzt «Metzger u. Fleischbanken.»"
+1905,1905-berufe-511-019,Privatlehrer und -Lehrerinnen.,a) Arbeitslehrerinnen.,a) Arbeitslehrerinnen.,parent differs from the data's heading «Privatköchinnen.»
+1905,1905-berufe-520-073,Schneiderinnen.,a) Damenschneiderinnen.,a) Damenschneiderinnen.,"below the sub-heading: «(Siehe auch Konfektion, lit. a.)»"
+1905,1905-berufe-524-025,Schreibmaschinen.,a) Handlungen.,a) Handlungen.,Daten-Vorgänger Schokoladehandlungen. ist Nachbarrubrik
+1905,1905-berufe-536-004,Trödler.,a) Eisen- und Möbiltrödler.,a) Eisen- und Möbeltrödler.,data reads «Möbiltrödler»; print has «Möbeltrödler»; parent differs from the data's heading «Tröcknereianlagen für Wäsche.»
+1905,1905-berufe-539-049,Waschanstalten.,a) Fein- und Lohnwaschen.,a) Fein- und Lohnwaschen.,
+1905,1905-berufe-548-001,XI. Gasthöfe und Wirtschaften.,a) Gasthöfe.,a) Gasthöfe.,"Parent ist Abschnittstitel; Untertitel fett, nicht kursiv"
+1906,1906-berufe-430-005,Agenturen.,a) für Handel und Industrie.,a) für Handel und Industrie.,parent differs from the data's heading «Affichage.»
+1906,1906-berufe-441-033,Bildhauer.,a) in Holz;,a) in Holz;,
+1906,1906-berufe-443-006,Brennmaterialien.,a) Holz u. Wedelen.,a) Holz u. Wedelen.,Daten-Vorgänger ist Nachbarrubrik (Brenner. Verweis dazwischen)
+1906,1906-berufe-443-041,Brennmaterialien.,c) Torf.,c) Torf.,"parent, a) and b) in the left column, same page; the «(§ Ablagen für Aufträge.)» line under c) left out; parent differs from the data's heading «Brief- u. Stempemarkenverkäufer.»"
+1906,1906-berufe-444-002,Broderien.,a) Handlungen.,a) Handlungen.,data's heading_before (Briefmarkenhandlungen.) is the neighbouring rubric; parenthetical «(Siehe auch Warenhäuser.)» under main heading left out
+1906,1906-berufe-465-056,Ingenieure.,a. Ingenieure mit tech. Bureau.,a. Ingenieure mit tech. Bureau.,Daten-Vorgänger Imprägnierungsgeschäfte. ist Nachbarrubrik
+1906,1906-berufe-483-012,Konfektion.,b) Männer-Garderobe.,b) Männer-Garderobe.,parent and a) on the previous printed page (p. 432); the «(Siehe auch Marchands-Tailleurs.)» line under b) left out
+1906,1906-berufe-491-045,Maschinenhandlungen.,a) Für Industrie und Landwirtschaft,a) Für Industrie und Landwirtschaft,no final period visible after the sub-heading in the print
+1906,1906-berufe-494-009,Metzger und Fleischbanken.,a. Grossmetzger.,a. Grossmetzger.,Daten-Vorgänger Metallwarengeschäft. ist Nachbarrubrik (Inserat dazwischen)
+1906,1906-berufe-507-038,Privatlehrer und -Lehrerinnen.,a) Arbeitslehrerinnen.,a) Arbeitslehrerinnen.,parent differs from the data's heading «Privatköchinnen.»
+1906,1906-berufe-517-018,Schneiderinnen.,a) Damenschneiderinnen.,a) Damenschneiderinnen.,"below the sub-heading: «(Siehe auch Konfektion, lit. a.)»; an advertisement (Wwe E. Stückelberger) stands between Schneider-Furnituren and Schneiderinnen"
+1906,1906-berufe-519-071,Schneiderinnen.,b) Bäurisch-Schneiderinnen und Konfektion.,b) Bäurisch-Schneiderinnen und Konfektion.,Hauptrubrik mit a) Damenschneiderinnen. auf S. 517 (1906-berufe-517-018); b) auf S. 519
+1906,1906-berufe-520-044,Schreibmaschinen.,a) Handlungen.,a) Handlungen.,advertisement (Kaiser & Co.) printed between sub-heading and first entry; parent differs from the data's heading «Schokoladehandlungen.»
+1906,1906-berufe-521-007,Schreibmaschinen.,b) Maschinenschreibbureaus.,b) Maschinenschreibbureaus.,"run starts at b): main heading and a) Handlungen. on p. 520 (entry 1906-berufe-520-044), followed by an advertisement; data's heading_before (Schreibmaterialien.) is wrong"
+1906,1906-berufe-532-035,Trödler.,a) Eisen- und Möbeltrödler.,a) Eisen- und Möbeltrödler.,Daten-Vorgänger ist Nachbarrubrik
+1906,1906-berufe-536-028,Waschanstalten.,a) Fein- und Lohnwaschen.,a) Fein- und Lohnwaschen.,parent differs from the data's heading «Warenhäuser.»
+1906,1906-berufe-537-036,Waschanstalten.,b) Chemischwaschen.,b) Chemischwaschen.,run starts at b): main heading and a) Fein- und Lohnwaschen. on p. 536 (entry 1906-berufe-536-028)
+1906,1906-berufe-545-001,XII. Gasthöfe und Wirtschaften.,a) Gasthöfe.,a) Gasthöfe.,"Parent ist Abschnittstitel (1906 als XII. nummeriert); Untertitel fett, nicht kursiv"
+1907,1907-berufe-432-033,Agenturen.,d) Depeschenagenturen.,d) Depeschenagenturen.,parent and a) two pages earlier (p. 388)
+1907,1907-berufe-441-028,Bildhauer.,a) in Holz;,a) in Holz;,
+1907,1907-berufe-443-016,Brennmaterialien.,"b) Holz-, Stein- u. Würfelkohlen, Brikette, Anthrazit u. Koks.","b) Holz-, Stein- u. Würfelkohlen, Brikette, Anthrazit u. Koks.",Hauptrubrik mit a) Holz u. Wedelen. am Fuss von S. 442 (1907-berufe-442-043); b) auf S. 443; Lauf beginnt schon bei a)
+1907,1907-berufe-443-053,Broderien.,a) Handlungen.,a) Handlungen.,"parent is Broderien., not Briefmarkenhandlungen. as in the data"
+1907,1907-berufe-473-039,Ingenieure.,a. Ingenieure mit tech. Bureau.,a. Ingenieure mit tech. Bureau.,
+1907,1907-berufe-482-001,Konfektion.,a) Modekleider und Nouveautés für Damen.,a) Modekleider und Nouveautés für Damen.,Hauptrubrik oben auf S. 482; Daten-Vorgänger Kolonial- und Spezereiwarenhdlg. ist falsch
+1907,1907-berufe-490-051,Maschinenhandlungen.,a) Für Industrie und Landwirtschaft,a) Für Industrie und Landwirtschaft,sub-heading printed without final period
+1907,1907-berufe-493-004,Metzger und Fleischbanken.,a. Grossmetzger.,a. Grossmetzger.,an advertisement (Kaiser & Co.) under «Metallwarengeschäft.» precedes the main heading
+1907,1907-berufe-502-027,Parketterie.,a. Fabriken.,a. Fabriken.,"Untertitel recte (nicht kursiv), ebenso b. Vertretene auswärtige Fabriken.; Daten-Vorgänger Parkettbodenreinigungsgeschäft. ist Nachbarrubrik"
+1907,1907-berufe-506-020,Privatlehrer und -Lehrerinnen.,a) Arbeitslehrerinnen.,a) Arbeitslehrerinnen.,parent differs from the data's heading «Privatköchinnen.»
+1907,1907-berufe-521-074,Schneiderinnen.,b) Bäurisch-Schneiderinnen und Konfektion.,b) Bäurisch-Schneiderinnen und Konfektion.,run starts at b): main heading and a) Damenschneiderinnen. on p. 519 (entry 1907-berufe-519-061)
+1907,1907-berufe-522-037,Schreibmaschinen.,a) Handlungen.,a) Handlungen.,Daten-Vorgänger Schokoladehandlungen. ist Nachbarrubrik
+1907,1907-berufe-523-004,Schreibmaschinen.,b) Maschinenschreibbureaus.,b) Maschinenschreibbureaus.,parent and a) Handlungen. on the previous page; parent differs from the data's heading «Schreibmaterialien.»
+1907,1907-berufe-534-029,Trödler.,a) Eisen- und Möbeltrödler.,a) Eisen- und Möbeltrödler.,data's heading_before (Tröcknereianlagen für Wäsche.) is the preceding rubric
+1907,1907-berufe-538-073,Waschanstalten.,b) Chemischwaschen.,b) Chemischwaschen.,Hauptrubrik mit a) Fein- und Lohnwaschen. am Fuss von S. 537 (1907-berufe-537-063); b) auf S. 538
+1907,1907-berufe-546-001,XII. Gasthöfe und Wirtschaften.,a) Gasthöfe.,a) Gasthöfe.,parent is a section title; a line under it reads «(Kaffee- und Küchliwirtschaften siehe pag. 426 hiervor.)»; parent differs from the data's heading «Zurichter.»
+1908,1908-berufe-418-032,Agenturen.,d) Depeschenagenturen.,d) Depeschenagenturen.,run starts at d): main heading and «a) für Handel und Industrie.» on p. 416 (printed 394); b) and c) are cross-references only
+1908,1908-berufe-428-001,Bildhauer.,a) in Holz;,a) in Holz;,Hauptrubrik oben auf S. 428; Untertitel gedruckt mit Strichpunkt
+1908,1908-berufe-429-007,Brennmaterialien.,a) Holz u. Wedelen.,a) Holz u. Wedelen.,parent differs from the data's heading «Braurei- u. Brennereieinrichtungen.»
+1908,1908-berufe-430-003,Broderien.,a) Handlungen.,a) Handlungen.,data's heading_before (Briefmarkenhandlungen.) is wrong: the preceding rubric is «Brief- und Stempelmarkenverkäufer.»; «(Siehe auch Warenhäuser.)» under the main heading left out
+1908,1908-berufe-460-015,Ingenieure.,a. Ingenieure mit tech. Bureau.,a. Ingenieure mit tech. Bureau.,Daten-Vorgänger Imprägnierungsgeschäfte. ist Nachbarrubrik
+1908,1908-berufe-469-005,Konfektion.,a) Modekleider und Noweautés für Damen.,a) Modekleider und Nouveautés für Damen.,parent differs from the data's heading «Colonial- und Spezeriwarenhandlungen.»; data's sub-heading reads «a) Modekleider und Noweautés für Damen.»
+1908,1908-berufe-469-059,Konfektion.,c) Knaben- und Kinder-Garderobe.,c) Knaben- und Kinder-Garderobe.,run starts at c): main heading and a) on p. 469 (entry 1908-berufe-469-005)
+1908,1908-berufe-478-008,Maschinenhandlungen.,b) Für Näh- und Strickarbeiten.,b) Für Näh- und Strickarbeiten.,Hauptrubrik mit a) Für Industrie und Landwirtschaft. am Fuss von S. 477 (1908-berufe-477-068); b) auf S. 478; Daten-Vorgänger Maschinenschreibbureaus. ist Kolumnentitel
+1908,1908-berufe-480-029,Metzger und Fleischbanken.,a. Grossmetzger.,a. Grossmetzger.,parent differs from the data's heading «Metallwarengeschäft.»
+1908,1908-berufe-481-069,Metzger und Fleischbanken.,c. Pferdemetzger.,c. Pferdemetzger.,"run starts at c): main heading and a. Grossmetzger. on p. 480 (printed 450); data's heading_before (Milch-, Butter- u. Käsehändler.) is wrong"
+1908,1908-berufe-490-014,Parketterie.,a. Fabriken.,a. Fabriken.,Untertitel recte; Daten-Vorgänger ist Nachbarrubrik
+1908,1908-berufe-494-007,Privatlehrer und -Lehrerinnen.,a) Arbeitslehrerinnen.,a) Arbeitslehrerinnen.,parent differs from the data's heading «Privatköchinnen.»
+1908,1908-berufe-507-036,Schneiderinnen.,"a) Damenschneiderinnen. (Siehe auch Konfektion, lit. a.)",a) Damenschneiderinnen.,"data's sub-heading includes the «(Siehe auch Konfektion, lit. a.)» line printed below it; main heading at top of the next column, after an advertisement"
+1908,1908-berufe-510-021,Schreibmaschinen.,a) Handlungen.,a) Handlungen.,Daten-Vorgänger Schokoladehandlungen. ist Nachbarrubrik
+1908,1908-berufe-522-005,Trödler.,b) Kleider- und Schuhtrödler.,b) Kleider- und Schuhtrödler.,parent and a) at the foot of the previous page
+1908,1908-berufe-525-019,Waschanstalten.,a) Fein- und Lohnwaschen.,a) Fein- und Lohnwaschen.,data's heading_before (Warenhäuser.) is the preceding rubric
+1908,1908-berufe-526-011,Waschanstalten.,b) Chemischwaschen.,b) Chemischwaschen.,Hauptrubrik mit a) Fein- und Lohnwaschen. auf S. 525 (1908-berufe-525-038); b) auf S. 526
+1908,1908-berufe-533-001,XII. Gasthöfe und Wirtschaften.,a) Gasthöfe.,a) Gasthöfe.,parent is a section title; a line under it reads «(Kaffee- und Küchliwirtschaften siehe pag. 433 hiervor.)»; parent differs from the data's heading «Zurichter.»
+1909,1909-berufe-452-039,Agenturen.,c) Depeschenagenturen.,c) Depeschenagenturen.,run starts at c): main heading and «a) für Handel und Industrie.» on p. 450 (printed 394); b) is a cross-reference only
+1909,1909-berufe-462-029,Bildhauer.,a) in Holz:,a) in Holz;,Untertitel gedruckt mit Strichpunkt (Daten: Doppelpunkt); Daten-Vorgänger ist Nachbarrubrik
+1909,1909-berufe-464-003,Brennmaterialien.,a) Holz u. Wedelen.,a) Holz u. Wedelen.,parent differs from the data's heading «Brauerel- u. Brennereieinrichtungen.»
+1909,1909-berufe-464-043,Broderien.,a) Handlungen.,a) Handlungen.,data's heading_before (Briefmarkenhandlungen.) is wrong: the preceding rubric is «Brief- und Stempelmarkenverkäufer.»; «(Siehe auch Warenhäuser.)» under the main heading left out
+1909,1909-berufe-496-044,Ingenieure.,a. Ingenieure mit tech. Bureau.,a. Ingenieure mit tech. Bureau.,Daten-Vorgänger ist Nachbarrubrik
+1909,1909-berufe-505-031,Konfektion.,a) Modekleider und Nouveautés für Damen.,a) Modekleider und Nouveautés für Damen.,parent differs from the data's heading «Kolonial- und Spezereiwarenhandlungen.»
+1909,1909-berufe-505-055,Konfektion.,b) Herren-Garderobe. (Siehe auch Marchands-Tailleurs.),b) Herren-Garderobe.,run starts at b): main heading and a) on p. 505 (entry 1909-berufe-505-031); data's sub-heading includes the «(Siehe auch Marchands-Tailleurs.)» line printed below it
+1909,1909-berufe-522-048,Maschinenhandlungen.,a) Für Industrie und Landwirtschaft.,a) Für Industrie und Landwirtschaft.,Daten-Vorgänger Marmor- u. Grabsteinwerkstätten. ist falsch; dazwischen Maschinenfabriken. (Verweis)
+1909,1909-berufe-525-035,Metzger und Fleischbanken.,a. Grossmetzger.,a. Grossmetzger.,parent differs from the data's heading «Metallwarenfabrik.»
+1909,1909-berufe-526-084,Metzger und Fleischbanken.,c. Pferdemetzger.,c. Pferdemetzger.,"run starts at c): main heading and a. Grossmetzger. on p. 525 (entry 1909-berufe-525-035); data's heading_before (Milch-, Butter- u. Käsehändler.) is wrong"
+1909,1909-berufe-535-048,Parketterie.,a. Fabriken.,a. Fabriken.,Untertitel recte; Daten-Vorgänger ist Nachbarrubrik (Inserat dazwischen)
+1909,1909-berufe-540-028,Privatlehrer und -Lehrerinnen.,a) Arbeitslehrerinnen.,a) Arbeitslehrerinnen.,parent differs from the data's heading «Privatköchinnen.»
+1909,1909-berufe-550-038,Schneiderinnen.,"a) Damenschneiderinnen. (Siehe auch Konfektion, lit. a.)",a) Damenschneiderinnen.,"data's sub-heading includes the «(Siehe auch Konfektion, lit. a.)» line printed below it; main heading at top of the next column, after an advertisement"
+1909,1909-berufe-553-011,Schreibmaschinen.,a) Handlungen.,a) Handlungen.,Daten-Vorgänger ist Nachbarrubrik
+1909,1909-berufe-553-021,Schreibmaschinen.,b) Schreibmaschinenkurse.,b) Schreibmaschinenkurse.,"parent and a) Handlungen. at the foot of the left column, same page; parent differs from the data's heading «Schreibstuben.»"
+1909,1909-berufe-566-017,Trödler.,a) Eisen- und Möbeltrödler.,a) Eisen- und Möbeltrödler.,an advertisement (Gebr. Boller) follows the sub-heading; data's heading_before (Tröcknereianlagen für Wäsche.) is the preceding rubric
+1909,1909-berufe-570-016,Waschanstalten.,a) Fein- und Lohnwaschen.,a) Fein- und Lohnwaschen.,Daten-Vorgänger ist Nachbarrubrik
+1909,1909-berufe-571-005,Waschanstalten.,b) Chemischwaschen.,b) Chemischwaschen.,parent and a) on the previous page
+1909,1909-berufe-578-001,X. Gasthöfe und Wirtschaften.,a) Gasthöfe.,a) Gasthöfe.,parent is a section title (new section after the Berufsregister); parenthetical «(Kaffee- und Küchliwirtschaften siehe pag. 435 hiervor.)» left out
+1909,1909-berufe-582-022,X. Gasthöfe und Wirtschaften.,d) Kellerwirtschaften.,d) Kellerwirtschaften.,"Abschnittstitel mit a) Gasthöfe. auf S. 578 (gedruckt 506); Kette a)-d) geprüft über S. 579 (b, c); Daten-Vorgänger Wirtschaften. ist Kolumnentitel"
+1910,1910-berufe-441-007,Agenturen.,a) für Handel und Industrie.,a) für Handel und Industrie.,parent differs from the data's heading «Affichage.»
+1910,1910-berufe-443-030,Agenturen.,c) Depeschenagenturen.,c) Depeschenagenturen.,run starts at c): main heading and «a) für Handel und Industrie.» on p. 441 (printed 401); c) at top of a column
+1910,1910-berufe-454-012,Bildhauer.,a) in Holz:,a) in Holz;,Untertitel gedruckt mit Strichpunkt; Daten-Vorgänger ist Nachbarrubrik
+1910,1910-berufe-455-027,Brennmaterialien.,a) Holz u. Wedelen.,a) Holz u. Wedelen.,parent differs from the data's heading «Brauerrei- u. Brennereieinrichtungen.»
+1910,1910-berufe-456-023,Broderien.,a) Handlungen.,a) Handlungen.,data's heading_before (Briefmarkenhandlungen.) is wrong: the preceding rubric is «Brief- und Stempelmarkenverkäufer.»; «(Siehe auch Warenhäuser.)» under the main heading left out
+1910,1910-berufe-492-006,Ingenieure.,b. Ingenieure.,b. Ingenieure.,Hauptrubrik mit a. Ingenieure mit tech. Bureau. auf S. 491 (1910-berufe-491-047); b. oben auf S. 492
+1910,1910-berufe-501-023,Konfektion.,b) Herren-Garderobe.,b) Herren-Garderobe.,parent and a) at the foot of the previous page; the «(Siehe auch Marchands-Tailleurs.)» line under b) left out; parent differs from the data's heading «Konfektion. a) Modekleider und Nouveautés für Damen.»
+1910,1910-berufe-501-061,Konfektion.,c) Knaben- und Kinder-Garderobe.,c) Knaben- und Kinder-Garderobe.,run starts at c): main heading and a) on p. 500 (entry 1910-berufe-500-082)
+1910,1910-berufe-502-061,Konfektion.,e) Militär-Uniformierungs- und Ausrüstungseffekten.,e) Militär-Uniformierungs- und Ausrüstungseffekten.,"Hauptrubrik mit a) auf S. 500 (1910-berufe-500-082); d) und e) auf S. 502 gesehen; b), c) auf S. 501 laut Daten; Konfektion bei 501-035 und 502-041 sind Kolumnentitel"
+1910,1910-berufe-511-018,Maschinenhandlungen.,a) Für Industrie und Landwirtschaft.,a) Für Industrie und Landwirtschaft.,parent differs from the data's heading «Marmor- u. Grabsteinwerkstätten.»
+1910,1910-berufe-522-003,Metzger und Fleischbanken.,a. Grossmetzger.,a. Grossmetzger.,data's heading_before (Metallwarenfabrik.) is the preceding rubric
+1910,1910-berufe-522-058,Metzger und Fleischbanken.,b. Schweinemetzger.,b. Schweinemetzger.,gleiche Seite wie a. Grossmetzger. (1910-berufe-522-003); Daten «Metzger u. Fleischbanken.» ist Kolumnentitel
+1910,1910-berufe-533-045,Parketterie.,a. Fabriken.,a. Fabriken.,"parent is Parketterie., not Parkett-Linoleum. as in the data; sub-heading set in roman, not italic"
+1910,1910-berufe-538-023,Privatlehrer und -Lehrerinnen.,a) Arbeitslehrerinnen.,a) Arbeitslehrerinnen.,below the main heading: «(Siehe auch Privat-Lehranstalten Seiten 71–76.)»; data's heading_before (Privatköchinnen.) is wrong (Privatkrankenwärter. and Privatlehrer… intervene)
+1910,1910-berufe-549-072,Schneiderinnen.,a) Damenschneiderinnen.,a) Damenschneiderinnen.,Daten-Vorgänger ist Nachbarrubrik (Inserat dazwischen)
+1910,1910-berufe-552-021,Schreibmaschinen.,a) Handlungen.,a) Handlungen.,an ad sits between the heading and the entry; parent differs from the data's heading «Schokoladehandlungen.»
+1910,1910-berufe-553-003,Schreibmaschinen.,b) Schreibmaschinenkurse.,b) Schreibmaschinenkurse.,"run starts at b): main heading and a) Handlungen. on p. 552 (entry 1910-berufe-552-021), followed by advertisements; data's heading_before (Schreibmaterialien.) is the following rubric"
+1910,1910-berufe-566-023,Trödler.,a) Eisen- und Möbiltrödler.,a) Eisen- und Möbeltrödler.,gedruckt Möbeltrödler (Daten: Möbiltrödler); Daten-Vorgänger ist Nachbarrubrik
+1910,1910-berufe-570-005,Waschanstalten.,a) Fein- und Lohnwaschen.,a) Fein- und Lohnwaschen.,parent differs from the data's heading «Warenhäuser.»
+1910,1910-berufe-570-069,Waschanstalten.,b) Chemischwaschen.,b) Chemischwaschen.,run starts at b): main heading and a) Fein- und Lohnwaschen. on p. 570 (entry 1910-berufe-570-005)
+1911,1911-berufe-487-010,Agenturen.,a) für Handel und Industrie.,a) für Handel und Industrie.,Hauptrubrik Agenturen. fehlt in den Daten; Daten-Vorgänger Affichage. ist Nachbarrubrik
+1911,1911-berufe-496-008,Automobile.,a) Handlungen:,a) Handlungen:,"parent is Automobile., not Auskunftsbureaus. as in the data"
+1911,1911-berufe-503-024,Bildhauer.,a) in Holz:,a) in Holz;,"print has a semicolon after «Holz», the data a colon; data's heading_before (Bijouteriefabriken.) is the preceding rubric"
+1911,1911-berufe-505-003,Brennmaterialien.,a) Holz u. Wedelen.,a) Holz u. Wedelen.,Daten-Vorgänger ist Nachbarrubrik (Brenner. Verweis dazwischen)
+1911,1911-berufe-505-044,Broderien.,a) Handlungen.,a) Handlungen.,"parent is Broderien., not Briefmarkenhandlungen. as in the data"
+1911,1911-berufe-542-023,Ingenieure.,b. Ingenieure.,b. Ingenieure.,run starts at b): main heading and «a. Ingenieure mit techn. Bureau.» on p. 541 (entry 1911-berufe-541-055)
+1911,1911-berufe-551-068,Konfektion.,a) Modekleider und Nouveautés für Damen.,a) Modekleider und Nouveautés für Damen.,Daten-Vorgänger ist Nachbarrubrik (Konditoreien. Verweis dazwischen)
+1911,1911-berufe-552-046,Konfektion.,c) Knaben- und Kinder-Garderobe.,c) Knaben- und Kinder-Garderobe.,parent and a) on the previous page
+1911,1911-berufe-562-028,Maschinenhandlungen.,a) Für Industrie und Landwirtschaft.,a) Für Industrie und Landwirtschaft.,main heading at top of the next column; data's heading_before (Marmor- u. Grabsteinwerkstätten.) is the last rubric of the previous column
+1911,1911-berufe-566-012,Metzger und Fleischbanken.,b. Schweinemetzger.,b. Schweinemetzger.,Hauptrubrik mit a. Grossmetzger. auf S. 565 (1911-berufe-565-025); b. auf S. 566
+1911,1911-berufe-566-074,Metzger und Fleischbanken.,c. Pferdemetzger.,c. Pferdemetzger.,parent and a. on the previous page; parent differs from the data's heading «Metzger u. Fleischbanken.»
+1911,1911-berufe-576-035,Parketterie.,a. Fabriken.,a. Fabriken.,"sub-headings set upright, not italic (b. Vertretene auswärtige Fabriken.); data's heading_before (Parkett-Linoleum.) is the preceding rubric"
+1911,1911-berufe-589-020,Privatlehrer und -Lehrerinnen.,a) Arbeitslehrerinnen.,a) Arbeitslehrerinnen.,darunter (Siehe auch Privat-Lehranstalten Seiten 71-76.); Daten-Vorgänger Privatköchinnen. ist Nachbarrubrik
+1911,1911-berufe-589-037,Privatlehrer und -Lehrerinnen.,b) Boxlehrer.,b) Boxlehrer.,"parent and a) in the left column, same page"
+1911,1911-berufe-591-040,Privatlehrer und -Lehrerinnen.,m) Tanzlehrer.,m) Tanzlehrer.,"run starts at m): main heading and a) Arbeitslehrerinnen. on p. 589 (entry 1911-berufe-589-020), running head «Privatlehrer u. -Lehrerinnen.» on p. 591; below the main heading: «(Siehe auch Privat-Lehranstalten Seiten 71–76.)»"
+1911,1911-berufe-603-068,Schneiderinnen.,b) Bäurisch-Schneiderinnen und Konfektion.,b) Bäurisch-Schneiderinnen und Konfektion.,Hauptrubrik mit a) Damenschneiderinnen. auf S. 601 (1911-berufe-601-008); b) auf S. 603
+1911,1911-berufe-605-003,Schreibmaschinen.,b) Schreibmaschinenkurse.,b) Schreibmaschinenkurse.,parent and a) Handlungen. on the previous page; parent differs from the data's heading «Schreibmaterialien.»
+1911,1911-berufe-618-002,Trödler.,a) Eisentrödler.,a) Eisentrödler.,data's heading_before (Tröcknereianlagen für Wäsche.) is the preceding rubric
+1911,1911-berufe-620-011,"Versicherungsgesellschaften, welche i. d. Schweiz konzessioniert sind.",1. Einbruchdiebstahlversicherung.,1. Einbruchdiebstahlversicherung.,"Rubrik fett «Versicherungsgesellschaften,», Zusatz «welche i. d. Schweiz konzessioniert sind.» in Grundschrift; Daten-Vorgänger Vernickler. ist Nachbarrubrik"
+1911,1911-berufe-625-003,Waschanstalten.,a) Fein- und Lohnwaschen.,a) Fein- und Lohnwaschen.,parent differs from the data's heading «Warenhäuser.»
+1911,1911-berufe-625-076,Waschanstalten.,b) Chemischwaschen.,b) Chemischwaschen.,run starts at b): main heading and a) Fein- und Lohnwaschen. on p. 625 (entry 1911-berufe-625-003)
+1912,1912-berufe-505-011,Agenturen.,a) für Handel und Industrie.,a) für Handel und Industrie.,Hauptrubrik Agenturen. fehlt in den Daten; Daten-Vorgänger Affichage. ist Nachbarrubrik
+1912,1912-berufe-507-031,Agenturen.,c) Depeschenagenturen.,c) Depeschenagenturen.,parent and a) two pages earlier (p. 471); parent differs from the data's heading «Ankenhändler.»
+1912,1912-berufe-514-016,Automobile.,a) Handlungen:,a) Handlungen:,main heading at top of the next column; data's heading_before (Aussteuern.) is the last rubric of the previous column
+1912,1912-berufe-522-003,Bildhauer.,a) in Holz:,a) in Holz;,Untertitel gedruckt mit Strichpunkt; Daten-Vorgänger ist Nachbarrubrik
+1912,1912-berufe-523-021,Brennmaterialien.,a) Holz u. Wedelen.,a) Holz u. Wedelen.,parent at the top of the right column; parent differs from the data's heading «Braurei- u. Brennereieinrichtungen.»
+1912,1912-berufe-524-009,Broderien.,a) Handlungen.,a) Handlungen.,data's heading_before (Briefmarkenhandlungen.) is wrong: the preceding rubric is «Brief- und Stempelmarkenverkäufer.»; «(Siehe auch Warenhäuser.)» under the main heading left out
+1912,1912-berufe-559-052,Ingenieure.,a. Ingenieure mit techn. Bureau.,a. Ingenieure mit techn. Bureau.,Daten-Vorgänger ist Nachbarrubrik
+1912,1912-berufe-569-041,Konfektion.,a) Modekleider und Noweaut. für Damen.,a) Modekleider und Nouveautés für Damen.,"end of «Nouveautés» faintly printed in the scan; parent is Konfektion., not Konditor- und Bäckergeräte as in the data; data's sub-heading reads «a) Modekleider und Noweaut. für Damen.»"
+1912,1912-berufe-571-001,Konfektion.,e) Militär-Uniformierungs- und Ausrüstungseffekten.,e) Militär-Uniformierungs- und Ausrüstungseffekten.,run starts at e): main heading and a) on p. 569 (entry 1912-berufe-569-041); e) at top of a page
+1912,1912-berufe-580-001,Maschinenhandlungen.,b) Für Näh- und Strickarbeiten.,b) Für Näh- und Strickarbeiten.,Hauptrubrik mit a) Für Industrie und Landwirtschaft. auf S. 579 (1912-berufe-579-046); b) oben auf S. 580
+1912,1912-berufe-582-058,Metzger und Fleischbanken.,a. Grossmetzger.,a. Grossmetzger.,"parent is Metzger und Fleischbanken., not Metallwarenfabrik. as in the data"
+1912,1912-berufe-584-001,Metzger und Fleischbanken.,c. Pferdemetzger.,c. Pferdemetzger.,run starts at c): main heading and a. Grossmetzger. on p. 582 (entry 1912-berufe-582-058); c. at top of a page
+1912,1912-berufe-593-023,Parketterie.,a. Fabriken.,a. Fabriken.,Untertitel recte; Daten-Vorgänger Parkett-Linoleum. ist Nachbarrubrik
+1912,1912-berufe-597-030,Privatlehrer und -Lehrerinnen.,a) Arbeitslehrerinnen.,a) Arbeitslehrerinnen.,parent differs from the data's heading «Privatköchinnen.»
+1912,1912-berufe-614-076,Schneiderinnen.,b) Bäurisch-Schneiderinnen und Konfektion.,b) Bäurisch-Schneiderinnen und Konfektion.,run starts at b): main heading and a) Damenschneiderinnen. on p. 612 (entry 1912-berufe-612-045/053)
+1912,1912-berufe-615-046,Schreibmaschinen.,a) Handlungen.,a) Handlungen.,Daten-Vorgänger ist Nachbarrubrik
+1912,1912-berufe-616-011,Schreibmaschinen.,b) Schreibmaschinenkurse.,b) Schreibmaschinenkurse.,parent and a) Handlungen. on the previous page
+1912,1912-berufe-629-008,Trödler.,a) Eisentrödler.,a) Eisentrödler.,"data's heading_before («Fröcknereianlagen für Wäsche.», a misreading of «Tröcknereianlagen») is the preceding rubric"
+1912,1912-berufe-631-029,"Versicherungsgesellschaften, welche i. d. Schweiz konzessioniert sind.",1. Einbruchdiebstahlversicherung,1. Einbruchdiebstahlversicherung.,"Rubrik fett «Versicherungsgesellschaften,», Zusatz in Grundschrift; Daten-Vorgänger Vernickler ist Nachbarrubrik"
+1912,1912-berufe-636-059,Waschanstalten.,a) Fein- und Lohnwaschen.,a) Fein- und Lohnwaschen.,parent differs from the data's heading «Warenhäuser.»
+1914,1914-berufe-525-011,Agenturen.,a) für Handel und Industrie.,a) für Handel und Industrie.,below the sub-heading: «(Bier-Agenturen siehe sub Bierhandel.)»; data's heading_before (Affichage.) is the preceding rubric
+1914,1914-berufe-534-021,Automobile.,a) Handlungen:,a) Handlungen:,Hauptrubrik Automobile. fehlt in den Daten; Daten-Vorgänger Aussteuern. ist Nachbarrubrik (Auswanderungsagenturen. Verweis dazwischen)
+1914,1914-berufe-542-011,Bildhauer.,a) in Holz:,a) in Holz;,"mark after «Holz» looks like a semicolon (b) in Stein: has a colon); parent is Bildhauer., not Bijouteriefabriken. as in the data"
+1914,1914-berufe-543-034,Brennmaterialien.,a) Holz u. Wedelen.,a) Holz u. Wedelen.,"data's heading_before (Brauerie- u. Brennereieinrichtungen.) is wrong: «Brenner.» intervenes, and the print reads «Brauerei-»"
+1914,1914-berufe-544-029,Broderien.,a) Handlungen.,a) Handlungen.,darunter (Siehe auch Warenhäuser.); Hauptrubrik Broderien. fehlt in den Daten; Daten-Vorgänger Briefmarkenhandlungen. ist falsch
+1914,1914-berufe-581-012,Ingenieure.,a. Ingenieure mit eigenem Bureau.,a. Ingenieure mit eigenem Bureau.,"parent is Ingenieure., not Imprägnierungsgeschäfte as in the data"
+1914,1914-berufe-581-048,Ingenieure.,b. Ingenieure ohne eigenes Bureau,b. Ingenieure ohne eigenes Bureau,run starts at b): main heading and «a. Ingenieure mit eigenem Bureau.» on p. 581 (entry 1914-berufe-581-012); no final period after «Bureau» in the print
+1914,1914-berufe-591-040,Konfektion.,a) Modekleider und Nouveautés für Damen.,a) Modekleider und Nouveautées für Damen.,gedruckt «Nouveautées» (sic); Hauptrubrik oben in der Spalte; Daten-Vorgänger Konditor- und Bäckergeräte ist Nachbarrubrik
+1914,1914-berufe-593-002,Konfektion.,e) Militär-Uniformierungs- und Ausrüstungseffekten.,e) Militär-Uniformierungs- und Ausrüstungseffekten.,parent and a) two pages earlier (p. 555)
+1914,1914-berufe-600-074,Maschinenhandlungen.,a) Für Industrie und Landwirtschaft.,a) Für Industrie und Landwirtschaft.,data's heading_before (Marmor- u. Grabsteinwerkstätten.) is wrong: «Maschinenfabriken.» intervenes
+1914,1914-berufe-605-036,Metzgermeister.,c. Pferdemetzger.,c. Pferdemetzger.,Hauptrubrik mit a. Grossmetzger. und b. Schweinemetzger. auf S. 604 (1914-berufe-604-004); c. auf S. 605
+1914,1914-berufe-615-015,Parketterie.,a. Fabriken.,a. Fabriken.,"parent is Parketterie., not Parkett-Linoleum. as in the data; sub-heading set in roman, not italic"
+1914,1914-berufe-619-034,Privatlehrer und -Lehrerinnen.,a) Arbeitslehrerinnen.,a) Arbeitslehrerinnen.,below the main heading: «(Siehe auch Privat-Lehranstalten Seiten 73–78.)»; data's heading_before (Privatköchinnen.) is wrong (Privatkrankenwärter. intervenes)
+1914,1914-berufe-635-015,Schneiderinnen.,a) Damenschneiderinnen.,a) Damenschneiderinnen.,Daten-Vorgänger ist Nachbarrubrik
+1914,1914-berufe-637-070,Schneiderinnen.,b) Bäurisch-Schneiderinnen und Konfektion.,b) Bäurisch-Schneiderinnen und Konfektion.,parent and a) two pages earlier (p. 595)
+1914,1914-berufe-638-031,Schreibmaschinen.,a) Handlungen.,a) Handlungen.,"data's heading_before (Schönheitspflege.) is the preceding rubric, separated by an advertisement"
+1914,1914-berufe-640-004,Schreibmaschinen.,b) Schreibmaschinenkurse.,b) Schreibmaschinenkurse.,"Hauptrubrik mit a) Handlungen. auf S. 638 (1914-berufe-638-031); b) oben auf S. 640; Daten-Vorgänger Schreibstuben. ist Kolumnentitel, die Rubrik Schreibstuben. folgt erst nach b)"
+1914,1914-berufe-652-035,Trödler.,a) Eisen- und Metall-Trödler.,a) Eisen- und Metall-Trödler.,parent differs from the data's heading «Tröcknereianlagen für Wäsche.»
+1914,1914-berufe-655-017,"Versicherungsgesellschaften, welche i. d. Schweiz konzessioniert sind.",2. Fahrzeug-Versicherung.,2. Fahrzeug-Versicherung.,"numbered run starts at 2.: main heading and «1. Einbruchdiebstahlversicherung.» on p. 654; only «Versicherungsgesellschaften,» is bold, the rest of the heading is a second line in regular type; data's heading_before spells «koncessionirt», the print «konzessioniert»"
+1914,1914-berufe-657-019,"Versicherungsgesellschaften, welche i. d. Schweiz konzessioniert sind.",10. Rückversicherung.,10. Rückversicherung.,"Hauptrubrik mit 1. Einbruchdiebstahlversicherung. auf S. 654 (1914-berufe-654-047); Kette 2.-9. auf S. 655-657 laut Daten, 9. und 10. auf S. 657 gesehen; Daten «koncessionirt» ist OCR, gedruckt «konzessioniert»"
+1914,1914-berufe-658-022,"Versicherungsgesellschaften, welche i. d. Schweiz konzessioniert sind.",13. Versicherung gegen Wasserleitungsschäden.,13. Versicherung gegen Wasserleitungsschäden.,"numbered sub-heading; parent and 1. four pages earlier (p. 614), its second line set in roman; parent differs from the data's heading «Versicherungsgesellschaften.»"
+1914,1914-berufe-660-051,Waschanstalten.,a) Fein- und Lohnwaschen.,a) Fein- und Lohnwaschen.,data's heading_before (Warenhäuser.) is the preceding rubric
