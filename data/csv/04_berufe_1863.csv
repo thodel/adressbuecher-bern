@@ -909,7 +909,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1863-berufe-173-018,1863,173,berufe,18,18,person,,0,Brand,,,,,,,,,,,1,,Schauplatzg,213,,Küfer.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Brand, Schauplatzg. 213",Bern,
 1863-berufe-173-019,1863,173,berufe,19,19,person,,0,Büttikofer,,,,J,,,,,,,1,,Metzgerg,85,,Küfer.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Büttikofer J., Metzgerg. 85",Bern,korr_tz
 1863-berufe-173-020,1863,173,berufe,20,20,person,,0,Gseller,,,,B,,,,,,,1,,Marktg,33,,Küfer.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Gseller B., Marktg. 33",Bern,langes_s
-1863-berufe-173-021,1863,173,berufe,21,21,person,,0,Hoser,,,,R,,,,,,,1,,Stalden,4,,Küfer.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Hoser R., Stalden 4",Bern,langes_s
+1863-berufe-173-021,1863,173,berufe,21,21,person,,0,Hofer,,,,R,,,,,,,1,,Stalden,4,,Küfer.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Hofer R., Stalden 4",Bern,langes_s;korr_bild
 1863-berufe-173-022,1863,173,berufe,22,22,person,,0,Hurni,,,,J,,,,,,,1,,Brunng,26,,Küfer.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Hurni J., Brunng. 26",Bern,
 1863-berufe-173-023,1863,173,berufe,23,23,person,,0,Kißling,,,,A. F,,,,,,,1,,Brunng,2,,Küfer.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Kißling A. F., Brunng. 2",Bern,
 1863-berufe-173-024,1863,173,berufe,24,24,person,,0,Menzi,,,,J,,,,,,,1,,Spitalg,166,,Küfer.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Menzi J., Spitalg. 166",Bern,
@@ -1969,7 +1969,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1863-berufe-189-052,1863,189,berufe,52,52,person,,0,Risold,,,,J,,,,,,,1,,Aarbergerg,22,,Schreiner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Risold J., Aarbergerg. 22",Bern,rubrik_vorseite
 1863-berufe-189-053,1863,189,berufe,53,53,person,,0,Roth,,,,,,,,,,,1,,Bubenbergrain,,,Schreiner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Roth, Bubenbergrain",Bern,rubrik_vorseite
 1863-berufe-189-054,1863,189,berufe,54,54,person,,0,Ruchti,,,,N,,,,,,,1,,Spitalg,167,,Schreiner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Ruchti N., Spitalg. 167",Bern,rubrik_vorseite
-1863-berufe-189-055,1863,189,berufe,55,55,person,,0,Rüsenacht,,,,R,,,,,,,1,,Schößh,68,,Schreiner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",medium,,"Rüsenacht R., Schößh. 68",Bern,street_rare;rubrik_vorseite
+1863-berufe-189-055,1863,189,berufe,55,55,person,,0,Rüsenacht,,,,R,,,,,,,1,,Schoßh,68,,Schreiner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",medium,,"Rüsenacht R., Schoßh. 68",Bern,street_rare;rubrik_vorseite;korr_bild
 1863-berufe-189-056,1863,189,berufe,56,56,person,,0,Ruttishauser,,,,J. P,,,,,,,1,,Matte,119,,Schreiner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Ruttishauser J. P., Matte 119",Bern,rubrik_vorseite
 1863-berufe-189-057,1863,189,berufe,57,57,person,,0,Salzmann,,,,,,,,,,,1,,inn. Bollw,81,,Schreiner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Salzmann, inn. Bollw. 81",Bern,rubrik_vorseite
 1863-berufe-189-058,1863,189,berufe,58,58,person,,0,Sandmeier,,,,C,,,,,,,1,,Keßlerg,289,,Schreiner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Sandmeier C., Keßlerg. 289",Bern,rubrik_vorseite

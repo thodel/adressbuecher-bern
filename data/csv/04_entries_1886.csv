@@ -8199,7 +8199,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1886-einwohner-198-011,1886,198,einwohner,11,11,person,,1,Witschi,1,,,Rud,,,,Steinhauer,,,1,,Quartierh,13,,,"qwen3.8-27b, Bild 2x",high,,"— Rud., Steinhauer, Lorr., Quartierh. 13",Bern,
 1886-einwohner-198-012,1886,198,einwohner,12,12,person,,1,Witschi,1,,,,,Frau,,Kostgeberin,,,1,,Murtenstr,24,,,"qwen3.8-27b, Bild 2x",high,,"— Frau, Kostgeberin, Murtenstr. 24",Bern,
 1886-einwohner-198-013,1886,198,einwohner,13,13,person,,1,Witschi,1,Courant,,,,Wittwe,,,,,1,,Laupenstr,25,,,"qwen3.8-27b, Bild 2x",high,,"— -Courant, Wittwe, Laupenstr. 25",Bern,
-1886-einwohner-198-014,1886,198,einwohner,14,14,person,,1,Witschi,1,Haudenschild,,Rud,,,,Sattler,,,1,,Schiffi,26,,,"qwen3.8-27b, Bild 2x",high,,"— -Haudenschild, Rud., Sattler, Matte, Schiffi. 26",Bern,
+1886-einwohner-198-014,1886,198,einwohner,14,14,person,,1,Witschi,1,Haudenschild,,Rud,,,,Sattler,,,1,,Schiffl,26,,,"qwen3.8-27b, Bild 2x",high,,"— -Haudenschild, Rud., Sattler, Matte, Schiffl. 26",Bern,korr_bild
 1886-einwohner-198-015,1886,198,einwohner,15,15,person,,0,Wittenbach,,,,,,Frau,,Wollenwaarenhdlg.,,,1,,Neuengasse,18,,,"qwen3.8-27b, Bild 2x",high,,"Wittenbach, Frau, Wollenwaarenhdlg., Neuengasse 18",Bern,korr_leerzeichen
 1886-einwohner-198-016,1886,198,einwohner,16,16,person,,0,Wittmer,,v. Arx,,C,,,,Tabak u. Cigarrenhdlg.,,,1,,Bärenplatz,9,,,"qwen3.8-27b, Bild 2x",high,,"Wittmer - v. Arx, C., Tabak u. Cigarrenhdlg., Bärenplatz 9 u. Käfichg. 10",Bern,
 1886-einwohner-198-017,1886,198,einwohner,17,17,person,,0,Wittwer,,,,A,,,,Schuhmacher,,,1,,Stalden,6,,,"qwen3.8-27b, Bild 2x",high,,"Wittwer, A., Schuhmacher, Stalden 6",Bern,

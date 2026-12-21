@@ -451,11 +451,24 @@ def fix_long_s(rows: list[dict]) -> list[dict]:
     return out
 
 
+def rare_forms(path: Path = ROOT / "data" / "review" / "seltene_formen.csv") -> dict[str, dict[str, tuple[str, str]]]:
+    """Seltene Namen- und Strassenformen, am Bild geprüft (docs/korrekturplan.md Schritt 3): nur die verlesenen, je Eintrag.
+    Die meisten seltenen Namen sind richtig gelesen; eine Wortliste würde echte Namen («Jentzer») verderben."""
+    out: dict[str, dict[str, tuple[str, str]]] = {}
+    for r in csv.DictReader(path.open(encoding="utf-8")):
+        out.setdefault(r["entry_id"], {})[r["feld"]] = (r["gelesen"], r["druck"])
+    return out
+
+
+RARE = rare_forms()
+
+
 def fix_at_image(volume: str, rows: list[dict]) -> list[dict]:
     """Verlesungen nach STREET_AT_IMAGE und ENTRY_AT_IMAGE berichtigen, im Feld und im Text (qa_flags «korr_bild»)."""
     streets, out = STREET_AT_IMAGE.get(volume, {}), []
     for r in rows:
         fix = {"street_raw": (r["street_raw"], streets[r["street_raw"]])} if r["street_raw"] in streets else {}
+        fix.update(RARE.get(r["entry_id"], {}))
         fix.update(ENTRY_AT_IMAGE.get(r["entry_id"], {}))
         if fix:
             r = dict(r)
@@ -606,7 +619,7 @@ def convert(volume: str, voc: antiqua.Vocabulary | None = None) -> tuple[list[di
             "residual": "", "text": r["text"], "municipality": MUNICIPALITY, "qa_flags": ";".join(flags),
         })
         stats[sec] += 1
-    return fix_long_s(fix_at_image(volume, fix_parent_headings(fix_misplaced(fix_institutions(fix_words(fix_firm_tail(fix_office_groups(out)))))))), stats
+    return fix_at_image(volume, fix_long_s(fix_parent_headings(fix_misplaced(fix_institutions(fix_words(fix_firm_tail(fix_office_groups(out)))))))), stats
 
 
 def write(path: Path, rows: list[dict], fields: list[str]) -> None:

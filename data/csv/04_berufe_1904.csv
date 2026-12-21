@@ -6450,7 +6450,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1904-berufe-526-049,1904,526,berufe,49,49,firma,,0,Reusser,,,,,,,,,,,1,,Beundenfeldstr,21,,Vernickler.,"qwen3.8-27b, Bild 2x",high,,"Reusser & Zulauf, Beundenfeldstr. 21",Bern,korr_rubrik
 1904-berufe-526-050,1904,526,berufe,50,50,person,,0,Rosner,,,,R,,,,,,,1,,Spitalgasse,5,1,Vernickler.,"qwen3.8-27b, Bild 2x",high,,"*☎ Rosner, R., Spitalgasse 5 668",Bern,korr_rubrik
 1904-berufe-526-051,1904,526,berufe,51,51,person,,0,Schneider,,,,G,,,,,,,1,,Ryffligässchen,13,,Vernickler.,"qwen3.8-27b, Bild 2x",high,,"Schneider, G., Ryffligässchen 13",Bern,korr_rubrik
-1904-berufe-526-052,1904,526,berufe,52,52,person,,0,Winkler,,,,Carl,,,,,,,1,,Schwäneng,5,1,Vernickler.,"qwen3.8-27b, Bild 2x",medium,,"☎ Winkler Carl, Schwäneng 5",Bern,street_rare;telefonzeichen;korr_rubrik
+1904-berufe-526-052,1904,526,berufe,52,52,person,,0,Winkler,,,,Carl,,,,,,,1,,Schwaneng,5,1,Vernickler.,"qwen3.8-27b, Bild 2x",medium,,"☎ Winkler Carl, Schwaneng 5",Bern,street_rare;telefonzeichen;korr_rubrik;korr_bild
 1904-berufe-526-056,1904,526,berufe,56,56,firma,,0,Müller,,,,Emil,,,,bernische Verbandstoffabrik,,,1,,Aarstrasse,46,1,Verbandstoffe.,"qwen3.8-27b, Bild 2x",medium,,"*☎ Müller, Emil, bernische Verbandstofffabrik, Matte, Aarstrasse 46 1419 ☎ Bureau Kramgasse 2 1496",Bern,hyphen;korr_trennstrich
 1904-berufe-526-057,1904,526,berufe,57,57,person,,0,Gärtner,,,,H,,,,,,,1,,Kramgasse,16,1,Vergolder.,"qwen3.8-27b, Bild 2x",high,,"*☎ Gärtner, H., Kramgasse 16 1483",Bern,
 1904-berufe-526-058,1904,526,berufe,58,58,person,,0,Péton,,,,E,,,,,,,1,,Spitalgasse,32,1,Vergolder.,"qwen3.8-27b, Bild 2x",high,,"*☎ Péton, E., Spitalgasse 32 677",Bern,

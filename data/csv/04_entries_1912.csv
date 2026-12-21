@@ -4997,7 +4997,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1912-einwohner-250-020,1912,250,einwohner,20,20,person,,1,Fischer,1,,,Joh,,,,Magaziner,,,1,,Freiestrasse,32,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Magaziner, Freiestrasse 32",Bern,
 1912-einwohner-250-021,1912,250,einwohner,21,21,person,,1,Fischer,,,,Joh,,,,Stadtpolizist,,,1,,Fischermätteliweg,20,1,,"qwen3.8-27b, Bild 2x",high,,"☎ — Joh., Stadtpolizist, Holligen, Fischermätteliweg 20 2095",Bern,korr_leerzeichen
 1912-einwohner-250-022,1912,250,einwohner,22,22,person,,1,Fischer,1,,,Joh,,,,Schriftsetzer,,,1,,Seftigenstr,25,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Schriftsetzer, Seftigenstr. 25",Bern,
-1912-einwohner-250-023,1912,250,einwohner,23,23,person,,1,Fischer,1,,,Joh,,,,Spengler,,,1,,L'entulusstrasse,42,,,"qwen3.8-27b, Bild 2x",medium,,"— Joh., Spengler, L'entulusstrasse 42",Bern,street_rare
+1912-einwohner-250-023,1912,250,einwohner,23,23,person,,1,Fischer,1,,,Joh,,,,Spengler,,,1,,Lentulusstrasse,42,,,"qwen3.8-27b, Bild 2x",medium,,"— Joh., Spengler, Lentulusstrasse 42",Bern,street_rare;korr_bild
 1912-einwohner-250-024,1912,250,einwohner,24,24,person,,1,Fischer,1,,,Joh,,,,Telephonarbeiter,,,1,,Neufeldstrasse,5 a,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Telephonarbeiter, Länggasse, Neufeldstrasse 5 a",Bern,
 1912-einwohner-250-025,1912,250,einwohner,25,25,person,,1,Fischer,1,,,Joh. El,,,,Zuschläger,,,1,,Mattenenge,20,,,"qwen3.8-27b, Bild 2x",high,,"— Joh. El., Zuschläger, Mattenenge 20",Bern,
 1912-einwohner-250-026,1912,250,einwohner,26,26,person,,1,Fischer,1,,,Jos,,,,Tarifbeamter der S. B. B.,,,1,,Diesbachstrasse,10,,,"qwen3.8-27b, Bild 2x",high,,"— Jos., Tarifbeamter der S. B. B., Diesbachstrasse 10",Bern,
@@ -7830,7 +7830,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1912-einwohner-291-041,1912,291,einwohner,41,41,person,,1,Herzog,1,,,Damy,,,,Ingenieur,,,1,,Schläflistr,10,,,"qwen3.8-27b, Bild 2x",high,,"— Damy, Ingenieur, Schläflistr. 10",Bern,
 1912-einwohner-291-042,1912,291,einwohner,42,42,person,,1,Herzog,,,,H,,,,"Ingenieur, Gemeinderat",,,1,,"Linde, Freiburgstrasse",2,1,,"qwen3.8-27b, Bild 2x",high,,"☎ — H., Ingenieur, Gemeinderat, Linde, Freiburgstrasse 2 2816",Bern,
 1912-einwohner-291-043,1912,291,einwohner,43,43,person,,1,Herzog,1,,,Jos,,,,Steindruckere,,,1,,Kramgasse,65,,,"qwen3.8-27b, Bild 2x",high,,"— Jos., Steindruckere, Kramgasse 65",Bern,
-1912-einwohner-291-044,1912,291,einwohner,44,44,person,,1,Herzog,1,,,Karl Emil,,,,Postbeamter,,,1,,Rabbenttalstrasse,41,,,"qwen3.8-27b, Bild 2x",high,,"— Karl Emil, Postbeamter, Rabbenttalstrasse 41",Bern,
+1912-einwohner-291-044,1912,291,einwohner,44,44,person,,1,Herzog,1,,,Karl Emil,,,,Postbeamter,,,1,,Rabbentalstrasse,41,,,"qwen3.8-27b, Bild 2x",high,,"— Karl Emil, Postbeamter, Rabbentalstrasse 41",Bern,korr_bild
 1912-einwohner-291-045,1912,291,einwohner,45,45,person,,1,Herzog,1,,,Leonz,,,,Maurerpolier,,,1,,Brunngasse,4,,,"qwen3.8-27b, Bild 2x",high,,"— Leonz, Maurerpolier, Brunngasse 4",Bern,korr_strasse
 1912-einwohner-291-046,1912,291,einwohner,46,46,firma,,1,Herzog,1,,,R. & B,,Frl.,,,,,1,,Willadingweg,39,,,"qwen3.8-27b, Bild 2x",high,,"— R. & B., Frl., Willadingweg 39",Bern,
 1912-einwohner-291-047,1912,291,einwohner,47,47,person,,1,Herzog,1,,,Theodor,Dr. jur.,,,Beamter d. Militärdepartements,,,1,,Weissenbühlw,29 a,,,"qwen3.8-27b, Bild 2x",high,,"— Theodor, Dr. jur., Beamter d. Militärdepartements, Weissenbühlw. 29 a",Bern,
@@ -10929,7 +10929,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1912-einwohner-336-006,1912,336,einwohner,6,6,person,,0,Küttel,,Murbach,,C,,Wwe.,,,,,1,,Schauplatzgasse,39,,Kuster.,"qwen3.8-27b, Bild 2x",medium,,"Küttel-Murbach, C., Wwe., Schauplatzgasse 39",Bern,surname_split
 1912-einwohner-336-007,1912,336,einwohner,7,7,person,,0,Kutter,,,,Wilh. Rudolf,,,,Missionar,,,1,,Muristrasse,7,,Kuster.,"qwen3.8-27b, Bild 2x",high,,"Kutter, Wilh. Rudolf, Missionar, Muristrasse 7",Bern,
 1912-einwohner-336-008,1912,336,einwohner,8,8,person,,0,Kuttler,,,,Fritz,,,,Bäckermeister,,,1,,Aarbergergasse,17,1,Kuster.,"qwen3.8-27b, Bild 2x",high,,"☎ Kuttler, Fritz, Bäckermeister, Aarbergergasse 17 611",Bern,
-1912-einwohner-336-009,1912,336,einwohner,9,9,person,,0,Kutzi,,,,Theodor,,,,Zahnarzt-Assistent,,,1,,Mühlemattstrasse,18,1,Kuster.,"qwen3.8-27b, Bild 2x",high,,"☎ Kutzi, Theodor, Zahnarzt-Assistent, Mühlemattstrasse 18 3900",Bern,
+1912-einwohner-336-009,1912,336,einwohner,9,9,person,,0,Kutzli,,,,Theodor,,,,Zahnarzt-Assistent,,,1,,Mühlemattstrasse,18,1,Kuster.,"qwen3.8-27b, Bild 2x",high,,"☎ Kutzli, Theodor, Zahnarzt-Assistent, Mühlemattstrasse 18 3900",Bern,korr_bild
 1912-einwohner-336-010,1912,336,einwohner,10,10,person,,0,Kyburz,,,,Friedrich,,,,Schreiner,,,1,,Schifflaube,32,,Kuster.,"qwen3.8-27b, Bild 2x",high,,"Kyburz, Friedrich, Schreiner, Schifflaube 32",Bern,
 1912-einwohner-336-011,1912,336,einwohner,11,11,person,,1,Kyburz,1,,,G,,,,Kontrolleur d. Ausrüstungssektion der Kriegstechnischen Abtheilung,,,1,,Zeigerweg,7,,Kuster.,"qwen3.8-27b, Bild 2x",high,,"— G., Kontrolleur d. Ausrüstungssektion der Kriegstechnischen Abtheilung, Zeigerweg 7",Bern,
 1912-einwohner-336-012,1912,336,einwohner,12,12,person,,1,Kyburz,1,,,J. Emil,,,,Abwart,,,1,,Neufeldstr,27 e,,Kuster.,"qwen3.8-27b, Bild 2x",high,,"— J. Emil, Abwart, Neufeldstr. 27 e",Bern,

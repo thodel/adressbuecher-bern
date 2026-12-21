@@ -4750,7 +4750,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1891-berufe-356-045,1891,356,berufe,45,45,person,,0,Liechti,,,,,,Frau,,,,,1,,"Längg., Muesmattstr",43,,Spezereihandlungen.,"qwen3.8-27b, Bild 2x",high,,"Liechti, Frau, Längg., Muesmattstr. 43",Bern,
 1891-berufe-356-046,1891,356,berufe,46,46,person,,0,Lindenmann,,Jakob,,Ed,,,,,,,1,,Gerechtigkeitsgasse,27,,Spezereihandlungen.,"qwen3.8-27b, Bild 2x",high,,"Lindenmann-Jakob, Ed., Gerechtigkeitsgasse 27",Bern,
 1891-berufe-356-047,1891,356,berufe,47,47,person,,0,Linder,,,,Marie,,,,,,,1,,Lorrainestr,36,,Spezereihandlungen.,"qwen3.8-27b, Bild 2x",high,,"Linder, Marie, Lorrainestr. 36",Bern,
-1891-berufe-356-048,1891,356,berufe,48,48,person,,0,Löhler,,,,A. S,,,,,,,1,,"Lorr., Quartierg",15,,Spezereihandlungen.,"qwen3.8-27b, Bild 2x",high,,"Löhler, A. S., Lorr., Quartierg. 15",Bern,
+1891-berufe-356-048,1891,356,berufe,48,48,person,,0,Löhrer,,,,A. S,,,,,,,1,,"Lorr., Quartierg",15,,Spezereihandlungen.,"qwen3.8-27b, Bild 2x",high,,"Löhrer, A. S., Lorr., Quartierg. 15",Bern,korr_bild
 1891-berufe-356-049,1891,356,berufe,49,49,person,,0,Luder,,Wyssmann,,Fr,,,,,,,1,,"Beundenfeld, Kasernenstrasse",11 a,,Spezereihandlungen.,"qwen3.8-27b, Bild 2x",high,,"Luder - Wyssmann, Fr., Beundenfeld, Kasernenstrasse 11 a",Bern,
 1891-berufe-356-050,1891,356,berufe,50,50,person,,0,Lüthi,,Falb,,E,,Frau,,,,,1,,"Längg., Falkenw",7,,Spezereihandlungen.,"qwen3.8-27b, Bild 2x",high,,"Lüthi-Falb, E., Frau, Längg., Falkenw. 7",Bern,
 1891-berufe-356-051,1891,356,berufe,51,51,person,,0,Macht,,Senn,,L,,,,,,,1,,"Längg., Muesmattstr",35,,Spezereihandlungen.,"qwen3.8-27b, Bild 2x",high,,"Macht-Senn, L., Längg., Muesmattstr. 35",Bern,
@@ -5581,7 +5581,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1891-berufe-367-056,1891,367,berufe,56,56,person,,0,Scheidegger,,,,,,Wwe.,,,,,1,,Dalmaziweg,78 a,,Zeugschmiede.,"qwen3.8-27b, Bild 2x",high,,"Scheidegger, Wwe., Dalmaziweg 78 a",Bern,
 1891-berufe-367-057,1891,367,berufe,57,57,person,,0,Uhler,,,,Joh,,,,,,,1,,"Längg., Gewerbestr",11,,Zeugschmiede.,"qwen3.8-27b, Bild 2x",medium,,"Uhler, Joh., Längg., Gewerbestr. 11",Bern,street_rare
 1891-berufe-367-058,1891,367,berufe,58,58,person,,0,Backsteinfabr. Zollikofen,,,,A. Marcuard,,,,,,,1,,,,1,Ziegelei.,"qwen3.8-27b, Bild 2x",high,,☎ Backsteinfabr. Zollikofen (A. Marcuard),Bern,telefonzeichen
-1891-berufe-367-059,1891,367,berufe,59,59,person,,0,Türlcr,,,,A,,,,Handelsgärtner,,,1,,Längg,25,1,Zierkorkholzgegenstände.,"qwen3.8-27b, Bild 2x",high,,"☎ Türlcr, A., Handelsgärtner, Längg. 25",Bern,telefonzeichen
+1891-berufe-367-059,1891,367,berufe,59,59,person,,0,Türler,,,,A,,,,Handelsgärtner,,,1,,Längg,25,1,Zierkorkholzgegenstände.,"qwen3.8-27b, Bild 2x",high,,"☎ Türler, A., Handelsgärtner, Längg. 25",Bern,telefonzeichen;korr_bild
 1891-berufe-367-060,1891,367,berufe,60,60,person,,0,Badertscher,,,,F,,,,,,,1,,"Breitenr., Turnw",24 a,,Zimmermeister.,"qwen3.8-27b, Bild 2x",high,,"Badertscher, F., Breitenr., Turnw. 24 a",Bern,
 1891-berufe-367-061,1891,367,berufe,61,61,person,,0,Bigler,,,,Friedr,,,,,,,1,,Besenscheuerweg,8,,Zimmermeister.,"qwen3.8-27b, Bild 2x",high,,"Bigler, Friedr., Besenscheuerweg 8",Bern,
 1891-berufe-367-062,1891,367,berufe,62,62,person,,0,Biser,,,,Franz,,,,,,,1,,"Längg., Bühlstr",22,,Zimmermeister.,"qwen3.8-27b, Bild 2x",high,,"Biser, Franz, Längg., Bühlstr. 22",Bern,

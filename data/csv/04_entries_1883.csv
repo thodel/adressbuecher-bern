@@ -3527,7 +3527,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-130-017,1883,130,einwohner,17,17,person,,0,Karlsruher Bierhalle,,,,,,,,,,,1,,Marktg,17,,,"qwen3.8-27b, Bild 2x",high,,"Karlsruher Bierhalle (Ernst Tritten), Marktg. 17",Bern,
 1883-einwohner-130-018,1883,130,einwohner,18,18,person,,0,Käser,,,,Chr,,,,Oelkrämer,,,1,,Nydecklaube,9,,,"qwen3.8-27b, Bild 2x",high,,"Käser, Chr., Oelkrämer, Nydecklaube 9",Bern,
 1883-einwohner-130-019,1883,130,einwohner,19,19,person,,1,Käser,1,,,Chr,,,,Bäcker,,,1,,Junkerng,46,,,"qwen3.8-27b, Bild 2x",high,,"— Chr., Bäcker, Junkerng. 46",Bern,
-1883-einwohner-130-020,1883,130,einwohner,20,20,person,,1,Käser,1,,,Gottl,,,,Milchhändler,,,1,,Neucng,21,,,"qwen3.8-27b, Bild 2x",medium,,"— Gottl., Milchhändler, Neucng. 21",Bern,street_rare
+1883-einwohner-130-020,1883,130,einwohner,20,20,person,,1,Käser,1,,,Gottl,,,,Milchhändler,,,1,,Neueng,21,,,"qwen3.8-27b, Bild 2x",medium,,"— Gottl., Milchhändler, Neueng. 21",Bern,street_rare;korr_bild
 1883-einwohner-130-021,1883,130,einwohner,21,21,person,,1,Käser,1,Schären,,,,,,Schneiderin und Lingère,,,1,,Aarzielestr,32,,,"qwen3.8-27b, Bild 2x",high,,"— -Schären, Schneiderin und Lingère, Aarzielestr. 32",Bern,
 1883-einwohner-130-022,1883,130,einwohner,22,22,person,,1,Käser,1,,,Fr,,,,Schriftsetzer,,,1,,Aarzielestr,32,,,"qwen3.8-27b, Bild 2x",high,,"— Fr., Schriftsetzer, Aarzielestr. 32",Bern,
 1883-einwohner-130-023,1883,130,einwohner,23,23,person,,1,Käser,1,,,Ch,,,,Schuhmacher,,,1,,Aarbg,16,,,"qwen3.8-27b, Bild 2x",high,,"— Ch., Schuhmacher, Aarbg. 16",Bern,
@@ -3535,7 +3535,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-130-025,1883,130,einwohner,25,25,person,,1,Käser,1,,,Joh,,,,Schneidermstr.,,,1,,Waisenhl,18,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Schneidermstr., Waisenhl. 18",Bern,
 1883-einwohner-130-026,1883,130,einwohner,26,26,person,,1,Käser,1,,,Daniel,,,,Posamenter,,,1,,Kesslerg,32/34,,,"qwen3.8-27b, Bild 2x",high,,"— Daniel, Posamenter, Kesslerg. 32/34",Bern,
 1883-einwohner-130-027,1883,130,einwohner,27,27,person,,1,Käser,1,Steinmann,,Joh,,,,gew. Weinhdhr.,,,1,,Gerechtigkeitsgasse,72,,,"qwen3.8-27b, Bild 2x",high,,"— -Steinmann, Joh., gew. Weinhdhr., Gerechtigkeitsgasse 72",Bern,korr_strasse
-1883-einwohner-130-028,1883,130,einwohner,28,28,person,,1,Käser,1,Streit,,,,Frau,,Gemüsehändlerin,,,1,,Neucngasse,21,,,"qwen3.8-27b, Bild 2x",medium,,"— -Streit, Frau, Gemüsehändlerin, Neucngasse 21",Bern,street_rare
+1883-einwohner-130-028,1883,130,einwohner,28,28,person,,1,Käser,1,Streit,,,,Frau,,Gemüsehändlerin,,,1,,Neuengasse,21,,,"qwen3.8-27b, Bild 2x",medium,,"— -Streit, Frau, Gemüsehändlerin, Neuengasse 21",Bern,street_rare;korr_bild
 1883-einwohner-130-029,1883,130,einwohner,29,29,person,,1,Käser,1,,,Friedr,,,,Handelsmann,,,1,,Spitalg,49,,,"qwen3.8-27b, Bild 2x",high,,"— Friedr., Handelsmann, Spitalg. 49",Bern,
 1883-einwohner-130-030,1883,130,einwohner,30,30,person,,1,Käser,1,,,Jak,,,,Schreiner,,,1,,Mittelstr,18,,,"qwen3.8-27b, Bild 2x",high,,"— Jak., Schreiner, Mittelstr. 18",Bern,
 1883-einwohner-130-031,1883,130,einwohner,31,31,person,,1,Käser,1,,,Otto,,,,Buchhandlg. M. Fiala,,,1,,Spitalgasse,49,,,"qwen3.8-27b, Bild 2x",high,,"— Otto (Buchhandlg. M. Fiala), Spitalgasse 49, Buchhandlung Kramg. 29",Bern,
@@ -5614,7 +5614,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-158-020,1883,158,einwohner,20,20,person,,1,Reinhard,1,,,Jul. Alex,,,,Wollen- u. Baumwollenwarenhandlung,,,1,,Marktg,48,,,"qwen3.8-27b, Bild 2x",high,,"— Jul. Alex., Wollen- u. Baumwollenwarenhandlung, Marktg. 48",Bern,dehyphen
 1883-einwohner-158-021,1883,158,einwohner,21,21,person,,1,Reinhard,1,,,Karl,,,,Angestellter auf dem statist. Bureau,,,1,,Belpstr,30,,,"qwen3.8-27b, Bild 2x",high,,"— Karl, Angestellter auf dem statist. Bureau, Belpstr. 30",Bern,
 1883-einwohner-158-022,1883,158,einwohner,22,22,person,,1,Reinhard,1,,,Rob,,,,Wirth z. Hirschen,,,1,,Neueng,40,,,"qwen3.8-27b, Bild 2x",high,,"— Rob., Wirth z. Hirschen, Neueng. 40",Bern,korr_strasse
-1883-einwohner-158-023,1883,158,einwohner,23,23,person,,1,Reinhard,1,,,Rud,,,,Schreiner,,,1,,Ryfflg,16,,,"qwen3.8-27b, Bild 2x",medium,,"— Rud., Vater, Schreiner, Ryfflg. 16",Bern,street_rare
+1883-einwohner-158-023,1883,158,einwohner,23,23,person,,1,Reinhard,1,,,Rud,,,,Schreiner,,,1,,Ryfflyg,16,,,"qwen3.8-27b, Bild 2x",medium,,"— Rud., Vater, Schreiner, Ryfflyg. 16",Bern,street_rare;korr_bild
 1883-einwohner-158-024,1883,158,einwohner,24,24,person,,0,Reinhardt,,,,,,Frau Wittwe,,,,,1,,Schwaneng,8,,,"qwen3.8-27b, Bild 2x",high,,"Reinhardt, Frau Wittwe, Schwaneng. 8",Bern,
 1883-einwohner-158-025,1883,158,einwohner,25,25,person,,0,Reinhardt,,,,,,,,Bahnmeister,,,1,,Stadtbachstr,21,,,"qwen3.8-27b, Bild 2x",high,,"Reinhardt, Bahnmeister, Stadtbachstr. 21",Bern,
 1883-einwohner-158-026,1883,158,einwohner,26,26,person,,0,Reiniger,,,,J. S,,,,Schneider,,,1,,Brunng,20,,,"qwen3.8-27b, Bild 2x",high,,"Reiniger, J. S., Schneider, Brunng. 20",Bern,korr_leerzeichen
@@ -6021,7 +6021,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-163-029,1883,163,einwohner,29,29,person,,0,Rüttimeyer,,,,A. F,,,,Sattler,,,1,,Kramg,17,,,"qwen3.8-27b, Bild 2x",high,,"Rüttimeyer, A. F., Sattler, Kramg. 17",Bern,
 1883-einwohner-163-030,1883,163,einwohner,30,30,person,,0,Rybi,,,,Ed,,,,Buchhalter bei Hrn. Archit. Dähler,,,1,,Neueng,43,,,"qwen3.8-27b, Bild 2x",high,,"Rybi, Ed., Buchhalter bei Hrn. Archit. Dähler, Neueng. 43",Bern,korr_strasse
 1883-einwohner-163-031,1883,163,einwohner,31,31,person,,0,Ryechener,,,,Chr,,,,Brunnengräber d. städt. Wasserwerkes,,,1,,Gesellschaftsstr,25,,,"qwen3.8-27b, Bild 2x",high,,"Ryechener, Chr., Brunnengräber d. städt. Wasserwerkes, Gesellschaftsstr. 25",Bern,
-1883-einwohner-163-032,1883,163,einwohner,32,32,person,,1,Ryechener,1,,,Friedr,,,,Metzgermstr.,,,1,,Metzgerg,24,,,"qwen3.8-27b, Bild 2x",high,,"— Friedr., Metzgermstr., Metzgerg. 24",Bern,
+1883-einwohner-163-032,1883,163,einwohner,32,32,person,,1,Rychener,1,,,Friedr,,,,Metzgermstr.,,,1,,Metzgerg,24,,,"qwen3.8-27b, Bild 2x",high,,"— Friedr., Metzgermstr., Metzgerg. 24",Bern,korr_bild
 1883-einwohner-163-033,1883,163,einwohner,33,33,person,,1,Ryechener,1,,,,,,,Waffenkontrol.,,,1,,Quartierg,13,,,"qwen3.8-27b, Bild 2x",high,,"— Waffenkontrol., Lorr., Quartierg. 13",Bern,
 1883-einwohner-163-034,1883,163,einwohner,34,34,person,,0,Rychner,,,,,,Wittwe des Professors,,,,,1,,Neueng,1,,,"qwen3.8-27b, Bild 2x",high,,"Rychner, geb. Junker, Wittwe des Professors, Neueng. 1",Bern,korr_strasse
 1883-einwohner-163-035,1883,163,einwohner,35,35,person,,1,Rychner,1,,,Johann,,,,Angest. d. Kantonsbuchh.,,,1,,Hirschengraben,24,,,"qwen3.8-27b, Bild 2x",high,,"— Johann, Angest. d. Kantonsbuchh., Hirschengraben 24",Bern,

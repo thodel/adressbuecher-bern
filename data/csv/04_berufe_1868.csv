@@ -1124,7 +1124,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1868-berufe-236-013,1868,236,berufe,13,13,person,,0,Berger,,,,,,Frau,,,,,1,,Zeughausg,7,,Kostgeber.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Berger, Frau, Zeughausg. 7",Bern,
 1868-berufe-236-014,1868,236,berufe,14,14,person,,0,Betschen,,,,M,,,,,,,1,,Ryffligäßl,115,,Kostgeber.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Betschen, M., Ryffligäßl. 115",Bern,
 1868-berufe-236-015,1868,236,berufe,15,15,person,,0,Beyeler,,,,M,,,,,,,1,,Neueng,94,,Kostgeber.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Beyeler M., Neueng. 94",Bern,
-1868-berufe-236-016,1868,236,berufe,16,16,person,,0,Dick,,,,E,,,,,,,1,,Metzgberg,92,,Kostgeber.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",medium,,"Dick E., Metzgberg. 92",Bern,street_rare;korr_tz
+1868-berufe-236-016,1868,236,berufe,16,16,person,,0,Dick,,,,E,,,,,,,1,,Metzgerg,92,,Kostgeber.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",medium,,"Dick E., Metzgerg. 92",Bern,street_rare;korr_tz;korr_bild
 1868-berufe-236-017,1868,236,berufe,17,17,person,,0,Durheim,,,,,,,,,,,1,,Gerechtikg,102,,Kostgeber.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Durheim, Gerechtikg. 102",Bern,
 1868-berufe-236-018,1868,236,berufe,18,18,person,,0,Eggimann,,,,,,geb. Rohrer,,,,,1,,Metzggergasse,94,,Kostgeber.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",medium,,"Eggimann, geb. Rohrer, Metzggergasse 94",Bern,street_rare;korr_tz
 1868-berufe-236-019,1868,236,berufe,19,19,person,,0,Eymann,,,,,,Frau,,,,,1,,Marktg,86,,Kostgeber.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Eymann, Frau, Marktg. 86",Bern,
@@ -1525,7 +1525,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1868-berufe-243-030,1868,243,berufe,30,30,person,,0,Hummel,,,,G,,,,,,,1,,große Schaal,,,Metzger und Fleischverkäufer.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Hummel G., große Schaal",Bern,
 1868-berufe-243-031,1868,243,berufe,31,31,person,,0,Jenne,,,,Fr,,,,,,,1,,große Schaal,,,Metzger und Fleischverkäufer.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Jenne Fr., große Schaal.",Bern,
 1868-berufe-243-032,1868,243,berufe,32,32,person,,0,Keller,,,,Alb,,,,,,,1,,Waisenhauspl,245,,Metzger und Fleischverkäufer.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Keller Alb., Waisenhauspl. 245",Bern,
-1868-berufe-243-033,1868,243,berufe,33,33,person,,0,Kräuchj,,,,J,,,,,,,1,,Aarbg,67,,Metzger und Fleischverkäufer.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Kräuchj, J., Aarbg. 67",Bern,
+1868-berufe-243-033,1868,243,berufe,33,33,person,,0,Kräuchi,,,,J,,,,,,,1,,Aarbg,67,,Metzger und Fleischverkäufer.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Kräuchi, J., Aarbg. 67",Bern,korr_bild
 1868-berufe-243-034,1868,243,berufe,34,34,person,,0,Leder,,,,,,,,,,,1,,Neueng,102,,,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Leder, Neueng. 102",Bern,
 1868-berufe-243-035,1868,243,berufe,35,35,person,,0,Molet,,,,,,,,,,,1,,Lorraine,71,,,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Molet, Lorraine 71",Bern,
 1868-berufe-243-036,1868,243,berufe,36,36,person,,0,Mollet,,,,Jb,,,,,,,1,,Rathhausplatz,104,,,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Mollet Jb., Rathhausplatz 104",Bern,
@@ -1648,7 +1648,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1868-berufe-245-024,1868,245,berufe,24,24,person,,0,Hunziker,,,,Cath,,,,,,,1,,Aarbg,21,,Modisten.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Hunziker Cath., Aarbg. 21",Bern,
 1868-berufe-245-025,1868,245,berufe,25,25,person,,0,Jenni,,,,Marie,,,,,,,1,,Postg,23,,Modisten.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Jenni Marie, Postg. 23",Bern,langes_s
 1868-berufe-245-026,1868,245,berufe,26,26,person,,0,Jenzer,,,,,,Jgfr.,,,,,1,,Marktg,92,,Modisten.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Jenzer, Jgfr., Marktg. 92",Bern,
-1868-berufe-245-027,1868,245,berufe,27,27,person,,0,Jsler,,,,Albertine,,,,,,,1,,Marktg,94,,Modisten.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Jsler, Albertine, Marktg. 94",Bern,langes_s
+1868-berufe-245-027,1868,245,berufe,27,27,person,,0,Isler,,,,Albertine,,,,,,,1,,Marktg,94,,Modisten.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Isler, Albertine, Marktg. 94",Bern,langes_s;korr_bild
 1868-berufe-245-028,1868,245,berufe,28,28,person,,0,Knuchel,,,,,,Jgfr.,,,,,1,,Kramg,142,,Modisten.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Knuchel, Jgfr., Kramg. 142",Bern,
 1868-berufe-245-029,1868,245,berufe,29,29,person,,0,Langhans,,Stähli,,,,Frau,,,,,1,,Kramgasse,147,,Modisten.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Langhans=Stähli, Frau, Kramgasse 147",Bern,langes_s
 1868-berufe-245-030,1868,245,berufe,30,30,person,,0,Lehmann,,,,Emma,,,,,,,1,,Marktg,58,,Modisten.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Lehmann Emma, Marktg. 58",Bern,
@@ -1706,7 +1706,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1868-berufe-246-015,1868,246,berufe,15,15,person,,0,Messerli,,,,Chr,,,,,,,1,,Matte,107,,Müller.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Messerli Chr., Matte 107",Bern,
 1868-berufe-246-016,1868,246,berufe,16,16,person,,0,Moser,,,,C,,,,,,,1,,Sulgenbach,106,,Müller.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Moser C., Sulgenbach 106",Bern,
 1868-berufe-246-017,1868,246,berufe,17,17,person,,0,Müller,,,,Joh,,,,,,,1,,Sulgenbach,79,,Müller.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Müller, Joh., Sulgenbach 79",Bern,
-1868-berufe-246-018,1868,246,berufe,18,18,person,,0,Neber,,,,Fried,,,,,,,1,,Schutzmühle,20e,,Müller.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Neber Fried., Schutzmühle 20e",Bern,
+1868-berufe-246-018,1868,246,berufe,18,18,person,,0,Reber,,,,Fried,,,,,,,1,,Schutzmühle,20e,,Müller.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Reber Fried., Schutzmühle 20e",Bern,korr_bild
 1868-berufe-246-019,1868,246,berufe,19,19,person,,0,Rindlisbacher,,,,Chr,,,,,,,1,,Marz,5,,Müller.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Rindlisbacher Chr., Marz. 5",Bern,
 1868-berufe-246-020,1868,246,berufe,20,20,person,,0,Röthlisberger,,,,Chr,,,,,,,1,,Grchtg,78,,Müller.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Röthlisberger Chr., Grchtg. 78",Bern,
 1868-berufe-246-021,1868,246,berufe,21,21,person,,0,Schindler,,,,L. R,,,,,,,1,,Stalden,20,,Müller.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Schindler L. R., Stalden 20",Bern,

@@ -1367,7 +1367,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1862-berufe-182-031,1862,182,berufe,31,31,person,,0,Merz,,,,C,,,,,,,1,,Marktg,76,,Privatlehrer.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Merz C., Marktg. 76",Bern,
 1862-berufe-182-032,1862,182,berufe,32,32,person,,0,Meyer,,,,S. Chr,,,,,,,1,,Marktg,51,,Privatlehrer.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Meyer S. Chr., Marktg. 51",Bern,
 1862-berufe-182-033,1862,182,berufe,33,33,person,,0,Metzger,,,,S,,,,,,,1,,Gerechtg,136,,Privatlehrer.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Metzger S., Gerechtg. 136",Bern,
-1862-berufe-182-034,1862,182,berufe,34,34,person,,0,Pezold,,,,H,,,,,,,1,,Schifflaube,47,,Privatlehrer.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Pezold H., Schifflaube 47",Bern,
+1862-berufe-182-034,1862,182,berufe,34,34,person,,0,Petzold,,,,H,,,,,,,1,,Schifflaube,47,,Privatlehrer.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Petzold H., Schifflaube 47",Bern,korr_bild
 1862-berufe-182-035,1862,182,berufe,35,35,person,,0,Pölsterli,,,,Sim,,,,,,,1,,Metzgerg,73,,Privatlehrer.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Pölsterli Sim., Metzgerg. 73",Bern,korr_tz
 1862-berufe-182-036,1862,182,berufe,36,36,person,,0,Schläfli,,,,,,,,,,,1,,Kramg,201,,Privatlehrer.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Schläfli, Kramg. 201",Bern,
 1862-berufe-182-037,1862,182,berufe,37,37,person,,0,Schneider,,,,,,,,,,,1,,Marktg,71,,Privatlehrer.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Schneider, Marktg. 71.",Bern,

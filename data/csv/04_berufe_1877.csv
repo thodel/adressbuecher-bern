@@ -2310,7 +2310,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1877-berufe-330-030,1877,330,berufe,30,30,person,,0,Beck,,,,,,,,,,,1,,Marktg,89,,Schneider.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Beck, Marktg. 89",Bern,
 1877-berufe-330-031,1877,330,berufe,31,31,person,,0,Beck,,,,A. B,,,,,,,1,,Gerechtgkg,96,,Schneider.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Beck, A. B., Gerechtgkg. 96",Bern,
 1877-berufe-330-032,1877,330,berufe,32,32,person,,0,Berger,,,,Peter,,,,,,,1,,Brunng,18,,Schneider.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Berger, Peter, Brunng. 18",Bern,
-1877-berufe-330-033,1877,330,berufe,33,33,person,,0,Benz,,,,J,,,,,,,1,,Metzgkerg,66,,Schneider.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Benz J., Metzgkerg. 66",Bern,korr_tz
+1877-berufe-330-033,1877,330,berufe,33,33,person,,0,Benz,,,,J,,,,,,,1,,Metzgerg,66,,Schneider.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Benz J., Metzgerg. 66",Bern,korr_tz;korr_bild
 1877-berufe-330-034,1877,330,berufe,34,34,person,,0,Bieser,,,,Joh. Ulr,,,,,,,1,,Aarbergergasse,50,,Schneider.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Bieser, Joh. Ulr., Aarbergergasse 50",Bern,
 1877-berufe-330-035,1877,330,berufe,35,35,person,,0,Bigler,,,,J. J,,,,,,,1,,Aarbergg,78,,Schneider.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Bigler, J. J., Aarbergg. 78",Bern,
 1877-berufe-330-036,1877,330,berufe,36,36,person,,0,Bigler,,,,Gottf. Fr,,,,,,,1,,Postg,31,,Schneider.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Bigler, Gottf. Fr., Postg. 31",Bern,
@@ -2321,7 +2321,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1877-berufe-330-041,1877,330,berufe,41,41,person,,0,Blum,,,,W,,,,,,,1,,Spitalg,164,,Schneider.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Blum, W., Spitalg. 164",Bern,
 1877-berufe-330-042,1877,330,berufe,42,42,person,,0,Bögli,,,,J,,,,,,,1,,Brunng,28,,Schneider.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Bögli J., Brunng. 28",Bern,
 1877-berufe-330-043,1877,330,berufe,43,43,person,,0,Bögli,,,,Franz,,,,auch Kleiderreiniger,,,1,,Metzgkerg,91,,Schneider.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Bögli, Franz, auch Kleiderreiniger, Metzgkerg. 91",Bern,korr_tz
-1877-berufe-330-044,1877,330,berufe,44,44,person,,0,Botz,,,,J,,,,,,,1,,Metzgkerg,86,,Schneider.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Botz J., Metzgkerg. 86",Bern,korr_tz
+1877-berufe-330-044,1877,330,berufe,44,44,person,,0,Botz,,,,J,,,,,,,1,,Metzgerg,86,,Schneider.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Botz J., Metzgerg. 86",Bern,korr_tz;korr_bild
 1877-berufe-330-045,1877,330,berufe,45,45,person,,0,Bracher,,,,Johann,,,,,,,1,,Zeughsg,9,,Schneider.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Bracher Johann, Zeughsg. 9",Bern,
 1877-berufe-330-046,1877,330,berufe,46,46,person,,0,Brack,,,,Seb,,,,,,,1,,Postgasse,36,,Schneider.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Brack, Seb., Postgasse 36",Bern,
 1877-berufe-330-047,1877,330,berufe,47,47,person,,0,Brand,,,,R,,,,,,,1,,Marziele,65,,Schneider.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Brand, R.. Marziele 65",Bern,
@@ -3472,7 +3472,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1877-berufe-349-018,1877,349,berufe,18,18,person,,0,Binggeli,,,,Joh. Christ,,,,,,,1,,Lindenhof,184 k,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Binggeli, Joh. Christ., Lindenhof 184 k",Bern,
 1877-berufe-349-019,1877,349,berufe,19,19,person,,0,Buri,,,,Jb,,,,,,,1,,Judengasse,126,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Buri Jb., Judengasse 126",Bern,
 1877-berufe-349-020,1877,349,berufe,20,20,person,,0,Fischer,,,,Jak,,,,,,,1,,Lorraine,89,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Fischer, Jak., Lorraine 89",Bern,
-1877-berufe-349-021,1877,349,berufe,21,21,person,,0,Glaus,,,,Rud,,,,,,,1,,Schößh,62,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",medium,,"Glaus, Rud., Schößh. 62",Bern,street_rare
+1877-berufe-349-021,1877,349,berufe,21,21,person,,0,Glaus,,,,Rud,,,,,,,1,,Schoßh,62,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",medium,,"Glaus, Rud., Schoßh. 62",Bern,street_rare;korr_bild
 1877-berufe-349-022,1877,349,berufe,22,22,person,,0,Gygaß,,,,Joh,,,,,,,1,,Waisenhausplatz,255 d,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Gygaß, Joh., Waisenhausplatz 255 d",Bern,
 1877-berufe-349-023,1877,349,berufe,23,23,person,,0,Hegg,,,,Fr,,,,,,,1,,Stalden,213,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Hegg, Fr., Stalden 213",Bern,
 1877-berufe-349-024,1877,349,berufe,24,24,person,,0,Hilfiker,,,,Sam,,,,,,,1,,Pelikan,,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Hilfiker, Sam., Pelikan",Bern,

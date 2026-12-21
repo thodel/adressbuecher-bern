@@ -139,8 +139,8 @@ wäre die Bevölkerung um rund 350 Personen grösser und die Quote um 0,1 Prozen
 | 2. Sektor | 2 966 | 9 275 | 32,0 % | 5 156 | 13 143 | 39,2 % |
 | 3. Sektor | 3 501 | 9 286 | 37,7 % | 6 675 | 13 158 | 50,7 % |
 | Berufsregister: Einheiten | 3 852 | 6 151 | 62,6 % | 6 181 | 8 068 | 76,6 % |
-| Berufsregister: im Einwohnerverzeichnis wiedergefunden | 3 585 | 4 222 | 84,9 % | 6 333 | 7 087 | 89,4 % |
-| Berufsregister: mit gleicher Adresse wiedergefunden | 1 827 | 4 222 | 43,3 % | 2 877 | 7 087 | 40,6 % |
+| Berufsregister: im Einwohnerverzeichnis wiedergefunden | 3 586 | 4 222 | 84,9 % | 6 333 | 7 087 | 89,4 % |
+| Berufsregister: mit gleicher Adresse wiedergefunden | 1 830 | 4 222 | 43,3 % | 2 877 | 7 087 | 40,6 % |
 | Ärzte (Beruf nennt «Arzt») | 21 | 82 | 25,8 % | 83 | 103 | 80,4 % |
 | Ärzte (dazu Titel «Dr. med.») | 51 | 82 | 62,6 % | 121 | 103 | 117,2 % |
 | Ärzte (dazu Titel «Dr. med.», gegen Ärztedichte) | 51 | 69 | 73,5 % | 121 | 92 | 131,4 % |

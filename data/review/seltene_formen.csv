@@ -1,0 +1,129 @@
+entry_id,feld,gelesen,druck,bemerkung
+1861-berufe-179-001-02,street_raw,Aarbegg,Aarbergg,"Fraktur Fliesstext «Sulzberger, Fr., Aarbergg. 73.» – Abkürzung Aarbergergasse; weder Aarbegg noch Aarberg"
+1861-berufe-183-010,street_raw,Schoph,Schoßh,Fraktur «Schoßh. 74.» mit ß
+1861-einwohner-113-018,street_raw,Zgbg,Zghg,Fraktur-h als b verlesen
+1861-einwohner-124-006,street_raw,Metzgb,Metzg,
+1861-einwohner-136-027,street_raw,Bubenbergshrain,Bubenbergsrain,"Zeilentrennung Buben=/bergsrain, kein h"
+1862-berufe-182-034,surname,Pezold,Petzold,"Fraktur «Petzold H., Schifflaube 47» mit tz und d"
+1862-einwohner-105-027,surname,Geißer,Geiser,"Fraktur «Geiſer J.» (langes s, kein ß); darunter Geisendorf"
+1862-einwohner-125-011,street_raw,Ksfg,Kſtg,"Fraktur «Kſtg. 95» (K, langes s oder f, t, g); weder Ksfg noch Käfg; Folgezeile «Käfichg. 95» → gemeint Käfichgasse"
+1862-einwohner-126-048,street_raw,Hooligen,Holigen,getrennt «Hol=
+1862-einwohner-150-038,street_raw,Brunnrg,Brunrg,Fraktur «Brunrg. 29» – Satzfehler mit einem n; weder Brunnrg noch Brunng
+1863-berufe-173-021,surname,Hoser,Hofer,"Fraktur «Hofer R., Stalden 4» (f/langes s, nicht s): weder Hoser noch Moser"
+1863-berufe-189-055,street_raw,Schößh,Schoßh,"Fraktur «Schoßh. 68», o ohne Umlautpunkte"
+1863-einwohner-145-046,street_raw,Schaublatzg,Schauplatzg,
+1864-berufe-200-002,street_raw,Gerechtifkg,Gerechtigkg,"Fraktur «Gerechtigkg.115» – k, kein f"
+1864-einwohner-091-011,street_raw,Schsh,Schßh,Fraktur «Schßh. 92» mit ß; Abkürzung Schosshalde
+1864-einwohner-113-043,surname,Guttknecht,Gutknecht,"Kopfeintrag 113-042 gedruckt «Gutknecht C., Buchdruck.»; Fehler stammt aus dem Kopfeintrag"
+1864-einwohner-146-052,street_raw,Gillette,Billette,Zeilentrennung Bil=/lette
+1865-berufe-178-029,surname,Robs,Nobs,"Fraktur «Nobs Joh., Spitalg. 149» – N, nicht R (vor Nordmann)"
+1865-berufe-195-052,street_raw,Junkerkg,Junkerg,"Fraktur «Bondeli, Junkerg. 149» (ohne n/k)"
+1865-einwohner-117-021,street_raw,Orchtg,Grchtg,
+1865-einwohner-151-005,surname,Schmit,Schmitz,"Fraktur «Schmitz Wittwe, Schneiderin, Keßlerg. 294» (nach Schmitter)"
+1866-berufe-206-065,surname,Wirk,Wirtz,"Fraktur-tz-Ligatur: «Wirtz J., Kramg. 185»"
+1866-berufe-210-057,street_raw,Hotelb,Hotellb,"Druck Hotellb. = echte Abkürzung für Hotellaube (Strasse), weder Hotelb noch Hotelg"
+1866-einwohner-131-033,street_raw,Spilg,Sptlg,
+1866-einwohner-155-003,street_raw,Mätzg,Metzg,Fraktur-e als ä verlesen
+1867-berufe-233-045,surname,Kiesling,Kisling,"Fraktur «Kisling, Frau, Schauplatz-gasse 207» – ein s, kein e"
+1867-einwohner-155-010,street_raw,Gerbqr,Gerbgr,
+1867-einwohner-162-050,street_raw,Mühlerl,Müllerl,Fraktur ll: «Müllerl. 22»
+1867-einwohner-178-036,street_raw,Echtg,Gchtg,"Fraktur «Gchtg.116» – G, kein E"
+1867-einwohner-179-026,street_raw,Lorry,Lorr,Fraktur «Lorr. 37»
+1867-einwohner-187-006,street_raw,Mttg,Mktg,"Fraktur «Mktg. 92» – k, kein t"
+1868-berufe-236-016,street_raw,Metzgberg,Metzgerg,Fraktur «Metzgerg. 92» (Dick E.)
+1868-berufe-243-033,surname,Kräuchj,Kräuchi,"Fraktur, letzter Buchstabe i (kein j-Unterlängenstrich)"
+1868-berufe-245-027,surname,Jsler,Isler,"Fraktur-Initiale ist das gemeinsame I/J-Zeichen; vor Konsonant als I zu lesen («Isler, Albertine»). Kein Druckunterschie"
+1868-berufe-246-018,surname,Neber,Reber,"Fraktur-Initiale gleich wie Rindlisbacher/Röthlisberger darunter: «Reber Fried., Schutzmühle»"
+1868-einwohner-115-045,street_raw,Kslg,Kßlg,
+1868-einwohner-132-038,street_raw,Gerbergngraben,Gerberngraben,Fraktur «Gerberngraben 140» (Egli Christ.)
+1868-einwohner-163-001,street_raw,Nabbenthal,Rabbenthal,Fraktur-R als N verlesen
+1870-berufe-283-080,street_raw,Metzgberg,Metzgerg,Fraktur «Metzgerg. 96»
+1870-einwohner-144-016,street_raw,Metzgc,Metzg,Fraktur «Metzg. 71»
+1871-berufe-256-050,surname,Mülhaupt,Mühlhaupt,"Fraktur «Mühlhaupt H. u. Sohn u. Cie., Holligen» (mit h, ein l)"
+1871-berufe-301-027,surname,Rüenzi,Küenzi,Fraktur-K als R verlesen
+1871-einwohner-150-017,street_raw,Etld,Stld,"Fraktur «Stld. 206» – S, kein E"
+1871-einwohner-171-021,street_raw,Schofhalde,Schoßhalde,"Fraktur «Schoßhalde 53» (ß, nicht f)"
+1871-einwohner-211-009,street_raw,Junferngasse,Junkerngasse,"Zeilentrennung Jun=/kerngasse, k (nicht f)"
+1873-berufe-256-035,street_raw,Metzrg,Metzerg,"Druck Metzerg. (Satzfehler für Metzgerg., g fehlt)"
+1873-einwohner-134-024,street_raw,Lindel,Linde,«Linde184i» ohne Leerschlag: das vermeintliche l ist die Ziffer 1 der Hausnummer 184i
+1875-berufe-326-018,surname,Gugaisberg,Guggisberg,"Fraktur, zweites g mit abgebrochener Unterlänge (sieht wie a/q aus), Zeile darüber Guggisberg Joh."
+1875-einwohner-179-029,street_raw,Gerberngrabēn,Gerberngraben,"e beschädigt (sieht aus wie c), sonst «Gerberngraben 139»"
+1875-einwohner-243-021,street_raw,Längasse,Länggasse,"Fraktur «Län?gaſſe 315»: erstes g nur schwach/teilweise gedruckt, Platz für zwei g vorhanden"
+1875-einwohner-268-003,street_raw,Lorrainer,Lorraine,"Seite stark verschmiert/doppelt (Abklatsch der Gegenseite), lesbar getrennt «Lor="
+1875-einwohner-268-040,street_raw,Marzg,Marz,"Druck Marz. 24; starker Durchschlag der Rückseite, kein g"
+1877-berufe-330-033,street_raw,Metzgkerg,Metzgerg,
+1877-berufe-330-044,street_raw,Metzgkerg,Metzgerg,"Druck «Botz J., Metzgerg. 86»"
+1877-berufe-349-021,street_raw,Schößh,Schoßh,"Fraktur «Sc?oßh. 62»: ch-Ligatur beschädigt, Bruchstück steht als Punkt über dem o – kein Umlaut"
+1877-einwohner-172-023,street_raw,Gerberngroben,Gerberngraben,Fraktur a klar: «Gerberngraben 139»
+1877-einwohner-242-006,street_raw,Kßlv,Kßlr,"gedruckt «Kßlr. 288» (Sahli E., Schneiderin)"
+1879-berufe-282-019,street_raw,Epitalg,Spitalg,"Fraktur S, getrennt «Spi="
+1879-berufe-286-018,surname,Rüesli,Rüefli,"Fraktur fl-Ligatur mit Querstrich (f, kein langes s): «Rüefli R.»"
+1879-berufe-289-017,surname,Graß,Gratz,"Fraktur-tz-Ligatur, nicht ß: «Gratz, Lorr. 58»"
+1879-berufe-311-024,surname,Krast,Kraft,"«Kraft, Ferd., Stalden 18» (Linieranstalten, rechte Spalte); Querstrich am f schwach, rechts kurz sichtbar – mittlere Si"
+1879-berufe-342-036,surname,Nuchti,Ruchti,"Fraktur-Initiale wie R in «Rüegg» darunter, anders als «N.» daneben; R-Abschnitt"
+1879-berufe-351-041,street_raw,Käsichgäßchen,Käfichgäßchen,getrennt «Kä=
+1879-einwohner-138-014,street_raw,Schoshalde,Schoßhalde,ß deutlich
+1879-einwohner-148-004,street_raw,Schooßhaide,Schoßhalde,"Druck Schoß=/ha!de: l mit Bruch (Oberlänge, kein i); einfaches o, daher weder Schooßhaide noch Schooßhalde"
+1879-einwohner-194-041,street_raw,Orchtg,Grchtg,Fraktur G: «Grchtg. 131»
+1879-einwohner-255-007,street_raw,Gerechteigkeitsgasse,Gerechkeitsgasse,"Druck Ge=/rechkeitsgasse (tig fehlt), Satzfehler"
+1881-einwohner-133-021,street_raw,Gerberengraben,Gerberngraben,gedruckt «Gerberngraben 142»
+1881-einwohner-165-073,surname,Schlupe,Schluep,"Kopfeintrag 165-072 gedruckt «Schluep, Ed., Kassier»; weder Schlupe noch Schlupp"
+1883-einwohner-130-020,street_raw,Neucng,Neueng,
+1883-einwohner-130-028,street_raw,Neucngasse,Neuengasse,
+1883-einwohner-158-023,street_raw,Ryfflg,Ryfflyg,Druck Ryfflyg. (y statt i)
+1883-einwohner-163-032,surname,Ryechener,Rychener,"gedruckt «Rychener, Chr.» mit «— Friedr., Metzgermstr.»; Fehler stammt aus dem Kopfeintrag 163-031"
+1886-berufe-258-039,street_raw,"Mattehh., Brunnmattstrasse","Mattenh., Brunnmattstrasse","«Hügli, M., Wwe., Mattenh., Brunnmatt-"
+1886-einwohner-198-014,street_raw,Schiffi,Schiffl,"«Schiffl. 26» (l, kein i)"
+1888-berufe-275-025,surname,Scheible,Schelble,"Schelble-Blau, l deutlich"
+1888-berufe-313-005,street_raw,Gerechtigkeitkg,Gerechtigkg,gedruckt «Gerechtigkg. 7»
+1888-einwohner-123-053,street_raw,Brunngh,Brunng,gedruckt «Brunng. 44»
+1891-berufe-356-048,surname,Löhler,Löhrer,"klar «Löhrer, A. S.»"
+1891-berufe-367-059,surname,Türlcr,Türler,
+1891-einwohner-207-044,street_raw,Metzgeng,Metzgerg,«Metzgerg. 38» klar
+1891-einwohner-248-040,street_raw,"Mattehh., Belpstr","Mattenh., Belpstr",
+1893-berufe-380-026,surname,Stelzner,Steltner,"«Steltner, Karl, Kramgasse 20» (Wirtschaften, S. 366), deutlich t, kein z"
+1893-einwohner-181-067,surname,Häslers,Häsler,"gedruckt «Häsler, Alb., Faktor»"
+1893-einwohner-283-059,surname,Tschah,Tschan,"«— S., Bäckermeister» steht unter «Tschan, Joh. Ed.»"
+1897-einwohner-256-017,street_raw,"Länggasse, Scidenweg","Länggasse, Seidenweg",e in «Seidenweg» schwach gedruckt (wie c)
+1899-berufe-441-070,street_raw,"Kirchent., Luisenstrasse","Kirchenf., Luisenstrasse",letzter Buchstabe mit Haken oben = f (etwas schwach gedruckt)
+1899-einwohner-215-042,street_raw,"Längg., Bachenweg","Längg., Buchenweg","gedruckt «Buchenweg 10» (u leicht beschädigt, aber u)"
+1899-einwohner-343-047,street_raw,"Matteh., Belpstrasse","Mattenh., Belpstrasse","gedruckt «Mattenh., Belp-/strasse 49»"
+1900-berufe-460-078,street_raw,Brungasse,Brunngasse,"zweites n beschädigt, aber «Brunngasse»"
+1900-einwohner-202-046,street_raw,"Sulgenbach, Giessereiwg","Sulgenbach, Giessereiweg","«Giessereiweg»: e schwach/klein gedruckt, aber vorhanden"
+1900-einwohner-271-037,surname,Lüthhardt,Lüthardt,"Kopfeintrag 271-035 gedruckt «Lüthardt, L. C., Frl.»; Fehler stammt aus dem Kopfeintrag"
+1901-berufe-481-030,surname,Brüniger,Brüngger,"«*Brüngger-Wymann, F., Kramg.28» (rechte Spalte, Papierhandlungen)"
+1901-berufe-485-020,surname,Träfflet,Traffelet,"«*Traffelet, Fr., Kesslerg. 40» (ff + e, kein Umlaut)"
+1901-einwohner-189-062,street_raw,Kessleg,Kesslerg,"r kopfstehend gesetzt («Kessleɹg.42»), sonst Kesslerg."
+1901-einwohner-381-050,surname,Turler,Türler,"«— -Ankele» unter «Türler, Arth.» mit deutlichem ü"
+1904-berufe-526-052,street_raw,Schwäneng,Schwaneng,"Inserat in Schreibschrift «Winkler Carl, Schwaneng. 5», kein Umlaut"
+1904-einwohner-262-004,street_raw,Amthaug,Amthausg,Zeilentrennung Amt-/hausg.
+1904-einwohner-326-058,street_raw,Schwar torstrasse,Schwarztorstrasse,getrennt «Schwarz-
+1905-berufe-462-026,surname,Bisehhausen,Bischhausen,"c mit Farbfleck (sieht wie e aus), Druck gemeint «Bischhausen»"
+1905-berufe-487-029,street_raw,erechtigkeitg,erechtigkeitsg,"Anfangs-G nicht gedruckt (Spalte versetzt), aber mit s: «erechtigkeitsg. 77» (Eintrag Kämpf, nicht Kampf)"
+1905-einwohner-213-005,street_raw,Wattenwytw,Wattenwylw,«Wattenwylw. 10.» deutlich l
+1905-einwohner-342-043,street_raw,Schauplatzsg,Schauplatzg,
+1905-einwohner-362-046,surname,Schöpfer,Schopfer,keine Umlautpunkte sichtbar (Druck schwach); nächster Eintrag Schöpflin mit deutlichem ö
+1906-berufe-435-058,surname,Lohmann,Lehmann,"gedruckt «Lehmann, Jb., Matte, Schifflaube 22»"
+1906-berufe-471-009,surname,Papre,Pappe,"klar «Pappe-Ennemoser, F.», darüber «Pappe, J. C.»"
+1906-einwohner-237-038,surname,Harry,Hærry,Druck Hærry-Wittmer mit æ-Ligatur
+1906-einwohner-262-017,street_raw,"Mattenhof, Mülemattstrasse","Mattenhof, Mühlemattstrasse",gedruckt «Mühle-/mattstrasse 14»
+1906-einwohner-262-021,street_raw,"Mattenhof, Mülemattstrasse","Mattenhof, Mühlemattstrasse",
+1907-einwohner-163-038,street_raw,Daxelhofenstrasse,Daxelhoferstrasse,Zeilentrennung Daxel-/hoferstrasse
+1907-einwohner-198-018,street_raw,"Weissenbühli, Steinauweg","Weissenbühl, Steinauweg","Zeilenumbruch Weissen-/bühl, kein i"
+1907-einwohner-232-064,street_raw,Gürtengasse,Gurtengasse,kein Umlaut
+1907-einwohner-297-061,street_raw,Worblaußenstrasse,Worblaufenstrasse,Zeilentrennung Worblaufen-/strasse
+1907-einwohner-375-061,street_raw,Waghaussgasse,Waghausgasse,getrennt «Wag-
+1908-berufe-453-065,street_raw,"Mattehh., Mühlemattstr","Mattenh., Mühlemattstr","gedruckt «Mattenh., Mühlemattstr. 3»"
+1909-einwohner-157-008,surname,Aebg,Abegg,"gedruckt «Abegg, Anna, Frl.»; Folgeeinträge (Hedw., Jos.) ebenfalls Abegg; csv-Zeilen 157-009/010 tragen Aebg mit"
+1909-einwohner-157-009,surname,Aebg,Abegg,"«— Hedw.» unter «Abegg, Anna» (157-008)"
+1909-einwohner-363-010,surname,Schaffir,Schafir,"klar «Schafir, Alex.» (ein f), nach Schaffter, vor Schafroth"
+1910-berufe-485-075,surname,Trffelet,Traffelet,
+1910-berufe-563-042,street_raw,Zubenbergplatz,Bubenbergplatz,"Inserat in Zierfraktur, B wie Z geformt"
+1911-berufe-512-034,surname,Abereggh,Aberegg,"gedruckt «Aberegg-Huber, M.»"
+1911-einwohner-232-030,street_raw,Gürtengasse,Gurtengasse,"«Gurtengasse 6», kein Umlaut (Fleck am G)"
+1911-einwohner-375-070,surname,Perter,Pernter,"klar «Pernter, Joh., Schreiner, Thunstr. 83», zwischen Perlet und Perolini (n, nicht r)"
+1911-einwohner-460-021,street_raw,Lontulusstr,Lentulusstr,
+1912-einwohner-250-023,street_raw,L'entulusstrasse,Lentulusstrasse,"beschädigte Lettern (e und l), aber kein Apostroph: «Lentulusstrasse 42»"
+1912-einwohner-291-044,street_raw,Rabbenttalstrasse,Rabbentalstrasse,gedruckt «Rabben- / talstrasse 41» mit Zeilentrennung; das doppelte t ist Lesefehler an der Trennung
+1912-einwohner-336-009,surname,Kutzi,Kutzli,"klar «Kutzli, Theodor, Zahnarzt-Assistent», zwischen Kuttler und Kyburz"
+1914-berufe-646-012,surname,Fehlbauum,Fehlbaum,"Inserat im Kasten: «Alfr. Fehlbaum, Kramgasse 33»"

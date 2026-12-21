@@ -4422,7 +4422,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1886-berufe-258-036,1886,258,berufe,36,36,person,,0,Wyss,,Münger,,J,,,,,,,1,,Gerechtigkeitsg,49,,Zucker- und Pastetenbäcker.,"qwen3.8-27b, Bild 2x",high,,"Wyss-Münger, J., Gerechtigkeitsg. 49",Bern,korr_rubrik
 1886-berufe-258-037,1886,258,berufe,37,37,firma,,0,Bauer,,,,A. & Comp,,,,Commissionär-Anstalt,,,1,,Schauplatzg,12,1,Zügler.,"qwen3.8-27b, Bild 2x",high,,"☎ Bauer, A. & Comp., Commissionär-Anstalt, Schauplatzg. 12",Bern,telefonzeichen
 1886-berufe-258-038,1886,258,berufe,38,38,firma,,0,Hirter & Werthmüller,,,,,,,,,,,1,,Gurteng,3a,1,Zügler.,"qwen3.8-27b, Bild 2x",high,,"☎ Hirter & Werthmüller, Gurteng. 3a",Bern,telefonzeichen
-1886-berufe-258-039,1886,258,berufe,39,39,person,,0,Hügli,,,,M,,Wwe.,,,,,1,,"Mattehh., Brunnmattstrasse",23,,Zügler.,"qwen3.8-27b, Bild 2x",medium,,"Hügli, M., Wwe., Mattenh., Brunnmattstrasse 23",Bern,hyphen;korr_trennstrich
+1886-berufe-258-039,1886,258,berufe,39,39,person,,0,Hügli,,,,M,,Wwe.,,,,,1,,"Mattenh., Brunnmattstrasse",23,,Zügler.,"qwen3.8-27b, Bild 2x",medium,,"Hügli, M., Wwe., Mattenh., Brunnmattstrasse 23",Bern,hyphen;korr_trennstrich;korr_bild
 1886-berufe-258-040,1886,258,berufe,40,40,person,,0,Jegerlehner,,,,Chr. R,,,,,,,1,,Brunng,10,,Zügler.,"qwen3.8-27b, Bild 2x",high,,"Jegerlehner, Chr. R., Brunng. 10",Bern,korr_strasse
 1886-berufe-258-041,1886,258,berufe,41,41,person,,0,Kipfer,,,,Fr,,,,,,,1,,Stadtbachstr,78,,Zügler.,"qwen3.8-27b, Bild 2x",high,,"Kipfer, Fr., Stadtbachstr. 78",Bern,
 1886-berufe-258-042,1886,258,berufe,42,42,person,,0,Schmocker,,,,Karl,,,,,,,1,,Herreng,28,,Zügler.,"qwen3.8-27b, Bild 2x",high,,"Schmocker, Karl, Herreng. 28",Bern,

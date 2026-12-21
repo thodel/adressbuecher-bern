@@ -31,6 +31,11 @@ schreibt sonst Metzgergasse), «Langnauerweg» (die Stichprobe irrt, die Strasse
   gedruckt ist», und VS braucht den Vornamen, um Firma und Person zu verbinden (README). Zwei Teilhaber mit je eigenem
   Vornamen («de Quervain, F., & Schneider, E.», 52 Zeilen) bleiben ebenso.
 - Schritt 4 umgesetzt (`convert.fix_long_s`, 2 672 Zeilen).
+- Schritt 3, erstes Paket (21.12.2026): 300 Stellen (150 Namen, 150 Strassen) von 3 012 am Bild. Verlesen: Namen 43 von
+  150 (29 %, davon 18 eine dritte Form), Strassen 86 von 150 (57 %); 128 Einträge berichtigt (`data/review/seltene_formen.csv`,
+  `convert.rare_forms`). Nach der Drittel-Regel lohnen weitere Pakete nur für Strassen (rund 1 000 offene Stellen,
+  hochgerechnet etwa 570 Fehler); für Namen nicht (rund 1 700 Stellen, etwa 490 Fehler bei 71 % richtigen).
+  Nebenbefund: in 1861-berufe-171 sind die Einträge 085–093 um einen verschoben (Lesung vermengt), eigens zu prüfen.
 - Schritt 2 umgesetzt (21.12.2026, `convert.WORD_AT_IMAGE`, 2 746 Zeilen): 41 Formen aus der Kandidatensuche, je bis 10
   Stellen am Bild (318 Stellen, 316 wie vermutet, 2 nahe daran), Liste in `_work/bern_1899/wort/pruef_*.csv` (lokal).
 

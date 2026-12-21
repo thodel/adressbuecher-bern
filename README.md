@@ -199,6 +199,11 @@ Schema wie [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau),
   2 746 Zeilen seit 21.12.): 49 Formen, die die Modelle in vielen Bänden gleich verlesen, oft über eine Trennung hinweg
   («Wasserwerksgasse» für «Wasser-werkgasse», «Opplinger»/«Opplicher»/«Oppiger» für «Oppliger», «Klärtschi» für «Kläntschi»).
   Je Form bis zu 10 Stellen am Bild geprüft; 316 von 318 wie korrigiert, 2 nahe daran («Bubenbergplatz», «Walthardt»).
+- **Seltene Formen am Bild geprüft** (seit 21.12.2026, `data/review/seltene_formen.csv`, `qa_flags` «korr_bild»):
+  Namen und Strassen, die höchstens dreimal vorkommen und sich um einen Buchstaben von einer viel häufigeren Form
+  unterscheiden (3 012 Stellen). Ein erstes Paket von 300 Stellen ist am Bild geprüft: bei Familiennamen ist die seltene
+  Form meist gedruckt (106 von 150, echte Namen wie «Jentzer» neben «Jenzer»), bei Strassen meist verlesen (86 von 150).
+  Die 128 verlesenen Stellen sind je Eintrag berichtigt; Druckfehler («Harzogstrasse») bleiben, wie gedruckt.
 - **Angaben im falschen Feld** (seit 21.12.2026, alle Bände, `convert.fix_misplaced`, `qa_flags` «feld», 1 250 Zeilen):
   «**Alkoholverwaltung**, eidg.» ist eine Institution, «eidg.» gehört zum Namen, nicht in den Beruf (auch «städtische»,
   «kant.» usw.); bei «Dr., Prof. d. Chemie» steht «Prof.» nur im Beruf, nicht zusätzlich im Titel; «i. F. Röthlisberger &

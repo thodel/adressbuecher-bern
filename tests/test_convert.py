@@ -5,6 +5,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import convert  # noqa: E402
 from convert import SAME, carry_heading, clean_street, fix_at_image, fix_firm_tail, fix_institutions, fix_long_s, fix_misplaced, fix_parent_headings, fix_office_groups, fix_words, fix_rubrics, fix_tz, own_surname, section_of, split_run_in  # noqa: E402
 
 
@@ -329,3 +330,17 @@ class FalschesFeld(unittest.TestCase):
     def test_witwe_bleibt(self):
         r = self.row(civil_status="Wwe.")
         self.assertEqual(fix_misplaced([r]), [r])
+
+
+class SelteneFormen(unittest.TestCase):
+    """Seltene Formen, am Bild geprüft (convert.rare_forms, data/review/seltene_formen.csv): nur verlesene, je Eintrag."""
+
+    def test_eintrag_berichtigt(self):
+        r = {"entry_id": "1909-einwohner-157-008", "surname": "Aebg", "street_raw": "", "qa_flags": "",
+             "text": "Aebg, Anna, Frl., Lehrerin"}
+        r = fix_at_image("1909", [r])[0]
+        self.assertEqual((r["surname"], r["text"][:5], r["qa_flags"]), ("Abegg", "Abegg", "korr_bild"))
+
+    def test_echte_seltene_namen_bleiben(self):  # am Bild als gedruckt bestätigt, z. B. «Jentzer» neben «Jenzer»
+        gelesen = {v[0] for e in convert.RARE.values() for v in e.values()}
+        self.assertFalse({"Jentzer", "Morat", "Moses", "Baum"} & gelesen)

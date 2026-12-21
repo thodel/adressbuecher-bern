@@ -840,7 +840,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1906-berufe-435-055,1906,435,berufe,55,55,person,,0,Kübler,,,,Joh,,,,,,,1,,Wabernstrasse,12,,Bäckermeister.,"qwen3.8-27b, Bild 2x",high,,"Kübler, Joh., Wabernstrasse 12",Bern,
 1906-berufe-435-056,1906,435,berufe,56,56,person,,0,Küenzle,,,,Jos. Serg,,,,,,,1,,Neubrückstrasse,99,,Bäckermeister.,"qwen3.8-27b, Bild 2x",high,,"Küenzle, Jos. Serg., Neubrückstrasse 99",Bern,
 1906-berufe-435-057,1906,435,berufe,57,57,person,,0,Lanz,,,,Oskar,,,,,,,1,,Lorrainestrasse,4 a,,Bäckermeister.,"qwen3.8-27b, Bild 2x",high,,"Lanz, Oskar, Lorrainestrasse 4 a",Bern,
-1906-berufe-435-058,1906,435,berufe,58,58,person,,0,Lohmann,,,,Jb,,,,,,,1,,Schifflaube,22,,Bäckermeister.,"qwen3.8-27b, Bild 2x",high,,"Lohmann, Jb., Matte, Schifflaube 22",Bern,
+1906-berufe-435-058,1906,435,berufe,58,58,person,,0,Lehmann,,,,Jb,,,,,,,1,,Schifflaube,22,,Bäckermeister.,"qwen3.8-27b, Bild 2x",high,,"Lehmann, Jb., Matte, Schifflaube 22",Bern,korr_bild
 1906-berufe-435-059,1906,435,berufe,59,59,person,,0,Leibundgut,,,,Albert,,,,,,,1,,Spitalgasse,3,1,Bäckermeister.,"qwen3.8-27b, Bild 2x",high,,"☎ Leibundgut, Albert, Spitalgasse 3 651",Bern,
 1906-berufe-435-060,1906,435,berufe,60,60,person,,0,Leuenberger,,,,Gottl,,,,,,,1,,Lorrainestr,32,,Bäckermeister.,"qwen3.8-27b, Bild 2x",high,,"Leuenberger, Gottl., Lorrainestr. 32",Bern,
 1906-berufe-435-061,1906,435,berufe,61,61,person,,0,Lüdi,,,,Friedr,,,,,,,1,,Kornhausplatz,9,1,Bäckermeister.,"qwen3.8-27b, Bild 2x",high,,"☎ Lüdi, Friedr., Kornhausplatz 9 1735",Bern,
@@ -2845,7 +2845,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1906-berufe-471-006,1906,471,berufe,6,6,person,,0,Buchert,,,,P,,,,,,,1,,Rodtmattstr,106,,Klavierstimmer.,"qwen3.8-27b, Bild 2x",high,,"Buchert, P., Wyler, Rodtmattstr. 106",Bern,
 1906-berufe-471-007,1906,471,berufe,7,7,person,,0,Krebs,,,,S. M,,,,,,,1,,"Längg., Fichtenweg",3 a,,Klavierstimmer.,"qwen3.8-27b, Bild 2x",high,,"Krebs, S. M., Längg., Fichtenweg 3 a",Bern,
 1906-berufe-471-008,1906,471,berufe,8,8,person,,0,Papre,,,,J. C,,Sohn,,,,,1,,Gerechtigkeitsg,30,,Klavierstimmer.,"qwen3.8-27b, Bild 2x",high,,"Papre, J. C., Sohn, Gerechtigkeitsg. 30",Bern,korr_feld
-1906-berufe-471-009,1906,471,berufe,9,9,person,,0,Papre,,Ennemoser,,F,,,,,,,1,,Kramg,54,1,Klavierstimmer.,"qwen3.8-27b, Bild 2x",high,,"*☎ Papre-Ennemoser, F., Kramg. 54 1533",Bern,
+1906-berufe-471-009,1906,471,berufe,9,9,person,,0,Pappe,,Ennemoser,,F,,,,,,,1,,Kramg,54,1,Klavierstimmer.,"qwen3.8-27b, Bild 2x",high,,"*☎ Pappe-Ennemoser, F., Kramg. 54 1533",Bern,korr_bild
 1906-berufe-471-010,1906,471,berufe,10,10,firma,,0,Ris,,,,Ernst,,,,,,,1,,Aeusseres Bollwerk,21,1,Klavierstimmer.,"qwen3.8-27b, Bild 2x",high,,"☎ Ris, Ernst, Aeusseres Bollwerk 21 2426",Bern,
 1906-berufe-471-011,1906,471,berufe,11,11,person,,0,Schmidt,,,,A,,,,vormals Schmidt-Flohr,,,1,,"Muesmatt, Fabrikstrasse",17,1,Klavierstimmer.,"qwen3.8-27b, Bild 2x",high,,"*☎ Schmidt, A., vormals Schmidt-Flohr, Muesmatt, Fabrikstrasse 17 245, u. Schwanengasse 14 498",Bern,
 1906-berufe-471-012,1906,471,berufe,12,12,person,,0,Schönwetter,,,,M,,,,,,,1,,"Breitenrain, Turnw",8,,Klavierstimmer.,"qwen3.8-27b, Bild 2x",high,,"Schönwetter, M., Breitenrain, Turnw. 8",Bern,

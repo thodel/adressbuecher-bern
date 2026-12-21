@@ -4762,7 +4762,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1900-berufe-460-075,1900,460,berufe,75,75,person,,0,Thüring,,,,Peter,,,,,,,1,,"Mattenhof, Schwar thorstrasse",81,,Schneidermeister,"qwen3.8-27b, Bild 2x",high,,"Thüring, Peter, Mattenhof, Schwar thorstrasse 81",Bern,
 1900-berufe-460-076,1900,460,berufe,76,76,person,,0,Tobler,,,,Joh,,,,,,,1,,Marktgasse,46,,Schneidermeister,"qwen3.8-27b, Bild 2x",high,,"Tobler, Joh., Marktgasse 46",Bern,
 1900-berufe-460-077,1900,460,berufe,77,77,person,,0,Trösch,,,,Jak,,,,,,,1,,"Wyler, Rodtmattweg",56,,Schneidermeister,"qwen3.8-27b, Bild 2x",high,,"Trösch, Jak., Wyler, Rodtmattweg 56",Bern,
-1900-berufe-460-078,1900,460,berufe,78,78,person,,0,Valland,,,,Alex,,,,,,,1,,Brungasse,10,,Schneidermeister,"qwen3.8-27b, Bild 2x",medium,,"Valland, Alex., Brungasse 10",Bern,street_rare;korr_strasse
+1900-berufe-460-078,1900,460,berufe,78,78,person,,0,Valland,,,,Alex,,,,,,,1,,Brunngasse,10,,Schneidermeister,"qwen3.8-27b, Bild 2x",medium,,"Valland, Alex., Brunngasse 10",Bern,street_rare;korr_strasse;korr_bild
 1900-berufe-460-079,1900,460,berufe,79,79,person,,0,Vetter,,,,Heinr,,,,,,,1,,Brunngasse,62,,Schneidermeister,"qwen3.8-27b, Bild 2x",high,,"Vetter, Heinr., Brunngasse 62",Bern,
 1900-berufe-460-080,1900,460,berufe,80,80,person,,0,Vetter,,Descombaz,,J,,,,,,,1,,Postgasse,54,,Schneidermeister,"qwen3.8-27b, Bild 2x",high,,"Vetter-Descombaz, J., Postgasse 54",Bern,
 1900-berufe-460-081,1900,460,berufe,81,81,person,,0,Vivian,,,,Christ,,,,,,,1,,Metzgergasse,32,,Schneidermeister,"qwen3.8-27b, Bild 2x",high,,"Vivian, Christ., Metzgergasse 32",Bern,

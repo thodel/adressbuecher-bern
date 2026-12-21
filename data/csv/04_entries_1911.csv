@@ -3726,7 +3726,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1911-einwohner-232-027,1911,232,einwohner,27,27,person,,0,Dietschi,,,,Gottfr,,,,Schneider,,,1,,Sandrainstrasse,78,,,"qwen3.8-27b, Bild 2x",high,,"Dietschi, Gottfr., Schneider, Sandrainstrasse 78",Bern,
 1911-einwohner-232-028,1911,232,einwohner,28,28,person,,0,Dietze,,,,Rich,,,,"Vertretungen, Schreibwaren, Kunstverlag",,,1,,Berchtoldstrasse,45,,,"qwen3.8-27b, Bild 2x",high,,"Dietze, Rich., Vertretungen, Schreibwaren, Kunstverlag, Berchtoldstrasse 45",Bern,
 1911-einwohner-232-029,1911,232,einwohner,29,29,person,,0,Dietzi,,,,H,,,,Kunstmaler,,,1,,Spitalgasse,36,,,"qwen3.8-27b, Bild 2x",high,,"Dietzi, H., Kunstmaler (Lgg., Mittelstr. 6), Atelier Spitalgasse 36",Bern,
-1911-einwohner-232-030,1911,232,einwohner,30,30,person,,1,Dietzi,,Bion,,Ferdinand,Dr.,,,Zahnarzt,,,1,,Gürtengasse,6,1,,"qwen3.8-27b, Bild 2x",medium,,"☎ — -Bion, Ferdinand, Dr., Zahnarzt, (☎ Rabbental, Oberweg 1 1181), Gürtengasse 6",Bern,street_rare
+1911-einwohner-232-030,1911,232,einwohner,30,30,person,,1,Dietzi,,Bion,,Ferdinand,Dr.,,,Zahnarzt,,,1,,Gurtengasse,6,1,,"qwen3.8-27b, Bild 2x",medium,,"☎ — -Bion, Ferdinand, Dr., Zahnarzt, (☎ Rabbental, Oberweg 1 1181), Gurtengasse 6",Bern,street_rare;korr_bild
 1911-einwohner-232-031,1911,232,einwohner,31,31,person,,1,Dietzi,1,Bleuer,,B,,Frau,,Damenschneider.,,,1,,"Länggasse, Mittelstrasse",6,,,"qwen3.8-27b, Bild 2x",high,,"— -Bleuer, B., Frau, Damenschneider., Länggasse, Mittelstrasse 6",Bern,
 1911-einwohner-232-032,1911,232,einwohner,32,32,person,,0,Diggielmann,,,,A,,,,Camionneur,,,1,,Gerberg,26,,,"qwen3.8-27b, Bild 2x",high,,"Diggielmann, A., Camionneur, Gerberg. 26",Bern,
 1911-einwohner-232-033,1911,232,einwohner,33,33,person,,0,Dilger,,,,A,,,,Lederhandlung,,,1,,Schauplatzgasse,5,,,"qwen3.8-27b, Bild 2x",high,,"Dilger, A., Lederhandlung, Schauplatzgasse 5",Bern,
@@ -13580,7 +13580,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1911-einwohner-375-067,1911,375,einwohner,67,67,person,,0,Perincioli,,,,St,,,,Sculpteur,,,1,,Jennerweg,5,,,"qwen3.8-27b, Bild 2x",high,,"Perincioli, St., Sculpteur, Jennerweg 5",Bern,
 1911-einwohner-375-068,1911,375,einwohner,68,68,person,,0,Perlet,,,,Ad,,,,Adj. d. Frachtreklamationsbureaus d. S. B. B.,,,1,,Wallgasse,2,,,"qwen3.8-27b, Bild 2x",medium,,"Perlet, Ad., Adj. d. Frachtreklamationsbureaus d. S. B. B., Wallgasse 2",Bern,hyphen;korr_trennstrich
 1911-einwohner-375-069,1911,375,einwohner,69,69,person,,1,Perlet,1,,,Jules,,,,Angestellter,,,1,,Wallgasse,2,,,"qwen3.8-27b, Bild 2x",high,,"— Jules, Angestellter, Wallgasse 2",Bern,
-1911-einwohner-375-070,1911,375,einwohner,70,70,person,,0,Perter,,,,Joh,,,,Schreiner,,,1,,Thunstr,83,,,"qwen3.8-27b, Bild 2x",high,,"Perter, Joh., Schreiner, Thunstr. 83",Bern,
+1911-einwohner-375-070,1911,375,einwohner,70,70,person,,0,Pernter,,,,Joh,,,,Schreiner,,,1,,Thunstr,83,,,"qwen3.8-27b, Bild 2x",high,,"Pernter, Joh., Schreiner, Thunstr. 83",Bern,korr_bild
 1911-einwohner-375-071,1911,375,einwohner,71,71,person,,0,Perolini,,,,B,,,,Marbrier,,,1,,Belpstrasse,41,,,"qwen3.8-27b, Bild 2x",high,,"Perolini, B., Marbrier, Belpstrasse 41",Bern,
 1911-einwohner-375-072,1911,375,einwohner,72,72,person,,0,Perona,,,,Gius,,,,Schreiner,,,1,,Stalden,30,,,"qwen3.8-27b, Bild 2x",high,,"Perona, Gius., Schreiner, Stalden 30",Bern,
 1911-einwohner-375-073,1911,375,einwohner,73,73,person,,0,Perrenoud,,,,Chr. Arth,,,,Oberpostbeam.,,,1,,Brunnmattstrasse,81 c,,,"qwen3.8-27b, Bild 2x",high,,"Perrenoud, Chr. Arth., Oberpostbeam., Brunnmattstrasse 81 c",Bern,
@@ -19398,7 +19398,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1911-einwohner-460-018,1911,460,einwohner,18,18,person,,1,Wenger,1,,,Ernst,,,,Dienstmann,,,1,,Brunngasse,18,,,"qwen3.8-27b, Bild 2x",high,,"— Ernst, Dienstmann, Brunngasse 18",Bern,korr_strasse
 1911-einwohner-460-019,1911,460,einwohner,19,19,person,,1,Wenger,1,,,F. A,,,,Lehrer,,,1,,Schwarzenstrasse,53,,,"qwen3.8-27b, Bild 2x",high,,"— F. A., Lehrer, Schwarzenstrasse 53",Bern,
 1911-einwohner-460-020,1911,460,einwohner,20,20,person,,1,Wenger,1,,,F. E,,,,Lehrer,,,1,,Jennerweg,5a,,,"qwen3.8-27b, Bild 2x",high,,"— F. E., Lehrer, Jennerweg 5a",Bern,
-1911-einwohner-460-021,1911,460,einwohner,21,21,person,,1,Wenger,1,,,F. Otto,,,,Installateur,,,1,,Lontulusstr,69,,,"qwen3.8-27b, Bild 2x",medium,,"— F. Otto, Installateur, Lontulusstr. 69",Bern,street_rare
+1911-einwohner-460-021,1911,460,einwohner,21,21,person,,1,Wenger,1,,,F. Otto,,,,Installateur,,,1,,Lentulusstr,69,,,"qwen3.8-27b, Bild 2x",medium,,"— F. Otto, Installateur, Lentulusstr. 69",Bern,street_rare;korr_bild
 1911-einwohner-460-022,1911,460,einwohner,22,22,person,,1,Wenger,1,,,Franz,,,,Sattler,,,1,,"Matte, Schifflaube",12,,,"qwen3.8-27b, Bild 2x",high,,"— Franz, Sattler, Matte, Schifflaube 12",Bern,
 1911-einwohner-460-023,1911,460,einwohner,23,23,person,,1,Wenger,1,,,Friedr,,,,Bankbeamter,,,1,,Greyerzw,37,,,"qwen3.8-27b, Bild 2x",medium,,"— Friedr., Bankbeamter, Greyerzw. 37",Bern,street_rare
 1911-einwohner-460-024,1911,460,einwohner,24,24,person,,1,Wenger,1,,,Friedr,,,,Coiffeurgesch.,,,1,,Spitalackerstrasse,49,,,"qwen3.8-27b, Bild 2x",high,,"— Friedr., Coiffeurgesch., Spitalackerstrasse 49",Bern,

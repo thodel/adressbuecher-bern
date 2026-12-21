@@ -4368,7 +4368,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-einwohner-133-018,1881,133,einwohner,18,18,person,,1,Kuentz,1,,,Friedr,,,,Brod- und Zuckerbäcker,,,1,,Marktg,75,,,"qwen3.8-27b, Bild 2x",high,,"— Friedr., Brod- und Zuckerbäcker, Marktg. 75, Ablage des Zieglerspitals",Bern,dehyphen
 1881-einwohner-133-019,1881,133,einwohner,19,19,person,,0,Kuonz,,,,Jakob,,,,Zimmermann,,,1,,Aarziele,63,,,"qwen3.8-27b, Bild 2x",high,,"Kuonz, Jakob, Zimmermann, Aarziele 63",Bern,
 1881-einwohner-133-020,1881,133,einwohner,20,20,person,,1,Kuonz,1,,,Gottfr,,,,Schneider,,,1,,Metzgerg,80,,,"qwen3.8-27b, Bild 2x",high,,"— Gottfr., Schneider, Metzgerg. 80",Bern,korr_leerzeichen
-1881-einwohner-133-021,1881,133,einwohner,21,21,person,,1,Kuonz,1,Lüthi,,Sophie,,,,Corsetschneiderin,,,1,,Gerberengraben,142,,,"qwen3.8-27b, Bild 2x",medium,,"— -Lüthi, Sophie, Corsetschneiderin, Gerberengraben 142",Bern,street_rare
+1881-einwohner-133-021,1881,133,einwohner,21,21,person,,1,Kuonz,1,Lüthi,,Sophie,,,,Corsetschneiderin,,,1,,Gerberngraben,142,,,"qwen3.8-27b, Bild 2x",medium,,"— -Lüthi, Sophie, Corsetschneiderin, Gerberngraben 142",Bern,street_rare;korr_bild
 1881-einwohner-133-022,1881,133,einwohner,22,22,person,,1,Kuonz,1,,,,,Frau,,Kostgeberin,,,1,,Länggasse,2821,,,"qwen3.8-27b, Bild 2x",high,,"— Frau, Kostgeberin, Länggasse 2821",Bern,
 1881-einwohner-133-023,1881,133,einwohner,23,23,person,,1,Kuonz,1,,,Rud,,,,Rohrflechter,,,1,,Gerberngr,142,,,"qwen3.8-27b, Bild 2x",high,,"— Rud., Rohrflechter, Gerberngr. 142",Bern,
 1881-einwohner-133-024,1881,133,einwohner,24,24,person,,0,Künsch,,,,E,,,,Musikerin,,,1,,Gerechtigkg,67,,,"qwen3.8-27b, Bild 2x",high,,"Künsch, E., Musikerin, Gerechtigkg. 67",Bern,
@@ -6941,7 +6941,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-einwohner-165-070,1881,165,einwohner,70,70,person,,0,Schluchter,,,,Joh,,,,Packer bei d. Telegr.-Direkt.,,,1,,Gerechtigkeitsg,68,,,"qwen3.8-27b, Bild 2x",high,,"Schluchter, Joh., Packer bei d. Telegr.-Direkt., Gerechtigkeitsg. 68",Bern,
 1881-einwohner-165-071,1881,165,einwohner,71,71,person,,1,Schluchter,1,,,,,Wittwe des Abwarts,,,,,1,,Steigerhubel,,,,"qwen3.8-27b, Bild 2x",high,,"— Wittwe des Abwarts, Steigerhubel",Bern,
 1881-einwohner-165-072,1881,165,einwohner,72,72,firma,,0,Schlupe,,,,Ed,,,,Kassier der Spar- und Leihkasse,,,1,,Längg,291 d,,,"qwen3.8-27b, Bild 2x",high,,"Schlupe, Ed., Kassier der Spar- und Leihkasse, Längg. 291 d",Bern,
-1881-einwohner-165-073,1881,165,einwohner,73,73,person,,1,Schlupe,1,,,Fr,,,,Schreiner,,,1,,Längg,209,,,"qwen3.8-27b, Bild 2x",high,,"— Fr., Schreiner, Längg. 209",Bern,
+1881-einwohner-165-073,1881,165,einwohner,73,73,person,,1,Schluep,1,,,Fr,,,,Schreiner,,,1,,Längg,209,,,"qwen3.8-27b, Bild 2x",high,,"— Fr., Schreiner, Längg. 209",Bern,korr_bild
 1881-einwohner-166-001,1881,166,einwohner,1,1,person,,0,Schluep,,,,Al,,,,Flickschneider b. Kantons-Kriegskommissariat,,,1,,Beundenfeld,,,,"qwen3.8-27b, Bild 2x",high,,"Schluep, Al., Flickschneider b. Kantons-Kriegskommissariat, Beundenfeld",Bern,
 1881-einwohner-166-002,1881,166,einwohner,2,2,person,,1,Schluep,1,,,Jak,,,,Heizer d. Gasanstalt,,,1,,Aarziele,,,,"qwen3.8-27b, Bild 2x",high,,"— Jak., Heizer d. Gasanstalt, Aarziele",Bern,
 1881-einwohner-166-003,1881,166,einwohner,3,3,person,,1,Schluep,1,Brügger,,,,Wittwe,,,,,1,,Herreng,328,,,"qwen3.8-27b, Bild 2x",high,,"— -Brügger, Wittwe, Herreng. 328",Bern,
