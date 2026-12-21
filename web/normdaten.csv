@@ -3422,6 +3422,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1893s-einwohner-194-010,geprüft,Josef Zemp,1834–1908,004218,Q546091,136932363,Politiker|personnalité politique,hls,"bestätigt: Bundesrat, 1908 alt Bundesrat"
 1893s-einwohner-194-017,möglich,Karl Zgraggen,1861–1929,014787,Q78075947,1052652085,Politik|Soziale Bewegungen|Wirtschaft und Beruf|Jurist,hls,
 1893s-einwohner-196-039,möglich,Bertha Züricher,1869–1949,,Q27749328,129806323,Maler,wikidata,
+1895-berufe-318-007,möglich,Johann Gottlieb Beck,1852–1937,013194,Q125303119,1051818931,Wirtschaft und Beruf|enseignant ou enseignante,hls,
 1895-berufe-319-018,geprüft,Hans Wilhelm Auer,1847–1906,019818,Q121768,123723515,Architekt|architecte,hls,bestätigt: Architekt des Bundeshauses
 1895-berufe-319-019,wahrscheinlich,Ernst Baumgart,1858–1938,,Q15200199,,architecte,wikidata,
 1895-berufe-319-020,geprüft,Friedrich Bürgi,1838–1909,004445,Q96270233,1052039308,maitre d'œuvre|Generalunternehmer|personnalité politique|Politiker,hls,"bestätigt: Baumeister und Nationalrat, Länggasse, Sennweg und Erlachstrasse; gleiche Adresse und Beruf wie in den übrigen Einträgen"
@@ -3469,6 +3470,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1895-berufe-350-008,wahrscheinlich,Rudolf Münger,1862–1929,022543,Q1713599,118801147,Künste und Literaturen|Illustrator,hls,
 1895-berufe-350-028,möglich,Georg Wander,1841–1897,029843,Q15436870,130093483,Wirtschaft und Beruf|Unternehmer,hls,
 1895-berufe-350-066,geprüft,Christian Rüfenacht,1836–1902,048780,Q78070400,108116140X,,hls,"bestätigt: Manufakturwaren, Warenhaus an der Spitalgasse; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1895-berufe-351-023,möglich,Joseph Räber,1872–1934,004790,Q1707937,141014822,Politik|Wirtschaft und Beruf|Politiker,hls,
 1895-berufe-352-057,geprüft,Christian Rüfenacht,1836–1902,048780,Q78070400,108116140X,,hls,"bestätigt: Manufakturwaren, Warenhaus an der Spitalgasse; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1895-berufe-354-029,möglich,Bernhard Studer,1820–1911,028958,Q16214283,1046341030,Politik|Wirtschaft und Beruf|Apotheker,hls,
 1895-berufe-354-031,möglich,Georg Wander,1841–1897,029843,Q15436870,130093483,Wirtschaft und Beruf|Unternehmer,hls,
@@ -4047,6 +4049,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1897-berufe-388-010,möglich,Albert Wander,1867–1950,029842,Q94830593,129565903,Wirtschaft und Beruf|Apotheker,hls,
 1897-berufe-388-057,geprüft,Christian Rüfenacht,1836–1902,048780,Q78070400,108116140X,,hls,"bestätigt: Manufakturwaren, Warenhaus an der Spitalgasse; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1897-berufe-389-012,geprüft,Christian Rüfenacht,1836–1902,048780,Q78070400,108116140X,,hls,"bestätigt: Manufakturwaren, Warenhaus an der Spitalgasse; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1897-berufe-389-051,möglich,Joseph Räber,1872–1934,004790,Q1707937,141014822,Politik|Wirtschaft und Beruf|Politiker,hls,
 1897-berufe-390-019,geprüft,Joseph Wyss,1868–1956,030381,Q50133057,1082222321,personnalité du monde des affaires|Geschäftsmann,hls,"bestätigt: Kunstschlosserei und Automobilfabrikation, Stockerenweg 6; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1897-berufe-391-017,geprüft,Christian Rüfenacht,1836–1902,048780,Q78070400,108116140X,,hls,"bestätigt: Manufakturwaren, Warenhaus an der Spitalgasse; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1897-berufe-393-007,möglich,Bernhard Studer,1820–1911,028958,Q16214283,1046341030,Politik|Wirtschaft und Beruf|Apotheker,hls,
@@ -5076,6 +5079,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1901-berufe-419-056,wahrscheinlich,Gustav Müller,1860–1921,004620,Q1556222,1052428959,Politik|Soziale Bewegungen|Politiker,hls,
 1901-berufe-420-051,möglich,Ernst Hess,1860–1920,,Q94806355,136765009,Tierarzt,wikidata,
 1901-berufe-420-056,geprüft,Theodor Oskar Rubeli,1861–1952,042579,Q2418069,127878653,professeur d'université|Hochschullehrer|Tierarzt|vétérinaire,hls,bestätigt: Professor an der Tierarzneischule Bern
+1901-berufe-424-021,wahrscheinlich,Ernst Rudolf Zaugg,1880–1976,031719,Q78077235,1070954799,Bildung und Wissenschaft|Wirtschaft und Beruf,hls,
 1901-berufe-425-003,geprüft,Hans Wilhelm Auer,1847–1906,019818,Q121768,123723515,Architekt|architecte,hls,bestätigt: Architekt des Bundeshauses
 1901-berufe-425-004,wahrscheinlich,Ernst Baumgart,1858–1938,,Q15200199,,architecte,wikidata,
 1901-berufe-425-011,geprüft,Friedrich Bürgi,1838–1909,004445,Q96270233,1052039308,maitre d'œuvre|Generalunternehmer|personnalité politique|Politiker,hls,"bestätigt: Baumeister und Nationalrat, Länggasse, Sennweg und Erlachstrasse; gleiche Adresse und Beruf wie in den übrigen Einträgen"
@@ -5470,6 +5474,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1902-berufe-437-060,möglich,Adolphe-François Bandelier,1840–1914,041253,Q115793,119431033,Bildung und Wissenschaft|Schriftsteller,hls,
 1902-berufe-438-014,geprüft,Gustav Müller,1860–1921,004620,Q1556222,1052428959,personnalité politique|Politiker,hls,"bestätigt: Notar, Adjunkt Eisenbahndepartement, Gemeinderat und Finanzdirektor"
 1902-berufe-439-007,geprüft,Theodor Oskar Rubeli,1861–1952,042579,Q2418069,127878653,professeur d'université|Hochschullehrer|Tierarzt|vétérinaire,hls,bestätigt: Professor an der Tierarzneischule Bern
+1902-berufe-442-023,wahrscheinlich,Ernst Rudolf Zaugg,1880–1976,031719,Q78077235,1070954799,Bildung und Wissenschaft|Wirtschaft und Beruf,hls,
 1902-berufe-443-014,geprüft,Hans Wilhelm Auer,1847–1906,019818,Q121768,123723515,Architekt|architecte,hls,bestätigt: Architekt des Bundeshauses
 1902-berufe-443-015,wahrscheinlich,Ernst Baumgart,1858–1938,,Q15200199,,architecte,wikidata,
 1902-berufe-443-019,geprüft,Wilhelm Bracher,1866–1933,046545,Q107000138,130121614,Architekt|architecte,hls,"bestätigt: Architekt, Bracher und Widmer; Beatusstrasse 28"
@@ -5869,6 +5874,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1903-berufe-428-012,möglich,Adolphe-François Bandelier,1840–1914,041253,Q115793,119431033,Bildung und Wissenschaft|Schriftsteller,hls,
 1903-berufe-428-037,wahrscheinlich,Gustav Müller,1860–1921,004620,Q1556222,1052428959,Politik|Soziale Bewegungen|Politiker,hls,
 1903-berufe-429-042,geprüft,Theodor Oskar Rubeli,1861–1952,042579,Q2418069,127878653,professeur d'université|Hochschullehrer|Tierarzt|vétérinaire,hls,bestätigt: Professor an der Tierarzneischule Bern
+1903-berufe-432-033,wahrscheinlich,Ernst Rudolf Zaugg,1880–1976,031719,Q78077235,1070954799,Bildung und Wissenschaft|Wirtschaft und Beruf,hls,
 1903-berufe-433-013,geprüft,Hans Wilhelm Auer,1847–1906,019818,Q121768,123723515,Architekt|architecte,hls,bestätigt: Architekt des Bundeshauses
 1903-berufe-433-014,wahrscheinlich,Ernst Baumgart,1858–1938,,Q15200199,,architecte,wikidata,
 1903-berufe-433-017,geprüft,Wilhelm Bracher,1866–1933,046545,Q107000138,130121614,Architekt|architecte,hls,"bestätigt: Architekt, Bracher und Widmer; Beatusstrasse 28"
@@ -6333,7 +6339,9 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1904-berufe-481-017,geprüft,Anton Reckziegel,1865–1936,028668,Q20926473,1072155451,Maler|artiste peintre,hls,"bestätigt: Kunstmaler, seltener Name, um 1898 nach Bern"
 1904-berufe-481-019,wahrscheinlich,Marie Rollé,1865–1942,,Q85291441,1235944395,artiste peintre,wikidata,
 1904-berufe-481-028,geprüft,Max Girardet,1857–1927,022412,Q94926877,107210136X,illustrateur ou illustratrice|Illustrator|Künstler|artiste|orfèvre graveur ou gr,hls,"bestätigt: Kupferdruckerei in Bern ab 1882, Belpstrasse 41"
+1904-berufe-486-004,möglich,Joseph Räber,1872–1934,004790,Q1707937,141014822,Politik|Wirtschaft und Beruf|Politiker,hls,
 1904-berufe-486-059,geprüft,Joseph Wyss,1868–1956,030381,Q50133057,1082222321,personnalité du monde des affaires|Geschäftsmann,hls,"bestätigt: Kunstschlosserei und Automobilfabrikation, Stockerenweg 6; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1904-berufe-488-084,möglich,Hermann Schlatter,1873–1953,024744,Q99196642,125441401,Politik|Soziale Bewegungen|Wirtschaft und Beruf,hls,
 1904-berufe-492-004,geprüft,Ludwig Steimle,1873–1950,029735,Q136636767,1081726199,,hls,"bestätigt: Möbelschreinerei in Bern-Weissenbühl, gleiche Adressen; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1904-berufe-493-017,geprüft,Joseph Wyss,1868–1956,030381,Q50133057,1082222321,personnalité du monde des affaires|Geschäftsmann,hls,"bestätigt: Kunstschlosserei und Automobilfabrikation, Stockerenweg 6; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1904-berufe-497-008,geprüft,Niklaus Bill,1858–1917,047880,Q78057778,108009234X,,hls,plausibel: Kostgeberei an gleichen Adressen wie der Schreiner
@@ -7179,6 +7187,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1906-berufe-486-033,wahrscheinlich,Ernst Linck,1874–1935,,Q1359265,1017139571,illustrateur ou illustratrice,wikidata,
 1906-berufe-486-039,geprüft,Anton Reckziegel,1865–1936,028668,Q20926473,1072155451,Maler|artiste peintre,hls,"bestätigt: Kunstmaler, seltener Name, um 1898 nach Bern"
 1906-berufe-486-050,geprüft,Max Girardet,1857–1927,022412,Q94926877,107210136X,illustrateur ou illustratrice|Illustrator|Künstler|artiste|orfèvre graveur ou gr,hls,"bestätigt: Kupferdruckerei in Bern ab 1882, Belpstrasse 41"
+1906-berufe-495-032,möglich,Hermann Schlatter,1873–1953,024744,Q99196642,125441401,Politik|Soziale Bewegungen|Wirtschaft und Beruf,hls,
 1906-berufe-497-032,möglich,Hans Weber,1839–1918,003805,Q17305236,1050805860,Politik|Wirtschaft und Beruf|juge,hls,
 1906-berufe-500-005,geprüft,Joseph Wyss,1868–1956,030381,Q50133057,1082222321,personnalité du monde des affaires|Geschäftsmann,hls,"bestätigt: Kunstschlosserei und Automobilfabrikation, Stockerenweg 6; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1906-berufe-500-059,möglich,Wilhelm Ludwig Lehmann,1861–1932,022491,Q19238777,118957457,Künste und Literaturen,hls,
@@ -8870,6 +8879,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1910-berufe-505-023,wahrscheinlich,Ernst Linck,1874–1935,,Q1359265,1017139571,illustrateur ou illustratrice,wikidata,
 1910-berufe-505-029,wahrscheinlich,Marie Rollé,1865–1942,,Q85291441,1235944395,artiste peintre,wikidata,
 1910-berufe-505-038,möglich,Albert Welti,1862–1912,022118,Q690693,118766759,Künste und Literaturen|Graveur,hls,
+1910-berufe-523-036,wahrscheinlich,Fritz Steiner,1885–1955,027478,Q94916452,1069171751,Politik|Elektroingenieur,hls,
 1910-berufe-528-058,möglich,Wilhelm Ludwig Lehmann,1861–1932,022491,Q19238777,118957457,Künste und Literaturen,hls,
 1910-berufe-529-025,möglich,Adolphe-François Bandelier,1840–1914,041253,Q115793,119431033,Bildung und Wissenschaft|Schriftsteller,hls,
 1910-berufe-529-046,geprüft,Hermann Flückiger,1885–1960,014844,Q55849938,137483538,Gesandter|envoyé|juriste|Jurist,hls,"bestätigt: Notariatspatent 1909, ab 1911 in Biel"

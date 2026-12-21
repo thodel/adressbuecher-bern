@@ -1,2 +1,2 @@
-web/normdaten.csv aus thodel/vernetzte-schweiz @ b7a54884d79ec68db16198bfc077febf4b5ece77
+web/normdaten.csv aus thodel/vernetzte-schweiz @ af5b947bd1b5f7f2333c290593d68a5d84456840
 (data/norm/hls_coverage.csv.gz, data/ref/wikidata_persons.csv.gz, data/ref/municipalities_1914.csv) mit scripts/82_normdaten.py; Stufe «geprüft» aus data/csv/10_authority_links.csv, sonst ungeprüfte Kandidaten
