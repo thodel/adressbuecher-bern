@@ -346,7 +346,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1893-berufe-309-047,1893,309,berufe,47,47,firma,,0,Glauser,,,,Alb,,,,,,,1,,"Lgg., Gesellschaftsstr",52,,Betten und Bettwaren.,"qwen3.8-27b, Bild 2x",high,,"Glauser, Alb., Lgg., Gesellschaftsstr. 52",Bern,
 1893-berufe-309-048,1893,309,berufe,48,48,person,,0,Grogg,,,,S,,,,,,,1,,Postgasse,63,,Betten und Bettwaren.,"qwen3.8-27b, Bild 2x",high,,"Grogg, S., Postgasse 63",Bern,
 1893-berufe-309-049,1893,309,berufe,49,49,person,,0,Gysi,,,,J,,,,,,,1,,Hirschengraben,5 u. 7,,Betten und Bettwaren.,"qwen3.8-27b, Bild 2x",high,,"Gysi, J., Hirschengraben 5 u. 7",Bern,
-1893-berufe-309-050,1893,309,berufe,50,50,person,,0,Hefti,,Kubli,,,,Witwe & Sohn,,,,,1,,Kornhausplatz,8 und 12,,Betten und Bettwaren.,"qwen3.8-27b, Bild 2x",high,,"Hefti-Kubli, Witwe & Sohn, Kornhausplatz 8 und 12",Bern,
+1893-berufe-309-050,1893,309,berufe,50,50,person,,0,Hefti,,Kubli,,Witwe & Sohn,,,,,,,1,,Kornhausplatz,8 und 12,,Betten und Bettwaren.,"qwen3.8-27b, Bild 2x",high,,"Hefti-Kubli, Witwe & Sohn, Kornhausplatz 8 und 12",Bern,feld
 1893-berufe-309-051,1893,309,berufe,51,51,person,,0,Hug,,,,Friedr,,,,,,,1,,Aarbergerg,14,,Betten und Bettwaren.,"qwen3.8-27b, Bild 2x",high,,"Hug, Friedr., Aarbergerg. 14",Bern,korr_strasse
 1893-berufe-309-052,1893,309,berufe,52,52,person,,0,Jacot,,,,E,,,,,,,1,,Spitalg,42,,Betten und Bettwaren.,"qwen3.8-27b, Bild 2x",high,,"Jacot, E., Spitalg. 42",Bern,
 1893-berufe-309-053,1893,309,berufe,53,53,person,,0,Kiener,,,,J. J,,,,,,,1,,Metzgergasse,7,,Betten und Bettwaren.,"qwen3.8-27b, Bild 2x",high,,"Kiener, J. J., Metzgergasse 7",Bern,

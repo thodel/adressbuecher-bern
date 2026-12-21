@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from convert import SAME, carry_heading, clean_street, fix_at_image, fix_firm_tail, fix_institutions, fix_parent_headings, fix_office_groups, fix_words, fix_rubrics, fix_tz, own_surname, section_of, split_run_in  # noqa: E402
+from convert import SAME, carry_heading, clean_street, fix_at_image, fix_firm_tail, fix_institutions, fix_long_s, fix_misplaced, fix_parent_headings, fix_office_groups, fix_words, fix_rubrics, fix_tz, own_surname, section_of, split_run_in  # noqa: E402
 
 
 class Street(unittest.TestCase):
@@ -272,3 +272,54 @@ class Oberrubrik(unittest.TestCase):
         rows = [self.row("1888-berufe-266-043", "a) Von Modekleidern und Noweautés für Damen."),
                 self.row("1888-berufe-267-001", "Confection."), self.row("1888-berufe-267-002", "b) Von Männer-Garderobe.")]
         self.assertEqual(self.heads(rows)[1:], ["Confection.", "Confection. b) Von Männer-Garderobe."])
+
+
+class LangesS(unittest.TestCase):
+    """Fraktur: «Probſt» ist «Probst»; ß bleibt (docs/korrekturplan.md)."""
+
+    def test_angleichen(self):
+        r = fix_long_s([{"surname": "Probſt", "forename": "Joſ.", "text": "Probſt, Joſ., Keßlerg. 282.", "qa_flags": ""}])[0]
+        self.assertEqual((r["surname"], r["forename"], r["text"], r["qa_flags"]),
+                         ("Probst", "Jos.", "Probst, Jos., Keßlerg. 282.", "langes_s"))
+
+    def test_ohne_langes_s_unveraendert(self):
+        r = {"surname": "Keßler", "text": "Keßler, Joh.", "qa_flags": ""}
+        self.assertEqual(fix_long_s([r]), [r])
+
+
+class FalschesFeld(unittest.TestCase):
+    """Angaben im falschen Feld (convert.fix_misplaced, docs/korrekturplan.md Schritt 1)."""
+
+    def row(self, **kw):
+        r = {"surname": "", "forename": "", "title": "", "civil_status": "", "occupation_raw": "", "entry_type": "person",
+             "qa_flags": ""}
+        return {**r, **kw}
+
+    def test_zusatz_gehoert_zum_namen(self):
+        self.assertEqual(fix_misplaced([self.row(surname="Landeshydrographie", occupation_raw="schweizerische")])[0]["surname"],
+                         "Landeshydrographie, schweizerische")
+        r = fix_misplaced([self.row(surname="Alkoholverwaltung", occupation_raw="eidg.")])[0]
+        self.assertEqual((r["surname"], r["occupation_raw"], r["entry_type"], r["qa_flags"]),
+                         ("Alkoholverwaltung, eidg.", "", "institution", "feld"))
+
+    def test_person_mit_vorname_bleibt(self):
+        r = self.row(surname="Müller", forename="Hans", occupation_raw="eidg.")
+        self.assertEqual(fix_misplaced([r]), [r])
+
+    def test_titel_nur_einmal(self):
+        r = fix_misplaced([self.row(title="Dr., Prof.", occupation_raw="Prof. d. Chemie")])[0]
+        self.assertEqual((r["title"], r["occupation_raw"]), ("Dr.", "Prof. d. Chemie"))
+
+    def test_titel_ohne_doppel_bleibt(self):
+        r = self.row(title="Dr. med.", occupation_raw="Arzt")
+        self.assertEqual(fix_misplaced([r]), [r])
+
+    def test_firma_im_zivilstand(self):
+        r = fix_misplaced([self.row(civil_status="i. F. Röthlisberger & Comp.")])[0]
+        self.assertEqual((r["civil_status"], r["occupation_raw"]), ("", "i. F. Röthlisberger & Comp."))
+        r = fix_misplaced([self.row(surname="Barrot", civil_status="Witwe & Sohn", entry_type="firma")])[0]
+        self.assertEqual((r["civil_status"], r["forename"]), ("", "Witwe & Sohn"))
+
+    def test_witwe_bleibt(self):
+        r = self.row(civil_status="Wwe.")
+        self.assertEqual(fix_misplaced([r]), [r])

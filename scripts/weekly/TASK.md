@@ -73,6 +73,10 @@ Zeiten in MEZ. Nie einen Schlüssel ausgeben.
       Strom B (Fraktur): besonders auf F/J bei Initialen und auf ü/ä achten (Probe 1861: «Bähler» statt «Bühler»
       erbte sich auf alle Folgeeinträge mit Gedankenstrich). Einen Familiennamen ausserhalb der alphabetischen
       Reihenfolge als Hinweis werten. In `ingested.csv` die Kategorie der Fehler notieren.
+      Nicht als Fehler zählen, sondern in der Spalte `getrennt` vermerken (seit 21.12.2026, docs/korrekturplan.md):
+      ein fehlendes Telefonzeichen, eine zweite Adresse nur in `text`, und eine angeglichene Schreibweise, d. h. das Wort
+      steht in einer anderen gültigen Schreibung als gedruckt («Architekt» für «Architect», «Posamentier» für «Posamenter»).
+      Eine Verlesung («Posamenfier») bleibt ein Fehler.
    5. **Tabellen und Seite:**
       - `web/erara_pages.csv` um den Band ergänzen: `pdf_page` = Canvas-Nummer aus `iiif_pages.csv`,
         `erara_titleinfo` = `erara_id` aus `queue.csv`, `canvas_id` = letzte Zahl von `iiif_image`,

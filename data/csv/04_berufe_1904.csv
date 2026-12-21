@@ -2699,7 +2699,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1904-berufe-472-022,1904,472,berufe,22,22,person,,0,Moser,,Tschanz,,R,,Frau,,,,,1,,Sandrainstr,7,,Kappenmacher.,"qwen3.8-27b, Bild 2x",medium,,"Moser-Tschanz, R., Frau, Sandrainstr. 7",Bern,surname_split
 1904-berufe-472-023,1904,472,berufe,23,23,person,,0,Regli,,,,W. u. E,,,,,,,1,,Christoffelgasse,4,1,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"* Regli, W. u. E., Christoffelgasse 4 419",Bern,
 1904-berufe-472-024,1904,472,berufe,24,24,firma,,0,Stalder,,,,Ernst,,,,Mützenfabrik,,,1,,Spitalackerstrasse,51 a,1,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"* Stalder, Ernst (Mützenfabrik), Spitalackerstrasse 51 a 1274",Bern,
-1904-berufe-472-025,1904,472,berufe,25,25,firma,,0,Uniformenfabrik,,,,,,,,Schweiz.,,,1,,Bubenbergsplatz,11,1,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"* Uniformenfabrik, Schweiz., Bubenbergsplatz 11 1114; Abl. Kasernenstr. 31 1314",Bern,
+1904-berufe-472-025,1904,472,berufe,25,25,institution,,0,"Uniformenfabrik, Schweiz.",,,,,,,,,,,1,,Bubenbergsplatz,11,1,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"* Uniformenfabrik, Schweiz., Bubenbergsplatz 11 1114; Abl. Kasernenstr. 31 1314",Bern,feld
 1904-berufe-472-026,1904,472,berufe,26,26,person,,0,Hauenstein,,,,W,,,,a. d. Landestopographie,,,1,,,,,Kartographen.,"qwen3.8-27b, Bild 2x",high,,"Hauenstein, W., a. d. Landestopographie",Bern,
 1904-berufe-472-027,1904,472,berufe,27,27,person,,0,v. Hoven,,,,G. Chr,,,,a. d Landestopograph.,,,1,,,,,Kartographen.,"qwen3.8-27b, Bild 2x",high,,"v. Hoven, G. Chr., a. d Landestopograph.",Bern,
 1904-berufe-472-028,1904,472,berufe,28,28,firma,,0,Kümmery & Frey,,,,H,,,,,,,1,,Hallerstr,6,1,Kartographen.,"qwen3.8-27b, Bild 2x",high,,"* Kümmery & Frey, H., Hallerstr. 6 175",Bern,
@@ -4497,7 +4497,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1904-berufe-499-022,1904,499,berufe,22,22,person,,0,Blau,,,,Karl,,,,,,,1,,Schauplatzgasse,7,1,Pinselwaren.,"qwen3.8-27b, Bild 2x",high,,"Blau, Karl, Schauplatzgasse 7 712",Bern,
 1904-berufe-499-023,1904,499,berufe,23,23,firma,,0,Meyer & Co.,,,,,,,,,,,1,,bei der Station Ostermundingen,,1,Pinselwaren.,"qwen3.8-27b, Bild 2x",high,,"Meyer & Co., bei der Station Ostermundingen 1566",Bern,
 1904-berufe-499-024,1904,499,berufe,24,24,person,,0,Rupf,,,,Emil,,,,en gros,,,1,,Waisenhausplatz,28,1,Pinselwaren.,"qwen3.8-27b, Bild 2x",high,,"Rupf, Emil (en gros), Waisenhausplatz 28 und Speichergasse 13 47",Bern,
-1904-berufe-499-025,1904,499,berufe,25,25,person,,0,Arbeitsamt,,,,,,,,städt.,,,1,,Zeughausg,4,1,Placierungsbureaus.,"qwen3.8-27b, Bild 2x",high,,"Arbeitsamt, städt., Zeughausg. 4 968",Bern,
+1904-berufe-499-025,1904,499,berufe,25,25,institution,,0,"Arbeitsamt, städt.",,,,,,,,,,,1,,Zeughausg,4,1,Placierungsbureaus.,"qwen3.8-27b, Bild 2x",high,,"Arbeitsamt, städt., Zeughausg. 4 968",Bern,feld
 1904-berufe-499-026,1904,499,berufe,26,26,person,,0,Budliger,,Zumstein,,,,,,Wirtebur.,,,1,,Marktgasse,4,1,Placierungsbureaus.,"qwen3.8-27b, Bild 2x",medium,,"Budliger-Zumstein, Wirtebur., Marktgasse 4 1108",Bern,surname_split
 1904-berufe-499-027,1904,499,berufe,27,27,person,,0,Burkhalter,,Tüscher,,E,,Frau,,,,,1,,Aarbergergasse,36,1,Placierungsbureaus.,"qwen3.8-27b, Bild 2x",medium,,"Burkhalter-Tüscher, E., Frau, Aarbergergasse 36 2265",Bern,surname_split;korr_strasse
 1904-berufe-499-028,1904,499,berufe,28,28,person,,0,Hasler,,,,Lina,,,,,,,1,,Münsterplatz,4,,Placierungsbureaus.,"qwen3.8-27b, Bild 2x",high,,"Hasler, Lina, Münsterplatz 4",Bern,

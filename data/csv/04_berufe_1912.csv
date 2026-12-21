@@ -2947,7 +2947,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1912-berufe-564-043,1912,564,berufe,43,43,person,,0,Merkel,,,,R,,,,,,,1,,"Länggasse, Mittelstrasse",13,,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"Merkel, R., Länggasse, Mittelstrasse 13",Bern,
 1912-berufe-564-044,1912,564,berufe,44,44,firma,,0,Regli,,,,W. u. E,,,,Militärmützenfabrik,,,1,,Christoffelgasse,4,1,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"*☎ Regli, W. u. E. (Militärmützenfabrik), Christoffelgasse 4 419",Bern,
 1912-berufe-564-045,1912,564,berufe,45,45,firma,,0,Stalder,,,,Ernst,,,,Mützenfabrik,,,1,,Spitalackerstrasse,51a,1,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"*☎ Stalder, Ernst (Mützenfabrik), Spitalackerstrasse 51a 1274, Detailgeschäft Marktgasse 33 2517",Bern,
-1912-berufe-564-046,1912,564,berufe,46,46,firma,,0,Uniformenfabrik,,,,,,,,Schweiz.,,,1,,Schwanengasse,7,1,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"*☎ Uniformenfabrik, Schweiz., Schwanengasse 7 1114",Bern,
+1912-berufe-564-046,1912,564,berufe,46,46,institution,,0,"Uniformenfabrik, Schweiz.",,,,,,,,,,,1,,Schwanengasse,7,1,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"*☎ Uniformenfabrik, Schweiz., Schwanengasse 7 1114",Bern,feld
 1912-berufe-564-047,1912,564,berufe,47,47,person,,0,v. Hoven,,,,G. Chr,,,,a. d. Landestopograph.,,,1,,,,,Kartographen.,"qwen3.8-27b, Bild 2x",high,,"v. Hoven, G. Chr., a. d. Landestopograph.",Bern,
 1912-berufe-564-048,1912,564,berufe,48,48,firma,,0,Kümmerly & Frey,,,,,,,,,,,1,,Hallerstrasse,6,1,Kartographen.,"qwen3.8-27b, Bild 2x",high,,"*☎ Kümmerly & Frey, Hallerstrasse 6 175",Bern,
 1912-berufe-564-049,1912,564,berufe,49,49,person,,0,Balsiger,,,,Chr,,,,,,,1,,Herrengasse,34,,Käsehandlungen (en gros).,"qwen3.8-27b, Bild 2x",high,,"Balsiger, Chr., Herrengasse 34",Bern,
@@ -7634,7 +7634,7 @@ Musterausstellung und Bureau:
 1912-berufe-643-045,1912,643,berufe,45,45,person,,0,Matti,,,,B,,,,,,,1,,Aarbergergasse,61,,Wohnungsvermittlungsbureaus,"qwen3.8-27b, Bild 2x",high,,"Matti, B., Aarbergergasse 61",Bern,korr_leerzeichen
 1912-berufe-643-046,1912,643,berufe,46,46,person,,0,Nützi,,,,Jul,,,,,,,1,,Waghausgasse,4,1,Wohnungsvermittlungsbureaus,"qwen3.8-27b, Bild 2x",high,,"☎ Nützi, Jul., Waghausgasse 4 2770",Bern,korr_strasse
 1912-berufe-643-047,1912,643,berufe,47,47,person,,0,Steiner,,,,E,,,,,,,1,,Marktgasse,11,1,Wohnungsvermittlungsbureaus,"qwen3.8-27b, Bild 2x",high,,"☎ Steiner, E., Marktgasse 11 3545",Bern,
-1912-berufe-643-049,1912,643,berufe,49,49,person,,0,Wohnungsamt,,,,,,,,städt.,,,1,,Predigergasse,8,1,Wohnungsvermittlungsbureaus,"qwen3.8-27b, Bild 2x",high,,"☎ Wohnungsamt, städt., Predigergasse 8 3700",Bern,
+1912-berufe-643-049,1912,643,berufe,49,49,institution,,0,"Wohnungsamt, städt.",,,,,,,,,,,1,,Predigergasse,8,1,Wohnungsvermittlungsbureaus,"qwen3.8-27b, Bild 2x",high,,"☎ Wohnungsamt, städt., Predigergasse 8 3700",Bern,feld
 1912-berufe-643-050,1912,643,berufe,50,50,person,,0,Aeschlimann,,,,Adele,,,,,,,1,,Kramgasse,60,,Wollenwarenhandlungen,"qwen3.8-27b, Bild 2x",high,,"Aeschlimann, Adele, Kramgasse 60",Bern,
 1912-berufe-643-051,1912,643,berufe,51,51,person,,0,Au Bon Marché,,,,,,,,,,,1,,Spitalgasse,3,1,Wollenwarenhandlungen,"qwen3.8-27b, Bild 2x",high,,"*☎ Au Bon Marché, Spitalgasse 3 83",Bern,
 1912-berufe-643-052,1912,643,berufe,52,52,person,,0,Baumgartner-Hock,,,,J. J,,,,,,,1,,Zwiebelngässchen,,,Wollenwarenhandlungen,"qwen3.8-27b, Bild 2x",medium,,"Baumgartner-Hock, J. J., Zwiebelngässchen",Bern,hyphen;korr_trennstrich

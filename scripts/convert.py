@@ -363,6 +363,51 @@ def fix_parent_headings(rows: list[dict], parents: dict[str, tuple[str, str, str
     return out
 
 
+QUALIFIER = re.compile(r"(?i)(eidgen|eidg|kant|städt|schweiz|bern)\.?|eidgenöss(?:\.|ische)|schweizerische|städtische|kantonale|bernische")
+FIRM_IN_CIVIL = re.compile(r"^(?:Negt\.,? )?(?:i\. ?Fa?\.|in Fa\.|Nachf\.)")
+WIDOW_FIRM = re.compile(r"^(?:Wi?tt?we|Wwe)\.? & ")
+
+
+def fix_misplaced(rows: list[dict]) -> list[dict]:
+    """Angaben im falschen Feld (Stichproben, docs/korrekturplan.md Schritt 1), qa_flags «feld»:
+    - «Alkoholverwaltung, eidg.»: «eidg.» ist Teil des Namens, kein Beruf; der Eintrag ist eine Institution;
+    - «Dr., Prof. d. Chemie»: «Prof.» steht nur einmal gedruckt, im Beruf, nicht auch im Titel;
+    - «i. F. Röthlisberger & Comp.» ist die Firma, bei der jemand arbeitet: Beruf, nicht Zivilstand;
+      «Barrot, Witwe & Sohn» ist Teil des Firmennamens: Vorname wie «& Söhne» bei anderen Firmen."""
+    out = []
+    for r in rows:
+        new = {}
+        occ, cs = r["occupation_raw"].strip(), r["civil_status"].strip()
+        if QUALIFIER.fullmatch(occ) and not r["forename"].strip() and r["surname"].strip():
+            new = {"surname": f"{r['surname'].strip()}, {occ}", "occupation_raw": "", "entry_type": "institution"}
+        if r["title"] and occ:
+            parts = [p.strip() for p in r["title"].split(",")]
+            keep = [p for p in parts if not (p and occ.startswith(p.rstrip(".")))]
+            if keep and len(keep) < len(parts):
+                new["title"] = ", ".join(keep)
+        if FIRM_IN_CIVIL.match(cs):
+            new.update(civil_status="", occupation_raw=f"{occ}, {cs}" if occ else cs)
+        elif WIDOW_FIRM.match(cs):
+            fn = r["forename"].strip()
+            new.update(civil_status="", forename=f"{fn}, {cs}" if fn else cs)
+        if new:
+            r = {**r, **new, "qa_flags": ";".join(f for f in (r["qa_flags"], "feld") if f)}
+        out.append(r)
+    return out
+
+
+def fix_long_s(rows: list[dict]) -> list[dict]:
+    """Fraktur: das lange s als «s» («Probſt», «Joſ.»). Die Lesungen haben es in 2 % der Zeilen behalten, sonst steht «s»;
+    angeglichen auf Entscheid von Tobias vom 21.12.2026 (docs/korrekturplan.md). ß bleibt, es ist gedruckt. qa_flags «langes_s»."""
+    out = []
+    for r in rows:
+        if any("ſ" in v for v in r.values() if isinstance(v, str)):
+            r = {k: v.replace("ſ", "s") if isinstance(v, str) else v for k, v in r.items()}
+            r["qa_flags"] = ";".join(f for f in (r["qa_flags"], "langes_s") if f)
+        out.append(r)
+    return out
+
+
 def fix_at_image(volume: str, rows: list[dict]) -> list[dict]:
     """Verlesungen nach STREET_AT_IMAGE und ENTRY_AT_IMAGE berichtigen, im Feld und im Text (qa_flags «korr_bild»)."""
     streets, out = STREET_AT_IMAGE.get(volume, {}), []
@@ -518,7 +563,7 @@ def convert(volume: str, voc: antiqua.Vocabulary | None = None) -> tuple[list[di
             "residual": "", "text": r["text"], "municipality": MUNICIPALITY, "qa_flags": ";".join(flags),
         })
         stats[sec] += 1
-    return fix_at_image(volume, fix_parent_headings(fix_institutions(fix_words(fix_firm_tail(fix_office_groups(out)))))), stats
+    return fix_long_s(fix_at_image(volume, fix_parent_headings(fix_misplaced(fix_institutions(fix_words(fix_firm_tail(fix_office_groups(out)))))))), stats
 
 
 def write(path: Path, rows: list[dict], fields: list[str]) -> None:

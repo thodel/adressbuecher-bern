@@ -1134,7 +1134,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-335-044,1895,335,berufe,44,44,person,,0,Bucher,,Reust,,F,,,,,,,1,,Turnw,27,,Garnhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Bucher-Reust, F., Breitenr., Turnw. 27",Bern,
 1895-berufe-335-045,1895,335,berufe,45,45,firma,,0,Fischer & Cie.,,,,J,,,,,,,1,,Marktg,8,,Garnhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Fischer & Cie., J., Marktg. 8",Bern,
 1895-berufe-335-046,1895,335,berufe,46,46,person,,0,Hahn,,Braun,,M,,,,,,,1,,Aarbergergasse,39,,Garnhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Hahn-Braun, M., Aarbergergasse 39",Bern,korr_strasse
-1895-berufe-335-047,1895,335,berufe,47,47,person,,0,Hefti,,Kubli,,,,Witwe & Sohn,,,,,1,,Kornhausplatz,8 und 12,,Garnhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Hefti-Kubli, Witwe & Sohn, Kornhausplatz 8 und 12",Bern,
+1895-berufe-335-047,1895,335,berufe,47,47,person,,0,Hefti,,Kubli,,Witwe & Sohn,,,,,,,1,,Kornhausplatz,8 und 12,,Garnhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Hefti-Kubli, Witwe & Sohn, Kornhausplatz 8 und 12",Bern,feld
 1895-berufe-335-048,1895,335,berufe,48,48,person,,0,Hegg,,,,F,,,,,,,1,,Zieglerstrasse,60,,Garnhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Hegg, F., Mattenhof, Zieglerstrasse 60",Bern,
 1895-berufe-335-049,1895,335,berufe,49,49,person,,0,Hügli,,,,Anna,,,,,,,1,,Sulgenrain,20,,Garnhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Hügli, Anna, Sulgenrain 20",Bern,
 1895-berufe-335-050,1895,335,berufe,50,50,person,,0,Jenk,,,,J. W,,,,,,,1,,Lorrainestrasse,46,,Garnhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Jenk, J. W., Lorrainestrasse 46",Bern,

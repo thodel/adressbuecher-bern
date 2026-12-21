@@ -124,23 +124,23 @@ wäre die Bevölkerung um rund 350 Personen grösser und die Quote um 0,1 Prozen
 | Gruppe | 1883–84: Buch | Nenner | Quote | 1900: Buch | Nenner | Quote |
 |---|---:|---:|---:|---:|---:|---:|
 | Einträge im Einwohnerverzeichnis | 8 223 | 44 252 | 18,6 % | 14 910 | 64 227 | 23,2 % |
-| Personen je Einwohner | 7 967 | 44 252 | 18,0 % | 14 183 | 64 227 | 22,1 % |
-| Personen je Haushalt | 7 967 | 9 552 | 83,4 % | 14 183 | 13 863 | 102,3 % |
+| Personen je Einwohner | 7 966 | 44 252 | 18,0 % | 14 176 | 64 227 | 22,1 % |
+| Personen je Haushalt | 7 966 | 9 552 | 83,4 % | 14 176 | 13 863 | 102,3 % |
 | Firmen | 151 | – | – | 263 | – | – |
-| Ämter, Vereine, Betriebe | 98 | – | – | 454 | – | – |
+| Ämter, Vereine, Betriebe | 99 | – | – | 461 | – | – |
 | Verweise | 7 | – | – | 10 | – | – |
-| Verschiedene Namen | 7 410 | 44 252 | 16,7 % | 13 195 | 64 227 | 20,5 % |
+| Verschiedene Namen | 7 409 | 44 252 | 16,7 % | 13 188 | 64 227 | 20,5 % |
 | Frauen | 1 617 | 24 331 | 6,6 % | 3 211 | 35 316 | 9,1 % |
 | Witwen | 425 | 2 090 | 20,3 % | 1 217 | 2 721 | 44,7 % |
 | Fräulein | 166 | – | – | 399 | – | – |
-| Personen mit Erwerb | 6 794 | 18 924 | 35,9 % | 12 341 | 26 816 | 46,0 % |
+| Personen mit Erwerb | 6 793 | 18 924 | 35,9 % | 12 334 | 26 816 | 46,0 % |
 | Frauen mit Erwerb | 968 | 5 750 | 16,8 % | 1 905 | 8 147 | 23,4 % |
 | 1. Sektor | 118 | 363 | 32,5 % | 221 | 514 | 43,0 % |
 | 2. Sektor | 2 966 | 9 275 | 32,0 % | 5 156 | 13 143 | 39,2 % |
-| 3. Sektor | 3 502 | 9 286 | 37,7 % | 6 681 | 13 158 | 50,8 % |
+| 3. Sektor | 3 501 | 9 286 | 37,7 % | 6 675 | 13 158 | 50,7 % |
 | Berufsregister: Einheiten | 3 852 | 6 151 | 62,6 % | 6 182 | 8 068 | 76,6 % |
-| Berufsregister: im Einwohnerverzeichnis wiedergefunden | 3 585 | 4 222 | 84,9 % | 6 320 | 7 087 | 89,2 % |
-| Berufsregister: mit gleicher Adresse wiedergefunden | 1 827 | 4 222 | 43,3 % | 2 870 | 7 087 | 40,5 % |
+| Berufsregister: im Einwohnerverzeichnis wiedergefunden | 3 584 | 4 222 | 84,9 % | 6 317 | 7 087 | 89,1 % |
+| Berufsregister: mit gleicher Adresse wiedergefunden | 1 826 | 4 222 | 43,2 % | 2 867 | 7 087 | 40,5 % |
 | Ärzte (Beruf nennt «Arzt») | 21 | 82 | 25,8 % | 83 | 103 | 80,4 % |
 | Ärzte (dazu Titel «Dr. med.») | 51 | 82 | 62,6 % | 121 | 103 | 117,2 % |
 | Ärzte (dazu Titel «Dr. med.», gegen Ärztedichte) | 51 | 69 | 73,5 % | 121 | 92 | 131,4 % |
@@ -160,8 +160,8 @@ Verteilung der Personen nach erster Berufsangabe (Anteile in Prozent der Persone
 |---|---:|---:|---:|---:|---:|---:|
 | 1. Sektor | 118 | 1,8 | 221 | 1,8 | 45,3 | 1,9 |
 | 2. Sektor | 2 966 | 45,0 | 5 156 | 42,8 | 31,7 | 49,0 |
-| 3. Sektor | 3 502 | 53,2 | 6 681 | 55,4 | 23,0 | 49,1 |
-| Beruf ohne Sektor (Taglöhner, Arbeiter …) | 208 |  | 283 |  |  |  |
+| 3. Sektor | 3 501 | 53,2 | 6 675 | 55,4 | 23,0 | 49,1 |
+| Beruf ohne Sektor (Taglöhner, Arbeiter …) | 208 |  | 282 |  |  |  |
 | ohne Erwerb (Privatier, «gew.», Witwe des …) | 370 |  | 870 |  |  |  |
 | keine Angabe | 803 |  | 972 |  |  |  |
 
@@ -173,7 +173,7 @@ Wachstum 1883 bis 1900:
 |---|---:|---:|---:|---:|
 | Wohnbevölkerung (BERNHIST) | 44 252 | 64 227 | 1,45 | 2,22 % |
 | Einträge im Einwohnerverzeichnis | 8 223 | 14 910 | 1,81 | 3,56 % |
-| Personen im Einwohnerverzeichnis | 7 967 | 14 183 | 1,78 | 3,45 % |
+| Personen im Einwohnerverzeichnis | 7 966 | 14 176 | 1,78 | 3,45 % |
 | erkannte Frauen | 1 617 | 3 211 | 1,99 | 4,12 % |
 | Firmen | 151 | 263 | 1,74 | 3,32 % |
 | Einträge im Berufsregister | 4 226 | 7 094 | 1,68 | 3,09 % |

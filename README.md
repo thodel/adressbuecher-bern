@@ -189,6 +189,18 @@ Schema wie [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau),
   Alphabetfolge der Familiennamen und setzt die vorige Rubrik ein; ebenso bei Inseraten mitten in einer Rubrik. 5 719 Einträge in den
   Berufsregistern 1881–1914, `qa_flags` «korr_rubrik» (das Feld steht auch bei den älteren Rubrikregeln). Beginnt die nächste Rubrik zufällig im Alphabet nach der vorigen,
   kann die Regel einzelne Einträge falsch zuordnen; der Fall ist nicht ausgezählt.
+- **Angeglichene Schreibweise** (bekannte Abweichung, nicht berichtigt): Die Modelle schreiben ein Wort oft so, wie sie es kennen,
+  nicht wie gedruckt: «Architekt» für «Architect», «Posamentier» für «Posamenter», «Drogist» für «Droguist», «Magazinier» für
+  «Magaziner», «Aushilfe» für «Aushülfe». Die gedruckte Form wechselt von Band zu Band, eine Berichtigung am Bild wäre je Band
+  nötig. Seit 21.12.2026 zählen Stichproben das getrennt (`getrennt`), nicht als Fehler; die älteren Stichproben zählten es mit.
+- **Langes s** (seit 21.12.2026, Fraktur-Bände 1861–1879): «Probſt», «Joſ.» stehen als «Probst», «Jos.» wie in den übrigen
+  98 % der Fraktur-Zeilen (`convert.fix_long_s`, `qa_flags` «langes_s», 2 672 Zeilen samt Rubriken); ß bleibt, es ist gedruckt.
+- **Angaben im falschen Feld** (seit 21.12.2026, alle Bände, `convert.fix_misplaced`, `qa_flags` «feld», 1 250 Zeilen):
+  «**Alkoholverwaltung**, eidg.» ist eine Institution, «eidg.» gehört zum Namen, nicht in den Beruf (auch «städtische»,
+  «kant.» usw.); bei «Dr., Prof. d. Chemie» steht «Prof.» nur im Beruf, nicht zusätzlich im Titel; «i. F. Röthlisberger &
+  Comp.» (Arbeitgeber) steht im Beruf, «Witwe & Sohn» (Teil des Firmennamens) im Vornamen, nicht im Zivilstand.
+  Bei Firmen steht im Vornamen, was zwischen Familienname und Beruf gedruckt ist, auch «& Cie.» oder «& Söhne»
+  («Schmid, G. & Comp.»: Vorname «G. & Comp»); so bleibt die Firma mit der Person verbunden.
 - **Oberrubriken** (seit 20.12.2026, alle Bände, Issue #4): Bei «Brennmaterialien. a) Holz u. Wedelen.» hat die Lesung nur die
   Unterrubrik behalten; die Oberrubrik hat keine eigenen Einträge und fehlte. An allen 372 Stellen, an denen ein Lauf von Unterrubriken
   beginnt, ist die gedruckte Oberrubrik am Bild gelesen (`data/review/oberrubriken.csv`, alle sicher); `convert.fix_parent_headings`

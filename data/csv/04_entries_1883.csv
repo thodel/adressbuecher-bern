@@ -3882,7 +3882,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-134-053,1883,134,einwohner,53,53,person,,0,Krieg,,,,Gottfr,,,,Schmied bei Hrn. Fehlmann,,,1,,Murtenstr,16,,,"qwen3.8-27b, Bild 2x",high,,"Krieg, Gottfr., Schmied bei Hrn. Fehlmann, Längg., Murtenstr. 16",Bern,dehyphen
 1883-einwohner-134-054,1883,134,einwohner,54,54,person,,1,Krieg,1,Chopard,,Mad,,,,,,,1,,Hotelgasse,14,,,"qwen3.8-27b, Bild 2x",high,,"— -Chopard, Mad., Hotelgasse 14",Bern,
 1883-einwohner-134-055,1883,134,einwohner,55,55,person,,1,Krieg,1,,,A. Ed,,,,Bankangest.,,,1,,Hotelg,14,,,"qwen3.8-27b, Bild 2x",high,,"— A. Ed., Bankangest. Hotelg. 14",Bern,
-1883-einwohner-134-056,1883,134,einwohner,56,56,person,,0,Kriegsmaterialverwaltung,,,,,,,,Eidgenöss.,,,1,,Bundesgasse,32,,,"qwen3.8-27b, Bild 2x",high,,"Kriegsmaterialverwaltung, Eidgenöss., Bundesgasse 32",Bern,
+1883-einwohner-134-056,1883,134,einwohner,56,56,institution,,0,"Kriegsmaterialverwaltung, Eidgenöss.",,,,,,,,,,,1,,Bundesgasse,32,,,"qwen3.8-27b, Bild 2x",high,,"Kriegsmaterialverwaltung, Eidgenöss., Bundesgasse 32",Bern,feld
 1883-einwohner-134-057,1883,134,einwohner,57,57,person,,0,Kriemler,,,,Ulr,,,,Lehrer d. Lerberschule,,,1,,Jurastrasse,34,,,"qwen3.8-27b, Bild 2x",high,,"Kriemler, Ulr., Lehrer d. Lerberschule, Lorraine, Jurastrasse 34",Bern,
 1883-einwohner-134-058,1883,134,einwohner,58,58,person,,0,Krompholz,,,,J. G. H,,,,Musikalienhandlg.,,,1,,Spitalg,40,,,"qwen3.8-27b, Bild 2x",high,,"Krompholz, J. G. H., Musikalienhandlg. (Schwaneng. 4), Spitalg. 40",Bern,
 1883-einwohner-134-059,1883,134,einwohner,59,59,firma,,0,Kronenberg,,,,F,,,,Spezereihdlg.,,,1,,Gesellschaftsstrasse,41,,,"qwen3.8-27b, Bild 2x",high,,"Kronenberg, F., Spezereihdlg., Längg., Gesellschaftsstrasse 41",Bern,korr_wort
@@ -4330,7 +4330,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-140-048,1883,140,einwohner,48,48,person,,1,Liechti,1,Schuhmacher,,,,,,Schuhmacher,,,1,,Brunng,50,,,"qwen3.8-27b, Bild 2x",medium,,"— Schuhmacher, Brunng. 50",Bern,triple;surname_split;korr_allianz
 1883-einwohner-140-049,1883,140,einwohner,49,49,person,,1,Liechti,1,,,,,Fräulein,,,,,1,,Neueng,18,,,"qwen3.8-27b, Bild 2x",medium,,"— Fräulein, Neueng. 18",Bern,surname_split;korr_strasse;korr_allianz
 1883-einwohner-140-050,1883,140,einwohner,50,50,person,,1,Liechti,1,,,,,Frau,,,,,1,,Marktg,23,,,"qwen3.8-27b, Bild 2x",medium,,"— Frau, Marktg. 23",Bern,surname_split;korr_allianz
-1883-einwohner-140-051,1883,140,einwohner,51,51,person,,0,Liegenschaftsverwaltung,,,,,,,,städt.,,,1,,Junkerng,47,,,"qwen3.8-27b, Bild 2x",medium,,"Liegenschaftsverwaltung, städt., Junkerng. 47 (Erlacherhof)",Bern,street_rare;hyphen;korr_trennstrich;korr_strasse
+1883-einwohner-140-051,1883,140,einwohner,51,51,institution,,0,"Liegenschaftsverwaltung, städt.",,,,,,,,,,,1,,Junkerng,47,,,"qwen3.8-27b, Bild 2x",medium,,"Liegenschaftsverwaltung, städt., Junkerng. 47 (Erlacherhof)",Bern,street_rare;hyphen;korr_trennstrich;korr_strasse;feld
 1883-einwohner-140-052,1883,140,einwohner,52,52,person,,0,Lienhard,,,,Aug,,,,Ausläufer des Telegr.-Bureau,,,1,,Aeuss. Bollwerk,8,,,"qwen3.8-27b, Bild 2x",high,,"Lienhard, Aug., Ausläufer des Telegr.-Bureau, Aeuss. Bollwerk 8",Bern,
 1883-einwohner-140-053,1883,140,einwohner,53,53,person,,1,Lienhard,1,,,C,,,,Wirth,,,1,,"Schweizergarten, a. d. Aargauerstalden",,,,"qwen3.8-27b, Bild 2x",medium,,"— C., Wirth, Schweizergarten, a. d. Aargauerstalden",Bern,street_rare
 1883-einwohner-140-054,1883,140,einwohner,54,54,person,,1,Lienhard,1,,,H,,,,Oberrichter,,,1,,Kramgasse,47,,,"qwen3.8-27b, Bild 2x",high,,"— H., Oberrichter, Kramgasse 47",Bern,
@@ -4405,7 +4405,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-141-053,1883,141,einwohner,53,53,person,,0,Losenegger,,,,F,,,,Gärtner,,,1,,Zähringerstr,51,,,"qwen3.8-27b, Bild 2x",high,,"Losenegger, F., Gärtner, Längg., Zähringerstr. 51",Bern,
 1883-einwohner-141-054,1883,141,einwohner,54,54,person,,1,Losenegger,1,,,Joh,,,,Sattler,,,1,,Jurastr,55,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Sattler, Lorraine, Jurastr. 55",Bern,
 1883-einwohner-141-055,1883,141,einwohner,55,55,person,,0,Lötscher,,,,Anton,,,,Fabrikarbeiter,,,1,,Felsenauweg,43,,,"qwen3.8-27b, Bild 2x",high,,"Lötscher, Anton, Fabrikarbeiter, Länggasse, Felsenauweg 43",Bern,korr_leerzeichen
-1883-einwohner-141-056,1883,141,einwohner,56,56,person,,0,Luchsinger,,,,B,"Dr., Prof.",,,Prof. d. Toxicologie,,,1,,Neuengasse,43,,,"qwen3.8-27b, Bild 2x",high,,"Luchsinger, B., Dr., Prof. d. Toxicologie, Neuengasse 43",Bern,korr_strasse
+1883-einwohner-141-056,1883,141,einwohner,56,56,person,,0,Luchsinger,,,,B,Dr.,,,Prof. d. Toxicologie,,,1,,Neuengasse,43,,,"qwen3.8-27b, Bild 2x",high,,"Luchsinger, B., Dr., Prof. d. Toxicologie, Neuengasse 43",Bern,korr_strasse;feld
 1883-einwohner-141-057,1883,141,einwohner,57,57,person,,0,Ludäscher,,Allemann,,,,,,Baumaterialienhandlung,,,1,,Käfichg,16,,,"qwen3.8-27b, Bild 2x",high,,"Ludäscher - Allemann, Baumaterialienhandlung, Käfichg. 16",Bern,korr_leerzeichen;korr_strasse
 1883-einwohner-141-058,1883,141,einwohner,58,58,person,,0,Luder,,Kühni,,,,Wittwe d. Amtsgerichts schreibers,,,,,1,,Hallerstr,22,,,"qwen3.8-27b, Bild 2x",high,,"Luder-Kühni, Wittwe d. Amtsgerichts schreibers, Längg., Hallerstr. 22",Bern,
 1883-einwohner-141-059,1883,141,einwohner,59,59,person,,1,Luder,1,,,,,,,,,,1,,Predigerg,4,,,"qwen3.8-27b, Bild 2x",high,,— Predigerg. 4,Bern,
@@ -4841,7 +4841,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-147-053,1883,147,einwohner,53,53,person,,0,Mezener,,,,Louise,,Wwe. d. Oberstlieut.,,,,,1,,Waisenhauspl,22,,,"qwen3.8-27b, Bild 2x",high,,"Mezener, Louise, Wwe. d. Oberstlieut., Waisenhauspl. 22",Bern,
 1883-einwohner-147-054,1883,147,einwohner,54,54,person,,0,Michael sen,,Scheurer,,Ed,,,,Bandagist,,,1,,Kesslerg,14,,,"qwen3.8-27b, Bild 2x",high,,"Michael sen - Scheurer, Ed., Bandagist, (Kramg. 55), Kesslerg. 14",Bern,
 1883-einwohner-147-055,1883,147,einwohner,55,55,person,,0,Michalik,,,,Jos,,,,Spengler,,,1,,Bubenbergsrain,21,,,"qwen3.8-27b, Bild 2x",high,,"Michalik, Jos., Spengler, Bubenbergsrain 21",Bern,
-1883-einwohner-147-056,1883,147,einwohner,56,56,person,,0,Michaud,,,,Eugen,"Dr. theol., Prof.",,,Prof. an d. kath. theol. Fakultät,,,1,,Laupenstr,27,,,"qwen3.8-27b, Bild 2x",high,,"Michaud, Eugen, Dr. theol., Prof. an d. kath. theol. Fakultät, Laupenstr. 27",Bern,
+1883-einwohner-147-056,1883,147,einwohner,56,56,person,,0,Michaud,,,,Eugen,Dr. theol.,,,Prof. an d. kath. theol. Fakultät,,,1,,Laupenstr,27,,,"qwen3.8-27b, Bild 2x",high,,"Michaud, Eugen, Dr. theol., Prof. an d. kath. theol. Fakultät, Laupenstr. 27",Bern,feld
 1883-einwohner-147-057,1883,147,einwohner,57,57,person,,0,Michel,,,,J,,,,Schlosser,,,1,,Wasserwerkstr,25,,,"qwen3.8-27b, Bild 2x",high,,"Michel, J., Schlosser, Wasserwerkstr. 25",Bern,
 1883-einwohner-147-058,1883,147,einwohner,58,58,person,,1,Michel,1,,,B,,,,Bäckermeister,,,1,,"Längg., Seidenweg",27,,,"qwen3.8-27b, Bild 2x",high,,"— B., Bäckermeister, Längg., Seidenweg 27",Bern,
 1883-einwohner-147-059,1883,147,einwohner,59,59,person,,1,Michel,1,,,E,,,,Weissnäherin,,,1,,Postg,32/34,,,"qwen3.8-27b, Bild 2x",high,,"— E., Weissnäherin, Postg. 32/34",Bern,
@@ -4858,7 +4858,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-147-070,1883,147,einwohner,70,70,person,,1,Miescher,1,Zbinden,,,,Frau,,Näherin,,,1,,"Mattenhof, Philosophenweg",,,,"qwen3.8-27b, Bild 2x",high,,"— -Zbinden, Frau, Näherin, Mattenhof, Philosophenweg",Bern,
 1883-einwohner-147-071,1883,147,einwohner,71,71,person,,1,Miescher,1,,,Zimmermann,,,,,,,1,,Postgasse,34,,,"qwen3.8-27b, Bild 2x",high,,"— Zimmermann, Postgasse 34",Bern,
 1883-einwohner-147-072,1883,147,einwohner,72,72,person,,0,Miéville,,,,L,,,,Lehrer am städt. Gymnasium,,,1,,Gerechtigkeitsg,72,,,"qwen3.8-27b, Bild 2x",high,,"Miéville, L., Lehrer am städt. Gymnasium, Gerechtigkeitsg. 72",Bern,
-1883-einwohner-147-074,1883,147,einwohner,74,74,person,,0,Militärdepartement,,,,,,,,eidg.,,,1,,Bundesg,32,,,"qwen3.8-27b, Bild 2x",high,,"Militärdepartement, eidg., Bundesg. 32",Bern,
+1883-einwohner-147-074,1883,147,einwohner,74,74,institution,,0,"Militärdepartement, eidg.",,,,,,,,,,,1,,Bundesg,32,,,"qwen3.8-27b, Bild 2x",high,,"Militärdepartement, eidg., Bundesg. 32",Bern,feld
 1883-einwohner-147-075,1883,147,einwohner,75,75,person,,0,Militärdirektion,,,,,,,,,,,1,,Metzgerg,22,,,"qwen3.8-27b, Bild 2x",high,,"Militärdirektion, Metzgerg. 22, Eingang in d. Halle d. Postfilialgebäudes",Bern,
 1883-einwohner-147-076,1883,147,einwohner,76,76,person,,0,Millet,,,,,,,,Damenschneid.,,,1,,Gerechtigkg,76,,,"qwen3.8-27b, Bild 2x",high,,"Millet, Damenschneid., Gerechtigkg. 76",Bern,
 1883-einwohner-147-077,1883,147,einwohner,77,77,person,,1,Millet,1,,,,,,,Modiste,,,1,,Gerechtigkeitsg,76,,,"qwen3.8-27b, Bild 2x",high,,"— Modiste, Gerechtigkeitsg. 76",Bern,
@@ -4904,7 +4904,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-148-038,1883,148,einwohner,38,38,person,,0,Morell,,,,,,Wittwe d. Pfr.,,,,,1,,Terrassenweg,12,,,"qwen3.8-27b, Bild 2x",high,,"Morell, Wittwe d. Pfr., Terrassenweg 12",Bern,
 1883-einwohner-148-039,1883,148,einwohner,39,39,person,,0,Moret,,,,,,Frau,,,,,1,,Speicherg,6,,,"qwen3.8-27b, Bild 2x",high,,"Moret, Frau, Speicherg. 6",Bern,
 1883-einwohner-148-040,1883,148,einwohner,40,40,firma,,1,Moret,1,,,Gebrüder,,,,Span. Weinhalle,,,1,,Waisenhausplatz,9,,,"qwen3.8-27b, Bild 2x",high,,"— Gebrüder, Span. Weinhalle, Waisenhausplatz 9",Bern,
-1883-einwohner-148-041,1883,148,einwohner,41,41,person,,0,Morf,,,,Heinr,"Dr., Prof.",,,Prof. d. franz. Sprache,,,1,,Muristalden,36,,,"qwen3.8-27b, Bild 2x",high,,"Morf, Heinr., Dr., Prof. d. franz. Sprache, Muristalden 36 (Zaugg-Haus)",Bern,
+1883-einwohner-148-041,1883,148,einwohner,41,41,person,,0,Morf,,,,Heinr,Dr.,,,Prof. d. franz. Sprache,,,1,,Muristalden,36,,,"qwen3.8-27b, Bild 2x",high,,"Morf, Heinr., Dr., Prof. d. franz. Sprache, Muristalden 36 (Zaugg-Haus)",Bern,feld
 1883-einwohner-148-042,1883,148,einwohner,42,42,firma,,0,Morf,,,,R,,,,Kassier b. HH. Marcuard & Cie.,,,1,,Marktg,51,,,"qwen3.8-27b, Bild 2x",high,,"Morf, R., Kassier b. HH. Marcuard & Cie., Marktg. 51",Bern,
 1883-einwohner-148-043,1883,148,einwohner,43,43,person,,0,Morgenthaler,,,,A,,,,Kreisthierarzt,,,1,,Ryffligässchen,8,,,"qwen3.8-27b, Bild 2x",high,,"Morgenthaler, A., Kreisthierarzt (Neuengasse 1), Ryffligässchen 8",Bern,korr_leerzeichen
 1883-einwohner-148-044,1883,148,einwohner,44,44,firma,,1,Morgenthaler,1,,,Fr,,,,Billardfabrik.,,,1,,"Aarziele, Weihergasse",8,,,"qwen3.8-27b, Bild 2x",medium,,"— Fr., Billardfabrik., Aarziele, Weihergasse 8",Bern,street_rare;korr_leerzeichen
@@ -5108,7 +5108,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-151-010,1883,151,einwohner,10,10,person,,0,Munter,,,,R,,,,Gärtner,,,1,,Kramgasse,49,,,"qwen3.8-27b, Bild 2x",high,,"Munter, R., Gärtner, Kramgasse 49 und Stiftgarten",Bern,
 1883-einwohner-151-011,1883,151,einwohner,11,11,person,,0,Munz,,,,A,,,,Stiefelschäftemacher,,,1,,Metzgergasse,36,,,"qwen3.8-27b, Bild 2x",medium,,"Munz, A., Stiefelschäftemacher, Metzgergasse 36",Bern,hyphen;korr_trennstrich
 1883-einwohner-151-012,1883,151,einwohner,12,12,person,,1,Munz,1,,,Joh,,,,Spengler,,,1,,Metzgerg,66,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Spengler, Metzgerg. 66",Bern,
-1883-einwohner-151-013,1883,151,einwohner,13,13,person,,0,Münze,,,,,,,,eidgen.,,,1,,Münzgraben,8,,,"qwen3.8-27b, Bild 2x",high,,"Münze, eidgen., Münzgraben 8",Bern,
+1883-einwohner-151-013,1883,151,einwohner,13,13,institution,,0,"Münze, eidgen.",,,,,,,,,,,1,,Münzgraben,8,,,"qwen3.8-27b, Bild 2x",high,,"Münze, eidgen., Münzgraben 8",Bern,feld
 1883-einwohner-151-014,1883,151,einwohner,14,14,person,,0,Munzinger,,,,Bruno,,,,,,,1,,Münsterplatz,6,,,"qwen3.8-27b, Bild 2x",high,,"Munzinger, Bruno, Münsterplatz 6",Bern,
 1883-einwohner-151-015,1883,151,einwohner,15,15,person,,1,Munzinger,1,,,K,,,,Musikdirektor,,,1,,"Stadtbach, Kanonenweg",14,,,"qwen3.8-27b, Bild 2x",high,,"— K., Musikdirektor, Stadtbach, Kanonenweg 14",Bern,
 1883-einwohner-151-016,1883,151,einwohner,16,16,person,,1,Munzinger,1,,,Mina,,Frl.,,,,,1,,Junkerng,31,,,"qwen3.8-27b, Bild 2x",high,,"— Frl. Mina, Junkerng. 31",Bern,
@@ -6526,7 +6526,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-170-008,1883,170,einwohner,8,8,person,,0,Schudel,,,,Marc,,,,Schneider,,,1,,Altenbergstrasse,128,,,"qwen3.8-27b, Bild 2x",high,,"Schudel, Marc., Schneider, Altenbergstrasse 128",Bern,korr_leerzeichen
 1883-einwohner-170-009,1883,170,einwohner,9,9,person,,0,Schuh,,,,Jos,,,,Journalist,,,1,,Mittelstrasse,11,,,"qwen3.8-27b, Bild 2x",high,,"Schuh, Jos., Journalist, Längg., Mittelstrasse 11",Bern,korr_leerzeichen
 1883-einwohner-170-010,1883,170,einwohner,10,10,person,,0,Schuhmachern,,,,,,,,Zunfthaus,,,1,,Marktg,13,,,"qwen3.8-27b, Bild 2x",high,,"Schuhmachern, Zunfthaus, Marktg. 13",Bern,
-1883-einwohner-170-011,1883,170,einwohner,11,11,firma,,0,Schuhwaarenhalle,,,,,,,,Schweizerische,,,1,,Inn. Bollwerk,8,,,"qwen3.8-27b, Bild 2x",high,,"Schuhwaarenhalle, Schweizerische, Inn. Bollwerk 8",Bern,
+1883-einwohner-170-011,1883,170,einwohner,11,11,institution,,0,"Schuhwaarenhalle, Schweizerische",,,,,,,,,,,1,,Inn. Bollwerk,8,,,"qwen3.8-27b, Bild 2x",high,,"Schuhwaarenhalle, Schweizerische, Inn. Bollwerk 8",Bern,feld
 1883-einwohner-170-012,1883,170,einwohner,12,12,person,,0,Schüler,,,,Albert,,,,Redaktor,,,1,,Bundesg,38,,,"qwen3.8-27b, Bild 2x",high,,"Schüler, Albert, Redaktor, Bundesg. 38",Bern,
 1883-einwohner-170-013,1883,170,einwohner,13,13,person,,0,Schulthess,,,,Emil,,,,Kolonialwaarenhdlg.,,,1,,Kornhauspl,13,,,"qwen3.8-27b, Bild 2x",high,,"Schulthess, Emil, Kolonialwaarenhdlg., Kornhauspl. 13 (Neueng. 43)",Bern,
 1883-einwohner-170-014,1883,170,einwohner,14,14,person,,1,Schulthess,1,,,Johann,,,,Fabrikarbeiter,,,1,,Mittelstr,28,,,"qwen3.8-27b, Bild 2x",high,,"— Johann, Fabrikarbeiter, Länggasse, Mittelstr. 28",Bern,
@@ -7019,7 +7019,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-176-067,1883,176,einwohner,67,67,person,,1,Stettler,1,,,,,Frau,,Kostgeberin,,,1,,Aarbergerg,45,,,"qwen3.8-27b, Bild 2x",high,,"— Frau, Kostgeberin, Aarbergerg. 45",Bern,korr_leerzeichen
 1883-einwohner-176-068,1883,176,einwohner,68,68,person,,1,Stettler,1,,,,,Wittwe,,Näherin,,,1,,Nydeckhof,45,,,"qwen3.8-27b, Bild 2x",high,,"— Wittwe, Näherin, Nydeckhof 45",Bern,
 1883-einwohner-176-069,1883,176,einwohner,69,69,person,,0,Steuerverwaltung,,,,,,,,,,,1,,Münsterpl. (Stift),3 b,,,"qwen3.8-27b, Bild 2x",medium,,"Steuerverwaltung, Münsterpl. 3 b (Stift)",Bern,street_rare
-1883-einwohner-176-070,1883,176,einwohner,70,70,person,,0,Steuerbureau,,,,,,,,städt.,,,1,,"Erlacherhof, Junkerng",47,,,"qwen3.8-27b, Bild 2x",high,,"Steuerbureau, städt., Erlacherhof, Junkerng. 47",Bern,
+1883-einwohner-176-070,1883,176,einwohner,70,70,institution,,0,"Steuerbureau, städt.",,,,,,,,,,,1,,"Erlacherhof, Junkerng",47,,,"qwen3.8-27b, Bild 2x",high,,"Steuerbureau, städt., Erlacherhof, Junkerng. 47",Bern,feld
 1883-einwohner-176-071,1883,176,einwohner,71,71,firma,,0,Stiefel,,Rohrer,,,,Frau,,,,,1,,Bollwerk,15,,,"qwen3.8-27b, Bild 2x",high,,"Stiefel-Rohrer, Frau, Bollwerk 15",Bern,
 1883-einwohner-176-072,1883,176,einwohner,72,72,person,,0,Stierlin,,,,A,,,,gew. Pfarrer,,,1,,Schänzlistr,89,,,"qwen3.8-27b, Bild 2x",high,,"Stierlin, A., gew. Pfarrer, Schänzlistr. 89",Bern,
 1883-einwohner-176-073,1883,176,einwohner,73,73,firma,,0,Still,,,,S. A,,Vater,,"gew. Uhrenmacher, Mobiliarschätzer f. d. Mobil.-Vers.-Anstalten",,,1,,Kesslerg,4,,,"qwen3.8-27b, Bild 2x",high,,"Still, S. A., Vater, gew. Uhrenmacher, Mobiliarschätzer f. d. Mobil.-Vers.-Anstalten, Kesslerg. 4",Bern,

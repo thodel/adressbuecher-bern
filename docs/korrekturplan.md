@@ -1,0 +1,70 @@
+# Korrekturplan nach den Stichproben (Stand 21.12.2026)
+
+Grundlage: alle Stichproben in `data/review/weekly_*.csv` (2 480 Einträge, 348 mit Fehlern) und die frische Stichprobe
+1899 (`weekly_1899_nachbesserung.csv`). Für jeden Fehler mit «gelesen X, Druck Y» ist geprüft, ob er in den heutigen Daten
+noch steht: 139 stehen noch, 49 sind durch Regeln seit der Stichprobe behoben, 16 sind unklar, 153 sind nicht in dieser
+Form notiert (vor allem 1860–1877: «Feld», «Lesung»).
+
+Regel für alle Schritte wie bisher: Eine Korrektur kommt nur in die Daten, wenn sie am Seitenbild geprüft ist; jede
+Änderung steht in `qa_flags`; jede Regel bekommt einen Test, und eine Gegenprobe zeigt, dass der Test ohne die Regel fehlschlägt.
+
+## Was noch steht, nach Art
+
+| Art | Beispiele aus den Stichproben | Wie viele Zeilen betroffen sind |
+|---|---|---|
+| Firmenzusatz im falschen Feld | «Ls. & Cie» als Vorname, «i. F. Röthlisberger & Comp.» als Zivilstand, «eidgen.» als Beruf (gedruckt «Münzstätte, eidgen.») | 933 Zeilen mit «&» im Vornamen (noch nicht am Bild gezählt) |
+| Seltene Verlesung eines häufigen Namens | Grümig/Grünig, Stammlinger/Stamminger, Tbomann/Thomann, Kretzcmeyer/Kretczmeyer | Suche «höchstens 3-mal gelesen, ein Buchstabe neben einer mindestens 30-mal häufigeren Form»: 1 542 Namensformen in 2 368 Zeilen; nach Augenschein etwa die Hälfte echte Verlesungen, der Rest andere Namen (Dubuis/Dubois, Ronchi/Roschi) |
+| Seltene Verlesung einer häufigen Strasse | Falkenhönew./Falkenhöhew., Schiffslabe/Schifflaube, Bühlststrasse, Lorrainestrass e | gleiche Suche: 1 342 Strassenformen in 1 829 Zeilen, viele davon nur Punkt oder Leerzeichen (keine Fehler) |
+| Wiederholte Verlesung (mehr als 3-mal) | Neuenchwander (6), Opplinger/Opplicher/Oppiger (87), Walhard (55), Aberhalden (44), Wasserwerksgasse (721, Druck teils «Wasserwerkgasse») | etwa 25 Formen aus den Stichproben; die Suche oben findet sie nicht |
+| Angeglichene Schreibweise | Architect/Architekt, Posamentier/Posamenter, Drogist/Droguist, Magazinier/Magaziner, Aushilfe/Aushülfe, Feinwäscherin/Feinwascherin | Tausende: das Modell schreibt das Wort so, wie es das Wort kennt; welche Form gedruckt ist, wechselt von Band zu Band |
+| Langes s in den Fraktur-Bänden | «Probſt», «Joſ.», «Inſeli» | 2 027 Zeilen 1861–1879, sonst steht dort überall «s» |
+| Rubrik | «Wein- u. Liqueurhandlungen.» (Kolumnentitel ohne s, Überschrift mit), «Mineralwasserhandlungen» statt «-fabrikanten» | 6 Einzelfälle |
+
+Nicht als Fehler behandelt: «Privatiére» mit Akut statt Gravis (Druckvariante), «Metzergasse» (Druckfehler, das Buch
+schreibt sonst Metzgergasse), «Langnauerweg» (die Stichprobe irrt, die Strasse heisst Langmauerweg).
+
+## Stand
+
+- Schritt 1 umgesetzt (21.12.2026, `convert.fix_misplaced`, 1 250 Zeilen): Zusatz zum Namen («Alkoholverwaltung, eidg.», 2 am
+  Bild geprüft), Titel doppelt im Beruf, Firma im Zivilstand. «& Cie» im Vornamen bleibt: die Stichproben haben das 6-mal als
+  richtig und 2-mal als Fehler gezählt; die Daten folgen der Regel «im Vornamen steht, was zwischen Familienname und Beruf
+  gedruckt ist», und VS braucht den Vornamen, um Firma und Person zu verbinden (README). Zwei Teilhaber mit je eigenem
+  Vornamen («de Quervain, F., & Schneider, E.», 52 Zeilen) bleiben ebenso.
+- Schritt 4 umgesetzt (`convert.fix_long_s`, 2 672 Zeilen).
+
+## Schritte
+
+1. **Firmenzusätze in die richtigen Felder** (Regel in `convert.py`). «& Cie», «& Comp.», «& Sohn» und ein zweiter
+   Teilhaber gehören zum Familiennamen der Firma, der Eintrag wird `firma`, wie bei `fix_firm_tail`. Erst die 933 Zeilen
+   nach Mustern ordnen, je Muster 5 am Bild prüfen, dann die Regel. Dazu die Einzelfälle «eidgen.» (Teil des
+   Institutionsnamens) und «Professor» doppelt in Titel und Beruf.
+
+2. **Wiederholte Verlesungen** (rund 25 Formen aus den Stichproben). Je Form alle Stellen auflisten, bei mehr als
+   10 Stellen 10 zufällige am Bild prüfen. Was durchgehend falsch ist, kommt in `WORD_AT_IMAGE`; was nur teilweise falsch ist
+   (Wasserwerksgasse), je Eintrag in `ENTRY_AT_IMAGE`.
+
+3. **Seltene Verlesungen bei Namen und Strassen** (die grosse Menge). Kandidaten wie oben suchen, ohne reine Punkt- und
+   Leerzeichenvarianten, und in Paketen zu 300 Stellen von Subagenten am Bild prüfen lassen (Ausschnitt mit
+   `_work/bern_1899/crop.py`, Urteil «Druck = gelesen», «Druck = häufige Form» oder «etwas anderes»). Bestätigte
+   Namen kommen je Eintrag in `ENTRY_AT_IMAGE`, nicht als Wortliste, weil dieselbe Form anderswo ein echter Name sein kann.
+   Bestätigte Strassen kommen in `STREET_AT_IMAGE` je Band. Umfang: rund 3 200 Stellen, also etwa 11 Pakete; zuerst ein
+   Paket, um zu sehen, wie viele Kandidaten echte Fehler sind. Lohnt es sich nicht (unter einem Drittel), bleibt es bei
+   diesem einen Paket.
+
+4. **Langes s** in den Fraktur-Bänden in allen Feldern und im Text zu «s» (die Lesungen in `data/gemini/` bleiben).
+   Das ist eine Angleichung, keine Verlesung; die anderen 98 % der Fraktur-Zeilen haben schon «s». ß bleibt, es ist gedruckt.
+
+5. **Rubriken**: die 6 Einzelfälle am Bild prüfen und in `ENTRY_AT_IMAGE` oder in die Rubrikregeln.
+
+6. **Messen**: nach den Schritten 1–3 je eine frische Stichprobe von 80 in drei Bänden (ein Fraktur-Band, 1899, 1910),
+   gleiche Regeln wie bisher, und mit den alten Werten vergleichen. Danach VS neu pinnen.
+
+## Entschieden (21.12.2026, Tobias)
+
+- **Angeglichene Schreibweise:** nicht korrigieren; im README als bekannte Abweichung genannt, in Stichproben ab jetzt in
+  `getrennt` vermerkt, nicht als Fehler (scripts/weekly/TASK.md).
+- **Langes s:** angleichen (Schritt 4, umgesetzt: `convert.fix_long_s`).
+
+## Offen
+
+- **Umfang von Schritt 3:** nur das erste Paket und dann entscheiden, oder gleich alle Pakete.
