@@ -1195,7 +1195,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-einwohner-094-012,1881,94,einwohner,12,12,person,,1,v. Büren,1,,,Anna,,,,Privatière,,,1,,Junkerng,152,,,"qwen3.8-27b, Bild 2x",high,,"— Anna, Privatière, Junkerng. 152",Bern,
 1881-einwohner-094-013,1881,94,einwohner,13,13,person,,0,Burckhardt,,,,,,,,,,,1,,,,,,"qwen3.8-27b, Bild 2x",high,,"Burckhardt, s. Burkhardt",Bern,
 1881-einwohner-094-014,1881,94,einwohner,14,14,person,,0,Burgdorfer,,,,Chr,,,,Schlosser,,,1,,Längg.-Dr,419 d,,,"qwen3.8-27b, Bild 2x",high,,"Burgdorfer, Chr., Schlosser, Längg.-Dr. 419 d",Bern,
-1881-einwohner-094-015,1881,94,einwohner,15,15,person,,1,Burgdorfer,1,,,,,,,Lesekabinet,,,1,,Hôtel,229,,,"qwen3.8-27b, Bild 2x",medium,,"— 'sches Lesekabinet (Wittwe A. Rüetschi-Burgdorfer), Hôtel. 229",Bern,street_rare
+1881-einwohner-094-015,1881,94,einwohner,15,15,person,,1,Burgdorfer,1,,,,,,,Lesekabinet,,,1,,Hôtell,229,,,"qwen3.8-27b, Bild 2x",medium,,"— 'sches Lesekabinet (Wittwe A. Rüetschi-Burgdorfer), Hôtell. 229",Bern,street_rare;korr_bild
 1881-einwohner-094-016,1881,94,einwohner,16,16,person,,0,Burgener,,,,Ros,,,,Modiste,,,1,,Metzgerg,105,,,"qwen3.8-27b, Bild 2x",high,,"Burgener, Ros., Modiste, Metzgerg. 105",Bern,
 1881-einwohner-094-017,1881,94,einwohner,17,17,person,,0,Burger,,,,Daniel,,,,Arbeiter der C.-B.,,,1,,Holligen,150 e,,,"qwen3.8-27b, Bild 2x",high,,"Burger, Daniel, Arbeiter der C.-B., Bahnhof, Holligen 150 e",Bern,
 1881-einwohner-094-018,1881,94,einwohner,18,18,person,,1,Burger,1,,,Eduard,,,,Graveur,,,1,,Marktg,48,,,"qwen3.8-27b, Bild 2x",high,,"— Eduard, Graveur, Marktg. 48",Bern,
@@ -2734,7 +2734,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-einwohner-113-056,1881,113,einwohner,56,56,person,,1,Grüni,1,,,Eduard,,,,Polizeidiener,,,1,,Kesslerg.,337,,,"qwen3.8-27b, Bild 2x",medium,,"— Eduard, Polizeidiener, Kesslerg. 337",Bern,street_rare
 1881-einwohner-113-057,1881,113,einwohner,57,57,person,,1,Grüni,1,,,F,,,,"Taglöhner, (Handlanger d. Gasanstalt)",,,1,,Aarbergergasse,76,,,"qwen3.8-27b, Bild 2x",medium,,"— F., Taglöhner, (Handlanger d. Gasanstalt) Aarbergergasse 76",Bern,street_rare;korr_strasse
 1881-einwohner-113-058,1881,113,einwohner,58,58,person,,1,Grüni,1,,,J,,,,Sekundarlehrer,,,1,,Mattenhof,,,,"qwen3.8-27b, Bild 2x",high,,"— J., Sekundarlehrer, Mattenhof",Bern,
-1881-einwohner-113-059,1881,113,einwohner,59,59,person,,1,Grüni,1,,,Johann,,,,Spezierer,,,1,,Nydeckklaube,199,,,"qwen3.8-27b, Bild 2x",medium,,"— Johann, Spezierer, Nydeckklaube 199",Bern,street_rare
+1881-einwohner-113-059,1881,113,einwohner,59,59,person,,1,Grüni,1,,,Johann,,,,Spezierer,,,1,,Nydecklaube,199,,,"qwen3.8-27b, Bild 2x",medium,,"— Johann, Spezierer, Nydecklaube 199",Bern,street_rare;korr_bild
 1881-einwohner-113-060,1881,113,einwohner,60,60,person,,1,Grüni,1,Lanz,,J,,,,,,,1,,Gerechtigkeitsgasse,83,,,"qwen3.8-27b, Bild 2x",medium,,"— -Lanz, J., Gerechtigkeitsgasse 83",Bern,street_rare
 1881-einwohner-113-061,1881,113,einwohner,61,61,person,,1,Grüni,1,,,,,Wittwe,,,,,1,,Inneres Bollwerk,83 b,,,"qwen3.8-27b, Bild 2x",medium,,"— Wittwe, Inneres Bollwerk 83 b",Bern,street_rare
 1881-einwohner-113-062,1881,113,einwohner,62,62,person,,0,Grüning,,,,K,,,,gew. Zuckerbäcker,,,1,,Krg.,176,,,"qwen3.8-27b, Bild 2x",medium,,"Grüning, K., gew. Zuckerbäcker, Krg. 176",Bern,street_rare
@@ -6365,7 +6365,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-einwohner-158-046,1881,158,einwohner,46,46,person,,0,Rogg,,,,W,,,,Apotheker,,,1,,Zeitglockenth,228,,,"qwen3.8-27b, Bild 2x",high,,"Rogg, W., Apotheker, Zeitglockenth. 228",Bern,
 1881-einwohner-158-047,1881,158,einwohner,47,47,firma,,1,Rogg,1,,,,,,,"& Sahli (F. Sahli), Eisen-, Glas- u. Quincailleriehdlg.",,,1,,Aarbg,33 a,,,"qwen3.8-27b, Bild 2x",high,,"— & Sahli (F. Sahli), Eisen-, Glas- u. Quincailleriehdlg., Aarbg. 33 a",Bern,korr_wort
 1881-einwohner-158-048,1881,158,einwohner,48,48,firma,,0,Roggen,,,,Aug,,,,Waffenkontrol. d. Waffenfabrik,,,1,,Altenberg,121 a,,,"qwen3.8-27b, Bild 2x",high,,"Roggen, Aug., Waffenkontrol. d. Waffenfabrik, Altenberg 121 a",Bern,
-1881-einwohner-158-049,1881,158,einwohner,49,49,person,,0,Rohmer,,,,Alfons,,,,Sprachlehrer,,,1,,Aarzg,27,,,"qwen3.8-27b, Bild 2x",medium,,"Rohmer, Alfons, Sprachlehrer, Aarzg. 27",Bern,street_rare
+1881-einwohner-158-049,1881,158,einwohner,49,49,person,,0,Rohmer,,,,Alfons,,,,Sprachlehrer,,,1,,Aarz,27,,,"qwen3.8-27b, Bild 2x",medium,,"Rohmer, Alfons, Sprachlehrer, Aarz. 27",Bern,street_rare;korr_bild
 1881-einwohner-158-050,1881,158,einwohner,50,50,person,,0,Rohner,,,,J,,,,"Vorsteher d. Viktoria-Anst. in Klein-Wabern, Ablage bei Hrn. Schwarz-Wälly",,,1,,Waisenhausplatz,,,,"qwen3.8-27b, Bild 2x",high,,"Rohner, J., Vorsteher d. Viktoria-Anst. in Klein-Wabern, Ablage bei Hrn. Schwarz-Wälly, Waisenhausplatz",Bern,
 1881-einwohner-158-051,1881,158,einwohner,51,51,person,,1,Rohner,1,,,Oskar,,,,Telegraphist,,,1,,Altenb,187,,,"qwen3.8-27b, Bild 2x",high,,"— Oskar, Telegraphist, Altenb. 187",Bern,
 1881-einwohner-158-052,1881,158,einwohner,52,52,person,,1,Rohner,1,,,Jos,,,,Gypser,,,1,,Lorraine,10,,,"qwen3.8-27b, Bild 2x",high,,"— Jos., Gypser, Lorraine 10",Bern,
@@ -7276,7 +7276,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-einwohner-170-037,1881,170,einwohner,37,37,person,,0,Schweizer,,,,August,,,,"Offizial des Burgerrathes, Abwart des Erlacherhofes und des Kasinosaals",,,1,,Erlacherhof,,,,"qwen3.8-27b, Bild 2x",high,,"Schweizer, August, Offizial des Burgerrathes, Abwart des Erlacherhofes und des Kasinosaals, Erlacherhof",Bern,korr_leerzeichen
 1881-einwohner-170-038,1881,170,einwohner,38,38,person,,1,Schweizer,1,,,Ed,,,,Schlossermeister,,,1,,Käfichg,105,,,"qwen3.8-27b, Bild 2x",high,,"— Ed., Schlossermeister, Käfichg. 105",Bern,
 1881-einwohner-170-039,1881,170,einwohner,39,39,person,,1,Schweizer,1,,,J. H,,,,Amtsgerichtsweibel,,,1,,Aarbergergasse,40,,,"qwen3.8-27b, Bild 2x",high,,"— J. H., Amtsgerichtsweibel, Aarbergergasse 40",Bern,korr_strasse
-1881-einwohner-170-040,1881,170,einwohner,40,40,person,,1,Schweizer,1,,,Katharina,,,,Krämerin,,,1,,Noueng,119,,,"qwen3.8-27b, Bild 2x",medium,,"— Katharina, Krämerin, Noueng. 119",Bern,street_rare
+1881-einwohner-170-040,1881,170,einwohner,40,40,person,,1,Schweizer,1,,,Katharina,,,,Krämerin,,,1,,Neueng,119,,,"qwen3.8-27b, Bild 2x",medium,,"— Katharina, Krämerin, Neueng. 119",Bern,street_rare;korr_bild
 1881-einwohner-170-041,1881,170,einwohner,41,41,person,,1,Schweizer,1,,,Sam,,,,Tapezierer,,,1,,Hôtellaube,229 und 234,,,"qwen3.8-27b, Bild 2x",medium,,"— Sam., Tapezierer, Hôtellaube 229 und 234",Bern,street_rare
 1881-einwohner-170-042,1881,170,einwohner,42,42,person,,1,Schweizer,1,,,,,Frau,,,,,1,,Oberholligen,140,,,"qwen3.8-27b, Bild 2x",medium,,"— Frau, Oberholligen 140",Bern,street_rare
 1881-einwohner-170-043,1881,170,einwohner,43,43,firma,,0,Schweizerische Volksbank,,,,,,,,,,,1,,Christoffelgasse,186 e,,,"qwen3.8-27b, Bild 2x",high,,"Schweizerische Volksbank, Christoffelgasse 186 e",Bern,
@@ -9014,7 +9014,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-einwohner-192-069,1881,192,einwohner,69,69,person,,1,Zimmermann,1,,,Mor,,,,Todtengräber,,,1,,Schosshalde-Friedhof,,,,"qwen3.8-27b, Bild 2x",medium,,"— Mor., Todtengräber, Schosshalde-Friedhof",Bern,street_rare
 1881-einwohner-192-070,1881,192,einwohner,70,70,person,,1,Zimmermann,1,,,F,,,,Kaminfeger,,,1,,Gerechtigkeitsg,68,,,"qwen3.8-27b, Bild 2x",high,,"— F., Kaminfeger, Gerechtigkeitsg. 68",Bern,
 1881-einwohner-192-071,1881,192,einwohner,71,71,person,,1,Zimmermann,1,,,Joh,,,,Dachdecker,,,1,,Aarziele,32,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Dachdecker, Aarziele 32",Bern,
-1881-einwohner-192-072,1881,192,einwohner,72,72,person,,1,Zimmermann,1,Diriwächter,,,,Frau,,,,,1,,Gerechgtg,102,,,"qwen3.8-27b, Bild 2x",medium,,"— -Diriwächter, Frau, Gerechgtg. 102",Bern,street_rare
+1881-einwohner-192-072,1881,192,einwohner,72,72,person,,1,Zimmermann,1,Diriwächter,,,,Frau,,,,,1,,Gerechtg,102,,,"qwen3.8-27b, Bild 2x",medium,,"— -Diriwächter, Frau, Gerechtg. 102",Bern,street_rare;korr_bild
 1881-einwohner-192-073,1881,192,einwohner,73,73,person,,1,Zimmermann,1,Waldis,,,,,,Metzger,,,1,,Breitenrain,142 v,,,"qwen3.8-27b, Bild 2x",high,,"— -Waldis, Metzger, Breitenrain 142 v",Bern,
 1881-einwohner-192-074,1881,192,einwohner,74,74,person,,1,Zimmermann,1,,,Ulr,,,,Schuhmacher,,,1,,Aarziele,53 b,,,"qwen3.8-27b, Bild 2x",high,,"— Ulr., Schuhmacher, Aarziele 53 b",Bern,
 1881-einwohner-192-075,1881,192,einwohner,75,75,person,,1,Zimmermann,1,,,Fr,,,,Cigarrenmacher,,,1,,Längg,200 m,,,"qwen3.8-27b, Bild 2x",high,,"— Fr., Cigarrenmacher, Längg. 200 m",Bern,

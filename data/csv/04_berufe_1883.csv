@@ -125,7 +125,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-194-083,1883,194,berufe,83,83,person,,0,Arnd,,,,Bend,,,,Bäcker.,,,1,,"Längg., Bäckereiweg",11,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Arnd, Bend., Längg., Bäckereiweg 11",Bern,
 1883-berufe-194-084,1883,194,berufe,84,84,person,,0,Blaser,,,,Ulr,,,,Bäcker.,,,1,,Reichenbachstr,3,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Blaser, Ulr., Reichenbachstr. 3",Bern,
 1883-berufe-194-085,1883,194,berufe,85,85,person,,0,Breit,,,,Joh,,,,Bäcker.,,,1,,Sulgenrain,20,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Breit, Joh., Sulgenrain 20",Bern,
-1883-berufe-194-086,1883,194,berufe,86,86,person,,0,Geissbühler,,,,Babette,,,,Bäcker.,,,1,,"Lorr., Quartierw",5,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Geissbühler, Babette, Lorr., Quartierw. 5",Bern,
+1883-berufe-194-086,1883,194,berufe,86,86,person,,0,Geissbühler,,,,Babette,,,,Bäcker.,,,1,,"Lorr., Qartierw",5,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Geissbühler, Babette, Lorr., Qartierw. 5",Bern,korr_bild
 1883-berufe-194-087,1883,194,berufe,87,87,person,,0,Gerber,,,,Gotth,,,,Bäcker.,,,1,,Aarbergerg,50,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Gerber, Gotth., Aarbergerg. 50",Bern,korr_strasse
 1883-berufe-194-088,1883,194,berufe,88,88,person,,0,v. Gonten,,,,Joh,,,,Bäcker.,,,1,,Aarbergerg,17,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"v. Gonten, Joh., Aarbergerg. 17",Bern,korr_strasse
 1883-berufe-194-089,1883,194,berufe,89,89,person,,0,Gruber,,,,Fr,,,,Bäcker.,,,1,,Belpstr,38,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Gruber, Fr., Belpstr. 38",Bern,

@@ -1760,7 +1760,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1886-einwohner-110-035,1886,110,einwohner,35,35,person,,0,Faller,,,,Amalie,,,,Musiklehrerin,,,1,,Kramg,43,,F.,"qwen3.8-27b, Bild 2x",high,,"Faller, Amalie, Musiklehrerin, Kramg. 43",Bern,
 1886-einwohner-110-036,1886,110,einwohner,36,36,person,,1,Faller,1,,,Jos,,,,Bundesweibel,,,1,,Kramg,67,,F.,"qwen3.8-27b, Bild 2x",high,,"— Jos., Bundesweibel, Kramg. 67",Bern,
 1886-einwohner-110-037,1886,110,einwohner,37,37,person,,1,Faller,1,,,Josephine,,,,Musiklehrerin,,,1,,Kramg,43,,F.,"qwen3.8-27b, Bild 2x",high,,"— Josephine, Musiklehrerin, Kramg. 43",Bern,
-1886-einwohner-110-038,1886,110,einwohner,38,38,person,,0,Faller,,,,J,,,,"allgem. Auskunftsbureau über Vermietung, Liegenschafts- u. Mobilienverkauf und Placirung",,,1,,Ryffig,8,,,"qwen3.8-27b, Bild 2x",high,,"Faller, J., allgem. Auskunftsbureau über Vermietung, Liegenschafts- u. Mobilienverkauf und Placirung (Münzrain 1), Ryffig. 8",Bern,dehyphen
+1886-einwohner-110-038,1886,110,einwohner,38,38,person,,0,Faller,,,,J,,,,"allgem. Auskunftsbureau über Vermietung, Liegenschafts- u. Mobilienverkauf und Placirung",,,1,,Ryfflig,8,,,"qwen3.8-27b, Bild 2x",high,,"Faller, J., allgem. Auskunftsbureau über Vermietung, Liegenschafts- u. Mobilienverkauf und Placirung (Münzrain 1), Ryfflig. 8",Bern,dehyphen;korr_bild
 1886-einwohner-110-039,1886,110,einwohner,39,39,person,,1,Faller,1,,,Karl,,,,Registrator im eidgen. polit. Departem.,,,1,,Engestr,15,,,"qwen3.8-27b, Bild 2x",high,,"— Karl, Registrator im eidgen. polit. Departem., Engestr. 15",Bern,
 1886-einwohner-110-040,1886,110,einwohner,40,40,person,,1,Faller,1,,,,,Frau,,Pensionshalterin,,,1,,Münzrain,1,,,"qwen3.8-27b, Bild 2x",high,,"— Frau, Pensionshalterin, Münzrain 1",Bern,
 1886-einwohner-110-041,1886,110,einwohner,41,41,person,,0,Falligan,,,,J,,,,Cigarrenhandlg.,,,1,,Kramg,61,,,"qwen3.8-27b, Bild 2x",high,,"Falligan, J., Cigarrenhandlg., Kramg. 61",Bern,
@@ -2388,7 +2388,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1886-einwohner-119-008,1886,119,einwohner,8,8,person,,1,Glur,1,,,Rudolf,,,,Vorsteher der Anstalt für schwachsinnige Mädch.,,,1,,Schwarzenburgstrasse,36,,,"qwen3.8-27b, Bild 2x",high,,"— Rudolf, Vorsteher der Anstalt für schwachsinnige Mädch., Schwarzenburgstrasse 36",Bern,
 1886-einwohner-119-009,1886,119,einwohner,9,9,person,,0,Glutz,,Blotzheim,,Karl,,,,Banquier,,,1,,Kramg,72,,,"qwen3.8-27b, Bild 2x",high,,"Glutz-Blotzheim, Karl, Banquier (Marktgasse 24), Kramg. 72",Bern,
 1886-einwohner-119-010,1886,119,einwohner,10,10,person,,0,Gnägi,,,,M,,,,Privat.,,,1,,Platanenweg,7,,,"qwen3.8-27b, Bild 2x",high,,"Gnägi, M., Privat., Lorr., Platanenweg 7",Bern,
-1886-einwohner-119-011,1886,119,einwohner,11,11,person,,0,Gobat,,,,A,Dr.,,,Reg.-Rath,,,1,,Schwar thorstr,20,,,"qwen3.8-27b, Bild 2x",high,,"Gobat, A., Dr., Reg.-Rath, Schwar thorstr. 20",Bern,
+1886-einwohner-119-011,1886,119,einwohner,11,11,person,,0,Gobat,,,,A,Dr.,,,Reg.-Rath,,,1,,Schwarzthorstr,20,,,"qwen3.8-27b, Bild 2x",high,,"Gobat, A., Dr., Reg.-Rath, Schwarzthorstr. 20",Bern,korr_bild
 1886-einwohner-119-012,1886,119,einwohner,12,12,person,,1,Gobat,1,,,Ph,,,,Rentier,,,1,,Breitenrainstr,16,,,"qwen3.8-27b, Bild 2x",high,,"— Ph., Rentier, Breitenrainstr. 16",Bern,
 1886-einwohner-119-013,1886,119,einwohner,13,13,person,,0,Gobeli,,,,G,,,,Landjäger,,,1,,Stalden,20,,,"qwen3.8-27b, Bild 2x",high,,"Gobeli, G., Landjäger, Stalden 20",Bern,
 1886-einwohner-119-014,1886,119,einwohner,14,14,person,,1,Gobeli,1,Tribolet,,,,Frau,,Kostgeberin,,,1,,Postgasse,18,,,"qwen3.8-27b, Bild 2x",high,,"— -Tribolet, Frau, Kostgeberin, Postgasse 18",Bern,
@@ -2694,7 +2694,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1886-einwohner-123-006,1886,123,einwohner,6,6,person,,0,Haberstich,,,,A,,,,Beamter d. J.-B.-L.-B.,,,1,,Kramgasse,10,,,"qwen3.8-27b, Bild 2x",high,,"Haberstich, A., Beamter d. J.-B.-L.-B., Kramgasse 10",Bern,
 1886-einwohner-123-007,1886,123,einwohner,7,7,person,,1,Haberstich,1,,,Emma,,,,Lehrerin,,,1,,Postg,66,,,"qwen3.8-27b, Bild 2x",high,,"— Emma, Lehrerin, Postg. 66",Bern,
 1886-einwohner-123-008,1886,123,einwohner,8,8,person,,0,Hachen,,,,Ch,,,,Küchliwirth,,,1,,Aarbergergasse,58,,,"qwen3.8-27b, Bild 2x",high,,"Hachen, Ch., Küchliwirth, Aarbergergasse 58",Bern,dehyphen
-1886-einwohner-123-009,1886,123,einwohner,9,9,person,,1,Hachen,1,Siegenthaler,,C,,,,Hutgeschäft,,,1,,Waaghaug,(3) 1,,,"qwen3.8-27b, Bild 2x",medium,,"— -Siegenthaler, C., Hutgeschäft, Waaghaug. (3) 1",Bern,street_rare;dehyphen
+1886-einwohner-123-009,1886,123,einwohner,9,9,person,,1,Hachen,1,Siegenthaler,,C,,,,Hutgeschäft,,,1,,Waaghausg,(3) 1,,,"qwen3.8-27b, Bild 2x",medium,,"— -Siegenthaler, C., Hutgeschäft, Waaghausg. (3) 1",Bern,street_rare;dehyphen;korr_bild
 1886-einwohner-123-010,1886,123,einwohner,10,10,person,,0,Häderli,,,,Kasp,,,,Geschäftsführer d. Spar- u. Betriebsvereins,,,1,,Hallerstr,30,,,"qwen3.8-27b, Bild 2x",high,,"Häderli, Kasp., Geschäftsführer d. Spar- u. Betriebsvereins, Hallerstr. 30",Bern,
 1886-einwohner-123-011,1886,123,einwohner,11,11,firma,,0,Hadorn,,,,B,,,,Knecht in der Eisenhandlg. Krebs & Habegger,,,1,,Seidenweg,27,,,"qwen3.8-27b, Bild 2x",high,,"Hadorn, B., Knecht in der Eisenhandlg. Krebs & Habegger, Längg., Seidenweg 27",Bern,dehyphen
 1886-einwohner-123-012,1886,123,einwohner,12,12,person,,1,Hadorn,1,,,Fr,,,,Lehrer a. d. Lerberschule,,,1,,Junkerng,16,,,"qwen3.8-27b, Bild 2x",high,,"— Fr., Lehrer a. d. Lerberschule, Junkerng. 16",Bern,dehyphen
@@ -2886,7 +2886,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1886-einwohner-125-051,1886,125,einwohner,51,51,person,,1,Hegglin,1,Krebs,,Karl,,,,Kanzlist b. d. eidgen. Kriegsmat.-Verw.,,,1,,Seftigenstr,19,,,"qwen3.8-27b, Bild 2x",high,,"— Krebs, Karl, Kanzlist b. d. eidgen. Kriegsmat.-Verw., Seftigenstr. 19",Bern,
 1886-einwohner-125-052,1886,125,einwohner,52,52,person,,0,Hegi,,,,Albert,,,,Dienstmann,,,1,,Marktg,56,,,"qwen3.8-27b, Bild 2x",high,,"Hegi, Albert, Dienstmann, Marktg. 56",Bern,
 1886-einwohner-125-053,1886,125,einwohner,53,53,person,,1,Hegi,1,,,A,,,,Sattler u. Tapez.,,,1,,Seftigenstr,17,,,"qwen3.8-27b, Bild 2x",high,,"— A., Sattler u. Tapez., Seftigenstr. 17",Bern,
-1886-einwohner-125-054,1886,125,einwohner,54,54,person,,0,Hehlen,,,,M. J,,,,Reisender,,,1,,Grchgtgkg,26,,,"qwen3.8-27b, Bild 2x",medium,,"Hehlen, M. J., Reisender, Grchgtgkg. 26",Bern,street_rare
+1886-einwohner-125-054,1886,125,einwohner,54,54,person,,0,Hehlen,,,,M. J,,,,Reisender,,,1,,Grchtgkg,26,,,"qwen3.8-27b, Bild 2x",medium,,"Hehlen, M. J., Reisender, Grchtgkg. 26",Bern,street_rare;korr_bild
 1886-einwohner-125-055,1886,125,einwohner,55,55,person,,0,Heim,,,,,,Frau,,Hebamme,,,1,,Altenbergstr,100,,,"qwen3.8-27b, Bild 2x",high,,"Heim, Frau, Hebamme, Altenbergstr. 100",Bern,korr_zivilstand
 1886-einwohner-125-056,1886,125,einwohner,56,56,person,,1,Heim,1,,,Pauline,,,,Rentière,,,1,,Spitalg,41,,,"qwen3.8-27b, Bild 2x",high,,"— Pauline, Rentière, Spitalg. 41",Bern,
 1886-einwohner-125-057,1886,125,einwohner,57,57,person,,1,Heim,1,,,R. A,,,,Tapezierer,,,1,,Gerechtigkeitsgasse,60,,,"qwen3.8-27b, Bild 2x",high,,"— R. A., Tapezierer (Altenbergstr. 100), Gerechtigkeitsgasse 60",Bern,
@@ -4807,7 +4807,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1886-einwohner-151-037,1886,151,einwohner,37,37,person,,0,Marzohl,,,,J,,,,Schriftsetzer,,,1,,Postg,34,,,"qwen3.8-27b, Bild 2x",high,,"Marzohl, J., Schriftsetzer, Postg. 34",Bern,
 1886-einwohner-151-038,1886,151,einwohner,38,38,firma,,0,Maschinenfabrik Bern,,,,,,,,"(Pümpin, Ludwig & Schopfer)",,,1,,Fabrikstr,6,,,"qwen3.8-27b, Bild 2x",high,,"Maschinenfabrik Bern (Pümpin, Ludwig & Schopfer), Muesmatte, Fabrikstr. 6 u. Stadtbach, Pavillonweg 3",Bern,
 1886-einwohner-151-039,1886,151,einwohner,39,39,institution,,0,"Maschinenstrickschule, Bernische",,,,,,,,,,,1,,Münzrain,12,,,"qwen3.8-27b, Bild 2x",high,,"Maschinenstrickschule, Bernische, Münzrain 12",Bern,feld
-1886-einwohner-151-040,1886,151,einwohner,40,40,person,,0,Massard,,Stämpfli,,,,Wittwe,,,,,1,,Stadtbr,46,,,"qwen3.8-27b, Bild 2x",medium,,"Massard-Stämpfli, Wittwe, Stadtbr. 46",Bern,street_rare
+1886-einwohner-151-040,1886,151,einwohner,40,40,person,,0,Massard,,Stämpfli,,,,Wittwe,,,,,1,,Stadtbstr,46,,,"qwen3.8-27b, Bild 2x",medium,,"Massard-Stämpfli, Wittwe, Stadtbstr. 46",Bern,street_rare;korr_bild
 1886-einwohner-151-041,1886,151,einwohner,41,41,person,,0,Masshardt,,,,R,,,,Angest. b. Stempelamt,,,1,,Gerechtigkeitsg,56,,,"qwen3.8-27b, Bild 2x",high,,"Masshardt, R., Angest. b. Stempelamt, Gerechtigkeitsg. 56",Bern,
 1886-einwohner-151-042,1886,151,einwohner,42,42,person,,1,Masshardt,1,,,S,,,,"Burgerholzfuhrmann, Abl. bei Bäcker Steiger",,,1,,Marktgasse,65,,,"qwen3.8-27b, Bild 2x",high,,"— S., Burgerholzfuhrmann, Abl. bei Bäcker Steiger, Marktgasse 65",Bern,
 1886-einwohner-151-043,1886,151,einwohner,43,43,person,,1,Masshardt,1,,,,,Wwe.,,Privat.,,,1,,Sulgenrain,20,,,"qwen3.8-27b, Bild 2x",high,,"— Wwe., Privat., Sulgenrain 20",Bern,
@@ -7811,7 +7811,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1886-einwohner-193-002,1886,193,einwohner,2,2,person,,1,Walker,1,,,J,,,,Schneider,,,1,,Schmiedweg,3,,,"qwen3.8-27b, Bild 2x",high,,"— J., Schneider, Lorr., Schmiedweg 3",Bern,
 1886-einwohner-193-003,1886,193,einwohner,3,3,person,,1,Walker,1,,,Marie Elise,,,,Wascherin,,,1,,Schmiedweg,3,,,"qwen3.8-27b, Bild 2x",high,,"— Marie Elise, Wascherin, Lorraine, Schmiedweg 3",Bern,
 1886-einwohner-193-004,1886,193,einwohner,4,4,person,,1,Walker,1,,,,,Wwe.,,Buchbinderei,,,1,,Metzgerg,12,,,"qwen3.8-27b, Bild 2x",high,,"— Wwe., Buchbinderei, Metzgerg. 12",Bern,
-1886-einwohner-193-005,1886,193,einwohner,5,5,person,,0,Wallach,,,,Leop,,,,Viehhdlr.,,,1,,Ryffig,15,,,"qwen3.8-27b, Bild 2x",high,,"Wallach, Leop., Viehhdlr., Ryffig. 15",Bern,
+1886-einwohner-193-005,1886,193,einwohner,5,5,person,,0,Wallach,,,,Leop,,,,Viehhdlr.,,,1,,Ryfflig,15,,,"qwen3.8-27b, Bild 2x",high,,"Wallach, Leop., Viehhdlr., Ryfflig. 15",Bern,korr_bild
 1886-einwohner-193-006,1886,193,einwohner,6,6,person,,0,Waller,,Thüring,,,,Wwe.,,Pension,,,1,,Inselg,4,,,"qwen3.8-27b, Bild 2x",high,,"Waller-Thüring, Wwe., Pension, Inselg. 4",Bern,
 1886-einwohner-193-007,1886,193,einwohner,7,7,person,,0,Walter,,Obi,,Friedr,,,,Negt.,,,1,,Nydeckg,2,,,"qwen3.8-27b, Bild 2x",high,,"Walter-Obi, Friedr., Negt., Nydeckg. 2",Bern,
 1886-einwohner-193-008,1886,193,einwohner,8,8,person,,0,Walthard,,,,Bertha,,,,Gehülf. d. J.-B.-L.-B.,,,1,,Kramg,53,,,"qwen3.8-27b, Bild 2x",high,,"Walthard, Bertha, Gehülf. d. J.-B.-L.-B., Kramg. 53",Bern,korr_wort_bild
@@ -7997,7 +7997,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1886-einwohner-195-041,1886,195,einwohner,41,41,person,,0,Weinstein,,,,Emil,,,,Schneider,,,1,,Waaghausgasse,6,,,"qwen3.8-27b, Bild 2x",high,,"Weinstein, Emil, Schneider, Waaghausgasse 6",Bern,
 1886-einwohner-195-042,1886,195,einwohner,42,42,person,,0,Weiss,,,,A,,,,Ingenieur u. Geometer,,,1,,Christoffelgasse,7,,,"qwen3.8-27b, Bild 2x",high,,"Weiss, A., Ingenieur u. Geometer, Christoffelgasse 7",Bern,
 1886-einwohner-195-043,1886,195,einwohner,43,43,person,,1,Weiss,1,,,E,,,,Privatière,,,1,,Gurtengasse,6,,,"qwen3.8-27b, Bild 2x",high,,"— E., Privatière, Gurtengasse 6",Bern,
-1886-einwohner-195-044,1886,195,einwohner,44,44,person,,1,Weiss,1,,,H,,,,"Bankgeschäft in Basel, Filiale Bern",,,1,,Acuss. Bollw,5c u. d,,,"qwen3.8-27b, Bild 2x",medium,,"— H., Bankgeschäft in Basel, Filiale Bern: Acuss. Bollw. 5c u. d",Bern,street_rare
+1886-einwohner-195-044,1886,195,einwohner,44,44,person,,1,Weiss,1,,,H,,,,"Bankgeschäft in Basel, Filiale Bern",,,1,,Aeuss. Bollw,5c u. d,,,"qwen3.8-27b, Bild 2x",medium,,"— H., Bankgeschäft in Basel, Filiale Bern: Aeuss. Bollw. 5c u. d",Bern,street_rare;korr_bild
 1886-einwohner-195-045,1886,195,einwohner,45,45,person,,1,Weiss,1,,,Jak,,,,Schirmfabr.,,,1,,Marktg,(10) 11,,,"qwen3.8-27b, Bild 2x",high,,"— Jak., Schirmfabr., Marktg. (10) 11",Bern,
 1886-einwohner-195-046,1886,195,einwohner,46,46,person,,1,Weiss,1,,,Rob,,,,Schreiner,,,1,,Altenbergstr,(5) 28,,,"qwen3.8-27b, Bild 2x",high,,"— Rob., Schreiner, Altenbergstr. (5) 28",Bern,
 1886-einwohner-195-047,1886,195,einwohner,47,47,person,,1,Weiss,1,,,Martin,,Wittwe,,Schirmfabrikation,,,1,,Marktgasse,53,,,"qwen3.8-27b, Bild 2x",high,,"— Martin, Wittwe, Schirmfabrikation, Marktgasse 53",Bern,
@@ -8035,7 +8035,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1886-einwohner-195-080,1886,195,einwohner,80,80,person,,1,Wenger,1,,,K. Adolf,,,,Angest. d. Staatskanzlei,,,1,,Giessereiweg,14,,,"qwen3.8-27b, Bild 2x",high,,"— K. Adolf, Angest. d. Staatskanzlei, Sulgenbach, Giessereiweg 14",Bern,
 1886-einwohner-195-081,1886,195,einwohner,81,81,person,,1,Wenger,1,,,L. R,,,,Kaminfeg.,,,1,,Muesmattstrasse,38,,,"qwen3.8-27b, Bild 2x",high,,"— L. R., Kaminfeg., Länggasse, Muesmattstrasse 38",Bern,
 1886-einwohner-196-001,1886,196,einwohner,1,1,person,,0,Wenger,,,,Ludw,,,,Bäckerei,,,1,,"Lorr., Quartiergasse",27,,,"qwen3.8-27b, Bild 2x",high,,"Wenger, Ludw., Bäckerei, Lorr., Quartiergasse 27",Bern,
-1886-einwohner-196-002,1886,196,einwohner,2,2,person,,1,Wenger,1,,,M,,,,Ellenwaarenhg.,,,1,,Gerechtskg,68,,,"qwen3.8-27b, Bild 2x",medium,,"— M., Ellenwaarenhg., Gerechtskg. 68",Bern,street_rare
+1886-einwohner-196-002,1886,196,einwohner,2,2,person,,1,Wenger,1,,,M,,,,Ellenwaarenhg.,,,1,,Gerechtkg,68,,,"qwen3.8-27b, Bild 2x",medium,,"— M., Ellenwaarenhg., Gerechtkg. 68",Bern,street_rare;korr_bild
 1886-einwohner-196-003,1886,196,einwohner,3,3,person,,1,Wenger,1,,,Marg,,Frau,,Lithographin bei Hrn. Lips,,,1,,Aarbergerg,51,,,"qwen3.8-27b, Bild 2x",high,,"— Marg., Frau, Lithographin bei Hrn. Lips, Aarbergerg. 51",Bern,korr_strasse
 1886-einwohner-196-004,1886,196,einwohner,4,4,person,,1,Wenger,1,,,Marie,,,,Bureaulistin,,,1,,Brunng,6,,,"qwen3.8-27b, Bild 2x",high,,"— Marie, Bureaulistin, Brunng. 6",Bern,korr_leerzeichen
 1886-einwohner-196-005,1886,196,einwohner,5,5,person,,1,Wenger,1,,,Niklaus,,,,Bäcker,,,1,,Sulgenrain,22 b,,,"qwen3.8-27b, Bild 2x",high,,"— Niklaus, Bäcker, Sulgenrain 22 b",Bern,

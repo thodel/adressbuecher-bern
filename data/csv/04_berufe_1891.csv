@@ -815,7 +815,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1891-berufe-307-015,1891,307,berufe,15,15,person,,0,Rüetschi,,,,Ed,,,,,,,1,,Kramg,67,,Colonialwaarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Rüetschi, Ed., Kramg. 67",Bern,heading_carried
 1891-berufe-307-016,1891,307,berufe,16,16,firma,,0,Scheidegger,,Wyler,,,,,,,,,1,,beim Zeitglocken,1,,Colonialwaarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Scheidegger-Wyler & Sohn, beim Zeitglocken 1",Bern,heading_carried
 1891-berufe-307-017,1891,307,berufe,17,17,person,,0,Schiffmann,,,,J,,,,,,,1,,Schauplatzg,35,,Colonialwaarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schiffmann, J., Schauplatzg. 35",Bern,heading_carried
-1891-berufe-307-018,1891,307,berufe,18,18,person,,0,Schneider,,,,F. F,,,,,,,1,,Jurast,9,,Colonialwaarenhandlungen.,"qwen3.8-27b, Bild 2x",medium,,"Schneider, F. F., Lorr., Jurast. 9",Bern,street_rare;heading_carried
+1891-berufe-307-018,1891,307,berufe,18,18,person,,0,Schneider,,,,F. F,,,,,,,1,,Jurastr,9,,Colonialwaarenhandlungen.,"qwen3.8-27b, Bild 2x",medium,,"Schneider, F. F., Lorr., Jurastr. 9",Bern,street_rare;heading_carried;korr_bild
 1891-berufe-307-019,1891,307,berufe,19,19,person,,0,Schnorf,,,,"J., jr",,,,,,,1,,Zeughausg,14,,Colonialwaarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schnorf, J., jr. (☎ Ad. Quintal Nachf.), Zeughausg. 14 u. Reitschulhof 8",Bern,heading_carried
 1891-berufe-307-020,1891,307,berufe,20,20,person,,0,Schulthess,,,,Em,,,,,,,1,,Kornhausplatz,13,,Colonialwaarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schulthess, Em., Kornhausplatz 13",Bern,heading_carried
 1891-berufe-307-021,1891,307,berufe,21,21,person,,0,Schwarz,,Wälly,,J. C,,,,,,,1,,Waisenhauspl,12,,Colonialwaarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schwarz-Wälly, J. C., Waisenhauspl. 12",Bern,heading_carried
@@ -4197,7 +4197,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1891-berufe-350-077,1891,350,berufe,77,77,person,,0,Müller,,,,Chr,,,,Schreiner,,,1,,Herrengasse,6,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Müller, Chr., Herrengasse 6",Bern,
 1891-berufe-350-078,1891,350,berufe,78,78,person,,0,Müller,,,,F. R,,,,Schreiner,,,1,,"Sulgenb., Giessereiw",13,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Müller, F. R., Sulgenb., Giessereiw. 13",Bern,
 1891-berufe-350-079,1891,350,berufe,79,79,person,,0,Müller,,,,J,,,,Schreiner,,,1,,"Mattenhof, Effingerstrasse",51,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Müller, J., Mattenhof, Effingerstrasse 51",Bern,
-1891-berufe-350-080,1891,350,berufe,80,80,person,,0,Müller,,,,Joh. Rud,,,,Schreiner,,,1,,Lorrainestrassee,71,,Schreiner.,"qwen3.8-27b, Bild 2x",medium,,"Müller, Joh. Rud., Lorrainestrassee 71",Bern,street_rare
+1891-berufe-350-080,1891,350,berufe,80,80,person,,0,Müller,,,,Joh. Rud,,,,Schreiner,,,1,,Lorrainestrasee,71,,Schreiner.,"qwen3.8-27b, Bild 2x",medium,,"Müller, Joh. Rud., Lorrainestrasee 71",Bern,street_rare;korr_bild
 1891-berufe-350-081,1891,350,berufe,81,81,person,,0,Mumprecht,,,,J,,,,Schreiner,,,1,,Murtenstr,39,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Mumprecht, J., Murtenstr. 39",Bern,
 1891-berufe-350-082,1891,350,berufe,82,82,person,,0,Mutterer,,,,A,,,,Schreiner,,,1,,Metzgergasse,64,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Mutterer, A., Metzgergasse 64",Bern,
 1891-berufe-350-083,1891,350,berufe,83,83,person,,0,Nikes,,,,Ed,,,,Schreiner,,,1,,Stalden,24,,Schreiner.,"qwen3.8-27b, Bild 2x",high,,"Nikes, Ed., Stalden 24",Bern,

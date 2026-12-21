@@ -835,7 +835,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-einwohner-146-030,1895,146,einwohner,30,30,person,,1,Beyeler,1,,,Joh. Friedr,,,,Elektriker,,,1,,Marktgasse,44,,,"qwen3.8-27b, Bild 2x",high,,"— Joh. Friedr., Elektriker, Marktgasse 44",Bern,dehyphen
 1895-einwohner-146-031,1895,146,einwohner,31,31,person,,1,Beyeler,1,,,J. F,,,,Pension,,,1,,Marktgasse,44,,,"qwen3.8-27b, Bild 2x",high,,"— J. F., Pension, Marktgasse 44",Bern,
 1895-einwohner-146-032,1895,146,einwohner,32,32,person,,1,Beyeler,1,,,N,,,,Gipser u. Maler,,,1,,Brunnhofw,27 a,,,"qwen3.8-27b, Bild 2x",high,,"— N., Gipser u. Maler, Brunnhofw. 27 a",Bern,
-1895-einwohner-146-033,1895,146,einwohner,33,33,person,,1,Beyeler,1,,,Rud,,,,Metzgermeister,,,1,,"[Breitenrain, Turnweg",15,,,"qwen3.8-27b, Bild 2x",high,,"— Rud., Metzgermeister, [Breitenrain, Turnweg 15",Bern,
+1895-einwohner-146-033,1895,146,einwohner,33,33,person,,1,Beyeler,1,,,Rud,,,,Metzgermeister,,,1,,"Breitenrain, Turnweg",15,,,"qwen3.8-27b, Bild 2x",high,,"— Rud., Metzgermeister, Breitenrain, Turnweg 15",Bern,korr_bild
 1895-einwohner-146-034,1895,146,einwohner,34,34,person,,1,Beyeler,1,Brönnimann,,Anna El,,Witwe,,,,,1,,"Mattenhof, Brunnhofweg",7,,,"qwen3.8-27b, Bild 2x",high,,"— -Brönnimann, Anna El., Witwe, Mattenhof, Brunnhofweg 7",Bern,
 1895-einwohner-146-035,1895,146,einwohner,35,35,person,,1,Beyeler,1,Schöni,,A,,Wwe.,,Privatière,,,1,,Kramgasse,39,,,"qwen3.8-27b, Bild 2x",high,,"— -Schöni, A., Wwe., Privatière, Kramgasse 39",Bern,dehyphen
 1895-einwohner-146-037,1895,146,einwohner,37,37,person,,1,Beyer,1,,,Herm,,,,Musiklehrer,,,1,,Laupenstr,7,,,"qwen3.8-27b, Bild 2x",high,,"— Herm., Musiklehrer. Laupenstr. 7",Bern,
@@ -9149,7 +9149,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-einwohner-271-009,1895,271,einwohner,9,9,person,,1,Scherr,1,,,Christ,,,,Portier,,,1,,"Muesmatt, Fabrikstrasse",6 a,,,"qwen3.8-27b, Bild 2x",high,,"— Christ., Portier, Muesmatt, Fabrikstrasse 6 a",Bern,
 1895-einwohner-271-010,1895,271,einwohner,10,10,person,,1,Scherr,1,,,Karl Fr,,,,Schneider,,,1,,Metzgerg,66,,,"qwen3.8-27b, Bild 2x",high,,"— Karl Fr., Schneider, Metzgerg. 66",Bern,
 1895-einwohner-271-011,1895,271,einwohner,11,11,person,,0,Schertenleib,,,,Bend,,,,Zimmerm.,,,1,,Metzgergasse,56,,,"qwen3.8-27b, Bild 2x",high,,"Schertenleib, Bend., Zimmerm., Metzgergasse 56",Bern,
-1895-einwohner-271-012,1895,271,einwohner,12,12,person,,1,Schertenleib,1,,,Bend,,,,Karrer,,,1,,Schönanuweg,8,,,"qwen3.8-27b, Bild 2x",medium,,"— Bend., Karrer, Schönanuweg 8",Bern,street_rare
+1895-einwohner-271-012,1895,271,einwohner,12,12,person,,1,Schertenleib,1,,,Bend,,,,Karrer,,,1,,Schönauweg,8,,,"qwen3.8-27b, Bild 2x",medium,,"— Bend., Karrer, Schönauweg 8",Bern,street_rare;korr_bild
 1895-einwohner-271-013,1895,271,einwohner,13,13,person,,1,Schertenleib,1,,,Gottl,,,,Fuhrhalter,,,1,,Murtenstr,54,,,"qwen3.8-27b, Bild 2x",high,,"— Gottl., Fuhrhalter, Murtenstr. 54",Bern,
 1895-einwohner-271-014,1895,271,einwohner,14,14,firma,,1,Schertenleib,1,,,J,,,,Kanzlist d. Eidg. Bank,,,1,,Kesslergasse,20,,,"qwen3.8-27b, Bild 2x",high,,"— J., Kanzlist d. Eidg. Bank, Kesslergasse 20",Bern,
 1895-einwohner-271-015,1895,271,einwohner,15,15,person,,1,Schertenleib,1,,,Rud,,,,Polizeidiener,,,1,,Gerechtigkeitsgasse,14,,,"qwen3.8-27b, Bild 2x",high,,"— Rud., Polizeidiener, Gerechtigkeitsgasse 14",Bern,

@@ -138,9 +138,9 @@ wäre die Bevölkerung um rund 350 Personen grösser und die Quote um 0,1 Prozen
 | 1. Sektor | 118 | 363 | 32,5 % | 221 | 514 | 43,0 % |
 | 2. Sektor | 2 966 | 9 275 | 32,0 % | 5 156 | 13 143 | 39,2 % |
 | 3. Sektor | 3 501 | 9 286 | 37,7 % | 6 675 | 13 158 | 50,7 % |
-| Berufsregister: Einheiten | 3 852 | 6 151 | 62,6 % | 6 181 | 8 068 | 76,6 % |
+| Berufsregister: Einheiten | 3 852 | 6 151 | 62,6 % | 6 179 | 8 068 | 76,6 % |
 | Berufsregister: im Einwohnerverzeichnis wiedergefunden | 3 586 | 4 222 | 84,9 % | 6 333 | 7 087 | 89,4 % |
-| Berufsregister: mit gleicher Adresse wiedergefunden | 1 830 | 4 222 | 43,3 % | 2 877 | 7 087 | 40,6 % |
+| Berufsregister: mit gleicher Adresse wiedergefunden | 1 830 | 4 222 | 43,3 % | 2 879 | 7 087 | 40,6 % |
 | Ärzte (Beruf nennt «Arzt») | 21 | 82 | 25,8 % | 83 | 103 | 80,4 % |
 | Ärzte (dazu Titel «Dr. med.») | 51 | 82 | 62,6 % | 121 | 103 | 117,2 % |
 | Ärzte (dazu Titel «Dr. med.», gegen Ärztedichte) | 51 | 69 | 73,5 % | 121 | 92 | 131,4 % |
@@ -177,7 +177,7 @@ Wachstum 1883 bis 1900:
 | erkannte Frauen | 1 617 | 3 211 | 1,99 | 4,12 % |
 | Firmen | 151 | 263 | 1,74 | 3,32 % |
 | Einträge im Berufsregister | 4 226 | 7 094 | 1,68 | 3,09 % |
-| Einheiten im Berufsregister | 3 852 | 6 181 | 1,6 | 2,82 % |
+| Einheiten im Berufsregister | 3 852 | 6 179 | 1,6 | 2,82 % |
 <!-- TABELLEN:ENDE -->
 
 Lesehilfe: «Buch» ist die Zahl der Einträge im Band, «Nenner» der Wert aus BERNHIST für das Bandjahr (siehe

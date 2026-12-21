@@ -855,7 +855,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1893-berufe-316-082,1893,316,berufe,82,82,person,,0,Hunziker,,,,A,,,,,,,1,,Kramg,46,,Comestibles- und Delicatessen-Handlungen.,"qwen3.8-27b, Bild 2x",high,,"Hunziker, A. (Biscuits), Kramg. 46",Bern,
 1893-berufe-316-083,1893,316,berufe,83,83,firma,,0,Kocher,,,,,,,,,,,1,,Marktgasse,61,,Comestibles- und Delicatessen-Handlungen.,"qwen3.8-27b, Bild 2x",high,,"Kocher & Ludwig, Marktgasse 61",Bern,
 1893-berufe-316-084,1893,316,berufe,84,84,person,,0,Küpfer,,Scherrer,,Emil,,,,,,,1,,Marktg,48,,Comestibles- und Delicatessen-Handlungen.,"qwen3.8-27b, Bild 2x",high,,"Küpfer-Scherrer, Emil, Marktg. 48",Bern,korr_wort_bild
-1893-berufe-316-085,1893,316,berufe,85,85,person,,0,Lauber,,,,E,,,,,,,1,,Arbergg,51,,Comestibles- und Delicatessen-Handlungen.,"qwen3.8-27b, Bild 2x",medium,,"Lauber, E. (Südfrüchte), Arbergg. 51",Bern,street_rare
+1893-berufe-316-085,1893,316,berufe,85,85,person,,0,Lauber,,,,E,,,,,,,1,,Arbergerg,51,,Comestibles- und Delicatessen-Handlungen.,"qwen3.8-27b, Bild 2x",medium,,"Lauber, E. (Südfrüchte), Arbergerg. 51",Bern,street_rare;korr_bild
 1893-berufe-316-086,1893,316,berufe,86,86,person,,0,Locher,,,,C,,,,,,,1,,Spitalgasse,42,,Comestibles- und Delicatessen-Handlungen.,"qwen3.8-27b, Bild 2x",high,,"Locher, C., Spitalgasse 42; Filiale: Mattenhof, Zieglerstrasse 31",Bern,
 1893-berufe-316-087,1893,316,berufe,87,87,person,,0,Locher,,,,J,,,,,,,1,,Kramgasse,8,,Comestibles- und Delicatessen-Handlungen.,"qwen3.8-27b, Bild 2x",high,,"Locher, J., Kramgasse 8",Bern,
 1893-berufe-316-088,1893,316,berufe,88,88,person,,0,Mannhart,,,,F,,,,,,,1,,Kramg,63,,Comestibles- und Delicatessen-Handlungen.,"qwen3.8-27b, Bild 2x",high,,"Mannhart, F. (Südfrüchte), Kramg. 63",Bern,
@@ -2138,7 +2138,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1893-berufe-335-025,1893,335,berufe,25,25,person,,0,Rust,,,,L,,,,,,,1,,"Sulgenbach, Giessereiweg",33,,Krankenwärter.,"qwen3.8-27b, Bild 2x",high,,"Rust, L., Sulgenbach, Giessereiweg 33",Bern,
 1893-berufe-335-026,1893,335,berufe,26,26,person,,0,Schiffmann,,,,Albertine,,,,,,,1,,Postgasse,47,,Krankenwärter.,"qwen3.8-27b, Bild 2x",high,,"Schiffmann, Albertine, Postgasse 47",Bern,
 1893-berufe-335-027,1893,335,berufe,27,27,person,,0,Senn,,,,Rosa,,,,,,,1,,Amthausgasse,30,,Krankenwärter.,"qwen3.8-27b, Bild 2x",high,,"Senn, Rosa, Amthausgasse 30",Bern,
-1893-berufe-335-028,1893,335,berufe,28,28,person,,0,Wegmüller,,,,Barbara,,,,,,,1,,Predigergass,4,,Krankenwärter.,"qwen3.8-27b, Bild 2x",medium,,"Wegmüller, Barbara, Predigergass 4",Bern,street_rare
+1893-berufe-335-028,1893,335,berufe,28,28,person,,0,Wegmüller,,,,Barbara,,,,,,,1,,Predigergasse,4,,Krankenwärter.,"qwen3.8-27b, Bild 2x",medium,,"Wegmüller, Barbara, Predigergasse 4",Bern,street_rare;korr_bild
 1893-berufe-335-029,1893,335,berufe,29,29,person,,0,Wittwer,,Bircher,,L,,,,,,,1,,Weissensteinstr,36,,Krankenwärter.,"qwen3.8-27b, Bild 2x",high,,"Wittwer-Bircher, L., Weissensteinstr. 36",Bern,
 1893-berufe-335-030,1893,335,berufe,30,30,person,,0,Wittwer,,Bühler,,Elise,,,,,,,1,,Gerechtigkg,49,,Krankenwärter.,"qwen3.8-27b, Bild 2x",high,,"Wittwer-Bühler, Elise, Gerechtigkg. 49",Bern,
 1893-berufe-335-031,1893,335,berufe,31,31,person,,0,Zimira,,Sommer,,,,Frau,,,,,1,,"Länggasse, Zähringerstrasse",49,,Krankenwärter.,"qwen3.8-27b, Bild 2x",high,,"Zimira-Sommer, Frau, Länggasse, Zähringerstrasse 49",Bern,

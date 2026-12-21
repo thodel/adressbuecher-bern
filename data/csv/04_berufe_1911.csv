@@ -1540,11 +1540,11 @@ Helvetiastrasse 7 ☎ Telephon 2331",Bern,heading_carried
 1911-berufe-516-005,1911,516,berufe,5,5,person,,0,Henzi,,,,Alfred,,,,,,,1,,Waldheimstrasse,47,1,Elektr. Installationen.,"qwen3.8-27b, Bild 2x",high,,"Henzi, Alfred, Waldheimstrasse 47 2592",Bern,heading_carried
 1911-berufe-516-006,1911,516,berufe,6,6,person,,0,Messerli,,,,Gottlieb,,,,,,,1,,Zeughausgasse,35,1,Elektr. Installationen.,"qwen3.8-27b, Bild 2x",high,,"Messerli, Gottlieb, Zeughausgasse 35 1139",Bern,heading_carried
 1911-berufe-516-007,1911,516,berufe,7,7,person,,0,Probst,,,,Friedr,,,,,,,1,,Kramgasse,50,1,Elektr. Installationen.,"qwen3.8-27b, Bild 2x",high,,"* Probst, Friedr., Kramgasse 50 992",Bern,heading_carried
-1911-berufe-516-008,1911,516,berufe,8,8,person,,0,Schneider,,,,Aug. Jng,,,,Unternehmung elektr. Anlagen,,,1,,Stockerng,6 & 8,,Elektr. Installationen.,"qwen3.8-27b, Bild 2x",medium,,"Unternehmung elektr. Anlagen
+1911-berufe-516-008,1911,516,berufe,8,8,person,,0,Schneider,,,,Aug. Jng,,,,Unternehmung elektr. Anlagen,,,1,,Stockernweg,6 & 8,,Elektr. Installationen.,"qwen3.8-27b, Bild 2x",medium,,"Unternehmung elektr. Anlagen
 Elektromech. Werkstätte
 AUG. SCHNEIDER Jng
 BERN
-Stockerng. 6 & 8 Breitenrampl.",Bern,street_rare;hyphen;heading_carried;korr_trennstrich
+Stockernweg. 6 & 8 Breitenrampl.",Bern,street_rare;hyphen;heading_carried;korr_trennstrich;korr_bild
 1911-berufe-516-009,1911,516,berufe,9,9,person,,0,Schönenberger,,,,J,,,,Elektrotechn. Installationsgeschäft,,,1,,Monbijoustrasse,21,,Elektr. Installationen.,"qwen3.8-27b, Bild 2x",high,,"Elektrotechn. Installationsgeschäft
 J. Schönenberger, Sohn
 Monbijoustrasse 21
@@ -5007,7 +5007,7 @@ Tausch",Bern,
 1911-berufe-590-009,1911,590,berufe,9,9,person,,0,Müller,,,,Karoline,,,,,,,1,,Postgasse,68,,"Privatlehrer und -Lehrerinnen. f) Lehrer der Malerei, Zeichenlehrer.","qwen3.8-27b, Bild 2x",high,,"Müller, Karoline, Postgasse 68",Bern,heading_carried;oberrubrik
 1911-berufe-590-010,1911,590,berufe,10,10,person,,0,Schwander,,,,Adele,,,,,,,1,,Junkerngasse,5,,"Privatlehrer und -Lehrerinnen. f) Lehrer der Malerei, Zeichenlehrer.","qwen3.8-27b, Bild 2x",high,,"Schwander, Adele, Junkerngasse 5",Bern,heading_carried;oberrubrik
 1911-berufe-590-011,1911,590,berufe,11,11,person,,0,v. Allmen,,,,R. Luise,,,,Klavier,,,1,,Finkenr,15,,Privatlehrer und -Lehrerinnen. g) Musiklehrer.,"qwen3.8-27b, Bild 2x",medium,,"v. Allmen, R. Luise (Klavier), Finkenr. 15",Bern,street_rare;oberrubrik
-1911-berufe-590-012,1911,590,berufe,12,12,person,,0,Althaus,,Widmer,,Bertha,,,,Gesang,,,1,,Müldenstrasse,23,,Privatlehrer und -Lehrerinnen. g) Musiklehrer.,"qwen3.8-27b, Bild 2x",medium,,"Althaus-Widmer, Bertha (Gesang), Müldenstrasse 23",Bern,street_rare;hyphen;korr_trennstrich;oberrubrik
+1911-berufe-590-012,1911,590,berufe,12,12,person,,0,Althaus,,Widmer,,Bertha,,,,Gesang,,,1,,Muldenstrasse,23,,Privatlehrer und -Lehrerinnen. g) Musiklehrer.,"qwen3.8-27b, Bild 2x",medium,,"Althaus-Widmer, Bertha (Gesang), Muldenstrasse 23",Bern,street_rare;hyphen;korr_trennstrich;oberrubrik;korr_bild
 1911-berufe-590-013,1911,590,berufe,13,13,firma,,0,Amendola,,,,G,,,,Musiklehrer,,,1,,Bollwerk,33,,Privatlehrer und -Lehrerinnen. g) Musiklehrer.,"qwen3.8-27b, Bild 2x",high,,"Amendola, G., Musiklehrer, Bollwerk 33",Bern,oberrubrik
 1911-berufe-590-014,1911,590,berufe,14,14,firma,,0,Amendola,,Förster,,Pauline,,,,Klavier,,,1,,Bollwerk,33,,Privatlehrer und -Lehrerinnen. g) Musiklehrer.,"qwen3.8-27b, Bild 2x",high,,"Amendola-Förster, Pauline (Klavier), Bollwerk 33",Bern,oberrubrik
 1911-berufe-590-015,1911,590,berufe,15,15,person,,0,Bauer,,,,Gustav,,,,,,,1,,Marktgasse,57,,Privatlehrer und -Lehrerinnen. g) Musiklehrer.,"qwen3.8-27b, Bild 2x",high,,"Bauer, Gustav, Marktgasse 57",Bern,oberrubrik

@@ -1433,7 +1433,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1908-einwohner-187-003,1908,187,einwohner,3,3,person,,0,Bob,,,,Theodor,,,,Kaufmann,,,1,,Breiteweg,22,,,"qwen3.8-27b, Bild 2x",high,,"Bob, Theodor, Kaufmann, Breiteweg 22",Bern,
 1908-einwohner-187-004,1908,187,einwohner,4,4,person,,0,Bobillier,,Bernlochner,,Karl Aug,,,,Glaser,,,1,,Beundenfeldstrasse,52,,,"qwen3.8-27b, Bild 2x",high,,"Bobillier-Bernlochner, Karl Aug., Glaser, Beundenfeldstrasse 52",Bern,
 1908-einwohner-187-005,1908,187,einwohner,5,5,person,,0,Bobst,,,,J. B,,,,Kanzlist b. eidg. Justiz- u. Polizeidep.,,,1,,Mittelstrasse,60,,,"qwen3.8-27b, Bild 2x",high,,"Bobst, J. B., Kanzlist b. eidg. Justiz- u. Polizeidep., Mittelstrasse 60",Bern,
-1908-einwohner-187-006,1908,187,einwohner,6,6,person,,0,Bochsler,,,,Joh,,,,Postangestellter,,,1,,Bihlstrasse,27 a,,,"qwen3.8-27b, Bild 2x",medium,,"Bochsler, Joh., Postangestellter, Länggasse, Bihlstrasse 27 a",Bern,street_rare
+1908-einwohner-187-006,1908,187,einwohner,6,6,person,,0,Bochsler,,,,Joh,,,,Postangestellter,,,1,,Bühlstrasse,27 a,,,"qwen3.8-27b, Bild 2x",medium,,"Bochsler, Joh., Postangestellter, Länggasse, Bühlstrasse 27 a",Bern,street_rare;korr_bild
 1908-einwohner-187-007,1908,187,einwohner,7,7,person,,1,Bochsler,1,,,Otto,,,,Kanzlist b. Generalstabsbur.,,,1,,Zähringerstrasse,54,,,"qwen3.8-27b, Bild 2x",high,,"— Otto, Kanzlist b. Generalstabsbur., Längg., Zähringerstrasse 54",Bern,
 1908-einwohner-187-008,1908,187,einwohner,8,8,person,,1,Bochsler,1,,,Paul,,,,Kaufmann,,,1,,Brückfeldstr,24,,,"qwen3.8-27b, Bild 2x",high,,"— Paul, Kaufmann, Brückfeldstr. 24",Bern,
 1908-einwohner-187-009,1908,187,einwohner,9,9,person,,0,Bock,,,,Alexander,,,,Schriftsetzer,,,1,,Rodtmattstrasse,109,,,"qwen3.8-27b, Bild 2x",high,,"Bock, Alexander, Schriftsetzer, Wyler, Rodtmattstrasse 109",Bern,
@@ -6692,7 +6692,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1908-einwohner-267-067,1908,267,einwohner,67,67,person,,0,Kehrli,,,,H,Dr. phil.,,,Lehrer am städt. Gymnasium,,,1,,Gutenbergstrasse,13,,,"qwen3.8-27b, Bild 2x",high,,"Kehrli, H., Dr. phil., Lehrer am städt. Gymnasium, Gutenbergstrasse 13",Bern,
 1908-einwohner-268-001,1908,268,einwohner,1,1,person,,0,Kehrli,,,,Joh,,,,Dachdeckermeister,,,1,,Mattenenge,15,,,"qwen3.8-27b, Bild 2x",high,,"Kehrli, Joh., Dachdeckermeister, Mattenenge 15",Bern,
 1908-einwohner-268-002,1908,268,einwohner,2,2,person,,1,Kehrli,1,,,Rud,,,,Polizist,,,1,,Gerbergasse,3,,,"qwen3.8-27b, Bild 2x",high,,"— Rud., Polizist, Gerbergasse 3",Bern,
-1908-einwohner-268-003,1908,268,einwohner,3,3,firma,,1,Kehrli & Oeler,,,,,,,,"Spedition-, Camionnage- u. Lagerhausgesch.",,,1,,Gürteng,3,1,,"qwen3.8-27b, Bild 2x",medium,,"☎ — & Oeler, Spedition-, Camionnage- u. Lagerhausgesch., Gürteng. 3 681",Bern,street_rare;firma_fortsetzung
+1908-einwohner-268-003,1908,268,einwohner,3,3,firma,,1,Kehrli & Oeler,,,,,,,,"Spedition-, Camionnage- u. Lagerhausgesch.",,,1,,Gurteng,3,1,,"qwen3.8-27b, Bild 2x",medium,,"☎ — & Oeler, Spedition-, Camionnage- u. Lagerhausgesch., Gurteng. 3 681",Bern,street_rare;firma_fortsetzung;korr_bild
 1908-einwohner-268-004,1908,268,einwohner,4,4,person,,1,Kehrli,,Frey,,Hs,,,,Kupferdruckerei u. heliogr. Atelier,,,1,,Schifflaube,16,1,,"qwen3.8-27b, Bild 2x",high,,"☎ — -Frey, Hs., Kupferdruckerei u. heliogr. Atelier (Mezenerw. 11), Matte, Schifflaube 16 954",Bern,
 1908-einwohner-268-005,1908,268,einwohner,5,5,firma,,1,Kehrli,,Hirter,,P,,,,in Firma Kehrli & Oeler,,,1,,Pavillonweg,13,1,,"qwen3.8-27b, Bild 2x",high,,"☎ — -Hirter, P., in Firma Kehrli & Oeler Stadtbach, Pavillonweg 13 1836",Bern,
 1908-einwohner-268-006,1908,268,einwohner,6,6,person,,1,Kehrli,1,Schönauer,,Jak,,,,I. Sekretär des eidgen. Oberkriegskommissariats,,,1,,Breitenrainplatz,40,,,"qwen3.8-27b, Bild 2x",high,,"— -Schönauer, Jak., I. Sekretär des eidgen. Oberkriegskommissariats, Breitenrainplatz 40",Bern,
@@ -10801,7 +10801,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1908-einwohner-331-042,1908,331,einwohner,42,42,person,,0,Roth,,,,,,,,,,,1,,strasse,127,,,"qwen3.8-27b, Bild 2x",high,,strasse 127,Bern,
 1908-einwohner-331-043,1908,331,einwohner,43,43,person,,1,Roth,,,,Conr,,,,Dir. d. ☎ Gaswerks u. d. Was-,,,1,,,,1,,"qwen3.8-27b, Bild 2x",high,,"☎ — Conr., Dir. d. ☎ Gaswerks u. d. Was-",Bern,telefonzeichen
 1908-einwohner-331-044,1908,331,einwohner,44,44,person,,0,Roth,,,,,,,,,,,1,,Sandrainstr,17,1,,"qwen3.8-27b, Bild 2x",high,,"serverorgung, Sandrainstr. 17 2072",Bern,
-1908-einwohner-331-045,1908,331,einwohner,45,45,person,,1,Roth,1,,,E. P,,,,Beamter d. S. B. B.,,,1,,Speicher-,,,,"qwen3.8-27b, Bild 2x",medium,,"— E. P., Beamter d. S. B. B., Speicher-",Bern,street_rare
+1908-einwohner-331-045,1908,331,einwohner,45,45,person,,1,Roth,1,,,E. P,,,,Beamter d. S. B. B.,,,1,,Speichergasse,,,,"qwen3.8-27b, Bild 2x",medium,,"— E. P., Beamter d. S. B. B., Speichergasse",Bern,street_rare;korr_bild
 1908-einwohner-331-046,1908,331,einwohner,46,46,person,,0,Roth,,,,,,,,,,,1,,gasse,3,,,"qwen3.8-27b, Bild 2x",high,,gasse 3,Bern,
 1908-einwohner-331-047,1908,331,einwohner,47,47,person,,1,Roth,1,,,E,,,,Beamter d. T. S. B.,,,1,,Holligen-,,,,"qwen3.8-27b, Bild 2x",medium,,"— E., Beamter d. T. S. B., Holligen-",Bern,street_rare
 1908-einwohner-331-048,1908,331,einwohner,48,48,person,,0,Roth,,,,,,,,,,,1,,strasse,72,,,"qwen3.8-27b, Bild 2x",high,,strasse 72,Bern,
@@ -10823,13 +10823,13 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1908-einwohner-331-064,1908,331,einwohner,64,64,person,,1,Roth,1,,,Fr,,,,Schneidermeister,,,1,,Postgasse,31,,,"qwen3.8-27b, Bild 2x",high,,"— Fr., Schneidermeister, Postgasse 31",Bern,
 1908-einwohner-331-065,1908,331,einwohner,65,65,person,,1,Roth,1,,,Gottfr,,,,Bahnarbeiter,,,1,,Holligen,,,,"qwen3.8-27b, Bild 2x",high,,"— Gottfr., Bahnarbeiter, Holligen,",Bern,
 1908-einwohner-331-066,1908,331,einwohner,66,66,person,,0,Roth,,,,,,,,,,,1,,Fischermätteliweg,23,,,"qwen3.8-27b, Bild 2x",high,,Fischermätteliweg 23,Bern,
-1908-einwohner-331-067,1908,331,einwohner,67,67,person,,1,Roth,1,,,H,,,,Maschinentechniker,,,1,,Gerechtig-,,,,"qwen3.8-27b, Bild 2x",medium,,"— H., Maschinentechniker, Gerechtig-",Bern,street_rare
+1908-einwohner-331-067,1908,331,einwohner,67,67,person,,1,Roth,1,,,H,,,,Maschinentechniker,,,1,,Gerechtigkeitsgasse,,,,"qwen3.8-27b, Bild 2x",medium,,"— H., Maschinentechniker, Gerechtigkeitsgasse",Bern,street_rare;korr_bild
 1908-einwohner-331-068,1908,331,einwohner,68,68,person,,0,Roth,,,,,,,,,,,1,,keitsgasse,54,,,"qwen3.8-27b, Bild 2x",medium,,keitsgasse 54,Bern,street_rare
 1908-einwohner-331-069,1908,331,einwohner,69,69,person,,1,Roth,1,,,Hans,,,,Ingenieur,,,1,,Steinerstrasse,39,,,"qwen3.8-27b, Bild 2x",high,,"— Hans, Ingenieur, Steinerstrasse 39",Bern,
 1908-einwohner-331-070,1908,331,einwohner,70,70,person,,1,Roth,,,,Js,,Witwe,,Agentur in Kolonial-,,,1,,,,1,,"qwen3.8-27b, Bild 2x",high,,"☎ — Js., Witwe, Agentur in Kolonial-",Bern,telefonzeichen
 1908-einwohner-331-071,1908,331,einwohner,71,71,person,,0,Roth,,,,,,,,,,,1,,,,,,"qwen3.8-27b, Bild 2x",high,,"waren u. Landesprodukten, Schwa-",Bern,
 1908-einwohner-331-072,1908,331,einwohner,72,72,person,,0,Roth,,,,,,,,,,,1,,nengasse,8,1,,"qwen3.8-27b, Bild 2x",medium,,nengasse 8 1249,Bern,street_rare
-1908-einwohner-331-073,1908,331,einwohner,73,73,person,,1,Roth,1,,,Jakob,,,,Schneider,,,1,,Gerechtigkeits-,,,,"qwen3.8-27b, Bild 2x",medium,,"— Jakob, Schneider, Gerechtigkeits-",Bern,street_rare
+1908-einwohner-331-073,1908,331,einwohner,73,73,person,,1,Roth,1,,,Jakob,,,,Schneider,,,1,,Gerechtigkeitsgasse,,,,"qwen3.8-27b, Bild 2x",medium,,"— Jakob, Schneider, Gerechtigkeitsgasse",Bern,street_rare;korr_bild
 1908-einwohner-331-074,1908,331,einwohner,74,74,person,,0,Roth,,,,,,,,,,,1,,gasse,64,,,"qwen3.8-27b, Bild 2x",high,,gasse 64,Bern,
 1908-einwohner-331-075,1908,331,einwohner,75,75,person,,1,Roth,1,,,Jakob,,,,Schuhmacher,,,1,,Genferg,15,,,"qwen3.8-27b, Bild 2x",high,,"— Jakob, Schuhmacher, Genferg. 15",Bern,
 1908-einwohner-331-076,1908,331,einwohner,76,76,person,,1,Roth,1,,,Jak,,,,Billetleur d. S. S. B.,,,1,,Bantiger-,,,,"qwen3.8-27b, Bild 2x",medium,,"— Jak., Billetleur d. S. S. B., Bantiger-",Bern,street_rare
@@ -10840,7 +10840,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1908-einwohner-331-081,1908,331,einwohner,81,81,firma,,1,Roth,1,,,Joh,,,,Abwart der Centralbank,,,1,,Lgg,,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Abwart der Centralbank, Lgg.,",Bern,
 1908-einwohner-331-082,1908,331,einwohner,82,82,person,,0,Roth,,,,,,,,,,,1,,Seidenweg,26,,,"qwen3.8-27b, Bild 2x",high,,Seidenweg 26,Bern,
 1908-einwohner-331-083,1908,331,einwohner,83,83,person,,1,Roth,1,,,Joh,,,,Kommis,,,1,,Schwanengasse,8,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Kommis, Schwanengasse 8",Bern,
-1908-einwohner-331-084,1908,331,einwohner,84,84,person,,1,Roth,1,,,Joh. Alfr,,,,Reisender,,,1,,Wattenwyl-,,,,"qwen3.8-27b, Bild 2x",medium,,"— Joh. Alfr., Reisender, Wattenwyl-",Bern,street_rare
+1908-einwohner-331-084,1908,331,einwohner,84,84,person,,1,Roth,1,,,Joh. Alfr,,,,Reisender,,,1,,Wattenwylweg,,,,"qwen3.8-27b, Bild 2x",medium,,"— Joh. Alfr., Reisender, Wattenwylweg",Bern,street_rare;korr_bild
 1908-einwohner-331-085,1908,331,einwohner,85,85,person,,0,Roth,,,,,,,,,,,1,,weg,9,,,"qwen3.8-27b, Bild 2x",medium,,weg 9,Bern,street_rare
 1908-einwohner-331-086,1908,331,einwohner,86,86,person,,1,Roth,1,,,Joh,,,,Gipser,,,1,,Schreinerweg,4,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Gipser, Schreinerweg 4",Bern,
 1908-einwohner-331-087,1908,331,einwohner,87,87,person,,1,Roth,1,,,Karol,,Frl.,,Privatier,,,1,,Kramg,15,,,"qwen3.8-27b, Bild 2x",high,,"— Karol., Frl., Privatier, Kramg. 15",Bern,
@@ -12131,7 +12131,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1908-einwohner-351-046,1908,351,einwohner,46,46,person,,1,Schüpbach,1,,,G. F,,,,Maschinenmeister,,,1,,Zähringerstrasse,27,,,"qwen3.8-27b, Bild 2x",high,,"— G. F., Maschinenmeister, Längg., Zähringerstrasse 27",Bern,
 1908-einwohner-351-047,1908,351,einwohner,47,47,person,,1,Schüpbach,1,,,Hans,,,,Magaziner,,,1,,Breitfeldstrasse,40,,,"qwen3.8-27b, Bild 2x",high,,"— Hans, Magaziner, Breitfeldstrasse 40",Bern,
 1908-einwohner-351-048,1908,351,einwohner,48,48,person,,1,Schüpbach,1,,,J,,,,Kostgeber,,,1,,Lorrainestrasse,71,,,"qwen3.8-27b, Bild 2x",high,,"— J., Kostgeber, Lorrainestrasse 71",Bern,triple
-1908-einwohner-351-049,1908,351,einwohner,49,49,person,,1,Schüpbach,1,,,J,,,,Kasernenarbeiter,,,1,,Mzenerweg,8,,,"qwen3.8-27b, Bild 2x",medium,,"— J., Kasernenarbeiter, Mzenerweg 8",Bern,street_rare
+1908-einwohner-351-049,1908,351,einwohner,49,49,person,,1,Schüpbach,1,,,J,,,,Kasernenarbeiter,,,1,,Mezenerweg,8,,,"qwen3.8-27b, Bild 2x",medium,,"— J., Kasernenarbeiter, Mezenerweg 8",Bern,street_rare;korr_bild
 1908-einwohner-351-050,1908,351,einwohner,50,50,person,,1,Schüpbach,1,,,Johann,,,,Schlosser,,,1,,Altenbergstr,12,,,"qwen3.8-27b, Bild 2x",high,,"— Johann, Schlosser, Altenbergstr. 12",Bern,
 1908-einwohner-351-051,1908,351,einwohner,51,51,firma,,1,Schüpbach,1,Heller,,Rud,,,,Generalagent v. Jules Regnier & Cie.,Dijon,,1,,Helvetiastrasse,31,,,"qwen3.8-27b, Bild 2x",medium,,"— -Heller, Rud., Generalagent v. Jules Regnier & Cie., Dijon, Helvetiastrasse 31",Bern,hyphen;korr_trennstrich
 1908-einwohner-351-052,1908,351,einwohner,52,52,person,,1,Schüpbach,1,Herren,,M,,Wwe.,,,,,1,,Ensingerstr,39,,,"qwen3.8-27b, Bild 2x",high,,"— -Herren, M., Wwe., Ensingerstr. 39",Bern,

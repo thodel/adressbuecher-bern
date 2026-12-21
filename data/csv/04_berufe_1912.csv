@@ -906,7 +906,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1912-berufe-522-006,1912,522,berufe,6,6,person,,0,Rieben,,,,L,,,,,,,1,,"Linde, Murtenstrasse",28,,Bildhauer. a) in Holz;,"qwen3.8-27b, Bild 2x",high,,"Rieben, L., Linde, Murtenstrasse 28",Bern,oberrubrik
 1912-berufe-522-007,1912,522,berufe,7,7,person,,0,Thierstein,,,,Hans,,,,,,,1,,Amthausg,4 u. 12,1,Bildhauer. a) in Holz;,"qwen3.8-27b, Bild 2x",high,,"Thierstein, Hans, Amthausg. 4 u. 12 3401",Bern,oberrubrik
 1912-berufe-522-008,1912,522,berufe,8,8,person,,0,Bähler,,,,"Gottf., jun",,,,,,,1,,Marzilistr,27,1,Bildhauer. b) in Stein:,"qwen3.8-27b, Bild 2x",high,,"Bähler, Gottf., jun., Marzilistr. 27 3692",Bern,korr_strasse;oberrubrik
-1912-berufe-522-009,1912,522,berufe,9,9,person,,0,Blaser,,,,Joh,,,,,,,1,,Bihlstrasse,,,Bildhauer. b) in Stein:,"qwen3.8-27b, Bild 2x",medium,,"Blaser, Joh., Bihlstrasse",Bern,street_rare;oberrubrik
+1912-berufe-522-009,1912,522,berufe,9,9,person,,0,Blaser,,,,Joh,,,,,,,1,,Bühlstrasse,,,Bildhauer. b) in Stein:,"qwen3.8-27b, Bild 2x",medium,,"Blaser, Joh., Bühlstrasse",Bern,street_rare;oberrubrik;korr_bild
 1912-berufe-522-010,1912,522,berufe,10,10,person,,0,Böhl,,,,H. Chr,,,,,,,1,,"Mattenhof, Hopfenw",39,,Bildhauer. b) in Stein:,"qwen3.8-27b, Bild 2x",high,,"Böhl, H. Chr., Mattenhof, Hopfenw. 39",Bern,oberrubrik
 1912-berufe-522-011,1912,522,berufe,11,11,person,,0,Gianni,,,,Henri,,,,,,,1,,Murtenstrasse,64,1,Bildhauer. b) in Stein:,"qwen3.8-27b, Bild 2x",high,,"Gianni, Henri, Murtenstrasse 64 3299",Bern,oberrubrik
 1912-berufe-522-012,1912,522,berufe,12,12,person,,0,Giovannoni,,Widmer,,Ch,,,,,,,1,,Brunnadernstrasse,63,1,Bildhauer. b) in Stein:,"qwen3.8-27b, Bild 2x",medium,,"Giovannoni-Widmer, Ch., Brunnadernstrasse 63 658",Bern,surname_split;oberrubrik
@@ -2238,7 +2238,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1912-berufe-546-001,1912,546,berufe,1,1,firma,,0,Ebersold,,,,Ad,,,,,,,1,,"Längg., Gesellschaftsstrasse",32,1,Glasmlaler.,"qwen3.8-27b, Bild 2x",high,,"*☎ Ebersold, Ad., Längg., Gesellschaftsstrasse 32 171",Bern,dehyphen
 1912-berufe-546-002,1912,546,berufe,2,2,person,,0,Giesbrecht,,,,Rob,,,,,,,1,,"Kirchenf., Helvetiastrasse",17,1,Glasmlaler.,"qwen3.8-27b, Bild 2x",high,,"*☎ Giesbrecht, Rob., Kirchenf., Helvetiastrasse 17 1897",Bern,dehyphen
 1912-berufe-546-003,1912,546,berufe,3,3,person,,0,Gloor,,,,Gottl. A,,,,,,,1,,Schauplatzgasse,8,,Glasmlaler.,"qwen3.8-27b, Bild 2x",high,,"Gloor, Gottl. A., Schauplatzgasse 8",Bern,
-1912-berufe-546-004,1912,546,berufe,4,4,person,,0,Grossenbacher,,,,Ernst,,,,,,,1,,Horrengasse,10,,Glasmlaler.,"qwen3.8-27b, Bild 2x",medium,,"Grossenbacher, Ernst, Horrengasse 10",Bern,street_rare
+1912-berufe-546-004,1912,546,berufe,4,4,person,,0,Grossenbacher,,,,Ernst,,,,,,,1,,Herrengasse,10,,Glasmlaler.,"qwen3.8-27b, Bild 2x",medium,,"Grossenbacher, Ernst, Herrengasse 10",Bern,street_rare;korr_bild
 1912-berufe-546-005,1912,546,berufe,5,5,person,,0,Hochstrasser,,,,Ernst,,,,,,,1,,Gerechtigkeitsg,14,,Glasmlaler.,"qwen3.8-27b, Bild 2x",high,,"Hochstrasser, Ernst, Gerechtigkeitsg. 14",Bern,
 1912-berufe-546-006,1912,546,berufe,6,6,person,,0,Hugi,,,,Karl,,,,,,,1,,Steckweg,17,1,Glasmlaler.,"qwen3.8-27b, Bild 2x",high,,"*☎ Hugi, Karl, Steckweg 17 385",Bern,
 1912-berufe-546-007,1912,546,berufe,7,7,person,,0,Jenni,,Iseli,,,,,,,,,1,,Spitalackerstrasse,61,,Glasmlaler.,"qwen3.8-27b, Bild 2x",high,,"Jenni-Iseli, Spitalackerstrasse 61",Bern,
@@ -4476,7 +4476,7 @@ strasse 92",Bern,
 1912-berufe-589-001,1912,589,berufe,1,1,person,,0,Querschfeld,,Baumann,,Hugo,,,,,,,1,,Schützenmattstrasse,12,,Musiker,"qwen3.8-27b, Bild 2x",medium,,"Querschfeld-Baumann, Hugo, Schützenmattstrasse 12",Bern,street_rare;hyphen;surname_split;heading_carried;korr_trennstrich
 1912-berufe-589-002,1912,589,berufe,2,2,person,,0,Rädecke,,,,A,,,,,,,1,,Herzogstrasse,26,,Musiker,"qwen3.8-27b, Bild 2x",high,,"Rädecke, A., Herzogstrasse 26",Bern,heading_carried
 1912-berufe-589-003,1912,589,berufe,3,3,person,,0,Rönick,,,,Ed,,,,,,,1,,Moserstrasse,2,,Musiker,"qwen3.8-27b, Bild 2x",high,,"Rönick, Ed., Moserstrasse 2",Bern,heading_carried
-1912-berufe-589-004,1912,589,berufe,4,4,person,,0,Röser,,,,F,,,,,,,1,,Öptingenstrasse,44,,Musiker,"qwen3.8-27b, Bild 2x",medium,,"Röser, F., Öptingenstrasse 44",Bern,street_rare;heading_carried
+1912-berufe-589-004,1912,589,berufe,4,4,person,,0,Röser,,,,F,,,,,,,1,,Optingenstrasse,44,,Musiker,"qwen3.8-27b, Bild 2x",medium,,"Röser, F., Optingenstrasse 44",Bern,street_rare;heading_carried;korr_bild
 1912-berufe-589-005,1912,589,berufe,5,5,person,,0,Schladitz,,,,G. A,,,,,,,1,,"Mattenhof, Cäcilienstrasse",46,,Musiker,"qwen3.8-27b, Bild 2x",medium,,"Schladitz, G. A., Mattenhof, Cäcilienstrasse 46",Bern,hyphen;heading_carried;korr_trennstrich;korr_strasse
 1912-berufe-589-006,1912,589,berufe,6,6,person,,0,Schlegel,,,,Hugo,,,,,,,1,,Aegertenstrasse,49,,Musiker,"qwen3.8-27b, Bild 2x",high,,"Schlegel, Hugo, Aegertenstrasse 49",Bern,heading_carried
 1912-berufe-589-007,1912,589,berufe,7,7,person,,0,Schmid,,,,Max,,,,,,,1,,Moserstrasse,2,,Musiker,"qwen3.8-27b, Bild 2x",high,,"Schmid, Max, Moserstrasse 2",Bern,heading_carried
@@ -4804,7 +4804,7 @@ strasse 92",Bern,
 1912-berufe-594-027,1912,594,berufe,27,27,person,,0,Favero,,Bernard,,,,,,,,,1,,Schauplatzgasse,9,,Pensionen (bürgerliche) und Kostgebereien.,"qwen3.8-27b, Bild 2x",high,,"Favero-Bernard, Schauplatzgasse 9",Bern,
 1912-berufe-594-028,1912,594,berufe,28,28,person,,0,Fischer,,Berger,,Lina,,,,,,,1,,Gerechtigkeitsg,64,,Pensionen (bürgerliche) und Kostgebereien.,"qwen3.8-27b, Bild 2x",high,,"Fischer-Berger, Lina, Gerechtigkeitsg. 64",Bern,
 1912-berufe-594-029,1912,594,berufe,29,29,person,,0,Fischer,,Kohler,,A. M,,Frau,,,,,1,,Wallg,4,,Pensionen (bürgerliche) und Kostgebereien.,"qwen3.8-27b, Bild 2x",high,,"Fischer-Kohler, A. M., Frau, Wallg. 4",Bern,
-1912-berufe-594-030,1912,594,berufe,30,30,person,,0,Flügel,,,,E,,,,,,,1,,Gurtenstrasse,3,,Pensionen (bürgerliche) und Kostgebereien.,"qwen3.8-27b, Bild 2x",medium,,"Flügel, E., Gurtenstrasse 3",Bern,street_rare
+1912-berufe-594-030,1912,594,berufe,30,30,person,,0,Flügel,,,,E,,,,,,,1,,Gurtengasse,3,,Pensionen (bürgerliche) und Kostgebereien.,"qwen3.8-27b, Bild 2x",medium,,"Flügel, E., Gurtengasse 3",Bern,street_rare;korr_bild
 1912-berufe-594-031,1912,594,berufe,31,31,person,,0,Frauenrestaurant,,,,,,,,Restaurant,,,1,,Zeughausgasse,31,1,Pensionen (bürgerliche) und Kostgebereien.,"qwen3.8-27b, Bild 2x",high,,"* Frauenrestaurant „Daheim“, Zeughausgasse 31 1671",Bern,
 1912-berufe-594-032,1912,594,berufe,32,32,person,,0,Freya,,,,,,,,,,,1,,Genfergasse,11,1,Pensionen (bürgerliche) und Kostgebereien.,"qwen3.8-27b, Bild 2x",high,,"„Freya“, Genfergasse 11 3062",Bern,
 1912-berufe-594-033,1912,594,berufe,33,33,person,,0,Fütterlieb,,Nippel,,Madelaine,,,,,,,1,,Muldenstrasse,29,,Pensionen (bürgerliche) und Kostgebereien.,"qwen3.8-27b, Bild 2x",high,,"Fütterlieb-Nippel, Madelaine, Muldenstrasse 29",Bern,
@@ -5513,7 +5513,7 @@ Mittelstrasse 53 252",Bern,
 1912-berufe-609-042,1912,609,berufe,42,42,person,,0,Fetscherin,,Matter,,Karl Albrecht Ernst,,,,,,,1,,Mattenhofstrasse,25,,Schlossermeister.,"qwen3.8-27b, Bild 2x",medium,,"Fetscherin-Matter, Karl Albrecht Ernst,
 Mattenhofstrasse 25",Bern,surname_split
 1912-berufe-609-043,1912,609,berufe,43,43,person,,0,Flörke,,,,H,,,,,,,1,,Seidenweg,7,1,Schlossermeister.,"qwen3.8-27b, Bild 2x",high,,"*☎ Flörke, H., Seidenweg 7 209",Bern,
-1912-berufe-609-044,1912,609,berufe,44,44,person,,0,Furrer,,,,Alb,,,,,,,1,,Brunn'gasse,21,1,Schlossermeister.,"qwen3.8-27b, Bild 2x",medium,,"* Furrer, Alb., Brunn'gasse 21 920",Bern,street_rare
+1912-berufe-609-044,1912,609,berufe,44,44,person,,0,Furrer,,,,Alb,,,,,,,1,,Brunngasse,21,1,Schlossermeister.,"qwen3.8-27b, Bild 2x",medium,,"* Furrer, Alb., Brunngasse 21 920",Bern,street_rare;korr_bild
 1912-berufe-609-045,1912,609,berufe,45,45,person,,0,Gaffner,,,,Gottfried,,,,,,,1,,Jennerweg,3,,Schlossermeister.,"qwen3.8-27b, Bild 2x",high,,"Gaffner, Gottfried, Jennerweg 3",Bern,
 1912-berufe-609-046,1912,609,berufe,46,46,person,,0,Gerber,,,,Ernst Emil,,,,,,,1,,Nydeckhof,13,,Schlossermeister.,"qwen3.8-27b, Bild 2x",high,,"Gerber, Ernst Emil, Nydeckhof 13",Bern,
 1912-berufe-609-047,1912,609,berufe,47,47,person,,0,Gerber,,,,Fr,,,,,,,1,,Standweg,3,1,Schlossermeister.,"qwen3.8-27b, Bild 2x",high,,"☎ Gerber, Fr., Standweg 3 2045",Bern,

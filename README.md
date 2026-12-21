@@ -203,7 +203,9 @@ Schema wie [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau),
   Namen und Strassen, die höchstens dreimal vorkommen und sich um einen Buchstaben von einer viel häufigeren Form
   unterscheiden (3 012 Stellen). Ein erstes Paket von 300 Stellen ist am Bild geprüft: bei Familiennamen ist die seltene
   Form meist gedruckt (106 von 150, echte Namen wie «Jentzer» neben «Jenzer»), bei Strassen meist verlesen (86 von 150).
-  Die 128 verlesenen Stellen sind je Eintrag berichtigt; Druckfehler («Harzogstrasse») bleiben, wie gedruckt.
+  Darauf sind alle übrigen 1 009 Strassenstellen am Bild geprüft: 527 verlesen (52 %), 449 so gedruckt, 33 unklar.
+  Zusammen 649 Einträge je Eintrag berichtigt; Druckfehler («Harzogstrasse») bleiben, wie gedruckt, und die tz-Ligatur
+  steht in Abkürzungen als «z» («Schauplzg.»). Die seltenen Familiennamen (rund 1 700 Stellen) sind nicht weiter geprüft.
 - **Angaben im falschen Feld** (seit 21.12.2026, alle Bände, `convert.fix_misplaced`, `qa_flags` «feld», 1 250 Zeilen):
   «**Alkoholverwaltung**, eidg.» ist eine Institution, «eidg.» gehört zum Namen, nicht in den Beruf (auch «städtische»,
   «kant.» usw.); bei «Dr., Prof. d. Chemie» steht «Prof.» nur im Beruf, nicht zusätzlich im Titel; «i. F. Röthlisberger &

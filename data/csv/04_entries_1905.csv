@@ -951,7 +951,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1905-einwohner-163-047,1905,163,einwohner,47,47,person,,1,Benteli,1,,,"M., Frl. u. Flüg. l, A., Frl",,Frl.,,Merceriehandlg.,,,1,,"Lgg., Hallerstrasse",27,,,"qwen3.8-27b, Bild 2x",medium,,"— M., Frl. u. Flüg. l, A., Frl., Merceriehandlg., Lgg., Hallerstrasse 27",Bern,hyphen;korr_trennstrich
 1905-einwohner-163-048,1905,163,einwohner,48,48,firma,,1,Benteli,1,,,Rud,,,,Kaufmann i. Firma ☎ Steiger & Benteli,,,1,,"Kirchenfeld, Museumstr",10,1,,"qwen3.8-27b, Bild 2x",high,,"— Rud., Kaufmann i. Firma ☎ Steiger & Benteli, Kirchenfeld, Museumstr. 10",Bern,
 1905-einwohner-163-049,1905,163,einwohner,49,49,person,,1,Benteli,,Börner,,Arm,,,,Elektrotechniker,,,1,,Lentulusstrasse,57,1,,"qwen3.8-27b, Bild 2x",high,,"☎ — -Börner, Arm., Elektrotechniker, Lentulusstrasse 57 2515",Bern,
-1905-einwohner-163-050,1905,163,einwohner,50,50,person,,1,Benteli,1,Funk,,E,,,,Droschkenhalter,,,1,,"Weisenbühl, Rosenweg",7,,,"qwen3.8-27b, Bild 2x",high,,"— -Funk, E., Droschkenhalter, Weisenbühl, Rosenweg 7",Bern,
+1905-einwohner-163-050,1905,163,einwohner,50,50,person,,1,Benteli,1,Funk,,E,,,,Droschkenhalter,,,1,,"Weissenbühl, Rosenweg",7,,,"qwen3.8-27b, Bild 2x",high,,"— -Funk, E., Droschkenhalter, Weissenbühl, Rosenweg 7",Bern,korr_bild
 1905-einwohner-163-051,1905,163,einwohner,51,51,person,,1,Benteli,1,Hegg,,W,,,,Kunstmaler u. Zeichenlehrer,,,1,,"Mattenhof, Effingerstrasse",40,,,"qwen3.8-27b, Bild 2x",high,,"— -Hegg, W., Kunstmaler u. Zeichenlehrer, Mattenhof, Effingerstrasse 40",Bern,
 1905-einwohner-163-052,1905,163,einwohner,52,52,person,,1,Benteli,,Kaiser,,A,,,,Buchdruckerei,,,1,,"Mattenh., Effingerstr",10,1,,"qwen3.8-27b, Bild 2x",high,,"☎ — -Kaiser, A., Buchdruckerei (Schloss Bümpliz), Mattenh., Effingerstr. 10 und Bümpliz 878",Bern,
 1905-einwohner-163-053,1905,163,einwohner,53,53,person,,0,Benz,,,,Arn,,,,Traminspektor,,,1,,"Länggasse, Mittelstrasse",6 a,,,"qwen3.8-27b, Bild 2x",high,,"Benz, Arn., Traminspektor, Länggasse, Mittelstrasse 6 a",Bern,
@@ -2646,7 +2646,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1905-einwohner-189-050,1905,189,einwohner,50,50,person,,1,Dasen,1,Wissler,,Lina,,,,Priv.,,,1,,Wabernstr,18,,,"qwen3.8-27b, Bild 2x",high,,"— Wissler, Lina, Priv., Wabernstr. 18",Bern,
 1905-einwohner-189-051,1905,189,einwohner,51,51,person,,0,Dätwyler,,,,,,,,,,,1,,,,,,"qwen3.8-27b, Bild 2x",high,,"Dätwyler, s. Dettwyler",Bern,
 1905-einwohner-189-052,1905,189,einwohner,52,52,person,,1,Dätwyler,1,,,G,,,,Bahnangest.,,,1,,Lentulusstr,33,,,"qwen3.8-27b, Bild 2x",high,,"— G., Bahnangest., Lentulusstr. 33",Bern,
-1905-einwohner-189-053,1905,189,einwohner,53,53,person,,1,Dätwyler,1,,,Goth,,,,Schlosser,Wyler,,1,,Stockereweg,13,,,"qwen3.8-27b, Bild 2x",medium,,"— Goth., Schlosser, Wyler, Stockereweg 13",Bern,street_rare
+1905-einwohner-189-053,1905,189,einwohner,53,53,person,,1,Dätwyler,1,,,Goth,,,,Schlosser,Wyler,,1,,Stockerenweg,13,,,"qwen3.8-27b, Bild 2x",medium,,"— Goth., Schlosser, Wyler, Stockerenweg 13",Bern,street_rare;korr_bild
 1905-einwohner-189-054,1905,189,einwohner,54,54,person,,1,Dätwyler,1,,,Gottl,,,,Büchsenmacher,Wyler,,1,,Rodtmattstrasse,86,,,"qwen3.8-27b, Bild 2x",high,,"— Gottl., Büchsenmacher, Wyler, Rodtmattstrasse 86",Bern,
 1905-einwohner-189-055,1905,189,einwohner,55,55,person,,1,Dätwyler,1,,,Herm,,,,Kellner,,,1,,"Lgg., Neufeldstr",27,,,"qwen3.8-27b, Bild 2x",high,,"— Herm., Kellner, Lgg., Neufeldstr. 27",Bern,
 1905-einwohner-189-056,1905,189,einwohner,56,56,person,,1,Dätwyler,,Schneider,,R. G,,Wwe. d. Arztes,,,,,1,,Marktgasse,52,1,,"qwen3.8-27b, Bild 2x",high,,"☎ — Schneider, R. G., Wwe. d. Arztes, Marktgasse 52 2115",Bern,
@@ -8656,7 +8656,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1905-einwohner-290-021,1905,290,einwohner,21,21,person,,1,Loosli,1,,,Gottl,,,,Schlosser,,,1,,Sodw,11,,,"qwen3.8-27b, Bild 2x",high,,"— Gottl., Schlosser, Längg., Sodw. 11",Bern,
 1905-einwohner-290-022,1905,290,einwohner,22,22,person,,1,Loosli,1,,,J. E,,,,Beamter d. S.B.B.,,,1,,Schwarzenburgstrasse,23,,,"qwen3.8-27b, Bild 2x",high,,"— J. E., Beamter d. S.B.B., Schwarzenburgstrasse 23",Bern,dehyphen
 1905-einwohner-290-023,1905,290,einwohner,23,23,person,,1,Loosli,1,,,Jakob,,,,Polier,,,1,,Wiesenstr,51,,,"qwen3.8-27b, Bild 2x",high,,"— Jakob, Polier, Wyler, Wiesenstr. 51",Bern,
-1905-einwohner-290-024,1905,290,einwohner,24,24,person,,1,Loosli,1,,,Joh,,,,Steinhauer,,,1,,Stockerw,13,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Steinhauer, Wyl., Stockerw. 13",Bern,
+1905-einwohner-290-024,1905,290,einwohner,24,24,person,,1,Loosli,1,,,Joh,,,,Steinhauer,,,1,,Stockernw,13,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Steinhauer, Wyl., Stockernw. 13",Bern,korr_bild
 1905-einwohner-290-025,1905,290,einwohner,25,25,person,,1,Loosli,1,,,Joh,,,,Vorarbeiter,,,1,,Murtenstrasse,153 b,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Vorarbeiter, Linde, Murtenstrasse 153 b",Bern,dehyphen
 1905-einwohner-290-026,1905,290,einwohner,26,26,person,,1,Loosli,1,,,K. G,,,,Schuhmacher,,,1,,Quartiergasse,5,,,"qwen3.8-27b, Bild 2x",high,,"— K. G., Schuhmacher, Lorr., Quartiergasse 5",Bern,dehyphen
 1905-einwohner-290-027,1905,290,einwohner,27,27,person,,1,Loosli,1,,,Marie,,,,Spezereihandlg.,,,1,,Gerechtigkeitsgasse,27,,,"qwen3.8-27b, Bild 2x",high,,"— Marie, Spezereihandlg., Gerechtigkeitsgasse 27",Bern,dehyphen
@@ -9741,7 +9741,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1905-einwohner-314-072,1905,314,einwohner,72,72,person,,1,Moser,1,,,L. G,,,,Gärtner,,,1,,"Matte, Schifflaube",16,,,"qwen3.8-27b, Bild 2x",high,,"— L. G., Gärtner, Matte, Schifflaube 16",Bern,
 1905-einwohner-315-001,1905,315,einwohner,1,1,person,,0,Moser,,,,L,,,,Messerschm.,,,1,,Wasserwerkgasse,25,,,"qwen3.8-27b, Bild 2x",high,,"Moser, L., Messerschm., Matte, Wasserwerkgasse 25",Bern,korr_wort_bild
 1905-einwohner-315-002,1905,315,einwohner,2,2,person,,1,Moser,1,,,Peter,,,,Privatier,,,1,,Dalmaziweg,69,,,"qwen3.8-27b, Bild 2x",high,,"— Peter, Privatier, Dalmaziweg 69",Bern,
-1905-einwohner-315-003,1905,315,einwohner,3,3,firma,,1,Moser,1,,,P,,,,Verwalter d. ☎ Hypothekarkasse,,,1,,Rubenbergplatz,17,,,"qwen3.8-27b, Bild 2x",medium,,"— P., Verwalter d. ☎ Hypothekarkasse, Rubenbergplatz 17",Bern,street_rare
+1905-einwohner-315-003,1905,315,einwohner,3,3,firma,,1,Moser,1,,,P,,,,Verwalter d. ☎ Hypothekarkasse,,,1,,Bubenbergplatz,17,,,"qwen3.8-27b, Bild 2x",medium,,"— P., Verwalter d. ☎ Hypothekarkasse, Bubenbergplatz 17",Bern,street_rare;korr_bild
 1905-einwohner-315-004,1905,315,einwohner,4,4,person,,1,Moser,,,,Ph,,,,gew. Drechsler u. Säger,,,1,,Dalmaziweg,80,1,,"qwen3.8-27b, Bild 2x",high,,"☎ — Ph., gew. Drechsler u. Säger, Dalmaziweg 80 1888",Bern,telefonzeichen
 1905-einwohner-315-005,1905,315,einwohner,5,5,person,,1,Moser,1,,,Rob,,,,Gipser u. Maler,,,1,,Herreng,10,,,"qwen3.8-27b, Bild 2x",high,,"— Rob., Gipser u. Maler, Herreng. 10",Bern,
 1905-einwohner-315-006,1905,315,einwohner,6,6,person,,1,Moser,1,,,Rosa,,Frl.,,Arbeitslehr.,,,1,,Brunng,52,,,"qwen3.8-27b, Bild 2x",high,,"— Rosa, Frl., Arbeitslehr., Brunng. 52",Bern,
@@ -10000,7 +10000,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1905-einwohner-318-054,1905,318,einwohner,54,54,person,,1,Müller,1,Munz,,M,,Wwe.,,,,,1,,Kramgasse,1,,,"qwen3.8-27b, Bild 2x",high,,"— -Munz, M., Wwe., Kramgasse 1",Bern,
 1905-einwohner-318-055,1905,318,einwohner,55,55,person,,1,Müller,1,Nöthiger,,S,,,,Privatier,,,1,,Lorrainestrasse,18,,,"qwen3.8-27b, Bild 2x",high,,"— -Nöthiger, S., Privatier, Lorrainestrasse 18",Bern,
 1905-einwohner-318-056,1905,318,einwohner,56,56,person,,1,Müller,1,Portner,,E,,,,Beamter d. S. B. B.,,,1,,Monbijoustrasse,73,,,"qwen3.8-27b, Bild 2x",high,,"— -Portner, E., Beamter d. S. B. B., Monbijoustrasse 73",Bern,
-1905-einwohner-318-057,1905,318,einwohner,57,57,person,,1,Müller,1,Rogg,,E. M,,Wwe.,,,,,1,,"Weissenbühl, Werdweg",3,,,"qwen3.8-27b, Bild 2x",high,,"— -Rogg, E. M., Wwe., Weissenbühl, Werdweg 3",Bern,
+1905-einwohner-318-057,1905,318,einwohner,57,57,person,,1,Müller,1,Rogg,,E. M,,Wwe.,,,,,1,,"Weissenbühl, Werdtweg",3,,,"qwen3.8-27b, Bild 2x",high,,"— -Rogg, E. M., Wwe., Weissenbühl, Werdtweg 3",Bern,korr_bild
 1905-einwohner-318-058,1905,318,einwohner,58,58,person,,1,Müller,1,Schneider,,E. H,,,,Beamter d. S. B. B.,,,1,,"Länggasse, Neufeldstrasse",7 b,,,"qwen3.8-27b, Bild 2x",high,,"— -Schneider, E. H., Beamter d. S. B. B., Länggasse, Neufeldstrasse 7 b",Bern,
 1905-einwohner-318-059,1905,318,einwohner,59,59,person,,1,Müller,,Spadino,,Luise,,,,Spezereihandlung,,,1,,Gerechtigkeitsgasse,37,1,,"qwen3.8-27b, Bild 2x",high,,"☎ — -Spadino, Luise, Spezereihandlung, Gerechtigkeitsgasse 37 1744",Bern,
 1905-einwohner-318-060,1905,318,einwohner,60,60,person,,1,Müller,1,Staub,,Jos. L,,,,gew. Beamter,,,1,,"Lgg., Mittelstrasse",11,,,"qwen3.8-27b, Bild 2x",high,,"— -Staub, Jos. L., gew. Beamter, Lgg., Mittelstrasse 11",Bern,
@@ -13986,7 +13986,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1905-einwohner-388-013,1905,388,einwohner,13,13,person,,1,Still,1,,,L. M,,,,Privatiere,,,1,,Kesslergasse,4,,,"qwen3.8-27b, Bild 2x",high,,"— L. M., Privatiere, Kesslergasse 4",Bern,
 1905-einwohner-388-014,1905,388,einwohner,14,14,person,,1,Still,1,,,Rud,,,,städt. Beamter,,,1,,Kirchgasse,6,,,"qwen3.8-27b, Bild 2x",high,,"— Rud., städt. Beamter, Kirchgasse 6",Bern,
 1905-einwohner-388-015,1905,388,einwohner,15,15,person,,0,Stiner,,Weiss,,,,,,,,,1,,Bubenbergstr,5,,,"qwen3.8-27b, Bild 2x",high,,"Stiner-Weiss, Kirchenf., Bubenbergstr. 5",Bern,
-1905-einwohner-388-016,1905,388,einwohner,16,16,person,,0,Stirnemann,,,,Ernst,,,,Angest. im eidgen. Sanitätsdep.,,,1,,Stockerw,11,,,"qwen3.8-27b, Bild 2x",high,,"Stirnemann, Ernst, Angest. im eidgen. Sanitätsdep., Wyler, Stockerw. 11",Bern,
+1905-einwohner-388-016,1905,388,einwohner,16,16,person,,0,Stirnemann,,,,Ernst,,,,Angest. im eidgen. Sanitätsdep.,,,1,,Stockernw,11,,,"qwen3.8-27b, Bild 2x",high,,"Stirnemann, Ernst, Angest. im eidgen. Sanitätsdep., Wyler, Stockernw. 11",Bern,korr_bild
 1905-einwohner-388-017,1905,388,einwohner,17,17,person,,1,Stirnemann,1,,,Fr,,,,Revisionsgehilfe der Oberpostkontr.,,,1,,Fischerw,10,,,"qwen3.8-27b, Bild 2x",medium,,"— Fr., Revisionsgehilfe der Oberpostkontr., Lgg., Fischerw. 10",Bern,hyphen;korr_trennstrich
 1905-einwohner-388-018,1905,388,einwohner,18,18,person,,1,Stirnemann,1,,,R,,,,Postbureauchef,,,1,,Neufeldstrasse,9,,,"qwen3.8-27b, Bild 2x",medium,,"— R., Postbureauchef, Längg., Neufeldstrasse 9",Bern,hyphen;korr_trennstrich
 1905-einwohner-388-019,1905,388,einwohner,19,19,person,,1,Stirnemann,1,,,Xav,,,,Bahnarbeiter,,,1,,Brunn,22,,,"qwen3.8-27b, Bild 2x",medium,,"— Xav., Bahnarbeiter, Brunn. 22",Bern,street_rare
@@ -16291,7 +16291,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1905-einwohner-423-041,1905,423,einwohner,41,41,person,,0,Zmutt,,,,A,,,,Bäckermeister,,,1,,Brunnhofw,3,,,"qwen3.8-27b, Bild 2x",high,,"Zmutt, A., Bäckermeister, Brunnhofw. 3",Bern,
 1905-einwohner-423-042,1905,423,einwohner,42,42,person,,1,Zmutt,1,,,D,,,,Portier,,,1,,"Weissenb., Wabernstr",6,,,"qwen3.8-27b, Bild 2x",high,,"— D., Portier, Weissenb., Wabernstr. 6",Bern,
 1905-einwohner-423-043,1905,423,einwohner,43,43,person,,1,Zmutt,1,,,Fr,,,,Spezereihdlg.,,,1,,Stalden,4,,,"qwen3.8-27b, Bild 2x",high,,"— Fr., Spezereihdlg., Stalden 4",Bern,
-1905-einwohner-423-044,1905,423,einwohner,44,44,person,,1,Zmutt,1,,,Joh,,,,Bahnarbeiter,,,1,,Weissenbühlew,43,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Bahnarbeiter, Weissenbühlew. 43",Bern,
+1905-einwohner-423-044,1905,423,einwohner,44,44,person,,1,Zmutt,1,,,Joh,,,,Bahnarbeiter,,,1,,Weissenbühlw,43,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Bahnarbeiter, Weissenbühlw. 43",Bern,korr_bild
 1905-einwohner-423-045,1905,423,einwohner,45,45,person,,1,Zmutt,1,,,Karl,,,,Bahnarb.,,,1,,Ausserholligen,93,,,"qwen3.8-27b, Bild 2x",high,,"— Karl, Bahnarb., Ausserholligen 93",Bern,
 1905-einwohner-423-046,1905,423,einwohner,46,46,person,,0,Zöller,,Hofstetter,,A,,Wwe,,Privatiere,,,1,,"Länggasse, Zähringerstrasse",15 a,,,"qwen3.8-27b, Bild 2x",high,,"Zöller-Hofstetter, A., Wwe, Privatiere, Länggasse, Zähringerstrasse 15 a",Bern,
 1905-einwohner-423-047,1905,423,einwohner,47,47,person,,0,Zolliker,,,,J. Kasp,,,,Krankenwärter,,,1,,Rabbenthalstrasse,65,,,"qwen3.8-27b, Bild 2x",high,,"Zolliker, J. Kasp., Krankenwärter, Rabbenthalstrasse 65",Bern,

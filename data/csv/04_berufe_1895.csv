@@ -4341,7 +4341,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-378-028,1895,378,berufe,28,28,person,,0,Isoz,,,,Emil,,,,,,,1,,Christoffelplatz,5,,Tabak- und Cigarrenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Isoz, Emil, Sohn, Christoffelplatz 5",Bern,
 1895-berufe-378-029,1895,378,berufe,29,29,person,,0,Knörri,,,,Oskar,,,,,,,1,,Kramgasse,29,,Tabak- und Cigarrenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Knörri, Oskar, Kramgasse 29",Bern,
 1895-berufe-378-030,1895,378,berufe,30,30,person,,0,Maurer,,Wüthrich,,Chr,,,,,,,1,,b. Zeitglocken,5,,Tabak- und Cigarrenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Maurer-Wüthrich, Chr., b. Zeitglocken 5",Bern,
-1895-berufe-378-031,1895,378,berufe,31,31,person,,0,Mawick,,,,Frz,,,,,Kirchenf.,,1,,Bubenbergt,6,,Tabak- und Cigarrenhandlungen.,"qwen3.8-27b, Bild 2x",medium,,"Mawick, Frz., Kirchenf., Bubenbergt. 6",Bern,street_rare
+1895-berufe-378-031,1895,378,berufe,31,31,person,,0,Mawick,,,,Frz,,,,,Kirchenf.,,1,,Bubenbergst,6,,Tabak- und Cigarrenhandlungen.,"qwen3.8-27b, Bild 2x",medium,,"Mawick, Frz., Kirchenf., Bubenbergst. 6",Bern,street_rare;korr_bild
 1895-berufe-378-032,1895,378,berufe,32,32,person,,0,Müller,,Stotzer,,A,,,,,,,1,,Aarbergergasse,4,1,Tabak- und Cigarrenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"☎ Müller-Stotzer, A., Aarbergergasse 4",Bern,korr_strasse;telefonzeichen
 1895-berufe-378-033,1895,378,berufe,33,33,person,,0,Schärer,,,,C,,,,,,,1,,Spitalgasse,37,,Tabak- und Cigarrenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schärer, C., Spitalgasse 37",Bern,
 1895-berufe-378-034,1895,378,berufe,34,34,person,,0,Schmid,,,,Franziska,,Wwe.,,,,,1,,Metzgerg,14,,Tabak- und Cigarrenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schmid, Franziska, Wwe., Metzgerg. 14",Bern,

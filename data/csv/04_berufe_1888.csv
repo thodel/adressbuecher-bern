@@ -2524,7 +2524,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1888-berufe-290-039,1888,290,berufe,39,39,person,,0,Girsberger,,,,J,,,,Modewaaren,,,1,,Marktg,28,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Girsberger, J., Marktg. 28",Bern,
 1888-berufe-290-040,1888,290,berufe,40,40,person,,0,Jeuffroy,,Aebi,,L,,,,Modewaaren,,,1,,Marktgasse,2,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Jeuffroy-Aebi, L., Marktgasse 2",Bern,
 1888-berufe-290-041,1888,290,berufe,41,41,person,,0,Küenzi,,,,Schwestern,,,,Modewaaren,,,1,,Schwaneng,6,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Küenzi, Schwestern, Schwaneng. 6",Bern,
-1888-berufe-290-042,1888,290,berufe,42,42,person,,0,Portenier,,Lüscher,,C,,,,Modewaaren,,,1,,Krämg,23,,Modewaaren.,"qwen3.8-27b, Bild 2x",medium,,"Portenier-Lüscher, C., Krämg. 23",Bern,street_rare
+1888-berufe-290-042,1888,290,berufe,42,42,person,,0,Portenier,,Lüscher,,C,,,,Modewaaren,,,1,,Kramg,23,,Modewaaren.,"qwen3.8-27b, Bild 2x",medium,,"Portenier-Lüscher, C., Kramg. 23",Bern,street_rare;korr_bild
 1888-berufe-290-043,1888,290,berufe,43,43,person,,0,Ulmer,,,,C. Jul,,,,Seidenwaaren,,,1,,Amtshausgasse,24,,Modewaaren.,"qwen3.8-27b, Bild 2x",medium,,"Ulmer, C. Jul. (Seidenwaaren), Amthausgasse 24",Bern,street_rare;dehyphen;korr_strasse
 1888-berufe-290-044,1888,290,berufe,44,44,firma,,0,Wagner & Sohn,,,,,,,,Modewaaren,,,1,,Marktg,40,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Wagner & Sohn, Marktg. 40",Bern,firma_fortsetzung
 1888-berufe-290-045,1888,290,berufe,45,45,firma,,0,"Weil & Cie., J",,,,,,,,Modewaaren,,,1,,Aarbergerg,6,,Modewaaren.,"qwen3.8-27b, Bild 2x",high,,"Weil & Cie., J., en gros, Aarbergerg. 6, II",Bern,firma_fortsetzung

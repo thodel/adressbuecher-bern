@@ -35,6 +35,9 @@ schreibt sonst Metzgergasse), «Langnauerweg» (die Stichprobe irrt, die Strasse
   150 (29 %, davon 18 eine dritte Form), Strassen 86 von 150 (57 %); 128 Einträge berichtigt (`data/review/seltene_formen.csv`,
   `convert.rare_forms`). Nach der Drittel-Regel lohnen weitere Pakete nur für Strassen (rund 1 000 offene Stellen,
   hochgerechnet etwa 570 Fehler); für Namen nicht (rund 1 700 Stellen, etwa 490 Fehler bei 71 % richtigen).
+- Schritt 3, Strassen vollständig (21.12.2026, Entscheid Tobias «nur Strassen»): die übrigen 1 009 Strassenstellen in fünf
+  Paketen am Bild: 427 häufige Form, 100 dritte Form, 449 so gedruckt, 33 unklar; 521 berichtigt (3 dritte Formen
+  verworfen). Namen bleiben beim ersten Paket.
   Nebenbefund: in 1861-berufe-171 sind die Einträge 085–093 um einen verschoben (Lesung vermengt), eigens zu prüfen.
 - Schritt 2 umgesetzt (21.12.2026, `convert.WORD_AT_IMAGE`, 2 746 Zeilen): 41 Formen aus der Kandidatensuche, je bis 10
   Stellen am Bild (318 Stellen, 316 wie vermutet, 2 nahe daran), Liste in `_work/bern_1899/wort/pruef_*.csv` (lokal).
