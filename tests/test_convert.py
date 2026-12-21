@@ -218,6 +218,12 @@ class WortAmBild(unittest.TestCase):
         r = fix_words([self.row(text="Pfästerer, G., Sattler", surname="Pfästerer")])[0]
         self.assertEqual(r["surname"], "Pflästerer")
 
+    def test_schritt_2(self):  # docs/korrekturplan.md: am Bild geprüfte Formen, auch gebeugt
+        r = fix_words([self.row(text="Oppiger, Fr., Wasserwerksgasse 31, Haushaltsbüchern", surname="Oppiger",
+                                street_raw="Wasserwerksgasse")])[0]
+        self.assertEqual((r["surname"], r["street_raw"], r["text"]),
+                         ("Oppliger", "Wasserwerkgasse", "Oppliger, Fr., Wasserwerkgasse 31, Haushaltungsbüchern"))
+
     def test_nur_ganze_woerter(self):  # «Krang.» in «Ankrang.» oder ohne Punkt bleibt
         r = self.row(text="Ankrang. 3, Krangasse")
         self.assertEqual(fix_words([r]), [r])

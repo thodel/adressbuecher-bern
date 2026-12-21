@@ -137,11 +137,11 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-320-033,1895,320,berufe,33,33,person,,0,Luginbühl,,Geissbühler,,Gottl,,,,,,,1,,Lorrainestrasse,15 a,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Luginbühl-Geissbühler, Gottl., Lorrainestrasse 15 a",Bern,
 1895-berufe-320-034,1895,320,berufe,34,34,person,,0,Lüthi,,,,Gottfr,,,,,,,1,,"Lorr., Jurastrasse",28,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Lüthi, Gottfr., Lorr., Jurastrasse 28",Bern,
 1895-berufe-320-035,1895,320,berufe,35,35,person,,0,Lüthi,,,,Joh,,,,,,,1,,Speichergasse,9,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Lüthi, Joh., Speichergasse 9",Bern,
-1895-berufe-320-036,1895,320,berufe,36,36,person,,0,Messerli,,,,Gottfr,,,,,,,1,,Schönaauweg,2,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Messerli, Gottfr., Schönaauweg 2",Bern,
+1895-berufe-320-036,1895,320,berufe,36,36,person,,0,Messerli,,,,Gottfr,,,,,,,1,,Schönauweg,2,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Messerli, Gottfr., Schönauweg 2",Bern,korr_wort_bild
 1895-berufe-320-037,1895,320,berufe,37,37,person,,0,Mühlethaler,,,,E,,,,,,,1,,Metzgergasse,76,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Mühlethaler, E., Metzgergasse 76",Bern,
 1895-berufe-320-038,1895,320,berufe,38,38,person,,0,v. Mülinen,,,,A,,,,,,,1,,Kesslerg,25,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"v. Mülinen, A., Kesslerg. 25",Bern,
 1895-berufe-320-039,1895,320,berufe,39,39,person,,0,Ochsenbein,,,,Ulr,,,,,,,1,,Spitalg,3,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Ochsenbein, Ulr., Spitalg. 3",Bern,
-1895-berufe-320-040,1895,320,berufe,40,40,person,,0,Opplicher,,,,Fr,,,,,,,1,,Aarbergergasse,23,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Opplicher, Fr., Aarbergergasse 23",Bern,korr_strasse
+1895-berufe-320-040,1895,320,berufe,40,40,person,,0,Oppliger,,,,Fr,,,,,,,1,,Aarbergergasse,23,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Oppliger, Fr., Aarbergergasse 23",Bern,korr_strasse;korr_wort_bild
 1895-berufe-320-041,1895,320,berufe,41,41,person,,0,Rabus,,,,J. J,,,,,,,1,,Metzgerg,31,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Rabus, J. J., Metzgerg. 31",Bern,
 1895-berufe-320-042,1895,320,berufe,42,42,person,,0,Rey,,,,L,,,,,,,1,,"Matte, Gerbergasse",36,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Rey, L., Matte, Gerbergasse 36",Bern,
 1895-berufe-320-043,1895,320,berufe,43,43,person,,0,Rey,,,,Peter,,,,,,,1,,Schauplatzg,29,,Bäcker.,"qwen3.8-27b, Bild 2x",high,,"Rey, Peter, Schauplatzg. 29",Bern,
@@ -973,7 +973,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-332-027,1895,332,berufe,27,27,person,,0,Müller,,,,Joh,,,,,,,1,,Postgasse,6,,Dachdecker.,"qwen3.8-27b, Bild 2x",high,,"Müller, Joh., Postgasse 6",Bern,
 1895-berufe-332-028,1895,332,berufe,28,28,person,,0,Nacht,,,,Gottfr,,,,,,,1,,"Längg., Neufeldstr",25,,Dachdecker.,"qwen3.8-27b, Bild 2x",high,,"Nacht, Gottfr., Längg., Neufeldstr. 25",Bern,
 1895-berufe-332-029,1895,332,berufe,29,29,person,,0,Neuhaus,,,,Gottl,,,,,,,1,,Bundesrain,16 a,,Dachdecker.,"qwen3.8-27b, Bild 2x",high,,"Neuhaus, Gottl., Bundesrain 16 a",Bern,
-1895-berufe-332-030,1895,332,berufe,30,30,person,,0,Opplinger,,,,Joh. Rob,,,,,,,1,,"Lgg., Schreinerw",9,,Dachdecker.,"qwen3.8-27b, Bild 2x",medium,,"Opplinger, Joh. Rob., Lgg., Schreinerw. 9",Bern,street_rare
+1895-berufe-332-030,1895,332,berufe,30,30,person,,0,Oppliger,,,,Joh. Rob,,,,,,,1,,"Lgg., Schreinerw",9,,Dachdecker.,"qwen3.8-27b, Bild 2x",medium,,"Oppliger, Joh. Rob., Lgg., Schreinerw. 9",Bern,street_rare;korr_wort_bild
 1895-berufe-332-031,1895,332,berufe,31,31,person,,0,Pauli,,,,Sam,,,,,,,1,,Wohlenstrasse,50,,Dachdecker.,"qwen3.8-27b, Bild 2x",high,,"Pauli, Sam., Wohlenstrasse 50",Bern,
 1895-berufe-332-032,1895,332,berufe,32,32,firma,,0,Spring & Söhne,,,,Chr,,,,,,,1,,Länggassst,87,,Dachdecker.,"qwen3.8-27b, Bild 2x",medium,,"Spring & Söhne, Chr., Länggassst. 87",Bern,street_rare
 1895-berufe-332-033,1895,332,berufe,33,33,person,,0,Steiner,,,,F,,,,,,,1,,"Matte, Badgasse",17,,Dachdecker.,"qwen3.8-27b, Bild 2x",high,,"Steiner, F., Matte, Badgasse 17",Bern,
@@ -1107,7 +1107,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-335-011,1895,335,berufe,11,11,person,,0,Lobsiger,,Ritter,,,,Frau,,,,,1,,Marktgasse,56,,Fleuristes.,"qwen3.8-27b, Bild 2x",high,,"Lobsiger-Ritter, Frau, Marktgasse 56",Bern,
 1895-berufe-335-012,1895,335,berufe,12,12,person,,0,Krebs,,,,Joh,,,,,,,1,,Schifflaube,23,,Flösse.,"qwen3.8-27b, Bild 2x",high,,"Krebs, Joh., Matte, Schifflaube 23",Bern,
 1895-berufe-335-014,1895,335,berufe,14,14,person,,0,Weil,,,,Simon,,,,,,,1,,Aarbergergasse,6,,Fouragehändler.,"qwen3.8-27b, Bild 2x",high,,"Weil, Simon, Aarbergergasse 6",Bern,korr_strasse
-1895-berufe-335-015,1895,335,berufe,15,15,person,,0,Bischhausen,,,,L. u. F,,,,,,,1,,Wasserwerksgasse,22,,Fourniersäger.,"qwen3.8-27b, Bild 2x",high,,"Bischhausen, L. u. F., Matte, Wasserwerksgasse 22",Bern,
+1895-berufe-335-015,1895,335,berufe,15,15,person,,0,Bischhausen,,,,L. u. F,,,,,,,1,,Wasserwerkgasse,22,,Fourniersäger.,"qwen3.8-27b, Bild 2x",high,,"Bischhausen, L. u. F., Matte, Wasserwerkgasse 22",Bern,korr_wort_bild
 1895-berufe-335-016,1895,335,berufe,16,16,firma,,0,Wetli & Trachsler,,,,,,,,,,,1,,Gerberg,23,,Fourniersäger.,"qwen3.8-27b, Bild 2x",high,,"Wetli & Trachsler, Matte, Gerberg. 23",Bern,
 1895-berufe-335-019,1895,335,berufe,19,19,person,,0,Boneff,,,,Anat,,,,,,,1,,Ryffligässchen,8,,Fuhrhalter.,"qwen3.8-27b, Bild 2x",high,,"Boneff, Anat., Ryffligässchen 8",Bern,
 1895-berufe-335-020,1895,335,berufe,20,20,person,,0,Burri,,Siegenthaler,,L. A,,,,,,,1,,Länggassstrasse,77,,Fuhrhalter.,"qwen3.8-27b, Bild 2x",high,,"Burri-Siegenthaler, L. A., Länggassstrasse 77",Bern,
@@ -1403,7 +1403,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-339-009,1895,339,berufe,9,9,person,,1,Meyer,1,,,El,,,,,,,1,,Stalden,10,,Glätterinnen.,"qwen3.8-27b, Bild 2x",high,,"— El., Stalden 10",Bern,heading_carried;korr_allianz
 1895-berufe-339-010,1895,339,berufe,10,10,person,,1,Meyer,1,Schär,,A,,,,,,,1,,Herrengasse,10,,Glätterinnen.,"qwen3.8-27b, Bild 2x",high,,"— -Schär, A., Herrengasse 10",Bern,heading_carried
 1895-berufe-339-011,1895,339,berufe,11,11,person,,0,Olivier,,,,Anna,,Wwe.,,,,,1,,Metzgergasse,4,,Glätterinnen.,"qwen3.8-27b, Bild 2x",high,,"Olivier, Anna, Wwe., Metzgergasse 4",Bern,heading_carried
-1895-berufe-339-012,1895,339,berufe,12,12,person,,0,Opplinger,,,,Marie,,Matte,,,,,1,,Gerbergasse,34,,Glätterinnen.,"qwen3.8-27b, Bild 2x",high,,"Opplinger, Marie, Matte, Gerbergasse 34",Bern,heading_carried
+1895-berufe-339-012,1895,339,berufe,12,12,person,,0,Oppliger,,,,Marie,,Matte,,,,,1,,Gerbergasse,34,,Glätterinnen.,"qwen3.8-27b, Bild 2x",high,,"Oppliger, Marie, Matte, Gerbergasse 34",Bern,heading_carried;korr_wort_bild
 1895-berufe-339-013,1895,339,berufe,13,13,person,,0,Pfister,,Mettler,,,,Frau,,,,,1,,Aarbergergasse,62,,Glätterinnen.,"qwen3.8-27b, Bild 2x",high,,"Pfister-Mettler, Frau, Aarbergergasse 62",Bern,heading_carried;korr_leerzeichen
 1895-berufe-339-014,1895,339,berufe,14,14,person,,0,Probst,,,,Lina,,"Frau, Matte",,,,,1,,Badgasse,25,,Glätterinnen.,"qwen3.8-27b, Bild 2x",high,,"Probst, Lina, Frau, Matte, Badgasse 25",Bern,heading_carried
 1895-berufe-339-015,1895,339,berufe,15,15,person,,0,Pulver,,,,Marg,,Wwe.,,,,,1,,"Länggasse, Bühlstrasse",27 a,,Glätterinnen.,"qwen3.8-27b, Bild 2x",high,,"Pulver, Marg., Wwe., Länggasse, Bühlstrasse 27 a",Bern,dehyphen;heading_carried
@@ -1745,7 +1745,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-344-014,1895,344,berufe,14,14,firma,,0,Bürgi,,,,,,,,,,,1,,Sennweg,4,,Käsehandlungen en gros.,"qwen3.8-27b, Bild 2x",high,,"Bürgi & Cie., Längg., Sennweg 4",Bern,
 1895-berufe-344-015,1895,344,berufe,15,15,person,,0,Bürki,,,,,,,,,,,1,,Könizstrasse,69,,Käsehandlungen en gros.,"qwen3.8-27b, Bild 2x",high,,"Bürki & Cie. (Inh.: Witwe B. Bürki-Bühlmann und Nikl. Bürki), Sulgenbach, Könizstrasse 69",Bern,
 1895-berufe-344-016,1895,344,berufe,16,16,firma,,0,Gerber,,,,,,,,,,,1,,Stadtbachstrasse,56,,Käsehandlungen en gros.,"qwen3.8-27b, Bild 2x",high,,"Gerber, Gebr. (Inh.: Christ., Nikl. und Karl Gerber), Stadtbachstrasse 56",Bern,
-1895-berufe-344-017,1895,344,berufe,17,17,person,,0,Zingg's Söhne,,,,R,,,,,,,1,,Dorngr,8,,Käsehandlungen en gros.,"qwen3.8-27b, Bild 2x",medium,,"Zingg's Söhne, R., Sandrain, Dorngr. 8",Bern,street_rare
+1895-berufe-344-017,1895,344,berufe,17,17,person,,0,Zingg's Söhne,,,,R,,,,,,,1,,Dorngr,8,,Käsehandlungen en gros.,"qwen3.8-27b, Bild 2x",medium,,"Zingg's Söhne, R., Sandrain, Dorng. 8",Bern,street_rare;korr_wort_bild
 1895-berufe-344-018,1895,344,berufe,18,18,person,,0,Zurbuchen,,,,Peter,,,,,,,1,,Ulmenw,5,,Käsehandlungen en gros.,"qwen3.8-27b, Bild 2x",high,,"Zurbuchen, Peter, Lorr., Ulmenw. 5",Bern,
 1895-berufe-344-020,1895,344,berufe,20,20,person,,0,Gaberel,,,,A,,,,,,,1,,Bärenpl,29,,Käsereiartikel.,"qwen3.8-27b, Bild 2x",high,,"Gaberel, A. (Milchwagen), Bärenpl. 29",Bern,
 1895-berufe-344-021,1895,344,berufe,21,21,person,,0,Joho,,,,G,,,,,,,1,,Zeughausgasse,20,,Käsereiartikel.,"qwen3.8-27b, Bild 2x",high,,"Joho, G. (Dr. Schaffers Kaseinprobe), Zeughausgasse 20",Bern,
@@ -1840,7 +1840,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-345-054,1895,345,berufe,54,54,person,,0,Lauterburg,,,,G,,,,,,,1,,Marktgasse,9,,Kochherde.,"qwen3.8-27b, Bild 2x",high,,"Lauterburg, G., Marktgasse 9",Bern,
 1895-berufe-345-055,1895,345,berufe,55,55,firma,,0,Schürch & Bähler,,,,,,,,,,,1,,"Mattenh., Effingerstrasse",14,,Kochherde.,"qwen3.8-27b, Bild 2x",high,,"Schürch & Bähler, Mattenh., Effingerstrasse 14 und Seilerstrasse 11",Bern,dehyphen
 1895-berufe-345-056,1895,345,berufe,56,56,person,,0,Buchhofer,,,,Alex,,,,,,,1,,Kramgasse,12,,Kochkurse.,"qwen3.8-27b, Bild 2x",high,,"Buchhofer, Alex., Kramgasse 12",Bern,
-1895-berufe-345-058,1895,345,berufe,58,58,firma,,0,Kohlensäurefabrik Bern,,,,,,,,,,,1,,"Matte, Wasserwerksgasse",29,,Kohlensäure.,"qwen3.8-27b, Bild 2x",high,,"Kohlensäurefabrik Bern (A.-G.), Matte, Wasserwerksgasse 29",Bern,
+1895-berufe-345-058,1895,345,berufe,58,58,firma,,0,Kohlensäurefabrik Bern,,,,,,,,,,,1,,"Matte, Wasserwerkgasse",29,,Kohlensäure.,"qwen3.8-27b, Bild 2x",high,,"Kohlensäurefabrik Bern (A.-G.), Matte, Wasserwerkgasse 29",Bern,korr_wort_bild
 1895-berufe-345-059,1895,345,berufe,59,59,person,,0,Tanner,,,,Sam,,,,,,,1,,Speichergasse,1,,Kohlensäure.,"qwen3.8-27b, Bild 2x",high,,"Tanner, Sam., Speichergasse 1",Bern,
 1895-berufe-346-003,1895,346,berufe,3,3,person,,0,Eggimann,,,,Jak,,,,,Lorr.,,1,,Jurastrasse,77,,Korbmacher.,"qwen3.8-27b, Bild 2x",high,,"Eggimann, Jak., Lorr., Jurastrasse 77",Bern,
 1895-berufe-346-004,1895,346,berufe,4,4,person,,0,Eichenberger,,,,J,,,,,,,1,,Postgasse,30,,Korbmacher.,"qwen3.8-27b, Bild 2x",high,,"Eichenberger, J., Postgasse 30",Bern,
@@ -2240,7 +2240,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-351-058,1895,351,berufe,58,58,person,,0,Gurtner,,,,Anna,,,,,,,1,,Herrengasse,10,,Mechanische Strickerei.,"qwen3.8-27b, Bild 2x",high,,"Gurtner, Anna, Herrengasse 10",Bern,
 1895-berufe-351-059,1895,351,berufe,59,59,firma,,0,Kämpfer,,,,Luise,,,,,,,1,,"Längg., Gesellschaftsstrasse",33,,Mechanische Strickerei.,"qwen3.8-27b, Bild 2x",high,,"Kämpfer, Luise, Längg., Gesellschaftsstrasse 33",Bern,
 1895-berufe-351-060,1895,351,berufe,60,60,person,,0,Kummer,,,,Elise,,,,,,,1,,"Längg., Seidenweg",14,,Mechanische Strickerei.,"qwen3.8-27b, Bild 2x",high,,"Kummer, Elise, Längg., Seidenweg 14",Bern,
-1895-berufe-351-061,1895,351,berufe,61,61,person,,0,Maschinen-Strickschule Bern,,,,,,,,,,,1,,"Matte, Wasserwerksgasse",14,,Mechanische Strickerei.,"qwen3.8-27b, Bild 2x",high,,"Maschinen-Strickschule Bern, Matte, Wasserwerksgasse 14; Detailmagazin, Matte, Gerbergasse 40",Bern,
+1895-berufe-351-061,1895,351,berufe,61,61,person,,0,Maschinen-Strickschule Bern,,,,,,,,,,,1,,"Matte, Wasserwerkgasse",14,,Mechanische Strickerei.,"qwen3.8-27b, Bild 2x",high,,"Maschinen-Strickschule Bern, Matte, Wasserwerkgasse 14; Detailmagazin, Matte, Gerbergasse 40",Bern,korr_wort_bild
 1895-berufe-351-062,1895,351,berufe,62,62,person,,0,Mayer,,,,Luise,,,,,,,1,,Kramgasse,13,,Mechanische Strickerei.,"qwen3.8-27b, Bild 2x",high,,"Mayer, Luise, Kramgasse 13",Bern,
 1895-berufe-351-063,1895,351,berufe,63,63,person,,0,Meyer,,Hofer,,B,,,,,,,1,,Schauplatzgasse,23,,Mechanische Strickerei.,"qwen3.8-27b, Bild 2x",medium,,"Meyer-Hofer, B., Schauplatzgasse 23",Bern,surname_split
 1895-berufe-351-064,1895,351,berufe,64,64,person,,0,Schläfli,,Scherrer,,M,,Wwe.,,,,,1,,Neueng,18,,Mechanische Strickerei.,"qwen3.8-27b, Bild 2x",medium,,"Schläfli-Scherrer, M., Wwe., Neueng. 18",Bern,surname_split;korr_strasse
@@ -2417,7 +2417,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-353-079,1895,353,berufe,79,79,person,,0,Itten,,,,G. R,,,,,,,1,,"Matte, Gerbergasse",7,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Itten, G. R., Matte, Gerbergasse 7",Bern,
 1895-berufe-353-080,1895,353,berufe,80,80,person,,0,Keller,,,,S,,,,,,,1,,Zwiebelngässchen,8,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Keller, S., Zwiebelngässchen 8",Bern,
 1895-berufe-353-081,1895,353,berufe,81,81,person,,0,Krähenbühl,,,,Ulr,,,,,,,1,,"Längg., Conradw",7,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Krähenbühl, Ulr., Längg., Conradw. 7",Bern,
-1895-berufe-353-082,1895,353,berufe,82,82,person,,0,Krebs,,,,G,,,,,,,1,,Schönaauweg,6,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Krebs, G., Schönaauweg 6",Bern,
+1895-berufe-353-082,1895,353,berufe,82,82,person,,0,Krebs,,,,G,,,,,,,1,,Schönauweg,6,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Krebs, G., Schönauweg 6",Bern,korr_wort_bild
 1895-berufe-353-083,1895,353,berufe,83,83,person,,0,Künzi,,,,David,,,,,,,1,,Kramgasse,68,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Künzi, David, Kramgasse 68",Bern,
 1895-berufe-353-084,1895,353,berufe,84,84,person,,0,Küpfer,,Rolli,,El,,,,,,,1,,Kramgasse,62,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Küpfer-Rolli, El., Kramgasse 62",Bern,korr_wort_bild
 1895-berufe-353-085,1895,353,berufe,85,85,person,,0,Lanz,,,,G,,,,,,,1,,"Weissenbühl, Seftigenstr",69,,"Milch-, Anken- und Käsehändler.","qwen3.8-27b, Bild 2x",high,,"Lanz, G., Weissenbühl, Seftigenstr. 69",Bern,
@@ -3030,7 +3030,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-362-056,1895,362,berufe,56,56,person,,0,Moser,,,,Joh,,,,Sägenfeiler,,,1,,Kl. Muristalden,3,,Sägenfeiler,"qwen3.8-27b, Bild 2x",high,,"Moser, Joh., Kl. Muristalden 3",Bern,
 1895-berufe-362-057,1895,362,berufe,57,57,person,,0,Schober,,,,Chr,,,,Sägenfeiler,,,1,,Aarbergergasse,38,,Sägenfeiler,"qwen3.8-27b, Bild 2x",high,,"Schober, Chr., Aarbergergasse 38",Bern,korr_strasse
 1895-berufe-362-058,1895,362,berufe,58,58,person,,0,Wahli,,,,Rob,,,,Sägenfeiler,,,1,,Gerbergasse,15,,Sägenfeiler,"qwen3.8-27b, Bild 2x",high,,"Wahli, Rob., Matte, Gerbergasse 15",Bern,
-1895-berufe-362-059,1895,362,berufe,59,59,firma,,0,Bischhausen,,,,Gebr,,,,Sägewerke,,,1,,Wasserwerksgasse,22,,Sägewerke,"qwen3.8-27b, Bild 2x",high,,"Bischhausen, Gebr., Matte, Wasserwerksgasse 22",Bern,
+1895-berufe-362-059,1895,362,berufe,59,59,firma,,0,Bischhausen,,,,Gebr,,,,Sägewerke,,,1,,Wasserwerkgasse,22,,Sägewerke,"qwen3.8-27b, Bild 2x",high,,"Bischhausen, Gebr., Matte, Wasserwerkgasse 22",Bern,korr_wort_bild
 1895-berufe-362-060,1895,362,berufe,60,60,person,,0,Blau,,,,A,,,,Sägewerke,,,1,,Fabrikstrasse,14,1,Sägewerke,"qwen3.8-27b, Bild 2x",high,,"☎ Blau, A., Muesmatt, Fabrikstrasse 14",Bern,telefonzeichen
 1895-berufe-362-061,1895,362,berufe,61,61,person,,0,Moser,,,,Ph,,,,Sägewerke,,,1,,Dalmaziweg,80,,Sägewerke,"qwen3.8-27b, Bild 2x",high,,"Moser, Ph., Dalmaziweg 80",Bern,
 1895-berufe-362-062,1895,362,berufe,62,62,person,,0,Schmid,,,,Rudolf,,,,Sägewerke,,,1,,Gerbergasse,30,,Sägewerke,"qwen3.8-27b, Bild 2x",high,,"Schmid, Rudolf, Matte, Gerbergasse 30",Bern,
@@ -3111,9 +3111,9 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-363-068,1895,363,berufe,68,68,person,,0,Feller,,,,Ed,,,,Feinschleifer,,,1,,"Lorraine, Polygonweg",11,,Schleifer.,"qwen3.8-27b, Bild 2x",high,,"Feller, Ed. (Feinschleifer), Lorraine, Polygonweg 11",Bern,
 1895-berufe-363-069,1895,363,berufe,69,69,person,,0,Klöpfer,,,,C. G,,,,Feinschleiferei,,,1,,Schwanengasse,11,,Schleifer.,"qwen3.8-27b, Bild 2x",medium,,"Klöpfer, C. G. (Feinschleiferei), Schwanengasse 11",Bern,street_rare;hyphen;korr_trennstrich
 1895-berufe-363-070,1895,363,berufe,70,70,person,,0,Küenzi,,,,Joh,,,,,,,1,,"Matte, Wasserwerkg",21,,Schleifer.,"qwen3.8-27b, Bild 2x",high,,"Küenzi, Joh., Matte, Wasserwerkg. 21",Bern,
-1895-berufe-363-071,1895,363,berufe,71,71,person,,0,Küenzi Samuels Söhne,,,,,,,,,,,1,,"Matte, Wasserwerksgasse",14,,Schleifer.,"qwen3.8-27b, Bild 2x",medium,,"Küenzi Samuels Söhne, Matte, Wasserwerksgasse 14",Bern,street_rare;hyphen;korr_trennstrich
+1895-berufe-363-071,1895,363,berufe,71,71,person,,0,Küenzi Samuels Söhne,,,,,,,,,,,1,,"Matte, Wasserwerkgasse",14,,Schleifer.,"qwen3.8-27b, Bild 2x",medium,,"Küenzi Samuels Söhne, Matte, Wasserwerkgasse 14",Bern,street_rare;hyphen;korr_trennstrich;korr_wort_bild
 1895-berufe-363-072,1895,363,berufe,72,72,person,,0,Monge,,,,Joseph,,,,,,,1,,Kesslergasse,15,,Schleifer.,"qwen3.8-27b, Bild 2x",high,,"Monge, Joseph, Kesslergasse 15",Bern,
-1895-berufe-363-073,1895,363,berufe,73,73,firma,,0,Muggli,,,,J. J,,,,Fein- und Hohlschleiferei,,,1,,"Matte, Wasserwerksgasse",25,,Schleifer.,"qwen3.8-27b, Bild 2x",high,,"Muggli, J. J. (Fein- und Hohlschleiferei), Matte, Wasserwerksgasse 25",Bern,
+1895-berufe-363-073,1895,363,berufe,73,73,firma,,0,Muggli,,,,J. J,,,,Fein- und Hohlschleiferei,,,1,,"Matte, Wasserwerkgasse",25,,Schleifer.,"qwen3.8-27b, Bild 2x",high,,"Muggli, J. J. (Fein- und Hohlschleiferei), Matte, Wasserwerkgasse 25",Bern,korr_wort_bild
 1895-berufe-363-074,1895,363,berufe,74,74,firma,,0,Müller & Söhne,,,,R,,,,,,,1,,Worblaufen; Abl. Kornhausplatz,11,,Schleifer.,"qwen3.8-27b, Bild 2x",medium,,"Müller & Söhne, R., Worblaufen; Abl. Kornhausplatz 11",Bern,street_rare
 1895-berufe-363-075,1895,363,berufe,75,75,person,,0,Wüthrich,,,,Joh,,,,,,,1,,"Matte, Badgasse",35,,Schleifer.,"qwen3.8-27b, Bild 2x",high,,"Wüthrich, Joh., Matte, Badgasse 35",Bern,
 1895-berufe-364-001,1895,364,berufe,1,1,person,,0,Antenen,,,,P,,,,,,,1,,Matte,Schifflaube 2,,Schlosser.,"qwen3.8-27b, Bild 2x",medium,,"Antenen, P., Matte, Schifflaube 2",Bern,street_rare
@@ -3143,7 +3143,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-364-025,1895,364,berufe,25,25,person,,0,Kormann,,,,Fr,,,,,,,1,,Taubenstrasse,2,,Schlosser.,"qwen3.8-27b, Bild 2x",high,,"Kormann, Fr., Taubenstrasse 2 (siehe Inseratenteil, pag. 37)",Bern,
 1895-berufe-364-026,1895,364,berufe,26,26,person,,0,Küenzi,,,,G,,,,,,,1,,"Weissenb., Seftigenstr",65,,Schlosser.,"qwen3.8-27b, Bild 2x",high,,"Küenzi, G., Weissenb., Seftigenstr. 65",Bern,
 1895-berufe-364-027,1895,364,berufe,27,27,person,,0,Kühni,,,,K,,,,,,,1,,Schauplatzgasse,25 b,,Schlosser.,"qwen3.8-27b, Bild 2x",high,,"Kühni, K., Schauplatzgasse 25 b",Bern,
-1895-berufe-364-028,1895,364,berufe,28,28,person,,0,Küling,,,,Joh,,,,,,,1,,Marktgasse,33,,Schlosser.,"qwen3.8-27b, Bild 2x",high,,"Küling, Joh., Marktgasse 33",Bern,
+1895-berufe-364-028,1895,364,berufe,28,28,person,,0,Külling,,,,Joh,,,,,,,1,,Marktgasse,33,,Schlosser.,"qwen3.8-27b, Bild 2x",high,,"Külling, Joh., Marktgasse 33",Bern,korr_wort_bild
 1895-berufe-364-029,1895,364,berufe,29,29,person,,0,Ledermann,,,,A,,,,,,,1,,"Matte, Wasserwerkg",25,,Schlosser.,"qwen3.8-27b, Bild 2x",high,,"Ledermann, A., Matte, Wasserwerkg. 25",Bern,
 1895-berufe-364-030,1895,364,berufe,30,30,person,,0,Ledermann,,,,G,,,,,,,1,,Altenbergstr,18,,Schlosser.,"qwen3.8-27b, Bild 2x",high,,"Ledermann, G., Altenbergstr. 18",Bern,
 1895-berufe-364-031,1895,364,berufe,31,31,person,,0,Lehmann,,,,Andr,,,,,,,1,,Altenbergstrasse,32,,Schlosser.,"qwen3.8-27b, Bild 2x",high,,"Lehmann, Andr., Altenbergstrasse 32",Bern,
@@ -3259,7 +3259,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-365-043,1895,365,berufe,43,43,person,,0,Lüdin,,,,Heinr,,,,,,,1,,Brunngasse,14,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Lüdin, Heinr., Brunngasse 14",Bern,triple
 1895-berufe-365-044,1895,365,berufe,44,44,person,,0,Lüthi,,,,Jak,,,,,,,1,,"Längg., Ahornweg",3,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Lüthi, Jak., Längg., Ahornweg 3",Bern,
 1895-berufe-365-045,1895,365,berufe,45,45,firma,,0,Maier,,,,L,,,,,,,1,,Aeuß. Bollwerk,19,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Maier, L., Aeuß. Bollwerk 19",Bern,
-1895-berufe-365-046,1895,365,berufe,46,46,person,,0,Marti,,,,Jak,,,,,,,1,,"Sandrain, Schönaauweg",10 a,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Marti, Jak., Sandrain, Schönaauweg 10 a",Bern,
+1895-berufe-365-046,1895,365,berufe,46,46,person,,0,Marti,,,,Jak,,,,,,,1,,"Sandrain, Schönauweg",10 a,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Marti, Jak., Sandrain, Schönauweg 10 a",Bern,korr_wort_bild
 1895-berufe-365-047,1895,365,berufe,47,47,person,,0,Marti,,,,Jak. Gottl,,,,,,,1,,Spitalgasse,41,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Marti, Jak. Gottl., Spitalgasse 41",Bern,
 1895-berufe-365-048,1895,365,berufe,48,48,person,,0,Mauch,,,,Wilh,,,,,,,1,,Marktgasse,18,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Mauch, Wilh., Marktgasse 18",Bern,
 1895-berufe-365-049,1895,365,berufe,49,49,person,,0,Meier,,,,Joh,,,,,,,1,,Metzgergasse,28,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Meier, Joh., Metzgergasse 28",Bern,
@@ -3311,7 +3311,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-365-095,1895,365,berufe,95,95,person,,0,Stalder,,,,S,,,,,,,1,,"Matte, Schifflaube",2,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Stalder, S., Matte, Schifflaube 2",Bern,
 1895-berufe-365-096,1895,365,berufe,96,96,person,,0,Steinegger,,,,L,,,,,,,1,,Marzilistrasse,13,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Steinegger, L., Marzilistrasse 13",Bern,korr_strasse
 1895-berufe-365-097,1895,365,berufe,97,97,person,,0,Steiner,,,,H,,,,,,,1,,Neuengasse,38,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Steiner, H., Neuengasse 38",Bern,korr_strasse
-1895-berufe-365-098,1895,365,berufe,98,98,person,,0,Stelzer,,,,K. Chr,,,,,,,1,,Schönaauweg,8,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Stelzer, K. Chr., Schönaauweg 8",Bern,
+1895-berufe-365-098,1895,365,berufe,98,98,person,,0,Stelzer,,,,K. Chr,,,,,,,1,,Schönauweg,8,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Stelzer, K. Chr., Schönauweg 8",Bern,korr_wort_bild
 1895-berufe-365-099,1895,365,berufe,99,99,person,,0,Sterchi,,,,J. F,,,,,,,1,,"Mattenh., Brunnhofw",23 a,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Sterchi, J. F., Mattenh., Brunnhofw. 23 a",Bern,
 1895-berufe-365-100,1895,365,berufe,100,100,person,,0,Stössel,,,,Jos. Thom,,,,,,,1,,Metzgergasse,17,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Stössel, Jos. Thom., Metzgergasse 17",Bern,
 1895-berufe-365-101,1895,365,berufe,101,101,person,,0,Streit,,,,Arn,,,,,,,1,,"Mattenhof, Effingerstr",67,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Streit, Arn., Mattenhof, Effingerstr. 67",Bern,
@@ -3350,7 +3350,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-366-017,1895,366,berufe,17,17,person,,0,Zbinden,,,,Joh,,,,,,,1,,Kramgasse,49,,Schneider-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Zbinden, Joh., Kramgasse 49",Bern,
 1895-berufe-366-018,1895,366,berufe,18,18,person,,0,Ziegler,,,,F,,,,,,,1,,Ryffligässchen,6,,Schneider-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Ziegler, F., Ryffligässchen 6",Bern,
 1895-berufe-366-019,1895,366,berufe,19,19,firma,,0,Zimmermann,,,,F,,,,,,,1,,Aeuss. Bollwerk,23,,Schneider-Fournituren.,"qwen3.8-27b, Bild 2x",high,,"Zimmermann, F., Aeuss. Bollwerk 23",Bern,
-1895-berufe-366-020,1895,366,berufe,20,20,person,,0,Aberhalden,,,,Marg,,,,,,,1,,Herrengasse,17,,Schneiderinnen. a) Damenschneiderinnen. (Siehe auch Confection lit. a.),"qwen3.8-27b, Bild 2x",high,,"Aberhalden, Marg., Herrengasse 17",Bern,oberrubrik
+1895-berufe-366-020,1895,366,berufe,20,20,person,,0,Abderhalden,,,,Marg,,,,,,,1,,Herrengasse,17,,Schneiderinnen. a) Damenschneiderinnen. (Siehe auch Confection lit. a.),"qwen3.8-27b, Bild 2x",high,,"Abderhalden, Marg., Herrengasse 17",Bern,korr_wort_bild;oberrubrik
 1895-berufe-366-021,1895,366,berufe,21,21,person,,0,Ammon,,,,Lina,,,,,,,1,,Kramgasse,28,,Schneiderinnen. a) Damenschneiderinnen. (Siehe auch Confection lit. a.),"qwen3.8-27b, Bild 2x",high,,"Ammon, Lina, Kramgasse 28",Bern,oberrubrik
 1895-berufe-366-022,1895,366,berufe,22,22,person,,0,Ammon,,Salzman,,A,,,,,,,1,,Waisenhauspl,18,,Schneiderinnen. a) Damenschneiderinnen. (Siehe auch Confection lit. a.),"qwen3.8-27b, Bild 2x",high,,"Ammon-Salzman, A., Waisenhauspl. 18",Bern,oberrubrik
 1895-berufe-366-023,1895,366,berufe,23,23,person,,0,Amstein,,,,A. M,,,,,,,1,,Pappelw,11,,Schneiderinnen. a) Damenschneiderinnen. (Siehe auch Confection lit. a.),"qwen3.8-27b, Bild 2x",high,,"Amstein, A. M., Breitenr., Pappelw. 11",Bern,oberrubrik
@@ -3374,7 +3374,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-366-041,1895,366,berufe,41,41,person,,0,Bieger,,Hänni,,M. El,,,,,,,1,,Gerechtigkg,22,,Schneiderinnen. a) Damenschneiderinnen. (Siehe auch Confection lit. a.),"qwen3.8-27b, Bild 2x",high,,"Bieger-Hänni, M. El., Gerechtigkg. 22",Bern,oberrubrik
 1895-berufe-366-042,1895,366,berufe,42,42,person,,0,Bieri,,,,Rosa,,,,,,,1,,Kramgasse,49,,Schneiderinnen. a) Damenschneiderinnen. (Siehe auch Confection lit. a.),"qwen3.8-27b, Bild 2x",high,,"Bieri, Rosa, Kramgasse 49",Bern,oberrubrik
 1895-berufe-366-043,1895,366,berufe,43,43,person,,0,Bircher,,,,Marie Karol,,,,,,,1,,Marktgasse,49,,Schneiderinnen. a) Damenschneiderinnen. (Siehe auch Confection lit. a.),"qwen3.8-27b, Bild 2x",high,,"Bircher, Marie Karol., Marktgasse 49",Bern,oberrubrik
-1895-berufe-366-044,1895,366,berufe,44,44,person,,0,Bischhausen,,Opplinger,,Ida,,,,,,,1,,Wasserwerksgasse,1,,Schneiderinnen. a) Damenschneiderinnen. (Siehe auch Confection lit. a.),"qwen3.8-27b, Bild 2x",medium,,"Bischhausen-Opplinger, Ida, Matte, Wasserwerksgasse 1",Bern,hyphen;korr_trennstrich;oberrubrik
+1895-berufe-366-044,1895,366,berufe,44,44,person,,0,Bischhausen,,Oppliger,,Ida,,,,,,,1,,Wasserwerkgasse,1,,Schneiderinnen. a) Damenschneiderinnen. (Siehe auch Confection lit. a.),"qwen3.8-27b, Bild 2x",medium,,"Bischhausen-Oppliger, Ida, Matte, Wasserwerkgasse 1",Bern,hyphen;korr_trennstrich;korr_wort_bild;oberrubrik
 1895-berufe-366-045,1895,366,berufe,45,45,person,,0,Blank,,,,M,,,,,,,1,,Münzgraben,11,,Schneiderinnen. a) Damenschneiderinnen. (Siehe auch Confection lit. a.),"qwen3.8-27b, Bild 2x",high,,"Blank, M., Münzgraben 11",Bern,oberrubrik
 1895-berufe-366-046,1895,366,berufe,46,46,person,,0,Blaser,,Mützenberg,,,,Frau,,,,,1,,Waisenhausstrasse,18,,Schneiderinnen. a) Damenschneiderinnen. (Siehe auch Confection lit. a.),"qwen3.8-27b, Bild 2x",medium,,"Blaser-Mützenberg, Frau, Waisenhausstrasse 18",Bern,hyphen;korr_trennstrich;oberrubrik
 1895-berufe-366-047,1895,366,berufe,47,47,person,,0,Blattner,,,,Luise,,,,,,,1,,Speichergasse,31,,Schneiderinnen. a) Damenschneiderinnen. (Siehe auch Confection lit. a.),"qwen3.8-27b, Bild 2x",high,,"Blattner, Luise, Speichergasse 31",Bern,oberrubrik
@@ -3440,7 +3440,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-367-004,1895,367,berufe,4,4,person,,0,Grüning,,,,Anna,,,,Schneiderinnen,,,1,,Hallerstrasse,22,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Grüning, Anna, Längg., Hallerstrasse 22",Bern,heading_carried
 1895-berufe-367-005,1895,367,berufe,5,5,person,,0,Gsell,,,,M,,,,Schneiderinnen,,,1,,Kramgasse,48,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Gsell, M., Kramgasse 48",Bern,heading_carried
 1895-berufe-367-006,1895,367,berufe,6,6,person,,0,Güdel,,Ziegler,,E,,,,Schneiderinnen,,,1,,Spitalgasse,12,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Güdel-Ziegler, E., Spitalgasse 12",Bern,heading_carried
-1895-berufe-367-007,1895,367,berufe,7,7,person,,0,Gut,,Flückiger,,,,Frau,,Schneiderinnen,,,1,,Schönaauweg,7,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Gut-Flückiger, Frau, Schönaauweg 7",Bern,heading_carried
+1895-berufe-367-007,1895,367,berufe,7,7,person,,0,Gut,,Flückiger,,,,Frau,,Schneiderinnen,,,1,,Schönauweg,7,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Gut-Flückiger, Frau, Schönauweg 7",Bern,heading_carried;korr_wort_bild
 1895-berufe-367-008,1895,367,berufe,8,8,person,,0,Gutmann,,,,E,,Frau,,Schneiderinnen,,,1,,Waisenhausplatz,2,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Gutmann, E., Frau, Waisenhausplatz 2",Bern,heading_carried
 1895-berufe-367-009,1895,367,berufe,9,9,person,,0,Häberli,,,,Kath,,,,Schneiderinnen,,,1,,Neuengasse,35,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Häberli, Kath., Neuengasse 35",Bern,heading_carried;korr_strasse
 1895-berufe-367-010,1895,367,berufe,10,10,person,,0,Hager,,,,M,,,,Schneiderinnen,,,1,,Brunngasse,50,,Schneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Hager, M., Brunngasse 50",Bern,heading_carried;korr_strasse
@@ -3983,7 +3983,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-373-046,1895,373,berufe,46,46,person,,0,Wyss,,,,Ulr,,,,,,,1,,Metzgergasse,14,,Schuhmacher,"qwen3.8-27b, Bild 2x",high,,"Wyss, Ulr., Metzgergasse 14",Bern,heading_carried
 1895-berufe-373-047,1895,373,berufe,47,47,person,,0,Zahm,,,,R,,,,,,,1,,Postgasse,52,,Schuhmacher,"qwen3.8-27b, Bild 2x",high,,"Zahm, R., Postgasse 52",Bern,heading_carried
 1895-berufe-373-048,1895,373,berufe,48,48,person,,0,Zahnd,,,,Chr,,,,,,,1,,"Breitenrain, Zaunweg",16,,Schuhmacher,"qwen3.8-27b, Bild 2x",high,,"Zahnd, Chr., Breitenrain, Zaunweg 16",Bern,heading_carried
-1895-berufe-373-049,1895,373,berufe,49,49,person,,0,Zaugg,,,,Adolf,,,,,,,1,,"Sandr., Schönaauweg",3,,Schuhmacher,"qwen3.8-27b, Bild 2x",high,,"Zaugg, Adolf, Sandr., Schönaauweg 3",Bern,heading_carried
+1895-berufe-373-049,1895,373,berufe,49,49,person,,0,Zaugg,,,,Adolf,,,,,,,1,,"Sandr., Schönauweg",3,,Schuhmacher,"qwen3.8-27b, Bild 2x",high,,"Zaugg, Adolf, Sandr., Schönauweg 3",Bern,heading_carried;korr_wort_bild
 1895-berufe-373-050,1895,373,berufe,50,50,person,,0,Zehnder,,,,Chr,,,,,,,1,,Neueng,33,,Schuhmacher,"qwen3.8-27b, Bild 2x",high,,"Zehnder, Chr., Neueng. 33",Bern,heading_carried;korr_leerzeichen
 1895-berufe-373-051,1895,373,berufe,51,51,person,,0,Zeller,,,,A,,,,,,,1,,Metzgergasse,18,,Schuhmacher,"qwen3.8-27b, Bild 2x",high,,"Zeller, A., Metzgergasse 18",Bern,heading_carried
 1895-berufe-373-052,1895,373,berufe,52,52,person,,0,Zimmermann,,,,U,,,,,,,1,,Metzgergasse,74,,Schuhmacher,"qwen3.8-27b, Bild 2x",high,,"Zimmermann, U., Metzgergasse 74",Bern,heading_carried
@@ -4397,7 +4397,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-379-041,1895,379,berufe,41,41,person,,0,Schopfer,,,,A,,,,,,,1,,Neufeldst,10,,Technische Bureaux.,"qwen3.8-27b, Bild 2x",high,,"Schopfer, A., Länggasse, Neufeldst. 10",Bern,
 1895-berufe-379-042,1895,379,berufe,42,42,person,,0,Schneider,,,,M,,Frl.,,Nudeln,,,1,,Altenbergstrasse,19,,Teigwarenfabrikanten.,"qwen3.8-27b, Bild 2x",high,,"Schneider, M., Frl. (Nudeln), Altenbergstrasse 19",Bern,dehyphen
 1895-berufe-379-043,1895,379,berufe,43,43,person,,0,Treulin,,Kolesch,,Ad,,,,,,,1,,Kramgasse,62,,Teigwarenfabrikanten.,"qwen3.8-27b, Bild 2x",high,,"Treulin-Kolesch, Ad., Kramgasse 62",Bern,
-1895-berufe-379-044,1895,379,berufe,44,44,firma,,0,Walhard,,,,A,,,,en gros,,,1,,im Schermen bei Bolligen,,,Teigwarenfabrikanten.,"qwen3.8-27b, Bild 2x",medium,,"Walhard, A., & Cie. (en gros), im Schermen bei Bolligen",Bern,street_rare
+1895-berufe-379-044,1895,379,berufe,44,44,firma,,0,Walthard,,,,A,,,,en gros,,,1,,im Schermen bei Bolligen,,,Teigwarenfabrikanten.,"qwen3.8-27b, Bild 2x",medium,,"Walthard, A., & Cie. (en gros), im Schermen bei Bolligen",Bern,street_rare;korr_wort_bild
 1895-berufe-379-045,1895,379,berufe,45,45,person,,0,Wenger,,,,F. E,,,,,,,1,,Postgasse,6,,Teigwarenfabrikanten.,"qwen3.8-27b, Bild 2x",high,,"Wenger, F. E., Postgasse 6",Bern,
 1895-berufe-379-047,1895,379,berufe,47,47,person,,0,Hasler,,,,G,Dr.,,,,,,1,,Münzrain,10,,Telegraphen-Werkstätte.,"qwen3.8-27b, Bild 2x",high,,"Hasler, G., Dr., Münzrain 10 (Eingang auch von der Bundesterrasse)",Bern,
 1895-berufe-379-049,1895,379,berufe,49,49,person,,0,Bein,,,,G.'s,,Witwe,,,,,1,,Kramgasse,10,,Teppichlager.,"qwen3.8-27b, Bild 2x",high,,"Bein, G.'s Witwe, Kramgasse 10",Bern,
@@ -4638,7 +4638,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-382-086,1895,382,berufe,86,86,person,,0,Moser,,,,Christoph,,,,,,,1,,Tiefenaustrasse,91,,Waschanstalten.,"qwen3.8-27b, Bild 2x",high,,"Moser, Christoph, Tiefenaustrasse 91",Bern,
 1895-berufe-382-087,1895,382,berufe,87,87,person,,0,Mühlemann,,,,Elise,,,,,,,1,,"Lorr., Ulmenweg",8,,Waschanstalten.,"qwen3.8-27b, Bild 2x",high,,"Mühlemann, Elise, Lorr., Ulmenweg 8",Bern,
 1895-berufe-382-088,1895,382,berufe,88,88,person,,0,Neithardt,,Hubacher,,M,,Frau,,,,,1,,"Matte, Aarstrasse",62,,Waschanstalten.,"qwen3.8-27b, Bild 2x",high,,"Neithardt-Hubacher, M., Frau, Matte, Aarstrasse 62 oder Fricktreppe 14",Bern,
-1895-berufe-383-001,1895,383,berufe,1,1,person,,0,Opplicher,,Klein,,A,,Frau,,,,,1,,Schauplatzg,5,,Waschanstalten.,"qwen3.8-27b, Bild 2x",high,,"Opplicher-Klein, A., Frau, Schauplatzg. 5",Bern,
+1895-berufe-383-001,1895,383,berufe,1,1,person,,0,Oppliger,,Klein,,A,,Frau,,,,,1,,Schauplatzg,5,,Waschanstalten.,"qwen3.8-27b, Bild 2x",high,,"Oppliger-Klein, A., Frau, Schauplatzg. 5",Bern,korr_wort_bild
 1895-berufe-383-002,1895,383,berufe,2,2,person,,0,Pfister,,Mettler,,,,Frau,,,,,1,,Neufeldst,17,,Waschanstalten.,"qwen3.8-27b, Bild 2x",high,,"Pfister-Mettler, Frau, Lgg., Neufeldst. 17",Bern,
 1895-berufe-383-003,1895,383,berufe,3,3,person,,0,Pulver,,,,Marg,,Wwe.,,,,,1,,Bühlstr,27 a,,Waschanstalten.,"qwen3.8-27b, Bild 2x",high,,"Pulver, Marg., Wwe., Lgg., Bühlstr. 27 a",Bern,korr_strasse
 1895-berufe-383-004,1895,383,berufe,4,4,person,,0,Pulver,,Bächler,,,,Frau,,,,,1,,Mittelstrasse,17,,Waschanstalten.,"qwen3.8-27b, Bild 2x",high,,"Pulver-Bächler, Frau, Längg., Mittelstrasse 17",Bern,
@@ -4937,7 +4937,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-386-043,1895,386,berufe,43,43,person,,0,Zwygart,,,,S,,,,Wollenwarenhandlung,,,1,,Kramg,23,,Wollenwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Zwygart, S., Kramg. 23 und Lorrainestrasse 13",Bern,
 1895-berufe-386-045,1895,386,berufe,45,45,person,,0,Meister,,,,Theoph,,,,Xylographisches Atelier,,,1,,Zeughausg,16,,Xylographische Ateliers.,"qwen3.8-27b, Bild 2x",high,,"Meister, Theoph., Zeughausg. 16",Bern,
 1895-berufe-386-046,1895,386,berufe,46,46,person,,0,Stephani,,,,Arn,,,,Xylographische Ateliers,,,1,,Mattenhofstr,11,,Xylographische Ateliers.,"qwen3.8-27b, Bild 2x",high,,"Stephani, Arn., Mattenhofstr. 11 (siehe Inseratenteil, pag. 94)",Bern,korr_rubrik
-1895-berufe-386-048,1895,386,berufe,48,48,person,,0,Klärtschi,,,,Nikl,,,,Zaunmacher,,,1,,Scheibenweg,4,,Zaunmacher.,"qwen3.8-27b, Bild 2x",high,,"Klärtschi, Nikl., Wyler, Scheibenweg 4",Bern,
+1895-berufe-386-048,1895,386,berufe,48,48,person,,0,Kläntschi,,,,Nikl,,,,Zaunmacher,,,1,,Scheibenweg,4,,Zaunmacher.,"qwen3.8-27b, Bild 2x",high,,"Kläntschi, Nikl., Wyler, Scheibenweg 4",Bern,korr_wort_bild
 1895-berufe-386-050,1895,386,berufe,50,50,person,,0,Hanke,,,,M. G,,Frl.,,Zeichnerin,,,1,,Marktgasse,21,,Zeichnerin.,"qwen3.8-27b, Bild 2x",high,,"Hanke, M. G., Frl., Marktgasse 21",Bern,
 1895-berufe-386-051,1895,386,berufe,51,51,person,,0,Probst,,,,S,,,,Zeigerfabrik,,,1,,Belpstr,53,,Zeigerfabrik.,"qwen3.8-27b, Bild 2x",high,,"Probst, S., Mattenhof, Belpstr. 53",Bern,
 1895-berufe-386-052,1895,386,berufe,52,52,person,,0,Blom,,,,H,,,,Zeitungs-Annoncen-Expedition,,,1,,Bärenplatz,29,,Zeitungs-Annoncen-Expeditionen.,"qwen3.8-27b, Bild 2x",high,,"Blom, H., Bärenplatz 29",Bern,

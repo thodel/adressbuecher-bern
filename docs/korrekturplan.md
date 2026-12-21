@@ -31,6 +31,8 @@ schreibt sonst Metzgergasse), «Langnauerweg» (die Stichprobe irrt, die Strasse
   gedruckt ist», und VS braucht den Vornamen, um Firma und Person zu verbinden (README). Zwei Teilhaber mit je eigenem
   Vornamen («de Quervain, F., & Schneider, E.», 52 Zeilen) bleiben ebenso.
 - Schritt 4 umgesetzt (`convert.fix_long_s`, 2 672 Zeilen).
+- Schritt 2 umgesetzt (21.12.2026, `convert.WORD_AT_IMAGE`, 2 746 Zeilen): 41 Formen aus der Kandidatensuche, je bis 10
+  Stellen am Bild (318 Stellen, 316 wie vermutet, 2 nahe daran), Liste in `_work/bern_1899/wort/pruef_*.csv` (lokal).
 
 ## Schritte
 

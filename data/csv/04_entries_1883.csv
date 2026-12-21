@@ -1040,7 +1040,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-096-043,1883,96,einwohner,43,43,firma,,1,Bühlmann & Sohn,1,,,,,,,Buchbinderei,,,1,,Aeusseres Bollwerk,7,,,"qwen3.8-27b, Bild 2x",high,,"— & Sohn, Buchbinderei, Aeusseres Bollwerk 7",Bern,firma_fortsetzung
 1883-einwohner-096-044,1883,96,einwohner,44,44,person,,1,Bühlmann,1,,,,,,,Bezirkslandjäger,,,1,,Rathauspl,1,,,"qwen3.8-27b, Bild 2x",high,,"— Bezirkslandjäger, Rathauspl. 1",Bern,
 1883-einwohner-096-045,1883,96,einwohner,45,45,person,,1,Bühlmann,1,,,Joh,,,,Weinhändler,,,1,,Speicherg,39,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Weinhändler, Speicherg. 39",Bern,
-1883-einwohner-096-046,1883,96,einwohner,46,46,person,,1,Bühlmann,1,,,Gottfr,,,,Dachdecker,,,1,,Schönaauweg,1,,,"qwen3.8-27b, Bild 2x",high,,"— Gottfr., Dachdecker, Schönaauweg 1",Bern,
+1883-einwohner-096-046,1883,96,einwohner,46,46,person,,1,Bühlmann,1,,,Gottfr,,,,Dachdecker,,,1,,Schönauweg,1,,,"qwen3.8-27b, Bild 2x",high,,"— Gottfr., Dachdecker, Schönauweg 1",Bern,korr_wort_bild
 1883-einwohner-096-047,1883,96,einwohner,47,47,person,,1,Bühlmann,1,,,,,Wwe.,,Dachdeckerei-Gesch.,,,1,,Gesellschaftsstr,4,,,"qwen3.8-27b, Bild 2x",high,,"— Wwe., Dachdeckerei-Gesch., Länggasse, Gesellschaftsstr. 4; Ablage bei Hrn. Schwarz, Büchsenmacher, Bärenplatz",Bern,dehyphen
 1883-einwohner-096-048,1883,96,einwohner,48,48,person,,1,Bühlmann,1,,,Joh,,,,Bahnhofarbeiter,,,1,,Münzgr,3,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Bahnhofarbeiter, Münzgr. 3",Bern,
 1883-einwohner-096-049,1883,96,einwohner,49,49,person,,0,von Bülow,,,,D,,,,Deutscher Gesandter,,,1,,Bundesgasse,40,,,"qwen3.8-27b, Bild 2x",high,,"von Bülow, D., Deutscher Gesandter, Bundesgasse 40",Bern,
@@ -1380,7 +1380,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-101-025,1883,101,einwohner,25,25,person,,1,Dick,1,Uebersax,,,,Wittwe,,,,,1,,Schauplatzg,11,,,"qwen3.8-27b, Bild 2x",high,,"— -Uebersax, Wittwe, Schauplatzg. 11",Bern,
 1883-einwohner-101-026,1883,101,einwohner,26,26,person,,1,Dick,1,Kocher,,K,,,,Geschäftsführer der Volksbankfiliale,,,1,,Schwarzthorstr,20,,,"qwen3.8-27b, Bild 2x",high,,"— -Kocher, K., Geschäftsführer der Volksbankfiliale, Schwarzthorstr. 20",Bern,korr_wort_bild
 1883-einwohner-101-027,1883,101,einwohner,27,27,person,,1,Dick,1,,,M. A,,,,Klassenlehrerin d. Mädchensekundarschule,,,1,,Aarbergerg,37,,,"qwen3.8-27b, Bild 2x",high,,"— M. A., Klassenlehrerin d. Mädchensekundarschule, Aarbergerg. 37",Bern,dehyphen;korr_strasse
-1883-einwohner-101-028,1883,101,einwohner,28,28,person,,1,Dick,1,,,Martha,,,,Lehrerin d. Länggasschule,,,1,,Aarbergerg,37,,,"qwen3.8-27b, Bild 2x",high,,"— Martha, Lehrerin d. Länggasschule, Aarbergerg. 37",Bern,triple;korr_strasse
+1883-einwohner-101-028,1883,101,einwohner,28,28,person,,1,Dick,1,,,Martha,,,,Lehrerin d. Länggassschule,,,1,,Aarbergerg,37,,,"qwen3.8-27b, Bild 2x",high,,"— Martha, Lehrerin d. Länggassschule, Aarbergerg. 37",Bern,triple;korr_strasse;korr_wort_bild
 1883-einwohner-101-029,1883,101,einwohner,29,29,person,,1,Dick,1,,,L. J,,,,gew. Sigrist,,,1,,Waaghausg,8,,,"qwen3.8-27b, Bild 2x",high,,"— L. J., gew. Sigrist, Waaghausg. 8",Bern,
 1883-einwohner-101-030,1883,101,einwohner,30,30,person,,1,Dick,1,Rubin,,,,,,Kostgeberin,,,1,,Zeughausg,6,,,"qwen3.8-27b, Bild 2x",high,,"— -Rubin, Kostgeberin, Zeughausg. 6",Bern,
 1883-einwohner-101-031,1883,101,einwohner,31,31,person,,1,Dick,1,,,R,,,,"gew. Postdirektor, Inhaber der Neuen Pfandleih-Anstalt",,,1,,Schauplatzgasse,20,,,"qwen3.8-27b, Bild 2x",high,,"— R., gew. Postdirektor, Inhaber der Neuen Pfandleih-Anstalt, Schauplatzgasse 20",Bern,
@@ -2089,7 +2089,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-111-008,1883,111,einwohner,8,8,person,,1,Gerber,1,,,Elise,,Wittwe,,,,,1,,"Längg., Mittelstr",26,,,"qwen3.8-27b, Bild 2x",high,,"— Wittwe Elise, Längg., Mittelstr. 26",Bern,
 1883-einwohner-111-009,1883,111,einwohner,9,9,person,,1,Gerber,1,,,Emil,,,,Landjäger,,,1,,Bundesrain,2,,,"qwen3.8-27b, Bild 2x",high,,"— Emil, Landjäger, Bundesrain 2",Bern,
 1883-einwohner-111-010,1883,111,einwohner,10,10,firma,,1,Gerber & Bürgi,1,,,,,,,Käsehdlg. en gros,,,1,,"Längg., Sennweg",4,,,"qwen3.8-27b, Bild 2x",high,,"— & Bürgi, Käsehdlg. en gros, Längg., Sennweg 4",Bern,firma_fortsetzung
-1883-einwohner-111-011,1883,111,einwohner,11,11,person,,1,Gerber,1,,,Friedr,,,,"Pfarrer, Direktor des Ev. Seminars",,,1,,Muristrasse,8,,,"qwen3.8-27b, Bild 2x",high,,"— Friedr., Pfarrer, Direktor des Ev. Seminars (Ablage bei Frau Grümig, Nydeckg. 9), Muristrasse 8",Bern,
+1883-einwohner-111-011,1883,111,einwohner,11,11,person,,1,Gerber,1,,,Friedr,,,,"Pfarrer, Direktor des Ev. Seminars",,,1,,Muristrasse,8,,,"qwen3.8-27b, Bild 2x",high,,"— Friedr., Pfarrer, Direktor des Ev. Seminars (Ablage bei Frau Grünig, Nydeckg. 9), Muristrasse 8",Bern,korr_wort_bild
 1883-einwohner-111-012,1883,111,einwohner,12,12,person,,1,Gerber,1,,,Friedr,,,,Schreiner,,,1,,Längg,61,,,"qwen3.8-27b, Bild 2x",high,,"— Friedr., Schreiner, Längg. 61",Bern,
 1883-einwohner-111-013,1883,111,einwohner,13,13,person,,1,Gerber,1,,,Gottl,,,,Müller u. Bäcker,,,1,,Aarbergergasse,50,,,"qwen3.8-27b, Bild 2x",high,,"— Gottl., Müller u. Bäcker, Aarbergergasse 50",Bern,
 1883-einwohner-111-014,1883,111,einwohner,14,14,person,,1,Gerber,1,,,Gottl. Fr,,,,Schneider,,,1,,Mattenhofstr,9,,,"qwen3.8-27b, Bild 2x",high,,"— Gottl. Fr., Schneider, Mattenhofstr. 9",Bern,
@@ -3904,7 +3904,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-134-075,1883,134,einwohner,75,75,person,,1,Kühni,1,,,Ida,,,,Damenschneid.,,,1,,Anatomieg,11,,,"qwen3.8-27b, Bild 2x",high,,"— Ida, Damenschneid., Anatomieg. 11",Bern,
 1883-einwohner-134-076,1883,134,einwohner,76,76,firma,,1,Kühni & Günther,1,,,,,,,Schlosser,,,1,,Inn. Bollw,5,,,"qwen3.8-27b, Bild 2x",high,,"— & Günther, Schlosser, Inn. Bollw. 5",Bern,firma_fortsetzung
 1883-einwohner-134-077,1883,134,einwohner,77,77,person,,1,Kühni,1,,,,,Frau,,,,,1,,Zähringerstr,49,,,"qwen3.8-27b, Bild 2x",high,,"— Frau, Länggasse, Zähringerstr. 49",Bern,
-1883-einwohner-134-078,1883,134,einwohner,78,78,person,,0,Küling,,,,Joh,,,,Büchsenm.,,,1,,Marktg,47,,,"qwen3.8-27b, Bild 2x",high,,"Küling, Joh., Büchsenm., Marktg. 47",Bern,
+1883-einwohner-134-078,1883,134,einwohner,78,78,person,,0,Külling,,,,Joh,,,,Büchsenm.,,,1,,Marktg,47,,,"qwen3.8-27b, Bild 2x",high,,"Külling, Joh., Büchsenm., Marktg. 47",Bern,korr_wort_bild
 1883-einwohner-134-079,1883,134,einwohner,79,79,person,,0,Kümmerli,,,,Adr,,,,Porträtmaler,,,1,,Schauplatzgasse,33,,,"qwen3.8-27b, Bild 2x",high,,"Kümmerli, Adr., Porträtmaler, Schauplatzgasse 33",Bern,dehyphen;korr_leerzeichen
 1883-einwohner-134-080,1883,134,einwohner,80,80,person,,1,Kümmerli,1,,,G,,,,Lithograph,,,1,,Hallerstr,6,,,"qwen3.8-27b, Bild 2x",high,,"— G., Lithograph, Hallerstr. 6",Bern,
 1883-einwohner-134-081,1883,134,einwohner,81,81,person,,0,Kündig,,,,J. H,,,,Kupferdr.,,,1,,Stadtbachstrasse,8,,,"qwen3.8-27b, Bild 2x",high,,"Kündig, J. H., Kupferdr., Längg., Stadtbachstrasse 8",Bern,dehyphen
@@ -4737,7 +4737,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-146-028,1883,146,einwohner,28,28,person,,1,Messerli,1,,,Gottl,,,,Droschenkutscher,,,1,,Mattenhof,,,,"qwen3.8-27b, Bild 2x",high,,"— Gottl., Droschenkutscher, Mattenhof",Bern,
 1883-einwohner-146-029,1883,146,einwohner,29,29,person,,1,Messerli,1,,,J,,,,"Sattler, Grossrath",,,1,,Zeughausgasse,19,,,"qwen3.8-27b, Bild 2x",high,,"— J., Sattler, Grossrath (Marktg. 27), Zeughausgasse 19",Bern,
 1883-einwohner-146-030,1883,146,einwohner,30,30,firma,,1,Messerli,1,,,,,,,"Leder-, Häute- u. Fellhdlg.",,,1,,Zeughausgasse,19,,,"qwen3.8-27b, Bild 2x",high,,"— & Fuog, Leder-, Häute- u. Fellhdlg., Zeughausgasse 19",Bern,
-1883-einwohner-146-031,1883,146,einwohner,31,31,person,,1,Messerli,1,,,Gottlieb,,,,Frankomarkendrucker,,,1,,Schönaauweg,5,,,"qwen3.8-27b, Bild 2x",high,,"— Gottlieb, Frankomarkendrucker, Schönaauweg 5",Bern,
+1883-einwohner-146-031,1883,146,einwohner,31,31,person,,1,Messerli,1,,,Gottlieb,,,,Frankomarkendrucker,,,1,,Schönauweg,5,,,"qwen3.8-27b, Bild 2x",high,,"— Gottlieb, Frankomarkendrucker, Schönauweg 5",Bern,korr_wort_bild
 1883-einwohner-146-032,1883,146,einwohner,32,32,person,,1,Messerli,1,,,Joh. Fr,,,,Commis,,,1,,"Lorraine, Platanenweg",12,,,"qwen3.8-27b, Bild 2x",high,,"— Joh. Fr., Commis, Lorraine, Platanenweg 12",Bern,dehyphen
 1883-einwohner-146-033,1883,146,einwohner,33,33,person,,1,Messerli,1,,,Nikl. Fr,,,,Steinhauer,,,1,,Brunnhofstr,3,,,"qwen3.8-27b, Bild 2x",high,,"— Nikl. Fr., Steinhauer, Brunnhofstr. 3",Bern,
 1883-einwohner-146-034,1883,146,einwohner,34,34,person,,1,Messerli,1,,,Nikl,,,,Agent für Confiseriewaaren,,,1,,Aarbergerg,65,,,"qwen3.8-27b, Bild 2x",high,,"— Nikl., Agent für Confiseriewaaren, Aarbergerg. 65",Bern,korr_strasse
@@ -4921,7 +4921,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-148-055,1883,148,einwohner,55,55,person,,0,v. Morlot,,,,Alb,,,,Ingenieur d. eidg. Oberbau-Inspektorats,,,1,,Junkerngasse,32,,,"qwen3.8-27b, Bild 2x",high,,"v. Morlot, Alb., Ingenieur d. eidg. Oberbau-Inspektorats, Junkerngasse 32, im Sommer Rosenberg, Laubeckstr.",Bern,korr_leerzeichen;korr_strasse
 1883-einwohner-148-056,1883,148,einwohner,56,56,person,,1,v. Morlot,1,Kern,,Sophie,,Wittwe,,,,,1,,Kirchg,22,,,"qwen3.8-27b, Bild 2x",high,,"— -Kern, Sophie, Wittwe, Kirchg. 22",Bern,
 1883-einwohner-148-057,1883,148,einwohner,57,57,person,,1,v. Morlot,1,,,Marie,,Frl.,,Privatière,,,1,,Junkerng,32,,,"qwen3.8-27b, Bild 2x",high,,"— Frl. Marie, Privatière, Junkerng. 32",Bern,korr_strasse;korr_feld
-1883-einwohner-148-058,1883,148,einwohner,58,58,person,,0,Mory,,,,Sam,,,,Lehrer a. d. Lerberschule,,,1,,Schönaauweg,12,,,"qwen3.8-27b, Bild 2x",high,,"Mory, Sam., Lehrer a. d. Lerberschule, Schönaauweg 12",Bern,
+1883-einwohner-148-058,1883,148,einwohner,58,58,person,,0,Mory,,,,Sam,,,,Lehrer a. d. Lerberschule,,,1,,Schönauweg,12,,,"qwen3.8-27b, Bild 2x",high,,"Mory, Sam., Lehrer a. d. Lerberschule, Schönauweg 12",Bern,korr_wort_bild
 1883-einwohner-148-059,1883,148,einwohner,59,59,person,,1,Mory,1,,,Sam,,,,Pferdehalter,,,1,,Amthausg,17,,,"qwen3.8-27b, Bild 2x",high,,"— Sam., Pferdehalter, Amthausg. 17",Bern,
 1883-einwohner-148-060,1883,148,einwohner,60,60,person,,1,Mory,1,,,Sam. Alfred,,Sohn,,,,,1,,Amthausg,13,,,"qwen3.8-27b, Bild 2x",high,,"— Sam. Alfred, Sohn, Amthausg. 13",Bern,
 1883-einwohner-148-061,1883,148,einwohner,61,61,person,,1,Mory,1,Zimmermann,,K,,Wwe.,,,,,1,,Kramg,40,,,"qwen3.8-27b, Bild 2x",high,,"— -Zimmermann, K., Wwe., Kramg. 40",Bern,
@@ -5043,7 +5043,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-150-024,1883,150,einwohner,24,24,person,,1,Müller,1,,,Joh,,,,Schrifts.,,,1,,Druckereiweg,5,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Schrifts., Längg., Druckereiweg 5",Bern,
 1883-einwohner-150-025,1883,150,einwohner,25,25,person,,1,Müller,1,,,Joh,,,,Schuhmacher,,,1,,Stalden,25,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Schuhmacher, Stalden 25",Bern,
 1883-einwohner-150-026,1883,150,einwohner,26,26,person,,1,Müller,1,,,Jos. L,,,,Wagenkontrol.,,,1,,Längg,53,,,"qwen3.8-27b, Bild 2x",high,,"— Jos. L., Wagenkontrol., Längg. 53",Bern,
-1883-einwohner-150-027,1883,150,einwohner,27,27,person,,1,Müller,1,,,Jos,,,,Bäcker,,,1,,Schönaauweg,2,,,"qwen3.8-27b, Bild 2x",high,,"— Jos., Bäcker, Schönaauweg 2",Bern,
+1883-einwohner-150-027,1883,150,einwohner,27,27,person,,1,Müller,1,,,Jos,,,,Bäcker,,,1,,Schönauweg,2,,,"qwen3.8-27b, Bild 2x",high,,"— Jos., Bäcker, Schönauweg 2",Bern,korr_wort_bild
 1883-einwohner-150-028,1883,150,einwohner,28,28,person,,1,Müller,1,,,Jos,,,,Schriftsetzer,,,1,,Inselg,4,,,"qwen3.8-27b, Bild 2x",high,,"— Jos., Schriftsetzer, Inselg. 4",Bern,
 1883-einwohner-150-029,1883,150,einwohner,29,29,person,,1,Müller,1,Frey,,,,,,Commissionärin,,,1,,Inselg,4,,,"qwen3.8-27b, Bild 2x",high,,"— -Frey, Commissionärin, Inselg. 4",Bern,
 1883-einwohner-150-030,1883,150,einwohner,30,30,person,,1,Müller,1,,,Pauline,,,,Damenschneiderin,,,1,,Inselg,4,,,"qwen3.8-27b, Bild 2x",high,,"— Pauline, Damenschneiderin, Inselg. 4",Bern,
@@ -6080,7 +6080,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-164-009,1883,164,einwohner,9,9,person,,1,Sandoz,1,,,E,,,,Parfümeriehandlg.,,,1,,Kramg,77,,,"qwen3.8-27b, Bild 2x",high,,"— E., Parfümeriehandlg., Kramg. 77",Bern,
 1883-einwohner-164-010,1883,164,einwohner,10,10,person,,1,Sandoz,1,,,Jules,,,,Postangest.,,,1,,Alpenegg,10,,,"qwen3.8-27b, Bild 2x",high,,"— Jules, Postangest. Alpenegg 10",Bern,
 1883-einwohner-164-011,1883,164,einwohner,11,11,person,,1,Sandoz,1,,,Louis Ed,,,,Eisenbahn-Insp.,,,1,,"Längg., Vereinsweg",1,,,"qwen3.8-27b, Bild 2x",high,,"— Louis Ed., Eisenbahn-Insp., Längg., Vereinsweg 1",Bern,
-1883-einwohner-164-012,1883,164,einwohner,12,12,person,,0,Saner,,Aberhalden,,Jak,,,,Lithograph,,,1,,"Längg., Mittelstr",24,,,"qwen3.8-27b, Bild 2x",high,,"Saner-Aberhalden, Jak., Lithograph, Längg., Mittelstr. 24",Bern,
+1883-einwohner-164-012,1883,164,einwohner,12,12,person,,0,Saner,,Abderhalden,,Jak,,,,Lithograph,,,1,,"Längg., Mittelstr",24,,,"qwen3.8-27b, Bild 2x",high,,"Saner-Abderhalden, Jak., Lithograph, Längg., Mittelstr. 24",Bern,korr_wort_bild
 1883-einwohner-164-013,1883,164,einwohner,13,13,person,,0,Sänger,,,,Herm,,,,Ingen.,,,1,,Stadtbachstr,48,,,"qwen3.8-27b, Bild 2x",high,,"Sänger, Herm., Ingen., Stadtbachstr. 48",Bern,
 1883-einwohner-164-014,1883,164,einwohner,14,14,person,,0,Santschi,,,,Chr,,,,Uhrenm.,,,1,,Kesslerg,19,,,"qwen3.8-27b, Bild 2x",high,,"Santschi, Chr., Uhrenm., Kesslerg. 19",Bern,
 1883-einwohner-164-015,1883,164,einwohner,15,15,person,,1,Santschi,1,Hurni,,Joh,,,,Pächter und Wascher,,,1,,Speicherg,12,,,"qwen3.8-27b, Bild 2x",high,,"— -Hurni, Joh., Pächter und Wascher, Speicherg. 12",Bern,
@@ -7527,10 +7527,10 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-183-056,1883,183,einwohner,56,56,person,,0,Wallach,,,,Leop,,,,Viehhdlr.,,,1,,Neueng,18,,,"qwen3.8-27b, Bild 2x",high,,"Wallach, Leop., Viehhdlr., Neueng. 18",Bern,korr_strasse
 1883-einwohner-183-057,1883,183,einwohner,57,57,person,,0,Waller,,Thüring,,,,,,Sekret.,,,1,,Mattenhofstr,10,,,"qwen3.8-27b, Bild 2x",high,,"Waller-Thüring, Sekret., Mattenhofstr. 10",Bern,
 1883-einwohner-183-058,1883,183,einwohner,58,58,person,,0,Walter,,Obi,,Friedr,,,,Negt. u. Schnitzler,,,1,,Nydeckgasse,2,,,"qwen3.8-27b, Bild 2x",high,,"Walter-Obi, Friedr., Negt. u. Schnitzler, Nydeckgasse 2",Bern,
-1883-einwohner-183-059,1883,183,einwohner,59,59,person,,0,Walhard,,,,Bertha,,,,Gehülf. d. J.-B.-L.-B.,,,1,,Kramg,53,,,"qwen3.8-27b, Bild 2x",high,,"Walhard, Bertha, Gehülf. d. J.-B.-L.-B., Kramg. 53",Bern,
-1883-einwohner-183-060,1883,183,einwohner,60,60,person,,1,Walhard,1,,,J. F,,,,Portier im Zeughaus,,,1,,"Matte, Schlißlaube",18,,,"qwen3.8-27b, Bild 2x",medium,,"— J. F., Portier im Zeughaus, Matte, Schlißlaube 18",Bern,street_rare
-1883-einwohner-183-061,1883,183,einwohner,61,61,person,,1,Walhard,1,Stengel,,R. G,,,,Handelsmann,,,1,,"Aarhof, Langmauerweg",110,,,"qwen3.8-27b, Bild 2x",high,,"— -Stengel, R. G., Handelsmann, Aarhof, Langmauerweg 110",Bern,dehyphen;korr_strasse
-1883-einwohner-183-062,1883,183,einwohner,62,62,person,,1,Walhard,1,,,Rudolph,,Sohn,,Seifensieder,,,1,,Langmauerweg,110,,,"qwen3.8-27b, Bild 2x",high,,"— Rudolph, Sohn, Seifensieder, Langmauerweg 110",Bern,dehyphen;korr_strasse;korr_feld
+1883-einwohner-183-059,1883,183,einwohner,59,59,person,,0,Walthard,,,,Bertha,,,,Gehülf. d. J.-B.-L.-B.,,,1,,Kramg,53,,,"qwen3.8-27b, Bild 2x",high,,"Walthard, Bertha, Gehülf. d. J.-B.-L.-B., Kramg. 53",Bern,korr_wort_bild
+1883-einwohner-183-060,1883,183,einwohner,60,60,person,,1,Walthard,1,,,J. F,,,,Portier im Zeughaus,,,1,,"Matte, Schlißlaube",18,,,"qwen3.8-27b, Bild 2x",medium,,"— J. F., Portier im Zeughaus, Matte, Schlißlaube 18",Bern,street_rare;korr_wort_bild
+1883-einwohner-183-061,1883,183,einwohner,61,61,person,,1,Walthard,1,Stengel,,R. G,,,,Handelsmann,,,1,,"Aarhof, Langmauerweg",110,,,"qwen3.8-27b, Bild 2x",high,,"— -Stengel, R. G., Handelsmann, Aarhof, Langmauerweg 110",Bern,dehyphen;korr_strasse;korr_wort_bild
+1883-einwohner-183-062,1883,183,einwohner,62,62,person,,1,Walthard,1,,,Rudolph,,Sohn,,Seifensieder,,,1,,Langmauerweg,110,,,"qwen3.8-27b, Bild 2x",high,,"— Rudolph, Sohn, Seifensieder, Langmauerweg 110",Bern,dehyphen;korr_strasse;korr_feld;korr_wort_bild
 1883-einwohner-183-063,1883,183,einwohner,63,63,person,,0,Walther,,Lengenbager,,,,,,,,,1,,Spitalg,10,,,"qwen3.8-27b, Bild 2x",high,,"Walther-Lengenbager, Spitalg. 10",Bern,
 1883-einwohner-183-064,1883,183,einwohner,64,64,person,,1,Walther,1,,,A. J. R,Oberstlieuten.,,,Kreisoberinstruktor,,,1,,Wylerstrasse,16,,,"qwen3.8-27b, Bild 2x",high,,"— A. J. R., Oberstlieuten., Kreisoberinstruktor, Wylerstrasse 16",Bern,dehyphen;korr_allianz
 1883-einwohner-183-065,1883,183,einwohner,65,65,firma,,1,Walther,1,,,Alb,,,,Notar u. Buchhalter d. Hypothekarkasse,,,1,,Brunnmattstr,23,,,"qwen3.8-27b, Bild 2x",high,,"— Alb., Notar u. Buchhalter d. Hypothekarkasse, Brunnmattstr. 23",Bern,dehyphen;korr_allianz

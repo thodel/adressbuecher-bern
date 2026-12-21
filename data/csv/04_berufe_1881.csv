@@ -1317,7 +1317,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-213-013,1881,213,berufe,13,13,person,,0,Hurni,,,,J,,,,Kabishändler,,,1,,Kramgasse,188,,Kabishändler.,"qwen3.8-27b, Bild 2x",high,,"Hurni, J., Kramgasse 188",Bern,
 1881-berufe-213-014,1881,213,berufe,14,14,person,,0,Küpfer,,,,,,Frau,,Kabishändler,,,1,,Postg,37,,Kabishändler.,"qwen3.8-27b, Bild 2x",high,,"Küpfer, Frau, Postg. 37, an Diensttagen Kramgasse 142",Bern,
 1881-berufe-213-015,1881,213,berufe,15,15,person,,0,Käser,,Streit,,,,Frau,,Kabishändler,,,1,,Neueng,113,,Kabishändler.,"qwen3.8-27b, Bild 2x",high,,"Käser-Streit, Frau, Neueng. 113",Bern,korr_strasse
-1881-berufe-213-016,1881,213,berufe,16,16,person,,0,Aberhalden,,,,,,Wittwe,,Kabishobler,,,1,,Linde,184 f,,Kabishobler.,"qwen3.8-27b, Bild 2x",high,,"Aberhalden, Wittwe, Linde 184 f",Bern,
+1881-berufe-213-016,1881,213,berufe,16,16,person,,0,Abderhalden,,,,,,Wittwe,,Kabishobler,,,1,,Linde,184 f,,Kabishobler.,"qwen3.8-27b, Bild 2x",high,,"Abderhalden, Wittwe, Linde 184 f",Bern,korr_wort_bild
 1881-berufe-213-017,1881,213,berufe,17,17,person,,0,Aegerter,,,,Jakob,,,,Kabishobler,,,1,,Neueng,113 a,,Kabishobler.,"qwen3.8-27b, Bild 2x",high,,"Aegerter, Jakob, Aufträge bei Käser-Streit, Neueng. 113 a",Bern,korr_strasse
 1881-berufe-213-018,1881,213,berufe,18,18,person,,0,Jaggi,,,,,,Frau,,Kabishobler,,,1,,Aarbergerg,30,,Kabishobler.,"qwen3.8-27b, Bild 2x",high,,"Jaggi, Frau, Aarbergerg. 30",Bern,korr_leerzeichen
 1881-berufe-213-019,1881,213,berufe,19,19,person,,0,Messer,,,,Emilie,,,,Kabishobler,,,1,,Schauplatzg,208,,Kabishobler.,"qwen3.8-27b, Bild 2x",high,,"Messer, Emilie, Schauplatzg. 208, Abl. Kesslergasse 283",Bern,
@@ -2683,7 +2683,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-230-056,1881,230,berufe,56,56,person,,0,Wytt en,,,,Daniel,,,,Schneider,,,1,,Länggasse,289 d,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Wytt en, Daniel, Länggasse 289 d",Bern,
 1881-berufe-230-057,1881,230,berufe,57,57,person,,0,Ziegler,,,,F,,,,Schneider,,,1,,Neuengasse,111,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Ziegler, F., Neuengasse 111",Bern,korr_leerzeichen
 1881-berufe-230-058,1881,230,berufe,58,58,person,,0,Zwahlen,,,,A,,,,Schneider,,,1,,Kesslergasse,285,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Zwahlen, A., Kesslergasse 285",Bern,
-1881-berufe-230-059,1881,230,berufe,59,59,person,,0,Aberhalden,,,,Marg,,,,Schneiderin,,,1,,Marktg,82,,Schneiderinnen. a) Damenschneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Aberhalden, Marg., Marktg. 82",Bern,oberrubrik
+1881-berufe-230-059,1881,230,berufe,59,59,person,,0,Abderhalden,,,,Marg,,,,Schneiderin,,,1,,Marktg,82,,Schneiderinnen. a) Damenschneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Abderhalden, Marg., Marktg. 82",Bern,korr_wort_bild;oberrubrik
 1881-berufe-230-060,1881,230,berufe,60,60,person,,0,Adam,,,,Schwestern,,,,Schneiderin,,,1,,Gerbern gr,141,,Schneiderinnen. a) Damenschneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Adam, Schwestern, Gerbern gr. 141",Bern,oberrubrik
 1881-berufe-230-061,1881,230,berufe,61,61,person,,0,Aebi,,,,M,,,,Schneiderin,,,1,,Metzgerg,121,,Schneiderinnen. a) Damenschneiderinnen.,"qwen3.8-27b, Bild 2x",high,,"Aebi, M., Metzgerg. 121",Bern,oberrubrik
 1881-berufe-230-062,1881,230,berufe,62,62,firma,,0,Aebi,,,,Elise,,,,Schneiderin,,,1,,äusseres Bollwerk,263 b,,Schneiderinnen. a) Damenschneiderinnen.,"qwen3.8-27b, Bild 2x",medium,,"Aebi, Elise, äusseres Bollwerk 263 b",Bern,street_rare;oberrubrik
@@ -3603,7 +3603,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-239-059,1881,239,berufe,59,59,firma,,0,Bill,,,,J. G,,,,Nachfolger v. Grossglauser & Bill,,,1,,Holligen,149 a,,Tabak- und Cigarrenfabrikanten.,"qwen3.8-27b, Bild 2x",high,,"Bill, J. G., Nachfolger v. Grossglauser & Bill, Holligen 149 a",Bern,
 1881-berufe-239-060,1881,239,berufe,60,60,person,,0,Hümmer,,,,J. G,,,,,,,1,,Christoffelg,179 b,,Tabak- und Cigarrenfabrikanten.,"qwen3.8-27b, Bild 2x",high,,"Hümmer, J. G., Christoffelg. 179 b und Mattenhef 320",Bern,
 1881-berufe-239-061,1881,239,berufe,61,61,person,,0,Meyer,,,,J,,,,,,,1,,Stalden,4 a,,Tabak- und Cigarrenfabrikanten.,"qwen3.8-27b, Bild 2x",high,,"Meyer, J., Stalden 4 a",Bern,
-1881-berufe-239-062,1881,239,berufe,62,62,person,,0,Oppiger,,Grossglauser,,S,,,,,,,1,,Längg,200 a,,Tabak- und Cigarrenfabrikanten.,"qwen3.8-27b, Bild 2x",high,,"Oppiger-Grossglauser, S., Längg. 200 a",Bern,
+1881-berufe-239-062,1881,239,berufe,62,62,person,,0,Oppliger,,Grossglauser,,S,,,,,,,1,,Längg,200 a,,Tabak- und Cigarrenfabrikanten.,"qwen3.8-27b, Bild 2x",high,,"Oppliger-Grossglauser, S., Längg. 200 a",Bern,korr_wort_bild
 1881-berufe-239-063,1881,239,berufe,63,63,person,,0,Scholl,,,,,,,,,,,1,,Hirschengraben,189 a,,Tabak- und Cigarrenfabrikanten.,"qwen3.8-27b, Bild 2x",high,,"Scholl, Hirschengraben 189 a",Bern,
 1881-berufe-240-001,1881,240,berufe,1,1,person,,0,Cadé,,Monteil,,,,,,,,,1,,Marktg,48,,Tabak- und Cigarrenhandlungen.,"qwen3.8-27b, Bild 2x",medium,,"Cadé-Monteil, Marktg. 48",Bern,surname_split
 1881-berufe-240-002,1881,240,berufe,2,2,person,,0,Christen,,,,Jakob,,,,,,,1,,Metzgerg,64,,Tabak- und Cigarrenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Christen, Jakob, Metzgerg. 64",Bern,
@@ -3843,7 +3843,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-243-024,1881,243,berufe,24,24,person,,0,Lienhard,,,,,,Jgfr.,,,,,1,,Theaterg,235,,Waschanstalten. b) Feinwaschen.,"qwen3.8-27b, Bild 2x",high,,"Lienhard, Jgfr., Theaterg. 235",Bern,oberrubrik
 1881-berufe-243-025,1881,243,berufe,25,25,person,,0,Neithardt,,Hubacher,,A,,Frau,,,,,1,,oberer Sulgenbach,107 b,,Waschanstalten. b) Feinwaschen.,"qwen3.8-27b, Bild 2x",high,,"Neithardt-Hubacher, Frau A., oberer Sulgenbach 107 b (Brunnenhof)",Bern,oberrubrik
 1881-berufe-243-026,1881,243,berufe,26,26,person,,0,Nussbaum,,,,A,,,,,,,1,,Gerberngr,138,,Waschanstalten. b) Feinwaschen.,"qwen3.8-27b, Bild 2x",high,,"Nussbaum, A., Gerberngr. 138",Bern,oberrubrik
-1881-berufe-243-027,1881,243,berufe,27,27,person,,0,Opplinger,,Rhyn,,,,Frau,,,,,1,,Länggasse,291 i,,Waschanstalten. b) Feinwaschen.,"qwen3.8-27b, Bild 2x",high,,"Opplinger-Rhyn, Frau, Länggasse 291 i",Bern,oberrubrik
+1881-berufe-243-027,1881,243,berufe,27,27,person,,0,Oppliger,,Rhyn,,,,Frau,,,,,1,,Länggasse,291 i,,Waschanstalten. b) Feinwaschen.,"qwen3.8-27b, Bild 2x",high,,"Oppliger-Rhyn, Frau, Länggasse 291 i",Bern,korr_wort_bild;oberrubrik
 1881-berufe-243-028,1881,243,berufe,28,28,person,,0,Pfister,,Mettler,,,,Frau,,,,,1,,Mattenhof,302 d,,Waschanstalten. b) Feinwaschen.,"qwen3.8-27b, Bild 2x",high,,"Pfister-Mettler, Frau, Mattenhof 302 d",Bern,oberrubrik
 1881-berufe-243-029,1881,243,berufe,29,29,person,,0,Richard,,,,Kathar,,,,,,,1,,Gerberngr,139,,Waschanstalten. b) Feinwaschen.,"qwen3.8-27b, Bild 2x",high,,"Richard, Kathar., Gerberngr. 139",Bern,oberrubrik
 1881-berufe-243-030,1881,243,berufe,30,30,person,,0,Rieder,,,,,,Wittwe,,,,,1,,Gerechtigkeitsg,96,,Waschanstalten. b) Feinwaschen.,"qwen3.8-27b, Bild 2x",high,,"Rieder, Wittwe, Gerechtigkeitsg. 96",Bern,oberrubrik

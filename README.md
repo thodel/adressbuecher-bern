@@ -195,6 +195,10 @@ Schema wie [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau),
   nötig. Seit 21.12.2026 zählen Stichproben das getrennt (`getrennt`), nicht als Fehler; die älteren Stichproben zählten es mit.
 - **Langes s** (seit 21.12.2026, Fraktur-Bände 1861–1879): «Probſt», «Joſ.» stehen als «Probst», «Jos.» wie in den übrigen
   98 % der Fraktur-Zeilen (`convert.fix_long_s`, `qa_flags` «langes_s», 2 672 Zeilen samt Rubriken); ß bleibt, es ist gedruckt.
+- **Gleich verlesene Wörter** (seit 20./21.12.2026, alle Bände, `convert.WORD_AT_IMAGE`, `qa_flags` «korr_wort_bild»,
+  2 746 Zeilen seit 21.12.): 49 Formen, die die Modelle in vielen Bänden gleich verlesen, oft über eine Trennung hinweg
+  («Wasserwerksgasse» für «Wasser-werkgasse», «Opplinger»/«Opplicher»/«Oppiger» für «Oppliger», «Klärtschi» für «Kläntschi»).
+  Je Form bis zu 10 Stellen am Bild geprüft; 316 von 318 wie korrigiert, 2 nahe daran («Bubenbergplatz», «Walthardt»).
 - **Angaben im falschen Feld** (seit 21.12.2026, alle Bände, `convert.fix_misplaced`, `qa_flags` «feld», 1 250 Zeilen):
   «**Alkoholverwaltung**, eidg.» ist eine Institution, «eidg.» gehört zum Namen, nicht in den Beruf (auch «städtische»,
   «kant.» usw.); bei «Dr., Prof. d. Chemie» steht «Prof.» nur im Beruf, nicht zusätzlich im Titel; «i. F. Röthlisberger &
