@@ -206,6 +206,16 @@ ENTRY_AT_IMAGE = {
     # 1899 (#4): gedruckt «Schneiter» (Bild 310 mit drei Fortsetzungen, Bild 377 Drogueriewaren)
     **{f"1899-einwohner-310-{n:03d}": {"surname": ("Schniter", "Schneiter")} for n in range(33, 37)},
     "1899-berufe-377-038": {"surname": ("Schneider", "Schneiter")},
+    # Rubriken am Bild (Korrekturplan Schritt 5, 21.12.2026): die Überschrift der nächsten Rubrik oder ein Kolumnentitel
+    # stand über einem Teil der vorigen Rubrik.
+    **{f"1893-berufe-316-{n:03d}": {"heading": ("Comestibleshandlungen.", "Colonialwarenhandlungen.")} for n in range(46, 77)},
+    **{f"1901-berufe-435-{n:03d}": {"heading": ("Buchdruckerei-Utensilien.", "Buchdruckereien.")} for n in range(45, 73)},
+    **{f"1906-berufe-446-{n:03d}": {"heading": ("Büchsenmacher.", "Buch-, Verlags- u. Kunsthandlungen.")} for n in range(23, 49)
+       if n != 44},
+    **{f"1910-berufe-494-{n:03d}": {"heading": ("Kaffee-Extrakt-Fabrik.", "Inkassobureaus.")} for n in (42, 43)},
+    **{f"1910-berufe-495-{n:03d}": {"heading": ("Kaffee-Extrakt-Fabrik.", "Kaffee- und Küchliwirtschaften.")}
+       for n in range(1, 39) if n != 7},
+    **{f"1910-berufe-525-{n:03d}": {"heading": ("Mineralwasserhandlungen.", "Mineralwasserfabrikanten.")} for n in range(1, 10)},
 }
 
 

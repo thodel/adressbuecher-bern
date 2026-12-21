@@ -35,6 +35,11 @@ schreibt sonst Metzgergasse), «Langnauerweg» (die Stichprobe irrt, die Strasse
   150 (29 %, davon 18 eine dritte Form), Strassen 86 von 150 (57 %); 128 Einträge berichtigt (`data/review/seltene_formen.csv`,
   `convert.rare_forms`). Nach der Drittel-Regel lohnen weitere Pakete nur für Strassen (rund 1 000 offene Stellen,
   hochgerechnet etwa 570 Fehler); für Namen nicht (rund 1 700 Stellen, etwa 490 Fehler bei 71 % richtigen).
+- Schritt 5 umgesetzt (21.12.2026, `ENTRY_AT_IMAGE`, 132 Zeilen): fünf Rubriken standen über einem Teil der vorigen
+  Rubrik, am Bild abgegrenzt: 1893 «Comestibleshandlungen» → Colonialwarenhandlungen (31), 1901 «Buchdruckerei-Utensilien»
+  → Buchdruckereien (28), 1906 «Büchsenmacher» → Buch-, Verlags- u. Kunsthandlungen (25), 1910 «Kaffee-Extrakt-Fabrik» →
+  Inkassobureaus (2) und Kaffee- und Küchliwirtschaften (37), 1910 «Mineralwasserhandlungen» → Mineralwasserfabrikanten (9).
+  1899 «Liqueurhandlungen»/«Liqueurshandlungen» bleibt (Kolumnentitel und Überschrift verschieden, Auslegungsfall).
 - Schritt 3, Strassen vollständig (21.12.2026, Entscheid Tobias «nur Strassen»): die übrigen 1 009 Strassenstellen in fünf
   Paketen am Bild: 427 häufige Form, 100 dritte Form, 449 so gedruckt, 33 unklar; 521 berichtigt (3 dritte Formen
   verworfen). Namen bleiben beim ersten Paket.

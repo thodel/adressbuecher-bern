@@ -344,3 +344,17 @@ class SelteneFormen(unittest.TestCase):
     def test_echte_seltene_namen_bleiben(self):  # am Bild als gedruckt bestätigt, z. B. «Jentzer» neben «Jenzer»
         gelesen = {v[0] for e in convert.RARE.values() for v in e.values()}
         self.assertFalse({"Jentzer", "Morat", "Moses", "Baum"} & gelesen)
+
+
+class RubrikAmBild(unittest.TestCase):
+    """Korrekturplan Schritt 5: Rubriken über einem Teil der vorigen Rubrik, am Bild berichtigt (ENTRY_AT_IMAGE)."""
+
+    def test_buchhandlungen_1906(self):
+        r = {"entry_id": "1906-berufe-446-028", "heading": "Büchsenmacher.", "street_raw": "", "qa_flags": "",
+             "text": "* Kaiser & Co., Schulbuch- und Kunsthandlung"}
+        self.assertEqual(fix_at_image("1906", [r])[0]["heading"], "Buch-, Verlags- u. Kunsthandlungen.")
+
+    def test_echte_buechsenmacher_bleiben(self):  # «Büchsenmacher.» steht im Druck vor Schwarz, Hans
+        r = {"entry_id": "1906-berufe-446-049", "heading": "Büchsenmacher.", "street_raw": "", "qa_flags": "",
+             "text": "* Schwarz, Hans, Waghausg. 5 1655"}
+        self.assertEqual(fix_at_image("1906", [r]), [r])

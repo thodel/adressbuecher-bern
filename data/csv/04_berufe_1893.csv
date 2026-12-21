@@ -816,37 +816,37 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1893-berufe-316-043,1893,316,berufe,43,43,firma,,0,Häberli,,,,C,,,,,,,1,,Kramg,19,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Häberli & Cie., C., Kramg. 19",Bern,
 1893-berufe-316-044,1893,316,berufe,44,44,firma,,0,Häberlin,,,,,,,,,,,1,,Neuengasse,20,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Häberlin & Roth (en gros & en détail), Neuengasse 20",Bern,korr_strasse
 1893-berufe-316-045,1893,316,berufe,45,45,person,,0,Hörning,,,,Alph,,,,,,,1,,Marktg,58,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Hörning, Alph., Marktg. 58",Bern,
-1893-berufe-316-046,1893,316,berufe,46,46,person,,0,Hörning,,,,Otto,,,,,,,1,,"Mattenhof, Belpstr",47,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Hörning, Otto, Mattenhof, Belpstr. 47",Bern,
-1893-berufe-316-047,1893,316,berufe,47,47,firma,,0,Kindler,,,,,,,,,,,1,,Marktgasse,32,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Kindler & Comp. (en gros u. en détail), Marktgasse 32",Bern,
-1893-berufe-316-048,1893,316,berufe,48,48,firma,,0,Kocher,,,,,,,,,,,1,,Marktgasse,61,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Kocher & Ludwig, Marktgasse 61",Bern,
-1893-berufe-316-049,1893,316,berufe,49,49,person,,0,Kohler,,,,H,,,,,,,1,,Gerechtigkeitsg,61,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Kohler, H., Gerechtigkeitsg. 61",Bern,
-1893-berufe-316-050,1893,316,berufe,50,50,person,,0,König,,,,A,,,,,,,1,,Aarbergergasse,42,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"König, A., Aarbergergasse 42",Bern,korr_strasse
-1893-berufe-316-051,1893,316,berufe,51,51,person,,0,Locher,,,,C,,,,,,,1,,Spitalgasse,42,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Locher, C., Spitalgasse 42; Filiale: Mattenhof, Zieglerstrasse 31",Bern,
-1893-berufe-316-052,1893,316,berufe,52,52,person,,0,Locher,,,,J,,,,,,,1,,Kramgasse,8,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Locher, J., Kramgasse 8",Bern,
-1893-berufe-316-053,1893,316,berufe,53,53,firma,,0,Ludwig,,,,,,,,,,,1,,Aarbergerg,47,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Ludwig & Vollenweider, Aarbergerg. 47",Bern,korr_strasse
-1893-berufe-316-054,1893,316,berufe,54,54,firma,,0,Luginbühl,,Weber,,Th,,,,,,,1,,Speicherg,35,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Luginbühl-Weber, Th., (en gros & en détail), Speicherg. 35",Bern,
-1893-berufe-316-055,1893,316,berufe,55,55,person,,0,Quintal,,,,Ad,,,,,,,1,,Zeughausg,14,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Quintal, Ad., Zeughausg. 14 und Reitschulhof 8",Bern,
-1893-berufe-316-056,1893,316,berufe,56,56,person,,0,Rüetschi,,,,Ed,,,,,,,1,,Kramg,67,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Rüetschi, Ed., Kramg. 67",Bern,
-1893-berufe-316-057,1893,316,berufe,57,57,firma,,0,Scheidegger,,Wyler,,,,,,,,,1,,beim Zeitglocken,1,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Scheidegger-Wyler & Sohn, beim Zeitglocken 1",Bern,
-1893-berufe-316-058,1893,316,berufe,58,58,person,,0,Schiffmann,,,,J,,,,,,,1,,Schauplatzg,35,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schiffmann, J., Schauplatzg. 35",Bern,
-1893-berufe-316-059,1893,316,berufe,59,59,person,,0,Schneider,,,,F. F,,,,,,,1,,"Lorr., Jurastr",9,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schneider, F. F., Lorr., Jurastr. 9",Bern,
-1893-berufe-316-060,1893,316,berufe,60,60,person,,0,Schnorf,,,,"J., jr",,,,,,,1,,Zeughausg,14,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schnorf, J., jr. (Ad. Quintal Nachf.), Zeughausg. 14 u. Reitschulhof 8",Bern,
-1893-berufe-316-061,1893,316,berufe,61,61,person,,0,Schulthess,,,,Em,,,,,,,1,,Kornhausplatz,13,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schulthess, Em., Kornhausplatz 13",Bern,
-1893-berufe-316-062,1893,316,berufe,62,62,person,,0,Schwarz,,,,F,,,,,,,1,,Aarbergergasse,57,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schwarz, F., Aarbergergasse 57",Bern,korr_strasse
-1893-berufe-316-063,1893,316,berufe,63,63,person,,0,Schwarz,,Wälly,,J. C,,,,,,,1,,Waisenhauspl,12,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schwarz-Wälly, J. C., Waisenhauspl. 12",Bern,
-1893-berufe-316-064,1893,316,berufe,64,64,firma,,0,Sommer,,,,,,,,,,,1,,Zeughausgasse,31,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Sommer & Wäber (en gros & en détail), Zeughausgasse 31",Bern,
-1893-berufe-316-065,1893,316,berufe,65,65,person,,0,Stämpfli,,,,B,,,,,,,1,,Metzgerg,47,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Stämpfli, B., Metzgerg. 47",Bern,
-1893-berufe-316-066,1893,316,berufe,66,66,firma,,0,Steffen,,,,Gebr,,,,,,,1,,Schauplatzg,40,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Steffen, Gebr., Schauplatzg. 40 und Filiale: Mattenhof, Seilerstr. 6",Bern,
-1893-berufe-316-067,1893,316,berufe,67,67,firma,,0,Steinegger,,,,,,,,,,,1,,"Stalden, Läuferplatz",6,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",medium,,"Steinegger & Houriet (en gros et mi-gros), Stalden, Läuferplatz 6",Bern,hyphen;korr_leerzeichen
-1893-berufe-316-068,1893,316,berufe,68,68,person,,0,Steinhauser,,,,J,,,,,,,1,,Kramg,5,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Steinhauser, J., Kramg. 5",Bern,
-1893-berufe-316-069,1893,316,berufe,69,69,person,,0,Strässle,,,,Jos,,,,,,,1,,Gerechtigkeitsg,64,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Strässle, Jos., Gerechtigkeitsg. 64",Bern,
-1893-berufe-316-070,1893,316,berufe,70,70,firma,,0,Stucker,,,,,,,,,,,1,,Waisenhausplatz,29,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Stucker & Bieri, Nachf. v. J. C. Häberli, Waisenhausplatz 29",Bern,
-1893-berufe-316-071,1893,316,berufe,71,71,person,,0,Tschanz,,,,Hans,,,,,,,1,,Kramgasse,75,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Tschanz, Hans, Kramgasse 75",Bern,
-1893-berufe-316-072,1893,316,berufe,72,72,person,,0,Vatter,,,,G. F,,,,,,,1,,Kramgasse,69,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Vatter, G. F., Kramgasse 69",Bern,
-1893-berufe-316-073,1893,316,berufe,73,73,person,,0,Walther,,,,Arn,,,,,,,1,,Spitalg,10,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Walther, Arn., Spitalg. 10",Bern,
-1893-berufe-316-074,1893,316,berufe,74,74,firma,,0,Winter,,,,G,,,,,,,1,,"Längg., Gesellschaftstr",22,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Winter, G., Längg., Gesellschaftstr. 22",Bern,
-1893-berufe-316-075,1893,316,berufe,75,75,person,,0,Zimmermann,,,,Karl,,,,,,,1,,Marktg,4,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Zimmermann, Karl, Marktg. 4",Bern,
-1893-berufe-316-076,1893,316,berufe,76,76,person,,0,Zurbuchen,,,,A,,,,,,,1,,Aarbergerg,61,,Comestibleshandlungen.,"qwen3.8-27b, Bild 2x",high,,"Zurbuchen, A., Aarbergerg. 61",Bern,korr_strasse
+1893-berufe-316-046,1893,316,berufe,46,46,person,,0,Hörning,,,,Otto,,,,,,,1,,"Mattenhof, Belpstr",47,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Hörning, Otto, Mattenhof, Belpstr. 47",Bern,korr_bild
+1893-berufe-316-047,1893,316,berufe,47,47,firma,,0,Kindler,,,,,,,,,,,1,,Marktgasse,32,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Kindler & Comp. (en gros u. en détail), Marktgasse 32",Bern,korr_bild
+1893-berufe-316-048,1893,316,berufe,48,48,firma,,0,Kocher,,,,,,,,,,,1,,Marktgasse,61,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Kocher & Ludwig, Marktgasse 61",Bern,korr_bild
+1893-berufe-316-049,1893,316,berufe,49,49,person,,0,Kohler,,,,H,,,,,,,1,,Gerechtigkeitsg,61,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Kohler, H., Gerechtigkeitsg. 61",Bern,korr_bild
+1893-berufe-316-050,1893,316,berufe,50,50,person,,0,König,,,,A,,,,,,,1,,Aarbergergasse,42,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"König, A., Aarbergergasse 42",Bern,korr_strasse;korr_bild
+1893-berufe-316-051,1893,316,berufe,51,51,person,,0,Locher,,,,C,,,,,,,1,,Spitalgasse,42,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Locher, C., Spitalgasse 42; Filiale: Mattenhof, Zieglerstrasse 31",Bern,korr_bild
+1893-berufe-316-052,1893,316,berufe,52,52,person,,0,Locher,,,,J,,,,,,,1,,Kramgasse,8,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Locher, J., Kramgasse 8",Bern,korr_bild
+1893-berufe-316-053,1893,316,berufe,53,53,firma,,0,Ludwig,,,,,,,,,,,1,,Aarbergerg,47,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Ludwig & Vollenweider, Aarbergerg. 47",Bern,korr_strasse;korr_bild
+1893-berufe-316-054,1893,316,berufe,54,54,firma,,0,Luginbühl,,Weber,,Th,,,,,,,1,,Speicherg,35,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Luginbühl-Weber, Th., (en gros & en détail), Speicherg. 35",Bern,korr_bild
+1893-berufe-316-055,1893,316,berufe,55,55,person,,0,Quintal,,,,Ad,,,,,,,1,,Zeughausg,14,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Quintal, Ad., Zeughausg. 14 und Reitschulhof 8",Bern,korr_bild
+1893-berufe-316-056,1893,316,berufe,56,56,person,,0,Rüetschi,,,,Ed,,,,,,,1,,Kramg,67,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Rüetschi, Ed., Kramg. 67",Bern,korr_bild
+1893-berufe-316-057,1893,316,berufe,57,57,firma,,0,Scheidegger,,Wyler,,,,,,,,,1,,beim Zeitglocken,1,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Scheidegger-Wyler & Sohn, beim Zeitglocken 1",Bern,korr_bild
+1893-berufe-316-058,1893,316,berufe,58,58,person,,0,Schiffmann,,,,J,,,,,,,1,,Schauplatzg,35,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schiffmann, J., Schauplatzg. 35",Bern,korr_bild
+1893-berufe-316-059,1893,316,berufe,59,59,person,,0,Schneider,,,,F. F,,,,,,,1,,"Lorr., Jurastr",9,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schneider, F. F., Lorr., Jurastr. 9",Bern,korr_bild
+1893-berufe-316-060,1893,316,berufe,60,60,person,,0,Schnorf,,,,"J., jr",,,,,,,1,,Zeughausg,14,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schnorf, J., jr. (Ad. Quintal Nachf.), Zeughausg. 14 u. Reitschulhof 8",Bern,korr_bild
+1893-berufe-316-061,1893,316,berufe,61,61,person,,0,Schulthess,,,,Em,,,,,,,1,,Kornhausplatz,13,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schulthess, Em., Kornhausplatz 13",Bern,korr_bild
+1893-berufe-316-062,1893,316,berufe,62,62,person,,0,Schwarz,,,,F,,,,,,,1,,Aarbergergasse,57,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schwarz, F., Aarbergergasse 57",Bern,korr_strasse;korr_bild
+1893-berufe-316-063,1893,316,berufe,63,63,person,,0,Schwarz,,Wälly,,J. C,,,,,,,1,,Waisenhauspl,12,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schwarz-Wälly, J. C., Waisenhauspl. 12",Bern,korr_bild
+1893-berufe-316-064,1893,316,berufe,64,64,firma,,0,Sommer,,,,,,,,,,,1,,Zeughausgasse,31,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Sommer & Wäber (en gros & en détail), Zeughausgasse 31",Bern,korr_bild
+1893-berufe-316-065,1893,316,berufe,65,65,person,,0,Stämpfli,,,,B,,,,,,,1,,Metzgerg,47,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Stämpfli, B., Metzgerg. 47",Bern,korr_bild
+1893-berufe-316-066,1893,316,berufe,66,66,firma,,0,Steffen,,,,Gebr,,,,,,,1,,Schauplatzg,40,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Steffen, Gebr., Schauplatzg. 40 und Filiale: Mattenhof, Seilerstr. 6",Bern,korr_bild
+1893-berufe-316-067,1893,316,berufe,67,67,firma,,0,Steinegger,,,,,,,,,,,1,,"Stalden, Läuferplatz",6,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",medium,,"Steinegger & Houriet (en gros et mi-gros), Stalden, Läuferplatz 6",Bern,hyphen;korr_leerzeichen;korr_bild
+1893-berufe-316-068,1893,316,berufe,68,68,person,,0,Steinhauser,,,,J,,,,,,,1,,Kramg,5,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Steinhauser, J., Kramg. 5",Bern,korr_bild
+1893-berufe-316-069,1893,316,berufe,69,69,person,,0,Strässle,,,,Jos,,,,,,,1,,Gerechtigkeitsg,64,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Strässle, Jos., Gerechtigkeitsg. 64",Bern,korr_bild
+1893-berufe-316-070,1893,316,berufe,70,70,firma,,0,Stucker,,,,,,,,,,,1,,Waisenhausplatz,29,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Stucker & Bieri, Nachf. v. J. C. Häberli, Waisenhausplatz 29",Bern,korr_bild
+1893-berufe-316-071,1893,316,berufe,71,71,person,,0,Tschanz,,,,Hans,,,,,,,1,,Kramgasse,75,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Tschanz, Hans, Kramgasse 75",Bern,korr_bild
+1893-berufe-316-072,1893,316,berufe,72,72,person,,0,Vatter,,,,G. F,,,,,,,1,,Kramgasse,69,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Vatter, G. F., Kramgasse 69",Bern,korr_bild
+1893-berufe-316-073,1893,316,berufe,73,73,person,,0,Walther,,,,Arn,,,,,,,1,,Spitalg,10,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Walther, Arn., Spitalg. 10",Bern,korr_bild
+1893-berufe-316-074,1893,316,berufe,74,74,firma,,0,Winter,,,,G,,,,,,,1,,"Längg., Gesellschaftstr",22,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Winter, G., Längg., Gesellschaftstr. 22",Bern,korr_bild
+1893-berufe-316-075,1893,316,berufe,75,75,person,,0,Zimmermann,,,,Karl,,,,,,,1,,Marktg,4,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Zimmermann, Karl, Marktg. 4",Bern,korr_bild
+1893-berufe-316-076,1893,316,berufe,76,76,person,,0,Zurbuchen,,,,A,,,,,,,1,,Aarbergerg,61,,Colonialwarenhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Zurbuchen, A., Aarbergerg. 61",Bern,korr_strasse;korr_bild
 1893-berufe-316-077,1893,316,berufe,77,77,person,,0,Altwegg,,,,Alb,,,,,,,1,,Gerechtigkeitsgasse,16,,Comestibles- und Delicatessen-Handlungen.,"qwen3.8-27b, Bild 2x",high,,"Altwegg, Alb., Gerechtigkeitsgasse 16",Bern,
 1893-berufe-316-078,1893,316,berufe,78,78,person,,0,Blau,,,,K,,,,,,,1,,Schauplatzgasse,7,,Comestibles- und Delicatessen-Handlungen.,"qwen3.8-27b, Bild 2x",high,,"Blau, K., Schauplatzgasse 7",Bern,
 1893-berufe-316-079,1893,316,berufe,79,79,person,,0,Burkhalter,,,,,,Frl.,,,,,1,,Bundesg,38,,Comestibles- und Delicatessen-Handlungen.,"qwen3.8-27b, Bild 2x",high,,"Burkhalter, Frl., Bundesg. 38",Bern,
