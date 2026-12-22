@@ -42,6 +42,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1861-einwohner-107-058,geprüft,Johann Jakob Karlen,1819–1873,004560,Q18757299,1052301592,,hls,bestätigt: Regierungsrat 1857–1871
 1861-einwohner-108-059,geprüft,Johann Rudolf Koch,1832–1891,032034,Q96322144,1046079204,Mathematiker|mathématicien ou mathématicienne,hls,bestätigt: Mathematiklehrer an Realschule und Gymnasium Bern
 1861-einwohner-112-038,geprüft,Samuel Lehmann,1808–1896,004583,Q1697834,1052362583,personnalité politique|Politiker,hls,"bestätigt: Regierungsrat, dann alt Regierungsrat, 1895 Dr. med.; gleiche Adresse und Beruf wie in den übrigen Einträgen"
+1861-einwohner-116-066,wahrscheinlich,Adolf Methfessel,1836–1909,,Q52123287,1193523516,Maler,wikidata,
 1861-einwohner-117-007,geprüft,Johann Karl Meyer,1819–1885,024056,Q136637806,1068604921,,hls,"bestätigt: Oberzollsekretär, 1864–1872 Oberzolldirektor; Direktor der Bern-Luzern-Bahn und Oberst, Bundesgasse 226"
 1861-einwohner-117-042,geprüft,Paul Migy,1814–1879,004610,Q2061299,1052423884,,hls,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879"
 1861-einwohner-118-042,geprüft,Egbert Friedrich von Mülinen,1817–1887,027089,Q20181084,101397593,Privatgelehrter|chercheur indépendant|historien ou historienne|Historiker,hls,"bestätigt: Ehefrau von Mutach, Privatgelehrter, Gerechtigkeitsgasse"
@@ -1673,6 +1674,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1881-einwohner-172-040,geprüft,Johann Sommer,1852–1933,048781,Q110521925,1081684593,,hls,"plausibel: Spezereihandlung schon 1881, Geschäftseröffnung laut Artikel erst 1883"
 1881-einwohner-172-062,geprüft,Wilhelm Spieß,1854–1930,028290,Q94866779,1045657050,professeur d'éducation physique et sportive|historien ou historienne de l'art|Ku,hls,"bestätigt: Primarlehrer in Bern, Friedbühlschule"
 1881-einwohner-173-033,geprüft,Johann Anton Stäger,1850–1942,031819,Q96403678,1082548359,,hls,"bestätigt: Postbeamter in Bern, Kursinspektor, Stellvertreter des Oberpostdirektors, Effingerstrasse 46"
+1881-einwohner-173-054,wahrscheinlich,Jakob Stammler,1840–1925,003016,Q1520142,126979014,Religion,hls,
 1881-einwohner-173-059,geprüft,Karl Stämpfli,1844–1894,004742,Q1733122,1052618944,Buchdrucker|entrepreneur ou entrepreneuse|Unternehmer|personnalité politique|Pol,hls,"bestätigt: Buchdrucker, Ehefrau Studer, Druckerei an der Hallerstrasse"
 1881-einwohner-174-057,geprüft,Albert Steck,1843–1899,013294,Q1562529,1062524365,personnalité politique|Politiker,hls,"bestätigt: Fürsprecher, Redaktor und Literat Albert Steck"
 1881-einwohner-174-061,geprüft,Theodor Steck-Hofmann,1857–1937,032102,Q55072867,1059895382,Entomologe|entomologiste,hls,"bestätigt: Konservator der entomologischen Sammlung, Bibliothekar der Stadtbibliothek"
@@ -2468,6 +2470,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1888-einwohner-226-025,geprüft,Johann Sommer,1852–1933,048781,Q110521925,1081684593,,hls,"bestätigt: Kolonialwaren Joh. Sommer und Cie., Ehefrau Wälti; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1888-einwohner-226-068,geprüft,Wilhelm Spieß,1854–1930,028290,Q94866779,1045657050,professeur d'éducation physique et sportive|historien ou historienne de l'art|Ku,hls,"bestätigt: Primarlehrer in Bern, Friedbühlschule"
 1888-einwohner-227-056,geprüft,Johann Anton Stäger,1850–1942,031819,Q96403678,1082548359,,hls,"bestätigt: Postbeamter in Bern, Kursinspektor, Stellvertreter des Oberpostdirektors, Effingerstrasse 46"
+1888-einwohner-228-012,wahrscheinlich,Jakob Stammler,1840–1925,003016,Q1520142,126979014,Religion,hls,
 1888-einwohner-228-034,geprüft,Karl Stämpfli,1844–1894,004742,Q1733122,1052618944,Buchdrucker|entrepreneur ou entrepreneuse|Unternehmer|personnalité politique|Pol,hls,"bestätigt: Buchdrucker, Ehefrau Studer, Druckerei an der Hallerstrasse"
 1888-einwohner-229-032,geprüft,Albert Steck,1843–1899,013294,Q1562529,1062524365,personnalité politique|Politiker,hls,"bestätigt: Fürsprecher, Redaktor und Literat Albert Steck"
 1888-einwohner-229-035,geprüft,Rudolf Steck,1842–1924,010857,Q24192517,117224634,théologien ou théologienne|Theologe|professeur d'université|Hochschullehrer|Past,hls,"bestätigt: Theologe, Professor ab 1881, Oberweg 5 und Sonnenbergstrasse 12"
@@ -2792,6 +2795,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1891-einwohner-262-036,geprüft,Johann Sommer,1852–1933,048781,Q110521925,1081684593,,hls,"bestätigt: Kolonialwaren Joh. Sommer und Cie., Ehefrau Wälti; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1891-einwohner-263-013,geprüft,Wilhelm Spieß,1854–1930,028290,Q94866779,1045657050,professeur d'éducation physique et sportive|historien ou historienne de l'art|Ku,hls,"bestätigt: Primarlehrer in Bern, Friedbühlschule"
 1891-einwohner-264-003,geprüft,Johann Anton Stäger,1850–1942,031819,Q96403678,1082548359,,hls,"bestätigt: Postbeamter in Bern, Kursinspektor, Stellvertreter des Oberpostdirektors, Effingerstrasse 46"
+1891-einwohner-264-038,wahrscheinlich,Jakob Stammler,1840–1925,003016,Q1520142,126979014,Religion,hls,
 1891-einwohner-264-067,geprüft,Karl Stämpfli,1844–1894,004742,Q1733122,1052618944,Buchdrucker|entrepreneur ou entrepreneuse|Unternehmer|personnalité politique|Pol,hls,"bestätigt: Buchdrucker, Ehefrau Studer, Druckerei an der Hallerstrasse"
 1891-einwohner-265-066,geprüft,Albert Steck,1843–1899,013294,Q1562529,1062524365,personnalité politique|Politiker,hls,"bestätigt: Fürsprecher, Redaktor und Literat Albert Steck"
 1891-einwohner-265-068,geprüft,Rudolf Steck,1842–1924,010857,Q24192517,117224634,théologien ou théologienne|Theologe|professeur d'université|Hochschullehrer|Past,hls,"bestätigt: Theologe, Professor ab 1881, Oberweg 5 und Sonnenbergstrasse 12"
@@ -4303,6 +4307,9 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1897-einwohner-331-035,wahrscheinlich,Theodor Volmar,1847–1937,,Q30204015,1309074542,photographe,wikidata,
 1897-einwohner-331-057,wahrscheinlich,Adolf Wäber,1841–1913,,Q96758102,128024143,Lehrer,wikidata,
 1897-einwohner-333-001,geprüft,Hermann Walser,1870–1919,032106,Q78074579,117128228,Sekundarlehrer|enseignant ou enseignante du secondaire|professeur d'université|H,hls,"bestätigt: Gymnasiallehrer in Bern, dann Professor, Junkerngasse 53"
+1897-einwohner-333-014,möglich,Max Walthard,1867–1933,,Q17194428,119046563,gynécologue,wikidata,
+1897-einwohner-333-015,möglich,Max Walthard,1867–1933,,Q17194428,119046563,gynécologue,wikidata,
+1897-einwohner-333-017,möglich,Max Walthard,1867–1933,,Q17194428,119046563,gynécologue,wikidata,
 1897-einwohner-334-027,möglich,Oskar Walzel,1864–1944,,Q90520,11876425X,spécialiste de la littérature,wikidata,
 1897-einwohner-334-062,geprüft,Nikolaus Wassilieff,1857–1920,014786,Q55847139,1013368207,médecin|Arzt|Funktionär|fonctionnaire,hls,"bestätigt: Dr. med. 1887 in Bern, ab 1890 Arbeitersekretär"
 1897-einwohner-335-007,geprüft,Friedrich von Wattenwyl,1852–1912,005668,Q4024791,1052644589,personnalité politique|Politiker,hls,"bestätigt: Stadtoberförster 1887–1892, dann Regierungsrat, Marienstrasse 24"
@@ -5044,7 +5051,6 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1901-berufe-415-008,geprüft,Martha Sommer,1863–1944,014645,Q78071469,1047895781,gynécologue|Gynäkologe,hls,bestätigt: Frauenärztin in Bern ab 1898
 1901-berufe-415-016,geprüft,Ernst Tavel,1858–1912,014662,Q96419754,1055418768,médecin|Arzt,hls,"bestätigt: Arzt, Direktor des Bakteriologischen Instituts, Professor der Chirurgie"
 1901-berufe-415-022,geprüft,Adolf Vogt,1823–1907,048320,Q57356825,117467197,personnalité politique locale|Kommunalpolitiker|Hochschullehrer|professeur d'uni,hls,"bestätigt: Arzt und Professor, Marktgasse, Spitalgasse, Falkenplatz 14"
-1901-berufe-415-025,wahrscheinlich,Max Walthard,1867–1933,,Q17194428,119046563,gynécologue,wikidata,
 1901-berufe-415-028,geprüft,Hans Wildbolz,1873–1940,014693,Q94861903,117580414,urologue|Urologe|chirurgien ou chirurgienne|Chirurg|médecin|Arzt,hls,"bestätigt: Arzt, Privatdozent für Chirurgie, Harnorgane"
 1901-berufe-416-045,wahrscheinlich,Karl Daut,1863–1930,,Q94899128,1012394328,Apotheker,wikidata,
 1901-berufe-416-065,geprüft,Johann Hirter,1855–1926,004531,Q1641554,1052288634,personnalité politique|Politiker,hls,"bestätigt: Ehefrauen Böhlen und Weber, Spedition und Kohlenhandlung Gurtengasse 3; gleiche Adresse und Beruf wie in den übrigen Einträgen"
@@ -7008,6 +7014,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1905-einwohner-379-059,geprüft,Johann Sommer,1852–1933,048781,Q110521925,1081684593,,hls,"bestätigt: Kolonialwaren Joh. Sommer und Cie., Ehefrau Wälti; gleiche Adresse und Beruf wie in den übrigen Einträgen"
 1905-einwohner-380-057,geprüft,Wilhelm Spieß,1854–1930,028290,Q94866779,1045657050,professeur d'éducation physique et sportive|historien ou historienne de l'art|Ku,hls,"bestätigt: Primarlehrer in Bern, Friedbühlschule"
 1905-einwohner-382-016,geprüft,Johann Anton Stäger,1850–1942,031819,Q96403678,1082548359,,hls,"bestätigt: Postbeamter in Bern, Kursinspektor, Stellvertreter des Oberpostdirektors, Effingerstrasse 46"
+1905-einwohner-383-006,wahrscheinlich,Jakob Stammler,1840–1925,003016,Q1520142,126979014,Religion,hls,
 1905-einwohner-383-030,geprüft,Emma Stämpfli-Studer,1848–1930,012306,Q1338098,1073347400,personnalité du monde des affaires|Geschäftsmann,hls,"bestätigt: Buchdruckereibesitzerin am Falkenweg 11, Ehename Stämpfli-Studer"
 1905-einwohner-384-028,geprüft,Rudolf Steck,1842–1924,010857,Q24192517,117224634,théologien ou théologienne|Theologe|professeur d'université|Hochschullehrer|Past,hls,"bestätigt: Theologe, Professor ab 1881, Oberweg 5 und Sonnenbergstrasse 12"
 1905-einwohner-384-030,geprüft,Theodor Steck-Hofmann,1857–1937,032102,Q55072867,1059895382,Entomologe|entomologiste,hls,"bestätigt: Konservator der entomologischen Sammlung, Bibliothekar der Stadtbibliothek"
@@ -7907,6 +7914,7 @@ entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
 1908-berufe-409-005,geprüft,Walther Sahli,1860–1916,049123,Q78070595,1270646842,médecin|Arzt,hls,"bestätigt: Arzt, Zentralsekretär des Roten Kreuzes"
 1908-berufe-409-018,geprüft,Martha Sommer,1863–1944,014645,Q78071469,1047895781,gynécologue|Gynäkologe,hls,bestätigt: Frauenärztin in Bern ab 1898
 1908-berufe-409-028,geprüft,Ernst Tavel,1858–1912,014662,Q96419754,1055418768,médecin|Arzt,hls,"bestätigt: Arzt, Direktor des Bakteriologischen Instituts, Professor der Chirurgie"
+1908-berufe-409-035,wahrscheinlich,Max Walthard,1867–1933,,Q17194428,119046563,gynécologue,wikidata,
 1908-berufe-409-037,geprüft,Karl August Wegelin,1879–1968,014687,Q55897047,118182684,pathologiste|Pathologe|médecin|Arzt,hls,"bestätigt: Pathologe an der Universität Bern, Ehefrau Näf"
 1908-berufe-409-039,geprüft,Hans Wildbolz,1873–1940,014693,Q94861903,117580414,urologue|Urologe|chirurgien ou chirurgienne|Chirurg|médecin|Arzt,hls,"bestätigt: Arzt, Privatdozent für Chirurgie, Harnorgane"
 1908-berufe-411-010,geprüft,Johann Wilhelm Coaz,1822–1918,028802,Q118457,117691623,scientifique de la forêt|Forstwissenschaftler|Botaniker|botaniste|météorologue|M,hls,"bestätigt: Eidgenössischer Oberforstinspektor, Thunstrasse 11"

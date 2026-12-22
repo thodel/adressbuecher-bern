@@ -41,3 +41,4 @@ volume,date,commit,entries,berufe,sample,note
 1899,2026-12-20,7d258b3,13504,6114,70/80,"Nachbesserung #4: Bild 271 und 310 aus der Nachlese, Feuerwehr-Gruppen, Firmen-Fortsetzungen, gleich verlesene Wörter, Rubriken am Spaltenanfang, Institutionen; frische Stichprobe weekly_1899_nachbesserung.csv; Fehler: Beruf 6, Familienname 1, Vorname 1, Titel 1, Strasse 1, Rubrik 1"
 1899,2026-12-20,00918cb,13504,6114,70/80,"Vernetzte Schweiz b7a5488: Telefon und Normdaten neu verknüpft"
 1914,2026-12-21,87e4a27,,,,"Oberrubriken im Berufsregister aller Bände (#4); Vernetzte Schweiz af5b947: Telefon und Normdaten neu verknüpft"
+1914,2026-12-22,3bbeb10,,,,"Korrekturplan Schritte 1–6 am Bild, 738 Rubriken über den Spaltenwechsel; Messung 1867/1899/1910 je 66/80 (data/review/messung_*.csv); Vernetzte Schweiz a992aa3: Telefon und Normdaten neu verknüpft"
