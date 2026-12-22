@@ -1,0 +1,81 @@
+nr,entry_id,page,text,voll_korrekt,fehler,getrennt,bemerkung
+1,1867-einwohner-196-016,196,"— C. L., gew. Burgerrathsschreiber, Junkg. 188",ja,,,
+2,1867-berufe-253-021,253,"Remke geb. Stuker, Metzg. 84",ja,,,Rubrik «Wascher u. Wascherinnen.» S. 252 geprüft
+3,1867-berufe-227-064,227,"Demme, Gebr., im Dalmazi",nein,"occupation_raw: «Gebr.» steht im Beruf, gehört in forename (Druck «Demme, Gebr., im Dalmazi», kein Beruf)",,Rubrik ok
+4,1867-einwohner-111-015,111,"— Gebrüder, Pferdehalter, Kramgasse 142",ja,,,Kopf Benteli geprüft
+5,1867-einwohner-190-023,190,"— Jb., Kondukt., Gerechtg. 76",ja,,,Kopf Tüscher geprüft
+6,1867-berufe-243-029,243,"Christen J., Kramg. 180",ja,,,Rubrik Schuhmacher. S. 243 geprüft
+7,1867-einwohner-161-040,161,"— J., Zeughsarb., Sptg. 136",ja,,,
+8,1867-berufe-229-004,229,"Maurer geb. Tschanen, Spitalgasse 148",ja,,,Rubrik Modisten. S. 228 geprüft
+9,1867-berufe-246-012,246,"Enchelmayer, Wittwe, Altenberg 187",ja,,,
+10,1867-einwohner-148-039,148,"Kehrli Mgd., Käth., Grchg. 47",nein,"text/forename: gelesen «Käth.», Druck «Näth.» (Beruf Nätherin); occupation_raw fehlt, «Näth.» im Vornamen",,
+11,1867-berufe-245-045,245,"Egloff J. J., Metzgerg. 90",ja,,,
+12,1867-einwohner-191-018,191,"Vogt F., Gärtner, Frick 69",ja,,,
+13,1867-einwohner-115-049,115,"Born M. R., Schnd. Krmg. 225",ja,,,Druck ohne Komma nach Schnd.
+14,1867-berufe-228-033,228,"Wagner u. Sohn, Kramg. 182",nein,"forename: fehlt «u. Sohn» (Firma, zwischen Name und Adresse gedruckt)",,Rubrik ok
+15,1867-berufe-214-050,214,"Steiger Elise, Brunng. 25",ja,,,Rubrik Glätterinnen. geprüft
+16,1867-einwohner-175-023,175,"Sahli Chr., gew. Reg.-Rath, Fürspr., Altbg. 161. Bür. Zeughpl. 48 (Mil.-Dir.)",ja,,zweite Adresse «Bür. Zeughpl. 48 (Mil.-Dir.)» nur in text,Rubrik «S.» = Buchstabenrubrik
+17,1867-berufe-229-062,229,"Walther J., Matte 22",ja,,,Rubrik Müller. geprüft
+18,1867-einwohner-115-036,115,"— Sl., Pferdhdl., Spchg. 6 k",ja,,,Kopf Bonef geprüft
+19,1867-berufe-249-001,249,"Hollenstein, Frau, Stalden 12",ja,,,
+20,1867-berufe-235-049,235,"Bomonti, Länggaßn. Quartier.",ja,,,Druck «Länggaßn.Quartier.» (Abstand unsicher)
+21,1867-berufe-244-023,244,"Nägele J. Mich., Käfichg. 102",ja,,,
+22,1867-einwohner-190-001,190,"Tschanz Ch., Metzger, Marz. 51",ja,,,
+23,1867-einwohner-142-024,142,"— J., Gärtner, Frick 67",ja,,,Kopf Hoffmann geprüft
+24,1867-einwohner-127-011,127,"— C. E. R., Quincailleriew.-handl., Kramgasse 200",ja,,,Kopf Fetscherin geprüft
+25,1867-berufe-231-033,231,"Kißling Frau Wittwe, Mtzg. 72",ja,,,Rubrik Nähmaschinenhalter. geprüft
+26,1867-berufe-222-040,222,"Burgdorfer'sches Lesekabinett, (H. Rüetschi-Burgdorfer) Hotellaube 229, 1. St.",nein,"surname/forename/alliance_name: Druck «(H. Rüetschi-Burgdorfer)» – Familienname Rüetschi fehlt, gelesen surname «Burgdorfer» + alliance «Burgdorfer»",occupation/text «Lesekabinett» für Druck «Lesekabinet» (angeglichen); text «1. St.» für Druck «I. St.»,Rubrik ok
+27,1867-berufe-209-058,209,"Stauffer, Zeughausplatz 248",ja,,,Rubrik Drechsler. geprüft
+28,1867-berufe-202-021,202,"Glaz Gottl., Längg. 252 b",nein,"surname: gelesen «Glaz», Druck «Glatz» (tz-Ligatur im Namen, keine Abkürzung)",,Rubrik Bäcker. ok
+29,1867-berufe-212-005,212,"Broglie J. P., Brunnad. 19",ja,,,
+30,1867-berufe-204-028,204,"Hofer, gb. Schenkel, Stald. 218",ja,,,
+31,1867-einwohner-200-002,200,"Zimmerli J., Wirth, Kaserne",ja,,,
+32,1867-berufe-233-004,233,"Weil, Joseph, Kornhpl. 152",ja,,,Rubrik Pferdehändler. S. 232 geprüft
+33,1867-berufe-236-019,236,"Wermuth J. F., Stalden 209",ja,,,
+34,1867-berufe-224-063,224,"Weber Fried., Aarbg. 40",ja,,,Rubrik Maler und Lakirer. geprüft
+35,1867-einwohner-188-010,188,"Surber J. J., Rechtsag., Kramgasse 167",ja,,,
+36,1867-einwohner-174-013,174,"Rudrauff F. L., Centralstadtkassier, Bollw. 266",ja,,,
+37,1867-einwohner-115-002,115,"Bögli Jb., Schneider, Bg. 28",ja,,,
+38,1867-einwohner-161-004,161,"— = v. Graffenried, des M. Dr. Wwe., Marktgasse 40",ja,,,Kopf v. May(=v. Tavel); title «M. Dr.» gehört dem verstorbenen Ehemann («des M. Dr. Wwe.») – als Konvention hingenommen
+39,1867-einwohner-106-018,106,"— Rud., Zeughausarbeiter, Brunng. 13",ja,,"street_raw «Brunngasse» aufgelöst, Druck/text «Brunng.»","Kopf Aeberhard, Rubrik A. geprüft"
+40,1867-einwohner-172-043,172,"— B., Modiste, Grchg. 115",ja,,,
+41,1867-berufe-214-020,214,"Kehrer J. J., Kramg. 192",ja,,,Rubrik Glaswaarenhändler. geprüft
+42,1867-berufe-221-018,221,"Burkhalter B., Matte 5",ja,,,Rubrik Kübler und Hechler. geprüft
+43,1867-berufe-210-045,210,"Streit Elise, Käfichg. 25",ja,,,Rubrik Ellenwaarenhändler. geprüft
+44,1867-berufe-246-023,246,"Engel J. G., Brunng. 28",ja,,,Rubrik Spengler. geprüft
+45,1867-berufe-205-028,205,"Heß (Reichenbach), Abl. Judengasse 112",nein,fehlende Angabe: «(Reichenbach)» (Ort der Brauerei) in keinem Feld; street_raw «Abl. Judengasse» ist die Ablage,,Rubrik Bierbrauer. ok
+46,1867-berufe-215-044,215,"Käser J., Aarbg. 37",ja,,,Rubrik Gypser und Maler. geprüft
+47,1867-einwohner-200-001,200,"Zieler F., Negot. u. Töchter, Kirchgasse 272",ja,,,«u. Töchter» im Beruf hingenommen
+48,1867-einwohner-137-003,137,"— Joh. K., Lithogr., Holl. 99",ja,,,
+49,1867-berufe-252-034,252,"Mörker Joh., Aarbergerg. 14",ja,,,Rubrik Wagner. ok
+50,1867-einwohner-189-033,189,"Tritschler J., Reg., Krmg. 217",nein,"occupation_raw/text: gelesen «Reg.», Druck «Neg.» (Negotiant; vgl. Meyer u. Tritschler, Krmg. 217)",,
+51,1867-einwohner-186-029,186,"— Isak, Müller und Wirth, Matte 108",ja,,,Kopf Stettler geprüft
+52,1867-berufe-231-021,231,"Sorg-Eichelberger M., Spitalgasse 151",ja,,,Rubrik Näherinnen oder Weißnäherinnen. S. 230 geprüft
+53,1867-berufe-227-043,227,"Joß, Nikl., Aarbg. 65",nein,"heading: fehlt, Druck «Milch- u. Butterhändler.» (Rubrik läuft aus linker Spalte in rechte über)",,
+54,1867-berufe-213-009,213,"Rasi A. V., Neueng. 33",nein,"forename/text: gelesen «A. V.», Druck «A. B.»",,Rubrik ok
+55,1867-einwohner-199-002,199,"Zahnd D., Präpar., Flkpl. 222 (Alpenegg)",ja,,,"«(Alpenegg)» nur in text – Quartier/Ortsangabe, nach Regelkorrektur kein Fehler"
+56,1867-berufe-207-054,207,"Zaugg, Speicherg. 6f",ja,,,Rubrik Büchsenschmiede. geprüft
+57,1867-einwohner-196-011,196,"Wienod H., Wirth z. a. Post, Kramgasse 168",ja,,,
+58,1867-berufe-201-033,201,"König Rud., Marzieledr. 99 (Haspelmatte)",ja,,,Klammerzusatz in street_raw
+59,1867-einwohner-181-043,181,"— Herm., Wirth z. Hirschen, Neuengasse 84",ja,,,Kopf Senn geprüft
+60,1867-einwohner-185-024,185,— (v. Riggisberg) Jkg. 184,nein,"surname: gelesen «Sinner», Druck-Kopf «v. Steiger» («—= v. Sinner» ist ein Allianzeintrag, kein neuer Kopf)",,
+61,1867-einwohner-165-020,165,"— Sam. Rud., Dienstmann, Mtzg. 94",ja,,,Kopf Müller geprüft
+62,1867-berufe-241-020,241,"Asper W., neb. d. Inselscheuer.",ja,,,Rubrik Schreiner. geprüft
+63,1867-berufe-220-031,220,"Beyeler M., Neueng. 94",ja,,,Rubrik Kostgeber. geprüft
+64,1867-einwohner-159-009,159,"— A. M., Mod., Brunng. 18",ja,,,"Kopf Mäder, Rubrik M. geprüft"
+65,1867-einwohner-182-018,182,"Siegler, Bäcker, Spitalg. 156",ja,,,
+66,1867-einwohner-162-049,162,"— Anna, geb. Rüdi, Näther., Metzgerg. 97",ja,,,Kopf Michel geprüft
+67,1867-berufe-228-038,228,"Baldesperger, Caroline, Aarbergerg. 55",ja,,,Rubrik Modisten. geprüft
+68,1867-berufe-253-024,253,"Röthlisberger=Lämmlin, Ros., Pelikan 230",ja,,,Rubrik Wascher u. Wascherinnen. geprüft
+69,1867-berufe-205-020,205,"Oß-Bürki, Aarbg. 31",nein,"surname: gelesen «Oß», Druck «Otz» (tz-Ligatur wie in «Schutzmühle», nicht ß)",,Rubrik Bettwaarenhändler. ok
+70,1867-einwohner-173-055,173,"Rubi Joh., Lithogr., Marz. 15",ja,,,
+71,1867-berufe-227-046,227,"Meyer A., geb. Gasser, Schauplatzg. 195",nein,"heading: fehlt, Druck «Milch- u. Butterhändler.»",,
+72,1867-berufe-252-016,252,"Levy Eml., Längg. 184 g",ja,,,Rubrik Viehhändler. geprüft
+73,1867-einwohner-159-049,159,"— M., Lehrerin, Klapperl. 16",ja,,,Kopf Marti geprüft
+74,1867-einwohner-108-041,108,"— J.U., Käshändl., Kßlg. 250",ja,,,Kopf Bächler geprüft
+75,1867-berufe-203-027,203,"Bolliger Chr., Spitalg. 128",ja,,,Rubrik Barbiere. geprüft
+76,1867-einwohner-142-039,142,"— P., Müller, Altb. 187",ja,,,Kopf Hofstetter geprüft
+77,1867-berufe-239-068,239,"Nyffenegger, Jgfr., Aarbg. 35",ja,,,Rubrik Schneiderinnen. S. 238 geprüft
+78,1867-einwohner-129-015,129,"— Schwestern, Damenschn., Gerechtigkeitsgasse 115",nein,"occupation_raw: «Schwestern» steht im Beruf, gehört in forename (wie «Gebrüder» Nr. 4)",,Kopf Frey(-Herosee) geprüft
+79,1867-einwohner-108-016,108,"— J., Schtssr., Längg. 208",nein,"text: gelesen «Schtssr.», Druck «Schlssr.» (Feld occupation_raw richtig)",,Kopf Antenen geprüft
+80,1867-einwohner-200-021,200,"Züllig J. U., Registr., Kfg. 110",ja,,,

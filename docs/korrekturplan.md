@@ -35,6 +35,13 @@ schreibt sonst Metzgergasse), «Langnauerweg» (die Stichprobe irrt, die Strasse
   150 (29 %, davon 18 eine dritte Form), Strassen 86 von 150 (57 %); 128 Einträge berichtigt (`data/review/seltene_formen.csv`,
   `convert.rare_forms`). Nach der Drittel-Regel lohnen weitere Pakete nur für Strassen (rund 1 000 offene Stellen,
   hochgerechnet etwa 570 Fehler); für Namen nicht (rund 1 700 Stellen, etwa 490 Fehler bei 71 % richtigen).
+- Schritt 6, Messung (22.12.2026, `data/review/messung_<Band>.csv`): je 80 neue Einträge (Seed 20261222, ohne die
+  Einträge früherer Stichproben), gleiche Regeln. 1867: 66/80 (vorher 66/80), 1899: 66/80 (vorher 70/80), 1910: 66/80
+  (vorher 68/80). Kein messbarer Unterschied: bei 80 Einträgen liegt die Streuung bei rund ±4, und die Schritte 1–5 betrafen
+  je Band nur wenige Prozent der Zeilen. Die verbleibenden Fehler (42 in 240 Einträgen) sind vor allem: Firmenzusatz oder
+  Klammerzusatz fehlt in den Feldern (9), Familienname verlesen (10, oft einmal im Kopfeintrag und dann vererbt),
+  Rubrik (6), Beruf verlesen oder im falschen Feld (8). Neu gefunden: in den Fraktur-Bänden 1862–1879 haben 738
+  Berufseinträge keine Rubrik (1867-berufe-227-039 bis -063 «Milch- u. Butterhändler.», Rubrik über den Spaltenwechsel).
 - Schritt 5 umgesetzt (21.12.2026, `ENTRY_AT_IMAGE`, 132 Zeilen): fünf Rubriken standen über einem Teil der vorigen
   Rubrik, am Bild abgegrenzt: 1893 «Comestibleshandlungen» → Colonialwarenhandlungen (31), 1901 «Buchdruckerei-Utensilien»
   → Buchdruckereien (28), 1906 «Büchsenmacher» → Buch-, Verlags- u. Kunsthandlungen (25), 1910 «Kaffee-Extrakt-Fabrik» →

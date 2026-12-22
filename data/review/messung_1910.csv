@@ -1,0 +1,81 @@
+nr,entry_id,page,text,voll_korrekt,fehler,getrennt,bemerkung
+1,1910-einwohner-312-068,312,"- Rudolf, Revisor der Telegraphen-Kontrolle, Sandrainstrasse 76",ja,,,
+2,1910-berufe-562-012,562,* Athanasiou & Cie. (orient. Zigaretten) Ringstrasse 3 1770,nein,"heading: gelesen «Engros-Verkauf:», Druck «Tabak-, Zigarren- und Zigarettenhandlungen. Engros-Verkauf:» (Oberrubrik fehlt)",,
+3,1910-berufe-500-017,500,"Röthlisberger, Chr., Brunnhofweg 21",ja,,,
+4,1910-einwohner-324-046,324,"— M., Damenschneiderin, Schauplatzgasse 19",ja,,,
+5,1910-berufe-577-020,577,"* Fehlbaum, Alfred (engros u. detail), Kramgasse 33 3481",ja,,,occupation_raw ist die Klammerangabe «(engros u. detail)»
+6,1910-einwohner-304-047,304,"— Wwe. & Sohn, Seilerei, Seilerwaren u. Fischereigerätschaftenhandlung, Zeughausgasse 39",nein,"forename/civil_status: «& Sohn» fehlt in den Feldern (gedruckt zwischen Name und Beruf «Wwe. & Sohn», nur civil_status «Wwe.» erfasst)",,Firma «Wwe. Kupferschmid & Sohn»; nach Firmenkonvention gehörte «Wwe. & Sohn» in forename
+7,1910-einwohner-325-055,325,"— Friedr., Bauführer, Lentulusstr. 69",ja,,,
+8,1910-einwohner-337-072,337,"Naphtaly, J. & Sohn, Konfektionsgesch., Spitalgasse 27",ja,,,
+9,1910-berufe-542-035,542,"Micheli, H., Dr., ob. Haspelweg 10 ☎ 3505",ja,,,
+10,1910-einwohner-385-023,385,"— R., Beamter der S. B. B., Cäcilienstr. 9",ja,,,
+11,1910-einwohner-251-042,251,"— Paul, Tiefbautechniker an d. städt. Baudirektion, Bühlstrasse 46",ja,,,
+12,1910-berufe-502-023,502,"Christ, Mathilde, Marktgasse 50",ja,,,
+13,1910-einwohner-394-062,394,"- Christen, H. O. Edw., Installateur, Elisabethenstrasse 21",ja,,,
+14,1910-berufe-549-019,549,"Schütz, Jak., Lagerweg 12",ja,,,"occupation_raw «Schneidermeister» aus der Rubrik ergänzt, im Eintrag nicht gedruckt"
+15,1910-einwohner-230-007,230,"-Zachariä, Rosa, Wwe., Elisabethenstrasse 21",ja,,,
+16,1910-einwohner-367-019,367,"Schanuel, Fr., eidg. Beamter, Kirchenfeld, Helvetiastrasse 29",nein,"surname: gelesen «Schanuel», Druck «Schaniel» (auch in text)",,
+17,1910-berufe-548-080,548,"Lange, E. H., Könizstrasse 44",ja,,,
+18,1910-einwohner-392-041,392,"— -Rech, E. R., Wwe., Pensionshalt., Effingerstrasse 69",nein,"surname: gelesen «Staufer», Druck «Stauffer» (Kopfeintrag «Stauffer, Samuel»)",,
+19,1910-einwohner-306-018,306,"— F. J., Hotel u. Restaur. z. goldenen Löwen, Spitalgasse 43 und Schauplatzgasse 32 u. 32 a 605 und 2636",nein,"text: Telefonnummer gelesen «2636», Druck «2686»",zweite Adresse «Schauplatzgasse 32 u. 32 a» nur in text,
+20,1910-einwohner-168-025,168,"Anstaltsinspektorat, kantonales, Amtshaus, Waisenhausstrasse 7 795",nein,"occupation_raw: «Amthaus» ist Adressangabe (Gebäude), kein Beruf (Druck «kantonales, Amthaus, Waisenhausstrasse 7»)",,forename «kantonales» nach Firmenkonvention
+21,1910-einwohner-412-058,412,"☎ — & Wildbolz, vorm. Rud. Stengel Sohn & Cie., Seifen-, Soda- und Bougiesfabrik, -Langmauerweg 110 (Aarhof) 972",nein,"forename: fehlt «& Wildbolz, vorm. Rud. Stengel Sohn & Cie.» (gedruckt zwischen Name und Beruf, Firma «Walthard & Wildbolz»)",,"street_raw «-Langmauerweg» gibt den Strich im Druck wieder («Bougiesfabrik,-Langmauerweg»); «(Aarhof)» nur in text"
+22,1910-berufe-501-009,501,"Hofmann, M., Kramgasse 87 1111",ja,,,
+23,1910-berufe-466-001,466,"* Kunz & Cie., Neuengasse 37 787",nein,"heading: gelesen «Eisenmöbelfabriken u. -Händler.», Druck «Eisen- und Metallhandlungen.» (Eintrag steht oben auf S. 426 als Fortsetzung der Rubrik von S. 425; die Rubrik Eisenmöbelfabriken beginnt erst darunter)",,
+24,1910-einwohner-273-020,273,"— E., Telegraph-Beamter, Zeughausgasse 22",ja,,,"Druck «Telegraph.-Beamter» (mit Punkt), gelesen «Telegraph-Beamter»: nur Satzzeichen"
+25,1910-berufe-504-027,504,"Hahn, Luise, Kramgasse 15",ja,,,
+26,1910-einwohner-167-067,167,"Angst, Rud., Beamter d. S. B. B., Ostermundigen 10",nein,"text: «10» angehängt («Ostermundigen 10»), im Druck ist «10» die Bogensignatur am Seitenfuss, keine Hausnummer",,building_no richtig leer
+27,1910-einwohner-371-055,371,"— Joh., Bahnvorarbeiter, Burgfeldweg 22",ja,,,
+28,1910-berufe-554-045,554,"Müller, Gottl., Bolligenstrasse 5 1457",ja,,,heading ohne Schlusspunkt («Schreinermeister.»)
+29,1910-berufe-523-012,523,"* Krähenbühl, Ernst, Storchengässchen 6 2777",ja,,,
+30,1910-einwohner-429-032,429,"Zentral-Kinematograph, Amthausgässch",ja,,,"Einwohnerteil: heading ist die Verweiszeile «Zentral, siehe auch Central», nicht bewertet"
+31,1910-berufe-545-038,545,"Lienhard, J., Matte, Gerbergasse 19",ja,,,
+32,1910-einwohner-391-042,391,"☎ — Rudolf, Buchdrucker, Falkenweg 11 138",ja,,,
+33,1910-einwohner-387-052,387,"— Gottfr., Kondukteur, Bundesrain 12",ja,,,
+34,1910-einwohner-304-006,304,"☎ Künzler, J. J., Dr. Prof., Privat-Dozent, Rainmattstrasse 19 1582",ja,,,"Einwohnerteil: heading ist die Verweiszeile «Künzle, s. auch Künzli», nicht bewertet"
+35,1910-einwohner-211-006,211,"— -Hasler, Wilh. Alb., Butter- und Käsehandlung, Gewerbestrasse 22",ja,,,
+36,1910-einwohner-185-059,185,"Blattmer, S., Vertreter der Backsteinfabrik Zollikofen, Herrengasse 4",ja,,,«Blattmer» so gedruckt
+37,1910-berufe-508-048,508,"Lier, Fr., Gerbergasse 40",ja,,,
+38,1910-berufe-491-007,491,"* ☎ Lauterburg & Cie. (à la Menagère), Marktgasse 46 1710",nein,"forename/occupation_raw: «(à la Menagère)» fehlt in den Feldern; occupation_raw «Hotel-Einrichtungen» ist aus der Rubrik ergänzt, nicht gedruckt",,
+39,1910-einwohner-379-009,379,"— Florian, Verwalter des eidgenöss. Bekleidungsmagazins, Kasernenstrasse 50 492",ja,,,
+40,1910-berufe-456-018,456,"*☎ Debora (J. Aellig), Kramg. 78 383",ja,,,
+41,1910-einwohner-347-065,347,"Polizeiposten, Bahnhofhalle 2057",ja,,,
+42,1910-berufe-439-045,439,"Bécheraz & Cie. (auch Homöopathie), Waisenhausplatz 21 1155",ja,,,
+43,1910-berufe-459-037,459,"* Gruber-Munter, F., Kramgasse 76 2932",ja,,,
+44,1910-berufe-444-032,444,"Dähler, C. E., Seilerstrasse 7 a",ja,,,
+45,1910-einwohner-317-052,317,"— Joh., Zeichner, Wallgasse 4",ja,,,
+46,1910-berufe-511-001,511,"Stalder, R., Sohn, Speicherg. 8 2776",nein,"forename: «Sohn» fehlt in den Feldern (Druck «Stalder, R., Sohn, Speicherg. 8»)",,
+47,1910-einwohner-348-057,348,"Prevost, N., Bahnhofrestaurateur, Personenbahnhof 2188",ja,,,"Einwohnerteil: heading «Privatspital.» ist der Kolumnentitel, nicht bewertet"
+48,1910-berufe-523-081,523,"Flühmann, Rud., Wyler, Breitfeldstr. 36",ja,,,
+49,1910-einwohner-429-010,429,"— Karl, Wirtschaft z. „Traube“, Genfergasse 7",ja,,,
+50,1910-berufe-493-082,493,"Stoker, Jb., b. eidg. Amt für geistiges Eigentum",ja,,,
+51,1910-einwohner-344-017,344,"— Bodmer, Ernst, Kassier d. Hypoth.-Kasse, Archivstrasse 6",ja,,,"entry_type «firma» für eine Person (Pauli-Bodmer, Ernst), nicht als Fehler gezählt"
+52,1910-einwohner-321-039,321,"— Aug., Kanzlist d. Centralamtes für den internen Eisenbahn-Transport, Länggasse, Amselweg 13",ja,,,
+53,1910-einwohner-301-029,301,"☎ — S., Möbelfabrik., Engestr. 11 2246",ja,,,
+54,1910-einwohner-271-024,271,"☎ — Max, Villa Frey, Fremdenpension, Schwarztorstrasse 71 u. 71a 2207",ja,,,
+55,1910-einwohner-413-039,413,"Walther-Gerber, Ludw., Kupferschmied u. Verzinner (Kramgasse 45), Brunngasshalde 21",ja,,zweite Adresse «(Kramgasse 45)» nur in text,
+56,1910-einwohner-166-065,166,"— Heinr., Postkommis, Allmendstr. 28",ja,,,
+57,1910-einwohner-250-034,250,"— Chs. Arn., Mech., Linde, Murtenstrasse 153 c",ja,,,
+58,1910-berufe-569-042,569,"☎ Gerber, Fritz, Wintersport-und Wagen geschäft, Ryffligässchen 5 (neben dem Anzeigerbureau) 3559",nein,"occupation_raw: gelesen «Wintersport-und Wagen geschäft», Druck «Wintersport- und Wagengeschäft» (Trennstrich am Zeilenende «Wagen-|geschäft» als Leerzeichen gelesen; auch in text)",,Zusatz «(neben dem Anzeigerbureau)» nur in text
+59,1910-einwohner-401-023,401,"— Alex., Handelsmann, Länggasse, Fischerweg 8",ja,,,
+60,1910-einwohner-269-006,269,"— F., Knabenschneiderin, Stockernw. 10",ja,,,
+61,1910-einwohner-348-045,348,"Prader-Roth, G., Witwe, Mattenhof, Schwarztorstrasse 61",ja,,,
+62,1910-einwohner-341-016,341,"Oberlin, Herm., Ing., techn. Adjunkt b. eidg. Amt f. geist. Eigentum, Länggasse, Neubrückstrasse 23",ja,,,"heading «O.» ist Buchstabenkopf im Einwohnerteil, nicht bewertet"
+63,1910-berufe-464-021,464,"Feller, Rud., Lorraine, Polygonweg 11",ja,,,"occupation_raw «Drechsler» aus Rubrik ergänzt, nicht gedruckt"
+64,1910-berufe-487-014,487,"Willi-Barth, R., Witwe, Pappelweg 9",ja,,,Rubrik «Glätterinnen.» beginnt auf Vorseite P486
+65,1910-berufe-457-052,457,"*Berner Tagblatt (Aktiengesellschaft), Zeughausgasse 14 ☎ 1137",nein,"forename/Zusatz: «(Aktiengesellschaft)» fehlt in den Feldern (Druck «Berner Tagblatt (Aktiengesellschaft)»), nur in text",,
+66,1910-berufe-549-043,549,"Vögeli, J. M., Wiesenstrasse 43",ja,,,occupation_raw aus Rubrik ergänzt
+67,1910-berufe-445-093,445,"Brägger, Hans, Kapellenstr. 6 2183",ja,,Telefonzeichen fehlt in text,
+68,1910-berufe-469-012,469,"v. Steiger, H. S., Wallgasse 6 2689",ja,,Telefonzeichen fehlt in text,
+69,1910-einwohner-408-046,408,"Urfer, Dav., Magaziner, Polygonweg 6",ja,,,
+70,1910-einwohner-322-024,322,"☎ Mattenhof-Restaurant, Belpstr. 30 2179",ja,,,"heading «Materialbureau.» ist Kolumnentitel im Einwohnerteil, nicht bewertet; entry_type «person» für ein Restaurant"
+71,1910-einwohner-317-050,317,"— Joh., Schriftsetzer, Fichtenweg 5",ja,,,
+72,1910-einwohner-201-054,201,"— Ernst, Zimmerpolier, Rütlistrasse 13",ja,,,
+73,1910-berufe-560-007,560,"Haudenschild, Otto, Betriebsgehilfe, Weissensteinstrasse 75",nein,"occupation_raw: gelesen «Betriebsgehilfe», Druck «Betreibungsgehilfe» (auch in text)",,
+74,1910-einwohner-326-057,326,"- Emil, Postangest., Donnerbühlw. 19",ja,,,
+75,1910-einwohner-303-031,303,"— Ad., Kanzleisekretär d. Verpfl.- und Magazinbureaus d. eidg. Ob.-Kriegskommissariats, Erlachstrasse 7",ja,,,"heading «Kunz, s. auch Kuentz» ist Verweiszeile im Einwohnerteil, nicht bewertet"
+76,1910-einwohner-387-029,387,"Sitter, Franz, Buchbinder, Speicherg. 37",ja,,,
+77,1910-einwohner-363-069,363,"— Ed., Schreiner, Gerechtigkeitsg. 58",ja,,,
+78,1910-einwohner-432-007,432,"— Joh. Fr., Rangiermeister d. S. B. B., Länggasse, Lerchenweg 30",ja,,,
+79,1910-einwohner-426-005,426,"— Jak., Postangestellter, Neufeldstr. 17",ja,,,
+80,1910-einwohner-298-059,298,"☎ Kraft, Ed., Priv., Dählhölzliweg 8 2782",ja,,,

@@ -1,0 +1,81 @@
+nr,entry_id,page,text,voll_korrekt,fehler,getrennt,bemerkung
+1,1899-einwohner-307-041,307,"— W., Abwart d. Laboratoriums d. Alkoholverwltg., Länggassstr. 35",ja,,,Kopf Schmid
+2,1899-einwohner-148-051,148,"Altorfer, Joh. Jb., Heizungstechniker, Lorraine, Nordweg 8",nein,"origin_raw: gelesen «Lorraine», ist Quartier; street_raw: gelesen «Nordweg», Druck «Lorraine, Nordweg»",,Quartier im falschen Feld (Feld)
+3,1899-berufe-405-033,405,"Wetli & Trachsler, Junkerngasse 1 (siehe Inseratenteil, pag. 10)",ja,,telefon,Rubrik Möbelhandlungen. von S. 404 fortgesetzt
+4,1899-einwohner-319-072,319,"— Jb., Schuhmacher, Längg., Muesmattstr. 41",ja,,,
+5,1899-einwohner-161-066,161,"— Chr., Schneider, Weissenbühl, Landhausweg 11",ja,,,"Quartier fehlt in street_raw (nur in text) | Quartier nur in text: nach README kein Fehler (berichtigt 22.12.2026), ursprünglich: street_raw: gelesen «Landhausweg», Druck «Weissenbühl, Landhausweg»"
+6,1899-einwohner-299-018,299,"Saam, A., Pension, Ryffligässchen 6",ja,,,"heading «S.» = Buchstabenkopf, wie gedruckt"
+7,1899-einwohner-321-011,321,"— Viktor, Wirt, Zähringerstrasse 16",ja,,,
+8,1899-einwohner-334-043,334,"— Nussbaum, Frau, Glätterin, Matte, Gerbergasse 17",nein,"surname: gelesen «Tschanper», Druck «Tschamper»; text: gelesen «— Nussbaum», Druck «— -Nussbaum»; alliance_name: fehlt, «Nussbaum» steht in occupation_raw («Nussbaum, Glätterin»)",,Kopfeintrag Tschamper bereits verlesen
+9,1899-berufe-431-007,431,"Fischli-Adam, K., Frau, Bärenplatz 2 u. Spitalgasse 1",nein,"heading: gelesen «Detailverkauf:», Druck «Tabak- und Cigarrenhandlungen. Detailverkauf:»",telefon;zweite_adresse,"occupation_raw aus der Rubrik abgeleitet (nicht gedruckt, nicht gezählt); Spitalgasse 1 nur in text"
+10,1899-einwohner-250-055,250,"— -Thomi, M., Gehülfin bei d. Postwertzeichenkontrolle, Metzgerg. 66",ja,,,
+11,1899-berufe-407-012,407,"Zingel, Ludw., Dirigent d. Stadtmusik, Kirchenf., Bubenbergstrasse 4",ja,,,Rubrik Musiker. von S. 406 fortgesetzt
+12,1899-berufe-437-022,437,"Miescher, Rud., Längg., Finkenrain 5",ja,,,"Quartier fehlt in street_raw; Rubrik stimmt | Quartier nur in text: nach README kein Fehler (berichtigt 22.12.2026), ursprünglich: street_raw: gelesen «Finkenrain», Druck «Längg., Finkenrain»"
+13,1899-einwohner-227-048,227,"Jaquet, Louis, Arthur, Bankangestellter, Marzilistrasse 18 a",ja,,,
+14,1899-berufe-436-050,436,"Roth-Messerli, Frau, Matte, Gerberg. 21",ja,,,Rubrik von S. 435 fortgesetzt
+15,1899-einwohner-300-041,300,"— Marie, Pensionshalterin, Schauplatzgasse 35",ja,,,
+16,1899-einwohner-169-058,169,"Brossin, Paul, Schriftsetzer, Länggasse, Freie Strasse 11 a",ja,,,
+17,1899-berufe-406-023,406,"Lanz, Andr., Matte, Schifflaube 26",ja,,,
+18,1899-berufe-384-004,384,"Lingenhel, G., Kesslergasse 2",ja,,,Rubrik Glaser. von S. 383 fortgesetzt
+19,1899-einwohner-273-061,273,"— Rob., Schlosser, Kirchenf., Bubenbergsrain 21",ja,,,
+20,1899-berufe-408-066,408,"Burgdorfer'sche Leihbibliothek (Frau Rüetschi-Burgdorfer), Hotelg. 6",nein,"forename: fehlt, Druck «(Frau Rüetschi-Burgdorfer)» zwischen Name und Adresse; occupation_raw: gelesen «Leihbibliothek», nicht gedruckt (Teil des Namens)",,Firma als person typisiert
+21,1899-einwohner-169-033,169,"— -Ruefer, Frau, Feinwascherin, Matte, Gerbergasse 21 u. Kanalgasse 1",ja,,zweite_adresse,Kanalgasse 1 nur in text
+22,1899-berufe-441-072,441,"Tobler, Jean (en gros), Länggassstr. 49",ja,,,
+23,1899-berufe-418-003,418,"Milz, L., Herreng. 26",ja,,,
+24,1899-berufe-433-028,433,"Gygax, Gottfr., Weissensteinstrasse 16",ja,,telefon,
+25,1899-einwohner-298-045,298,"— -Grossglauser, M., Wwe., Privatière, Länggassstrasse 21",ja,,,
+26,1899-einwohner-216-026,216,"Hennyey, Wilh., Dr., Beamter d. intern. Telegr.-Bureau, Münzgraben 11",nein,"surname: gelesen «Hennyey», Druck «Hennyei»",,"Druck eindeutig «Hennyei,» (vergrössert geprüft)"
+27,1899-einwohner-189-047,189,"— Karl, Commis, Kirchenf., Florastr. 5",ja,,,"Quartier fehlt in street_raw; Kopf «Feller, s. auch Gfeller» | Quartier nur in text: nach README kein Fehler (berichtigt 22.12.2026), ursprünglich: street_raw: gelesen «Florastr», Druck «Kirchenf., Florastr»"
+28,1899-berufe-412-045,412,"Rennefahrt, W. (Gesang und Klavier), Marzili, Moosweg 9",ja,,,
+29,1899-berufe-398-011,398,"Jenzer & Siebenmann, Lorr., Seelandweg 7",ja,,telefon,
+30,1899-berufe-375-056,375,"Gysin, T., Spitalgasse 30",nein,"heading: gelesen «Confection.», Druck «Confection. d) Von Hemden und Lingerie-Artikeln.»",telefon,"Unterrubrik d) steht unten in der linken Spalte, Eintrag oben rechts"
+31,1899-einwohner-345-021,345,"— Sal., Privatier, Mattenhof, Brunnmattstrasse 23",ja,,,
+32,1899-berufe-362-043,362,"Liebi, Ed., Hirschengraben 24 b",ja,,,
+33,1899-berufe-378-038,378,"Burger & Heimlicher, Waisenhausstr. 16",ja,,telefon,
+34,1899-berufe-366-036,366,"Schmid, Rud., Matte, Gerbergasse 30",ja,,telefon,
+35,1899-einwohner-312-044,312,"— El., Wwe., Privat., Gerechtigkg. 52",ja,,,"Kopf «Schumacher, s. auch Schuhmacher»"
+36,1899-berufe-415-007,415,"Gehri, Fr., Linde, Murtenstr. 9",ja,,,
+37,1899-einwohner-346-017,346,"— Jak., Schreiner, Ausserholligen 81",ja,,,
+38,1899-berufe-418-071,418,"Stalder, S., Matte, Badgasse 43",ja,,,
+39,1899-berufe-401-012,401,"Blom-Wenger, R., Frau, Länggasse, Gesellschaftsstrasse 18",ja,,telefon,"heading ohne Schlusspunkt («Massieren», Druck «Massieren.») – Interpunktion, nicht gezählt; occupation_raw aus der Rubrik abgeleitet (nicht gezählt); entry_type firma"
+40,1899-einwohner-341-025,341,"— Friedr., Schreiner, Matte, Weihergasse 8",ja,,,"Quartier fehlt in street_raw; Kopf «Walther, s. a. Walder u. Walter» | Quartier nur in text: nach README kein Fehler (berichtigt 22.12.2026), ursprünglich: street_raw: gelesen «Weihergasse», Druck «Matte, Weihergasse»"
+41,1899-einwohner-316-053,316,"— E., Wwe., Gemüsehändlerin, Länggasse, Schwalbenweg 34",ja,,,"Quartier fehlt in street_raw | Quartier nur in text: nach README kein Fehler (berichtigt 22.12.2026), ursprünglich: street_raw: gelesen «Schwalbenweg», Druck «Länggasse, Schwalbenweg»"
+42,1899-einwohner-295-045,295,"— Ad., Revisor d. Banknoten-Inspektorats, Längg., Zähringerstrasse 17",ja,,,
+43,1899-einwohner-271-058,271,"— M., Wwe., Buchbinderei, Marktg. 37",ja,,,
+44,1899-einwohner-168-022,168,"Brandversicherungsanstalt des Kantons Bern, Amthausgasse 1",ja,,telefon,entry_type person für Anstalt (nicht gezählt)
+45,1899-einwohner-249-047,249,"Lapp, Flora, Frau, Damenschneiderin, Längg., Tannenweg 10",ja,,,
+46,1899-einwohner-154-028,154,"— Jak. Ed., Conditor, Altenbergstr.102",ja,,,
+47,1899-einwohner-269-035,269,"Moor, Karl Th., Redakt., Lorr., Nordw. 6",ja,,,"Quartier fehlt in street_raw | Quartier nur in text: nach README kein Fehler (berichtigt 22.12.2026), ursprünglich: street_raw: gelesen «Nordw», Druck «Lorr., Nordw»"
+48,1899-einwohner-346-003,346,"— E., Bäcker, Matte, Schifflaube 40",ja,,,
+49,1899-einwohner-338-024,338,"— -Etter, R., Frau, Schneiderin (Wollwaren- u. Merceriehandlg.), Spitalackerstrasse 49",ja,,,
+50,1899-berufe-383-026,383,"Hirs, Hrch., Aarbergergasse 20 und Speichergasse 17 (siehe Textseite 129)",nein,"street_raw: gelesen «Aarbergergasse und Speichergasse», building_no «20 und 17»; Druck zwei Adressen «Aarbergergasse 20 und Speichergasse 17»",,zwei Adressen in ein Feld zusammengezogen statt Aarbergergasse/20 (Feld); Rubrik stimmt
+51,1899-berufe-394-069,394,"Münger, Jak., Breitenrain, Römerw. 13",ja,,,"Quartier fehlt in street_raw; Rubrik stimmt | Quartier nur in text: nach README kein Fehler (berichtigt 22.12.2026), ursprünglich: street_raw: gelesen «Römerw», Druck «Breitenrain, Römerw»"
+52,1899-berufe-376-058,376,"Munger, Hans, Spitalgasse 16",nein,"surname: gelesen «Munger», Druck «Münger» (auch text)",telefon,
+53,1899-berufe-437-046,437,"Fischer, Vassali & Mauch (Nachf. von D. Platel), Verkaufsmagazin Kesslergasse 24, Bureau und Keller Kramgasse 61",nein,"forename: fehlt, Druck «(Nachf. von D. Platel)» zwischen Firmenname und Adresse",telefon;zweite_adresse,Bureau und Keller Kramgasse 61 nur in text
+54,1899-berufe-367-066,367,Steinhölzli (Albert Hess) Gmde. Köniz,nein,"forename: fehlt, Druck «(Albert Hess)» zwischen Name und Ortsangabe",,
+55,1899-berufe-385-021,385,"Tschirren-Schneider, M., Gerbergasse 19",ja,,,Rubrik Glätterinnen. von S. 384 fortgesetzt
+56,1899-einwohner-317-038,317,"☎ Siloah, Privataugenklinik v. Prof. Dr. Pflüger, Villette, Schlösslistr. 23",ja,,,"Quartier fehlt in street_raw | Quartier nur in text: nach README kein Fehler (berichtigt 22.12.2026), ursprünglich: street_raw: gelesen «Schlösslistr», Druck «Villette, Schlösslistr»"
+57,1899-einwohner-312-042,312,"— Aug., Angest. beim Kantonskriegskommissariat, Waisenhausplatz 22",ja,,,
+58,1899-einwohner-206-057,206,"- Chr., Packer, Längg., Gesellschaftsstrasse 33",ja,,,"Quartier fehlt in street_raw; text beginnt mit «-» statt «—» (nicht gezählt); entry_type firma statt person (nicht gezählt) | Quartier nur in text: nach README kein Fehler (berichtigt 22.12.2026), ursprünglich: street_raw: gelesen «Gesellschaftsstrasse», Druck «Längg., Gesellschaftsstrasse»"
+59,1899-einwohner-147-030,147,"— Sl. G., Arbeiter im eidgenössischen Montierungsmagazin",nein,"street_raw/building_no: fehlen, Druck «Spitalacker, Moserstrasse 24» (auch im text nicht vorhanden)",,ganze Adresszeile ausgelassen
+60,1899-einwohner-322-024,322,"— Chr., Afficheur und Dienstmann, Matte, Badgasse 15",ja,,,
+61,1899-einwohner-297-063,297,"☎ Rumpf, H., Posamentier (Theaterplatz 2), Waisenhauspl. 21; Filiale Längg., Mittelstrasse 30",nein,"surname: gelesen «Rumpf», Druck «Rupf»",telefon;zweite_adresse;schreibung,"occupation_raw «Posamentier», Druck «Posamenter» (angeglichene Schreibung); Theaterplatz 2 und Filiale Mittelstrasse 30 nur in text; text ebenfalls «Rumpf» und «Posamentier»"
+62,1899-einwohner-292-046,292,"— -Theilkäs, Anna, Witwe, Sandrain, Schönauweg 8",ja,,,"Quartier fehlt in street_raw | Quartier nur in text: nach README kein Fehler (berichtigt 22.12.2026), ursprünglich: street_raw: gelesen «Schönauweg», Druck «Sandrain, Schönauweg»"
+63,1899-berufe-412-019,412,"Fueter-Schnell, Emma, Marzili, Weihergasse 17",ja,,,
+64,1899-berufe-404-069,404,"Studer, B. u. W. (Studer'sche Apotheke), Spitalgasse 57",ja,,telefon,
+65,1899-berufe-381-044,381,"Matti, Arn., Matte, Mühlenplatz 10",ja,,,
+66,1899-einwohner-312-013,312,"Schröer, E. O., Spezierer, Länggasse, Neufeldstrasse 21",ja,,,"Quartier fehlt in street_raw | Quartier nur in text: nach README kein Fehler (berichtigt 22.12.2026), ursprünglich: street_raw: gelesen «Neufeldstrasse», Druck «Länggasse, Neufeldstrasse»"
+67,1899-berufe-372-027,372,"Oppliger, Fr., Matte, Gerbergasse 34",ja,,,Cementer. von der linken Spalte fortgesetzt
+68,1899-einwohner-307-031,307,"— Karl J., Lehrer, Kirchenfeld, Bubenbergstrasse 19",ja,,,"Quartier fehlt in street_raw | Quartier nur in text: nach README kein Fehler (berichtigt 22.12.2026), ursprünglich: street_raw: gelesen «Bubenbergstrasse», Druck «Kirchenfeld, Bubenbergstrasse»"
+69,1899-berufe-361-010,361,"Marti, S. (Amerikanische Schreibtische), Längg., Bühlstrasse 35",ja,,,
+70,1899-einwohner-284-069,284,Postpferdehalterei Weyermannshaus,nein,"surname: gelesen «Postpferdehalterei Weyermannshaus», Druck fett nur «Postpferdehalterei»; «Weyermannshaus» ist die Ortsangabe (street_raw fehlt)",telefon,Grenzfall Feld
+71,1899-einwohner-290-056,290,"— Magdal., Zimmervermieterin, Predigergasse 4",ja,,,
+72,1899-einwohner-257-026,257,"— -Gerber, Ida, Wwe., Privatière, Stadtbachstrasse 42",ja,,,
+73,1899-berufe-426-040,426,"Nägeli, Johann, Kramgasse 58",ja,,,
+74,1899-berufe-393-067,393,"Pfister, Karl, Längg., Mittelstr. 10",ja,,,
+75,1899-einwohner-246-023,246,"— -Oswald, Theodor, i. Fa. Kunz & Jakob, Sattlerwarengeschäft, Länggasse, Gesellschaftsstrasse 12",ja,,telefon,entry_type firma statt person (nicht gezählt)
+76,1899-einwohner-285-051,285,"— Fr., Schreiner, Lorr., Jurastr. 29",ja,,,
+77,1899-einwohner-252-050,252,"Le Roy, L. E., Angest. d. Obergerichts- Kanzlei, Postgasse 68",ja,,,"text/occupation «Obergerichts- Kanzlei» mit Leerzeichen, Druck «Obergerichts-"
+78,1899-berufe-406-032,406,"Obriist, Alois, Längg., Bühlstrasse 35",nein,"surname: gelesen «Obriist», Druck «Obrist» (auch text)",telefon,Rubrik Müller. stimmt
+79,1899-einwohner-148-058,148,"Ambass, Joh., Spengler, Lorrainestr. 71",ja,,,
+80,1899-berufe-367-048,367,"Jenni-Gossewitsch, Frau, Neuengasse 28a",ja,,,
