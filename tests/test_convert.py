@@ -55,12 +55,24 @@ class FrakturBaende(unittest.TestCase):
         r = self.row(text="Merz, J., Kramg. 202.")
         self.assertEqual(split_run_in(r), [r])
 
-    def test_rubrik_nur_am_seitenanfang_fortgesetzt(self):
-        rows = [self.row(page="1", heading="Schneider."), self.row(page="2", heading=""),
-                self.row(page="2", heading="Seiler."), self.row(page="2", heading="")]
+    def test_rubrik_am_seitenanfang_fortgesetzt(self):
+        rows = [self.row(page="1", heading="Schneider.", surname="Moser"), self.row(page="2", heading="", surname="Zaugg"),
+                self.row(page="2", heading="Seiler.", surname="Aebi"), self.row(page="2", heading="", surname="Ammann")]
         out = carry_heading(rows)
-        self.assertEqual([r["heading"] for r in out], ["Schneider.", "Schneider.", "Seiler.", ""])
+        self.assertEqual([r["heading"] for r in out], ["Schneider.", "Schneider.", "Seiler.", "Seiler."])
         self.assertIn("rubrik_vorseite", out[1]["qa_flags"])
+        self.assertIn("rubrik_spalte", out[3]["qa_flags"])
+
+    def test_rubrik_ueber_den_spaltenwechsel(self):
+        # 1867 S. 215: «Milch- u. Butterhändler.» links bis Habegger, rechts weiter ab Hadorn, ohne Rubrik
+        rows = [self.row(page="227", heading="Milch- u. Butterhändler.", surname="Habegger"),
+                self.row(page="227", heading="", surname="Hadorn"), self.row(page="227", heading="", surname="Jaggi"),
+                self.row(page="227", heading="", surname="Jost"), self.row(page="227", heading="", surname="Zürcher")]
+        self.assertEqual({r["heading"] for r in carry_heading(rows)}, {"Milch- u. Butterhändler."})
+
+    def test_neues_alphabet_ohne_rubrik_bleibt_leer(self):
+        rows = [self.row(page="2", heading="Seiler.", surname="Wyss"), self.row(page="2", heading="", surname="Aebi")]
+        self.assertEqual(carry_heading(rows)[1]["heading"], "")
 
     def test_leere_zeile_behaelt_geerbten_namen(self):
         self.assertEqual(own_surname({"surname": "Jäggi", "dash_prefix": "1", "text": ""}), "Jäggi")

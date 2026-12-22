@@ -141,7 +141,8 @@ Schema wie [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau),
   stammen aus dem METS-Eintrag, Bild = Druckseite. 73 Seiten, 3,54 $ (zum Preis von 3.5-flash gerechnet), 136 860
   Token ein, 371 016 aus. Stichprobe 75/80; Fehler: Strasse 3, Hausnummer 1, Vorname 1.
 - **Fraktur-Bände, was convert.py ergänzt:** Im Berufsregister setzt ein Eintrag oben auf einer Seite ohne
-  Rubrik die letzte Rubrik der Vorseite fort (`qa_flags` «rubrik_vorseite»); einen Absatz im Fliesstext
+  Rubrik die letzte Rubrik der Vorseite fort (`qa_flags` «rubrik_vorseite»), oben in der rechten Spalte die Rubrik
+  der linken («rubrik_spalte», 738 Einträge 1862–1879, alle 60 Stellen am Bild geprüft); einen Absatz im Fliesstext
   (1861, Bild 166–184) teilt es in Einträge («fliesstext»); «=» vor einem Namen ist ein Allianzname zum
   vorigen Familiennamen. Auf einigen Seiten gab das Modell nur die Felder, nicht die gelesene Zeile
   («ohne_text»; 1861 2 Seiten, 1862 4, 1863 3, 1865 1, 1866 2, 1867 3, 1868 2, 1870 4, 1873 6, 1875 5, 1877 5,

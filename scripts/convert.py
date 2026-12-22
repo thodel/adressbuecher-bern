@@ -200,6 +200,7 @@ STREET_AT_IMAGE = {
              "unteres Käschgäßlein": "unteres Käfichgäßlein", "Bilette": "Vilette", "Salzmazingasse": "Salzmagazingasse"},
 }
 ENTRY_AT_IMAGE = {
+    "1865-berufe-172-040": {"heading": ("(Siehe auch Optiker, S. 186)", "Barometerfabrikant.")},  # Verweis unter der Rubrik
     "1860-einwohner-103-039": {"building_no": ("224C", "224c")},
     "1860-einwohner-134-007": {"forename": ("E. J", "C. J")},     # Rohr, Med. Dr. (Fraktur C/E)
     "1861-einwohner-135-056": {"forename": ("E", "C")},           # Sulger, Buchbinder, Schauplatzgasse 229
@@ -510,11 +511,18 @@ def fix_rubrics(rows: list[dict]) -> list[dict]:
     return out
 
 
+def initial(name: str) -> str:
+    """Erster Buchstabe für die alphabetische Folge, ohne «v.» und Umlaut («Öhler» → «o»)."""
+    name = re.sub(r"^(?:v\.|von|de)\s+", "", name.strip(), flags=re.I)
+    return name[:1].lower().translate(str.maketrans("äöü", "aou"))
+
+
 def carry_heading(rows: list[dict]) -> list[dict]:
-    """Berufsregister von Strom B: Einträge oben auf einer Seite ohne Rubrik setzen die letzte Rubrik der
-    Vorseite fort (das Modell nennt die Rubrik nur, wo sie gedruckt steht). Eine Lücke mitten auf der Seite
-    bleibt leer: dort fehlt eher eine Überschrift (1862 S. 192). Gesetzte Rubriken: qa_flags «rubrik_vorseite»."""
-    out, last, page, top = [], "", None, True
+    """Berufsregister von Strom B: Das Modell nennt die Rubrik nur, wo sie gedruckt steht. Einträge oben auf einer
+    Seite ohne Rubrik setzen die letzte Rubrik der Vorseite fort (qa_flags «rubrik_vorseite»), eine Lücke mitten auf
+    der Seite steht oben in der rechten Spalte und setzt die Rubrik der linken fort («rubrik_spalte»; alle 60 Lücken
+    1862–1879 am Bild geprüft, 22.12.2026). Fängt die Lücke das Alphabet neu an, fehlt eine Überschrift: sie bleibt leer."""
+    out, last, page, top, prev = [], "", None, True, ""
     for r in rows:
         if r["page"] != page:
             page, top = r["page"], True
@@ -522,6 +530,10 @@ def carry_heading(rows: list[dict]) -> list[dict]:
             top, last = False, r["heading"]
         elif top and last:
             r = {**r, "heading": last, "qa_flags": ";".join(f for f in (r["qa_flags"], "rubrik_vorseite") if f)}
+        elif last and (out and out[-1]["heading"] == last and "rubrik_spalte" in out[-1]["qa_flags"]
+                       or initial(r["surname"]) >= initial(prev)):
+            r = {**r, "heading": last, "qa_flags": ";".join(f for f in (r["qa_flags"], "rubrik_spalte") if f)}
+        prev = r["surname"] or prev
         out.append(r)
     return out
 

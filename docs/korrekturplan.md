@@ -35,6 +35,10 @@ schreibt sonst Metzgergasse), «Langnauerweg» (die Stichprobe irrt, die Strasse
   150 (29 %, davon 18 eine dritte Form), Strassen 86 von 150 (57 %); 128 Einträge berichtigt (`data/review/seltene_formen.csv`,
   `convert.rare_forms`). Nach der Drittel-Regel lohnen weitere Pakete nur für Strassen (rund 1 000 offene Stellen,
   hochgerechnet etwa 570 Fehler); für Namen nicht (rund 1 700 Stellen, etwa 490 Fehler bei 71 % richtigen).
+- Rubriken über den Spaltenwechsel (22.12.2026): Die 738 Berufseinträge ohne Rubrik (1862–1879) stehen in 60 Lücken
+  oben in der rechten Spalte; alle 60 am Bild geprüft (`data/review/rubrik_spalte.csv`), jede setzt die Rubrik der linken
+  Spalte fort. `carry_heading` setzt sie nun («rubrik_spalte»), ausser die Lücke fängt das Alphabet neu an. Dazu
+  1865-berufe-172-040 «Barometerfabrikant.» statt des Verweises darunter. Offen: 1866 «Kammacher.» (gedruckt «Kammmacher.»).
 - Schritt 6, Messung (22.12.2026, `data/review/messung_<Band>.csv`): je 80 neue Einträge (Seed 20261222, ohne die
   Einträge früherer Stichproben), gleiche Regeln. 1867: 66/80 (vorher 66/80), 1899: 66/80 (vorher 70/80), 1910: 66/80
   (vorher 68/80). Kein messbarer Unterschied: bei 80 Einträgen liegt die Streuung bei rund ±4, und die Schritte 1–5 betrafen
