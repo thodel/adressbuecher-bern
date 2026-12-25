@@ -1091,9 +1091,9 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1875-berufe-301-021,1875,301,berufe,21,21,person,,0,Stark,,,,,,,,,,,1,,Marzieledr,53,,Kaminfeger.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Stark u. Walther, Marzieledr. 53 (Weißenbühl)",Bern,
 1875-berufe-301-022,1875,301,berufe,22,22,person,,0,Tschanz,,,,Nikl,,,,,,,1,,Längg,235 k,,Kaminfeger.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Tschanz, Nikl., Längg. 235 k",Bern,
 1875-berufe-301-023,1875,301,berufe,23,23,person,,0,Zimmermann,,,,Frdr,,,,,,,1,,Gerechtigkeitsgasse,68,,Kaminfeger.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Zimmermann Frdr., Gerechtigkeitsgasse 68",Bern,
-1875-berufe-301-024,1875,301,berufe,24,24,person,,0,Anderfuhren,,,,,,,,,,,1,,Matte,114,,Kammacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Anderfuhren, Matte 114",Bern,
-1875-berufe-301-025,1875,301,berufe,25,25,person,,0,Lang,,,,D,,,,,,,1,,Postg,59 a,,Kammacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Lang D., Postg. 59 a",Bern,
-1875-berufe-301-026,1875,301,berufe,26,26,person,,0,Wendel,,,,J. F,,,,,,,1,,Kramg,179,,Kammacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Wendel J. F., Kramg. 179",Bern,
+1875-berufe-301-024,1875,301,berufe,24,24,person,,0,Anderfuhren,,,,,,,,,,,1,,Matte,114,,Kammmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Anderfuhren, Matte 114",Bern,korr_rubrik
+1875-berufe-301-025,1875,301,berufe,25,25,person,,0,Lang,,,,D,,,,,,,1,,Postg,59 a,,Kammmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Lang D., Postg. 59 a",Bern,korr_rubrik
+1875-berufe-301-026,1875,301,berufe,26,26,person,,0,Wendel,,,,J. F,,,,,,,1,,Kramg,179,,Kammmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Wendel J. F., Kramg. 179",Bern,korr_rubrik
 1875-berufe-301-027,1875,301,berufe,27,27,person,,0,Berger,,,,Gregor,,,,,,,1,,Aarberg,43,,Kappenmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Berger, Gregor, Aarberg. 43",Bern,
 1875-berufe-301-028,1875,301,berufe,28,28,person,,0,Belk,,,,Magdal,,,,,,,1,,Aarbg,37,,Kappenmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Belk Magdal., Aarbg. 37",Bern,
 1875-berufe-301-029,1875,301,berufe,29,29,person,,0,Brandes,,,,E,,,,,,,1,,Kramg,213,,Kappenmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Brandes E., Kramg. 213",Bern,
@@ -3258,7 +3258,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1875-berufe-338-017,1875,338,berufe,17,17,person,,0,Gygax,,,,Joh,,,,,,,1,,Waisenhausplatz,255 d,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Gygax, Joh., Waisenhausplatz 255 d",Bern,
 1875-berufe-338-018,1875,338,berufe,18,18,person,,0,Hegg,,,,Fr,,,,,,,1,,Stalden,213,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Hegg, Fr., Stalden 213",Bern,
 1875-berufe-338-019,1875,338,berufe,19,19,person,,0,Hilfiker,,,,Sam,,,,,,,1,,Pelikan,,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Hilfiker, Sam., Pelikan",Bern,
-1875-berufe-338-020,1875,338,berufe,20,20,person,,0,Kammacher,,,,Ulr,,,,,,,1,,Marz,89,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Kammacher, Ulr, Marz. 89",Bern,
+1875-berufe-338-020,1875,338,berufe,20,20,person,,0,Kammmacher,,,,Ulr,,,,,,,1,,Marz,89,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Kammmacher, Ulr, Marz. 89",Bern,korr_wort_bild
 1875-berufe-338-021,1875,338,berufe,21,21,person,,0,Keller,,,,R,,,,,,,1,,Postg,56,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Keller R., Postg. 56",Bern,
 1875-berufe-338-022,1875,338,berufe,22,22,person,,0,Lemp u. Zehnder,,,,,,,,,,,1,,Bollw,83,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Lemp u. Zehnder, Bollw. 83",Bern,
 1875-berufe-338-023,1875,338,berufe,23,23,person,,0,Liechti,,,,Ch,,,,,,,1,,Holligen,126,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Liechti Ch., Holligen 126",Bern,

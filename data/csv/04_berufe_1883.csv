@@ -1311,9 +1311,9 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-berufe-212-010,1883,212,berufe,10,10,person,,0,Walker,,,,F,,,,Kaminfeger,,,1,,Seftigenstr,17,,Kaminfeger.,"qwen3.8-27b, Bild 2x",high,,"Walker, F., Seftigenstr. 17",Bern,
 1883-berufe-212-011,1883,212,berufe,11,11,person,,0,Wenger,,,,Louis,,,,Kaminfeger,,,1,,"Längg., Wyderweg",7,,Kaminfeger.,"qwen3.8-27b, Bild 2x",high,,"Wenger, Louis, Längg., Wyderweg 7",Bern,
 1883-berufe-212-012,1883,212,berufe,12,12,person,,0,Zimmermann,,,,Friedr,,,,Kaminfeger,,,1,,Gerechtigg,10,,Kaminfeger.,"qwen3.8-27b, Bild 2x",high,,"Zimmermann, Friedr., Gerechtigg. 10",Bern,
-1883-berufe-212-013,1883,212,berufe,13,13,person,,0,Anderfuhren,,,,Matte,,,,Kammacher,,,1,,Gerberg,13,,Kammacher.,"qwen3.8-27b, Bild 2x",high,,"Anderfuhren, Matte, Gerberg. 13",Bern,
-1883-berufe-212-014,1883,212,berufe,14,14,person,,0,Kähr,,Moser,,,,Frau,,Kammacher,,,1,,Kramg,80,,Kammacher.,"qwen3.8-27b, Bild 2x",high,,"Kähr-Moser, Frau, Kramg. 80",Bern,
-1883-berufe-212-015,1883,212,berufe,15,15,person,,0,Lang,,,,D,,,,Kammacher,,,1,,Postgasse,27,,Kammacher.,"qwen3.8-27b, Bild 2x",high,,"Lang, D., Postgasse 27",Bern,
+1883-berufe-212-013,1883,212,berufe,13,13,person,,0,Anderfuhren,,,,Matte,,,,Kammmacher,,,1,,Gerberg,13,,Kammmacher.,"qwen3.8-27b, Bild 2x",high,,"Anderfuhren, Matte, Gerberg. 13",Bern,korr_rubrik;korr_wort_bild
+1883-berufe-212-014,1883,212,berufe,14,14,person,,0,Kähr,,Moser,,,,Frau,,Kammmacher,,,1,,Kramg,80,,Kammmacher.,"qwen3.8-27b, Bild 2x",high,,"Kähr-Moser, Frau, Kramg. 80",Bern,korr_rubrik;korr_wort_bild
+1883-berufe-212-015,1883,212,berufe,15,15,person,,0,Lang,,,,D,,,,Kammmacher,,,1,,Postgasse,27,,Kammmacher.,"qwen3.8-27b, Bild 2x",high,,"Lang, D., Postgasse 27",Bern,korr_rubrik;korr_wort_bild
 1883-berufe-212-016,1883,212,berufe,16,16,person,,0,Berger,,Zeltner,,,,,,Kappenmacher,,,1,,Aarbergerg,12,,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"Berger-Zeltner, Aarbergerg. 12",Bern,
 1883-berufe-212-017,1883,212,berufe,17,17,person,,0,Frisch,,,,H,,,,Kappenmacher,,,1,,Neuengasse,27,,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"Frisch, H., Neuengasse 27",Bern,korr_strasse
 1883-berufe-212-018,1883,212,berufe,18,18,person,,0,Gasser,,,,Johann,,,,Kappenmacher,,,1,,"Längg., Mittelstr",16,,Kappenmacher.,"qwen3.8-27b, Bild 2x",medium,,"Gasser, Johann, Längg., Mittelstr. 16 und Nägeligasse",Bern,street_rare;korr_zwei_adressen

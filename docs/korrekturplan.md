@@ -38,7 +38,8 @@ schreibt sonst Metzgergasse), «Langnauerweg» (die Stichprobe irrt, die Strasse
 - Rubriken über den Spaltenwechsel (22.12.2026): Die 738 Berufseinträge ohne Rubrik (1862–1879) stehen in 60 Lücken
   oben in der rechten Spalte; alle 60 am Bild geprüft (`data/review/rubrik_spalte.csv`), jede setzt die Rubrik der linken
   Spalte fort. `carry_heading` setzt sie nun («rubrik_spalte»), ausser die Lücke fängt das Alphabet neu an. Dazu
-  1865-berufe-172-040 «Barometerfabrikant.» statt des Verweises darunter. Offen: 1866 «Kammacher.» (gedruckt «Kammmacher.»).
+  1865-berufe-172-040 «Barometerfabrikant.» statt des Verweises darunter. «Kammacher» steht in allen 22 Bänden 1860–1895 gedruckt «Kammmacher» (Rubrik je Band am Bild, `data/review/kammmacher.csv`;
+  Beruf und «Witwe des …» an vier Stellen), seit 25.12.2026 berichtigt: 143 Zeilen (`WORD_AT_IMAGE`, `HEADING_AT_IMAGE`).
 - Schritt 6, Messung (22.12.2026, `data/review/messung_<Band>.csv`): je 80 neue Einträge (Seed 20261222, ohne die
   Einträge früherer Stichproben), gleiche Regeln. 1867: 66/80 (vorher 66/80), 1899: 66/80 (vorher 70/80), 1910: 66/80
   (vorher 68/80). Kein messbarer Unterschied: bei 80 Einträgen liegt die Streuung bei rund ±4, und die Schritte 1–5 betrafen

@@ -152,7 +152,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1888-einwohner-106-025,1888,106,einwohner,25,25,person,,0,Anderegg,,,,Fel,Prof.,,,Generalsekretär d. Schweiz. landwirthschaftl. Vereins,,,1,,Lorrainestrasse,34,,,"qwen3.8-27b, Bild 2x",high,,"Anderegg, Fel., Prof., Generalsekretär d. Schweiz. landwirthschaftl. Vereins, Lorrainestrasse 34",Bern,
 1888-einwohner-106-027,1888,106,einwohner,27,27,person,,1,Andres,1,,,Alb,,,,Handelsreisender,,,1,,Kl. Muristalden,3,,,"qwen3.8-27b, Bild 2x",high,,"— Alb., Handelsreisender, Kl. Muristalden 3",Bern,
 1888-einwohner-106-028,1888,106,einwohner,28,28,person,,1,Andres,1,Mäder,,,,Wwe.,,Wirthin,,,1,,Spitalg,37,,,"qwen3.8-27b, Bild 2x",high,,"— -Mäder, Wwe., Wirthin, Spitalg. 37",Bern,
-1888-einwohner-106-029,1888,106,einwohner,29,29,person,,0,Anderfuhren,,,,M,,,,Kammacher,,,1,,"Matte, Gerberg",34,,,"qwen3.8-27b, Bild 2x",high,,"Anderfuhren, M., Kammacher, Matte, Gerberg. 34",Bern,
+1888-einwohner-106-029,1888,106,einwohner,29,29,person,,0,Anderfuhren,,,,M,,,,Kammmacher,,,1,,"Matte, Gerberg",34,,,"qwen3.8-27b, Bild 2x",high,,"Anderfuhren, M., Kammmacher, Matte, Gerberg. 34",Bern,korr_wort_bild
 1888-einwohner-106-030,1888,106,einwohner,30,30,person,,0,Anderwert,,,,M,,,,Bureaudienerin,,,1,,Brunngasse,10,,,"qwen3.8-27b, Bild 2x",high,,"Anderwert, M., Bureaudienerin, Brunngasse 10",Bern,
 1888-einwohner-106-031,1888,106,einwohner,31,31,person,,0,Anderwerth,,,,J,,,,Schneider,,,1,,Marktg,18,,,"qwen3.8-27b, Bild 2x",high,,"Anderwerth, J., Schneider, Marktg. 18",Bern,
 1888-einwohner-106-032,1888,106,einwohner,32,32,person,,1,Anderwerth,1,,,Gust. Ad,,,,Ladendiener,,,1,,Stalden,10,,,"qwen3.8-27b, Bild 2x",high,,"— Gust. Ad., Ladendiener, Stalden 10",Bern,
@@ -5052,7 +5052,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1888-einwohner-177-010,1888,177,einwohner,10,10,person,,0,Laner,,,,Jos,,,,Klaviermacher,,,1,,"Längg., Mittelstrasse",15,,,"qwen3.8-27b, Bild 2x",high,,"Laner, Jos., Klaviermacher, Längg., Mittelstrasse 15",Bern,
 1888-einwohner-177-011,1888,177,einwohner,11,11,firma,,0,Lang,,,,A,,,,Direktor der Volksbank-Fil.,,,1,,Christoffelgasse,6 a,,,"qwen3.8-27b, Bild 2x",high,,"Lang, A., Direktor der Volksbank-Fil. (Neueng. 18), Christoffelgasse 6 a",Bern,korr_strasse
 1888-einwohner-177-012,1888,177,einwohner,12,12,person,,1,Lang,1,,,Ch. F,,,,Inh. d. Brasserie Métropole,,,1,,Amthausgasse,25,,,"qwen3.8-27b, Bild 2x",high,,"— Ch. F., Inh. d. Brasserie Métropole, Amthausgasse 25 u. Bärenplatz 33",Bern,
-1888-einwohner-177-013,1888,177,einwohner,13,13,person,,1,Lang,1,,,G,,,,Kammacher,,,1,,Postg,27,,,"qwen3.8-27b, Bild 2x",high,,"— G., Kammacher, Postg. 27",Bern,
+1888-einwohner-177-013,1888,177,einwohner,13,13,person,,1,Lang,1,,,G,,,,Kammmacher,,,1,,Postg,27,,,"qwen3.8-27b, Bild 2x",high,,"— G., Kammmacher, Postg. 27",Bern,korr_wort_bild
 1888-einwohner-177-014,1888,177,einwohner,14,14,person,,1,Lang,1,,,H,,,,Büchsenm.,,,1,,"Breitenr., Zaunw",20,,,"qwen3.8-27b, Bild 2x",high,,"— H., Büchsenm., Breitenr., Zaunw. 20",Bern,
 1888-einwohner-177-015,1888,177,einwohner,15,15,person,,1,Lang,1,,,Jos,,,,Schriftsetzer,,,1,,"Länggasse, Genossenweg",10,,,"qwen3.8-27b, Bild 2x",high,,"— Jos., Schriftsetzer, Länggasse, Genossenweg 10",Bern,
 1888-einwohner-177-016,1888,177,einwohner,16,16,person,,1,Lang,1,,,Max,,,,Gehülfe beim eidg. statist. Bureau,,,1,,"Längg., Alpeneckstrasse",10,,,"qwen3.8-27b, Bild 2x",high,,"— Max, Gehülfe beim eidg. statist. Bureau, Längg., Alpeneckstrasse 10",Bern,

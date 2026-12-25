@@ -862,12 +862,12 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1865-berufe-185-022,1865,185,berufe,22,22,person,,0,Stark,,,,,,,,,,,1,,Aarbg,62,,Kaminfeger.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Stark, Aarbg. 62",Bern,
 1865-berufe-185-023,1865,185,berufe,23,23,person,,0,Walther,,,,F,,,,,,,1,,Aarbg,63,,Kaminfeger.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Walther F., Aarbg. 63",Bern,
 1865-berufe-185-024,1865,185,berufe,24,24,person,,0,Zimmermann,,,,Fr,,,,,,,1,,Grchtg,72,,Kaminfeger.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Zimmermann, Fr., Grchtg. 72",Bern,
-1865-berufe-185-025,1865,185,berufe,25,25,person,,0,Bucherer,,,,Karl,,,,,,,1,,Lorr,152,,Kammacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Bucherer Karl, Lorr. 152",Bern,
-1865-berufe-185-026,1865,185,berufe,26,26,person,,0,Cordier,,,,J. F,,,,,,,1,,Aarbg,74,,Kammacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Cordier J. F., Aarbg. 74",Bern,
-1865-berufe-185-027,1865,185,berufe,27,27,person,,0,Hofer,,,,J. H,,,,,,,1,,Stalden,4,,Kammacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Hofer J. H., Stalden 4",Bern,
-1865-berufe-185-028,1865,185,berufe,28,28,person,,0,Lang,,,,D,,,,,,,1,,Postg,59 a,,Kammacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Lang D., Postg. 59 a",Bern,
-1865-berufe-185-029,1865,185,berufe,29,29,person,,0,Mayer,,,,,,,,,,,1,,Brunng,6,,Kammacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Mayer, Brunng. 6",Bern,
-1865-berufe-185-030,1865,185,berufe,30,30,person,,0,Wendel,,,,J. F,,,,,,,1,,Kramg,179,,Kammacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Wendel J. F., Kramg. 179",Bern,
+1865-berufe-185-025,1865,185,berufe,25,25,person,,0,Bucherer,,,,Karl,,,,,,,1,,Lorr,152,,Kammmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Bucherer Karl, Lorr. 152",Bern,korr_rubrik
+1865-berufe-185-026,1865,185,berufe,26,26,person,,0,Cordier,,,,J. F,,,,,,,1,,Aarbg,74,,Kammmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Cordier J. F., Aarbg. 74",Bern,korr_rubrik
+1865-berufe-185-027,1865,185,berufe,27,27,person,,0,Hofer,,,,J. H,,,,,,,1,,Stalden,4,,Kammmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Hofer J. H., Stalden 4",Bern,korr_rubrik
+1865-berufe-185-028,1865,185,berufe,28,28,person,,0,Lang,,,,D,,,,,,,1,,Postg,59 a,,Kammmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Lang D., Postg. 59 a",Bern,korr_rubrik
+1865-berufe-185-029,1865,185,berufe,29,29,person,,0,Mayer,,,,,,,,,,,1,,Brunng,6,,Kammmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Mayer, Brunng. 6",Bern,korr_rubrik
+1865-berufe-185-030,1865,185,berufe,30,30,person,,0,Wendel,,,,J. F,,,,,,,1,,Kramg,179,,Kammmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Wendel J. F., Kramg. 179",Bern,korr_rubrik
 1865-berufe-185-031,1865,185,berufe,31,31,person,,0,Brandes,,,,E,,,,,,,1,,Kramg,213,,Kappenmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Brandes E., Kramg. 213",Bern,
 1865-berufe-185-032,1865,185,berufe,32,32,person,,0,Eicher,,,,E,,,,,,,1,,Spitalg,152,,Kappenmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Eicher E., Spitalg. 152",Bern,
 1865-berufe-185-033,1865,185,berufe,33,33,person,,0,Gerber,,,,S,,,,,,,1,,Spitalg,150,,Kappenmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Gerber S., Spitalg. 150",Bern,

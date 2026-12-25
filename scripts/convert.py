@@ -289,6 +289,7 @@ WORD_AT_IMAGE = {
     "Käferei": "Küferei",
     "Korbacher": "Korbmacher",
     "Ryffigssch.": "Ryffligssch.",
+    "Kammacher": "Kammmacher",  # 25.12.2026: Rubrik in allen 22 Bänden 1860–1895 und Beruf (3 von 3) gedruckt mit drei m
     # Korrekturplan Schritt 2 (21.12.2026): je Form bis 10 Stellen in allen Bänden am Bild geprüft, 316 von 318 wie
     # rechts gedruckt, 2 nahe daran («Bubenbergplatz», «Walthardt»); oft über eine Trennung hinweg verlesen.
     "Aberhalden": "Abderhalden",
@@ -334,13 +335,17 @@ WORD_AT_IMAGE = {
     "Zuschnidekurse": "Zuschneidekurse",
 }
 WORD_RE = re.compile(r"(?<!\w)(" + "|".join(re.escape(w) for w in WORD_AT_IMAGE) + r")")
-WORD_FIELDS = ("text", "surname", "alliance_name", "maiden_name", "occupation_raw", "street_raw")
+WORD_FIELDS = ("text", "surname", "alliance_name", "maiden_name", "civil_status", "occupation_raw", "street_raw")
+HEADING_AT_IMAGE = {"Kammacher.": "Kammmacher."}  # ganze Rubrik, am Bild in allen Bänden mit der Rubrik geprüft
 
 
 def fix_words(rows: list[dict]) -> list[dict]:
     """WORD_AT_IMAGE in Text und Feldern ersetzen (qa_flags «korr_wort_bild»; «korr_wort» setzt antiqua.py)."""
     out = []
     for r in rows:
+        if r.get("heading") in HEADING_AT_IMAGE:
+            r = {**r, "heading": HEADING_AT_IMAGE[r["heading"]],
+                 "qa_flags": ";".join(f for f in (r["qa_flags"], "korr_rubrik") if f)}
         if any(WORD_RE.search(r.get(k) or "") for k in WORD_FIELDS):
             r = dict(r)
             for k in WORD_FIELDS:

@@ -178,7 +178,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1891-einwohner-123-057,1891,123,einwohner,57,57,person,,0,Anderg,,,,Fel,Prof.,,,Generalsekretär d. Schweiz. landwirthschaftl. Vereins,,,1,,Lorrainestr,34,,,"qwen3.8-27b, Bild 2x",high,,"Anderg, Fel., Prof., Generalsekretär d. Schweiz. landwirthschaftl. Vereins, Lorrainestr. 34",Bern,
 1891-einwohner-123-058,1891,123,einwohner,58,58,person,,1,Anderg,1,,,Rud,,,,"Apotheker, Verwalter d. Apotheke W. Rogg",,,1,,beim Zeitglocken,5,,,"qwen3.8-27b, Bild 2x",high,,"- Rud., Apotheker, Verwalter d. Apotheke W. Rogg, beim Zeitglocken 5",Bern,
 1891-einwohner-123-060,1891,123,einwohner,60,60,person,,1,Andres,1,Mäder,,,,Wwe.,,,,,1,,Spitalg,37,,,"qwen3.8-27b, Bild 2x",high,,"- Mäder, Wwe., Spitalg. 37",Bern,
-1891-einwohner-123-061,1891,123,einwohner,61,61,person,,0,Anderfuhren,,,,M,,,,Kammacher,,,1,,Gerberg,34,,,"qwen3.8-27b, Bild 2x",high,,"Anderfuhren, M., Kammacher, Matte, Gerberg. 34",Bern,
+1891-einwohner-123-061,1891,123,einwohner,61,61,person,,0,Anderfuhren,,,,M,,,,Kammmacher,,,1,,Gerberg,34,,,"qwen3.8-27b, Bild 2x",high,,"Anderfuhren, M., Kammmacher, Matte, Gerberg. 34",Bern,korr_wort_bild
 1891-einwohner-123-062,1891,123,einwohner,62,62,person,,0,Anderhub,,,,Louis,,,,Eisenbahngestellter der J.-S.,,,1,,Wyderrain,3,,,"qwen3.8-27b, Bild 2x",high,,"Anderhub, Louis, Eisenbahngestellter der J.-S., Längg., Wyderrain 3",Bern,korr_strasse
 1891-einwohner-123-063,1891,123,einwohner,63,63,person,,0,Anderwert,,,,M,,,,Bureaudienerin,,,1,,Brunng,10,,,"qwen3.8-27b, Bild 2x",high,,"Anderwert, M., Bureaudienerin, Brunng. 10",Bern,korr_leerzeichen
 1891-einwohner-123-064,1891,123,einwohner,64,64,person,,0,Anderwerth,,,,Ernst,,,,Buchhalter,,,1,,Scheuerrain,1,,,"qwen3.8-27b, Bild 2x",high,,"Anderwerth, Ernst, Buchhalter, Sulgenbach, Scheuerrain 1",Bern,
@@ -5805,7 +5805,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1891-einwohner-205-023,1891,205,einwohner,23,23,person,,1,Lang,1,,,Em. Heinr,,,,Schlosser,,,1,,"Länggasse, Seidenweg",27,,,"qwen3.8-27b, Bild 2x",high,,"— Em. Heinr., Schlosser, Länggasse, Seidenweg 27",Bern,
 1891-einwohner-205-024,1891,205,einwohner,24,24,person,,1,Lang,1,,,Ernst,,,,Gärtner,,,1,,Altenbergstr,82,,,"qwen3.8-27b, Bild 2x",high,,"— Ernst, Gärtner, Altenbergstr. 82",Bern,
 1891-einwohner-205-025,1891,205,einwohner,25,25,person,,1,Lang,1,,,Fr. Jos,,,,Wirth z. Café Krone,,,1,,Gerechtigkeitsg,66,,,"qwen3.8-27b, Bild 2x",medium,,"— Fr. Jos., Wirth z. Café Krone, Gerechtigkeitsg. 66 u. Postg. 59",Bern,street_rare;korr_zwei_adressen
-1891-einwohner-205-026,1891,205,einwohner,26,26,person,,1,Lang,1,,,G,,,,Kammacher,,,1,,Postg,27,,,"qwen3.8-27b, Bild 2x",high,,"— G., Kammacher, Postg. 27",Bern,
+1891-einwohner-205-026,1891,205,einwohner,26,26,person,,1,Lang,1,,,G,,,,Kammmacher,,,1,,Postg,27,,,"qwen3.8-27b, Bild 2x",high,,"— G., Kammmacher, Postg. 27",Bern,korr_wort_bild
 1891-einwohner-205-027,1891,205,einwohner,27,27,person,,1,Lang,1,,,H,,,,Büchsenm.,,,1,,"Breitenr., Zaunw",20,,,"qwen3.8-27b, Bild 2x",high,,"— H., Büchsenm., Breitenr., Zaunw. 20",Bern,
 1891-einwohner-205-028,1891,205,einwohner,28,28,person,,1,Lang,1,,,Jakob,,,,Privatier,,,1,,Bärenplatz,2,,,"qwen3.8-27b, Bild 2x",high,,"— Jakob, Privatier, Bärenplatz 2",Bern,
 1891-einwohner-205-029,1891,205,einwohner,29,29,person,,1,Lang,1,,,Jakob,,,,Bauunternehmer,,,1,,"Längg., Magazinweg",2,,,"qwen3.8-27b, Bild 2x",high,,"— Jakob, Bauunternehmer, Längg., Magazinweg 2",Bern,

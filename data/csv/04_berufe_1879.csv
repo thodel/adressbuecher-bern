@@ -1311,8 +1311,8 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1879-berufe-306-017,1879,306,berufe,17,17,person,,0,Tschanz,,,,,,Wittwe,,,,,1,,Längg,209 d,,Kaminfeger.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Tschanz, Wittwe, Längg. 209 d",Bern,
 1879-berufe-306-018,1879,306,berufe,18,18,person,,0,Wenger,,,,Louis,,,,,,,1,,Längg,381 e,,Kaminfeger.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Wenger, Louis, Längg. 381 e",Bern,
 1879-berufe-306-019,1879,306,berufe,19,19,person,,0,Zimmermann,,,,Frdr,,,,,,,1,,Gerechtigkeitsgasse,68,,Kaminfeger.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Zimmermann Frdr., Gerechtigkeitsgasse 68",Bern,
-1879-berufe-306-020,1879,306,berufe,20,20,person,,0,Anderfuhren,,,,,,,,,,,1,,Matte,114,,Kammacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Anderfuhren, Matte 114",Bern,
-1879-berufe-306-021,1879,306,berufe,21,21,person,,0,Lang,,,,D,,,,,,,1,,Postg,59 a,,Kammacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Lang D., Postg. 59 a",Bern,
+1879-berufe-306-020,1879,306,berufe,20,20,person,,0,Anderfuhren,,,,,,,,,,,1,,Matte,114,,Kammmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Anderfuhren, Matte 114",Bern,korr_rubrik
+1879-berufe-306-021,1879,306,berufe,21,21,person,,0,Lang,,,,D,,,,,,,1,,Postg,59 a,,Kammmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Lang D., Postg. 59 a",Bern,korr_rubrik
 1879-berufe-306-022,1879,306,berufe,22,22,person,,0,Berger,,,,Gregor,,,,,,,1,,Aarberg,43,,Kappenmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Berger, Gregor, Aarberg. 43",Bern,
 1879-berufe-306-023,1879,306,berufe,23,23,person,,0,Brandes,,,,E,,,,,,,1,,Kramg,213,,Kappenmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Brandes E., Kramg. 213",Bern,
 1879-berufe-306-024,1879,306,berufe,24,24,person,,0,Gasser,,,,Joh,,,,,,,1,,Längg,208 t,,Kappenmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Gasser Joh., Längg. 208 t",Bern,
@@ -3564,7 +3564,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1879-berufe-348-027,1879,348,berufe,27,27,person,,0,Glaus,,,,Rud,,,,,,,1,,Schoßh,62,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Glaus, Rud., Schoßh. 62",Bern,
 1879-berufe-348-028,1879,348,berufe,28,28,person,,0,Gygax,,,,Joh,,,,,,,1,,Waisenhausplatz,255d,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Gygax, Joh., Waisenhausplatz 255 d",Bern,
 1879-berufe-348-029,1879,348,berufe,29,29,person,,0,Hegg,,,,Fr,,,,,,,1,,Stalden,213,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Hegg, Fr., Stalden 213",Bern,
-1879-berufe-348-030,1879,348,berufe,30,30,person,,0,Kammacher,,,,Ulr,,,,,,,1,,Sulgenb,86,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Kammacher, Ulr., Sulgenb. 86",Bern,
+1879-berufe-348-030,1879,348,berufe,30,30,person,,0,Kammmacher,,,,Ulr,,,,,,,1,,Sulgenb,86,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Kammmacher, Ulr., Sulgenb. 86",Bern,korr_wort_bild
 1879-berufe-348-031,1879,348,berufe,31,31,person,,0,Keller,,,,R,,,,,,,1,,Postg,56,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Keller R., Postg. 56",Bern,
 1879-berufe-348-032,1879,348,berufe,32,32,person,,0,Keller,,,,Friedr,,,,Wagenbauer,,,1,,Linde,184v,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Keller, Friedr., Wagenbauer, Linde 184 v",Bern,
 1879-berufe-348-033,1879,348,berufe,33,33,person,,0,Leißi,,,,,,,,,,,1,,Länggasse,,,Wagner.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",medium,,"Leißi, Länggasse",Bern,street_rare;langes_s

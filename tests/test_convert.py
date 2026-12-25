@@ -223,6 +223,16 @@ class WortAmBild(unittest.TestCase):
              "qa_flags": ""}
         return {**r, **kw}
 
+    def test_kammmacher(self):
+        # 1866 S. 191 und alle Bände bis 1895: «Kammmacher.» mit drei m, als Rubrik und als Beruf
+        r = fix_words([self.row(text="Anderfuhren, Kammacher, Matte 115", occupation_raw="Kammacher", heading="Kammacher.")])[0]
+        self.assertEqual((r["occupation_raw"], r["text"], r["heading"]),
+                         ("Kammmacher", "Anderfuhren, Kammmacher, Matte 115", "Kammmacher."))
+        self.assertIn("korr_rubrik", r["qa_flags"])
+        # 1897 S. 239: «Emma, Witwe des Kammmachers»
+        self.assertEqual(fix_words([self.row(civil_status="Witwe des Kammachers")])[0]["civil_status"],
+                         "Witwe des Kammmachers")
+
     def test_strasse_und_name(self):
         r = fix_words([self.row(text="Müller, J. J., Mattenhof, Schwarzhornstrasse 96", surname="Müller",
                                 street_raw="Schwarzhornstrasse")])[0]

@@ -1036,11 +1036,11 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1868-berufe-234-039,1868,234,berufe,39,39,person,,0,Stark,,,,,,,,,,,1,,Aarbergerg,62,,Kaminfeger.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Stark, Aarbergerg. 62",Bern,
 1868-berufe-234-040,1868,234,berufe,40,40,person,,0,Tschanz,,,,Nikl,,,,,,,1,,Gerberngr,142,,Kaminfeger.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Tschanz Nikl., Gerberngr. 142",Bern,
 1868-berufe-234-041,1868,234,berufe,41,41,person,,0,Zimmermann,,,,Frdr,,,,,,,1,,Stald,14,,Kaminfeger.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Zimmermann Frdr., Stald. 14",Bern,
-1868-berufe-234-042,1868,234,berufe,42,42,person,,0,Anderfuhren,,,,,,,,,,,1,,Matte,57,,Kammacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Anderfuhren, Matte 57",Bern,
-1868-berufe-234-043,1868,234,berufe,43,43,person,,0,Cordier,,,,J. F,,,,,,,1,,Aarbg,74,,Kammacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Cordier J. F., Aarbg. 74",Bern,
-1868-berufe-234-044,1868,234,berufe,44,44,person,,0,Lang,,,,D,,,,,,,1,,Postg,59 a,,Kammacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Lang D., Postg. 59 a",Bern,
-1868-berufe-234-045,1868,234,berufe,45,45,person,,0,Mayer,,,,,,,,,,,1,,Kirchgasse,266,,Kammacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Mayer, Kirchgasse 266",Bern,
-1868-berufe-234-046,1868,234,berufe,46,46,person,,0,Wendel,,,,J. F,,,,,,,1,,Kramg,179,,Kammacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Wendel J. F., Kramg. 179",Bern,
+1868-berufe-234-042,1868,234,berufe,42,42,person,,0,Anderfuhren,,,,,,,,,,,1,,Matte,57,,Kammmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Anderfuhren, Matte 57",Bern,korr_rubrik
+1868-berufe-234-043,1868,234,berufe,43,43,person,,0,Cordier,,,,J. F,,,,,,,1,,Aarbg,74,,Kammmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Cordier J. F., Aarbg. 74",Bern,korr_rubrik
+1868-berufe-234-044,1868,234,berufe,44,44,person,,0,Lang,,,,D,,,,,,,1,,Postg,59 a,,Kammmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Lang D., Postg. 59 a",Bern,korr_rubrik
+1868-berufe-234-045,1868,234,berufe,45,45,person,,0,Mayer,,,,,,,,,,,1,,Kirchgasse,266,,Kammmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Mayer, Kirchgasse 266",Bern,korr_rubrik
+1868-berufe-234-046,1868,234,berufe,46,46,person,,0,Wendel,,,,J. F,,,,,,,1,,Kramg,179,,Kammmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Wendel J. F., Kramg. 179",Bern,korr_rubrik
 1868-berufe-234-047,1868,234,berufe,47,47,person,,0,Belk,,,,Magdal,,,,,,,1,,Aarbg,37,,Kappenmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Belk Magdal., Aarbg. 37",Bern,
 1868-berufe-234-048,1868,234,berufe,48,48,person,,0,Brandes,,,,E,,,,,,,1,,Kramg,213,,Kappenmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Brandes E., Kramg. 213",Bern,
 1868-berufe-234-049,1868,234,berufe,49,49,person,,0,Eicher,,,,E,,,,,,,1,,Spitalg,152,,Kappenmacher.,"gemini-3.5-flash (Antwort gemini-3.6-flash), IIIF bis 1600 px",high,,"Eicher E., Spitalg. 152",Bern,

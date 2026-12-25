@@ -5945,7 +5945,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1893-einwohner-212-010,1893,212,einwohner,10,10,person,,1,Lang,1,,,Em. Heinr,,,,Schlosser,,,1,,"Länggasse, Seidenweg",27,,,"qwen3.8-27b, Bild 2x",high,,"— Em. Heinr., Schlosser, Länggasse, Seidenweg 27",Bern,
 1893-einwohner-212-011,1893,212,einwohner,11,11,person,,1,Lang,1,,,Ernst,,,,Gärtner,,,1,,Altenbergstr,82,,,"qwen3.8-27b, Bild 2x",high,,"— Ernst, Gärtner, Altenbergstr. 82",Bern,
 1893-einwohner-212-012,1893,212,einwohner,12,12,person,,1,Lang,1,,,Fr. Jos,,,,Wirt z. Café Krone,,,1,,Gerechtigkeitsg,66,,,"qwen3.8-27b, Bild 2x",high,,"— Fr. Jos., Wirt z. Café Krone, Gerechtigkeitsg. 66 u. Postg. 59",Bern,
-1893-einwohner-212-013,1893,212,einwohner,13,13,person,,1,Lang,1,,,G,,,,Kammacher,,,1,,Postg,27,,,"qwen3.8-27b, Bild 2x",high,,"— G., Kammacher, Postg. 27",Bern,
+1893-einwohner-212-013,1893,212,einwohner,13,13,person,,1,Lang,1,,,G,,,,Kammmacher,,,1,,Postg,27,,,"qwen3.8-27b, Bild 2x",high,,"— G., Kammmacher, Postg. 27",Bern,korr_wort_bild
 1893-einwohner-212-014,1893,212,einwohner,14,14,person,,1,Lang,1,,,H,,,,Büchsenm.,,,1,,"Breitenr., Zaunw",20,,,"qwen3.8-27b, Bild 2x",high,,"— H., Büchsenm., Breitenr., Zaunw. 20",Bern,
 1893-einwohner-212-015,1893,212,einwohner,15,15,person,,1,Lang,1,,,Jakob,,,,Privatier,,,1,,Bärenplatz,2,,,"qwen3.8-27b, Bild 2x",high,,"— Jakob, Privatier, Bärenplatz 2",Bern,
 1893-einwohner-212-016,1893,212,einwohner,16,16,person,,1,Lang,1,,,Jakob,,,,Bauunternehmer,,,1,,"Längg., Magazinweg",8,,,"qwen3.8-27b, Bild 2x",high,,"— Jakob, Bauunternehmer, Längg., Magazinweg 8",Bern,
@@ -10353,7 +10353,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1893-einwohner-277-046,1893,277,einwohner,46,46,person,,0,Stork,,,,Joh,,,,Garderobier am Stadttheat.,,,1,,Metzgergasse,44,,,"qwen3.8-27b, Bild 2x",high,,"Stork, Joh., Garderobier am Stadttheat., Metzgergasse 44",Bern,
 1893-einwohner-277-047,1893,277,einwohner,47,47,person,,0,Stössel,,,,Jos. Thom,,,,Schneider,,,1,,Metzgergasse,17,,,"qwen3.8-27b, Bild 2x",high,,"Stössel, Jos. Thom., Schneider, Metzgergasse 17",Bern,dehyphen
 1893-einwohner-277-048,1893,277,einwohner,48,48,person,,1,Stössel,1,,,Jules,,,,Kaufmann,,,1,,Schauplatzg,25,,,"qwen3.8-27b, Bild 2x",high,,"— Jules, Kaufmann, Schauplatzg. 25",Bern,
-1893-einwohner-277-049,1893,277,einwohner,49,49,person,,0,Stösser,,,,Aug. Wilh,,,,Kammacher,,,1,,"Matte, Gerbergasse",8,,,"qwen3.8-27b, Bild 2x",high,,"Stösser, Aug. Wilh., Kammacher, Matte, Gerbergasse 8",Bern,
+1893-einwohner-277-049,1893,277,einwohner,49,49,person,,0,Stösser,,,,Aug. Wilh,,,,Kammmacher,,,1,,"Matte, Gerbergasse",8,,,"qwen3.8-27b, Bild 2x",high,,"Stösser, Aug. Wilh., Kammmacher, Matte, Gerbergasse 8",Bern,korr_wort_bild
 1893-einwohner-277-050,1893,277,einwohner,50,50,person,,0,Stotzer,,,,R,,,,Feilenh.,,,1,,"Lorr., Jurastr",4 a,,,"qwen3.8-27b, Bild 2x",high,,"Stotzer, R., Feilenh., Lorr., Jurastr. 4 a",Bern,
 1893-einwohner-277-051,1893,277,einwohner,51,51,person,,0,Strafanstalt,,,,,,,,,,,1,,Aarbergerg,68,,,"qwen3.8-27b, Bild 2x",high,,"Strafanstalt, Aarbergerg. 68",Bern,
 1893-einwohner-277-052,1893,277,einwohner,52,52,person,,0,Strähl,,,,Karl,,,,Spengler,,,1,,Metzgerg,52,,,"qwen3.8-27b, Bild 2x",high,,"Strähl, Karl, Spengler, Metzgerg. 52",Bern,

@@ -1382,8 +1382,8 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1886-berufe-222-022,1886,222,berufe,22,22,person,,0,Köhler,,,,Konrad,,,,,,,1,,Marzilistr,25,,Kalligraphen.,"qwen3.8-27b, Bild 2x",high,,"Köhler, Konrad, Marzilistr. 25",Bern,korr_leerzeichen
 1886-berufe-222-023,1886,222,berufe,23,23,person,,0,Leu,,,,Aug,,,,Buchhalter,,,1,,Kramg,31,,Kalligraphen.,"qwen3.8-27b, Bild 2x",high,,"Leu, Aug., Buchhalter, Kramg. 31 (Eing. Münstergässchen)",Bern,korr_leerzeichen
 1886-berufe-222-024,1886,222,berufe,24,24,person,,0,Tissot,,Zehnder,,E,,,,,,,1,,Speicherg,31,,Kalligraphen.,"qwen3.8-27b, Bild 2x",medium,,"Tissot-Zehnder, E., Speicherg. 31",Bern,surname_split
-1886-berufe-222-026,1886,222,berufe,26,26,person,,0,Anderfuhren,,,,Matte,,,,,,,1,,Gerberg,34,,Kammacher.,"qwen3.8-27b, Bild 2x",high,,"Anderfuhren, Matte, Gerberg. 34",Bern,
-1886-berufe-222-027,1886,222,berufe,27,27,person,,0,Lang,,,,G,,,,,,,1,,Postgasse,27,,Kammacher.,"qwen3.8-27b, Bild 2x",high,,"Lang, G., Postgasse 27",Bern,
+1886-berufe-222-026,1886,222,berufe,26,26,person,,0,Anderfuhren,,,,Matte,,,,,,,1,,Gerberg,34,,Kammmacher.,"qwen3.8-27b, Bild 2x",high,,"Anderfuhren, Matte, Gerberg. 34",Bern,korr_rubrik
+1886-berufe-222-027,1886,222,berufe,27,27,person,,0,Lang,,,,G,,,,,,,1,,Postgasse,27,,Kammmacher.,"qwen3.8-27b, Bild 2x",high,,"Lang, G., Postgasse 27",Bern,korr_rubrik
 1886-berufe-222-028,1886,222,berufe,28,28,person,,0,Berger,,Zeltner,,,,Frau,,,,,1,,Aarbergerg,12,,Kappenmacher.,"qwen3.8-27b, Bild 2x",medium,,"Berger-Zeltner, Frau, Aarbergerg. 12",Bern,surname_split;korr_leerzeichen
 1886-berufe-222-029,1886,222,berufe,29,29,person,,0,Frisch,,,,H,,,,,,,1,,Brunngasse,36,,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"Frisch, H., Brunngasse 36",Bern,korr_strasse
 1886-berufe-222-030,1886,222,berufe,30,30,person,,0,Gasser,,,,Johann,,,,,,,1,,"Längg., Mittelstr",16,,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"Gasser, Johann, Längg., Mittelstr. 16 und Nägeligasse 6",Bern,

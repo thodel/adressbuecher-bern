@@ -5888,7 +5888,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-einwohner-223-020,1895,223,einwohner,20,20,person,,1,Lang,1,,,Ed,Dr.,,,Chemiker d. eidg. Alkoholverwltg.,,,1,,Christoffelgasse,4,,,"qwen3.8-27b, Bild 2x",high,,"— Ed., Dr., Chemiker d. eidg. Alkoholverwltg., Christoffelgasse 4",Bern,
 1895-einwohner-223-021,1895,223,einwohner,21,21,person,,1,Lang,1,,,Em. Heinr,,,,Schlosser,,,1,,Seidenweg,27,,,"qwen3.8-27b, Bild 2x",high,,"— Em. Heinr., Schlosser, Länggasse, Seidenweg 27",Bern,
 1895-einwohner-223-022,1895,223,einwohner,22,22,person,,1,Lang,1,,,Fr. Jos,,,,Wirt z. Café Krone,,,1,,Gerechtigkeitsg,66,,,"qwen3.8-27b, Bild 2x",high,,"— Fr. Jos., Wirt z. Café Krone, Gerechtigkeitsg. 66 u. Postg. 59",Bern,
-1895-einwohner-223-023,1895,223,einwohner,23,23,person,,1,Lang,1,,,G,,,,Kammacher,,,1,,Postg,27,,,"qwen3.8-27b, Bild 2x",high,,"— G., Kammacher, Postg. 27",Bern,
+1895-einwohner-223-023,1895,223,einwohner,23,23,person,,1,Lang,1,,,G,,,,Kammmacher,,,1,,Postg,27,,,"qwen3.8-27b, Bild 2x",high,,"— G., Kammmacher, Postg. 27",Bern,korr_wort_bild
 1895-einwohner-223-024,1895,223,einwohner,24,24,person,,1,Lang,1,,,H,,,,Büchsenm.,,,1,,Zaunw,20,,,"qwen3.8-27b, Bild 2x",high,,"— H., Büchsenm., Breitenr., Zaunw. 20",Bern,
 1895-einwohner-223-025,1895,223,einwohner,25,25,person,,1,Lang,1,,,Jakob,,,,Pflästerermeister,,,1,,Magazinweg,8,,,"qwen3.8-27b, Bild 2x",high,,"— Jakob, Pflästerermeister, Längg., Magazinweg 8",Bern,
 1895-einwohner-223-026,1895,223,einwohner,26,26,person,,1,Lang,1,,,Jos,,,,Schriftsetzer,,,1,,Genossenweg,10,,,"qwen3.8-27b, Bild 2x",high,,"— Jos., Schriftsetzer, Länggasse, Genossenweg 10",Bern,

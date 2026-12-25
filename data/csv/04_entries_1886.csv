@@ -108,7 +108,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1886-einwohner-088-044,1886,88,einwohner,44,44,person,,0,Amuat,,,,F,,,,Agent für Wein etc.,,,1,,Engestrasse,47,,,"qwen3.8-27b, Bild 2x",high,,"Amuat, F., Agent für Wein etc., Engestrasse 47",Bern,
 1886-einwohner-088-045,1886,88,einwohner,45,45,person,,0,Anatomiegebäude,,,,,,,,,,,1,,Anatomiegasse,6,,,"qwen3.8-27b, Bild 2x",high,,"Anatomiegebäude, Anatomiegasse 6.",Bern,
 1886-einwohner-088-046,1886,88,einwohner,46,46,person,,0,Andres,,,,,,Wittwe,,,,,1,,Spitalg,37,,,"qwen3.8-27b, Bild 2x",high,,"Andres, Wittwe, Spitalg. 37",Bern,
-1886-einwohner-088-047,1886,88,einwohner,47,47,person,,0,Anderfuhren,,,,M,,,,Kammacher,,,1,,"Matte, Gerberg",34,,,"qwen3.8-27b, Bild 2x",high,,"Anderfuhren, M., Kammacher, Matte, Gerberg. 34",Bern,
+1886-einwohner-088-047,1886,88,einwohner,47,47,person,,0,Anderfuhren,,,,M,,,,Kammmacher,,,1,,"Matte, Gerberg",34,,,"qwen3.8-27b, Bild 2x",high,,"Anderfuhren, M., Kammmacher, Matte, Gerberg. 34",Bern,korr_wort_bild
 1886-einwohner-088-048,1886,88,einwohner,48,48,person,,0,Anderwert,,,,J,,,,Schneider,,,1,,Aarbergerg,35,,,"qwen3.8-27b, Bild 2x",high,,"Anderwert, J., Schneider, Aarbergerg. 35",Bern,korr_strasse
 1886-einwohner-088-049,1886,88,einwohner,49,49,person,,1,Anderwert,1,,,Gust. Ad,,,,Ladendiener,,,1,,Gerechtigkeitsgasse,10,,,"qwen3.8-27b, Bild 2x",high,,"— Gust. Ad., Ladendiener, Gerechtigkeitsgasse 10",Bern,
 1886-einwohner-088-050,1886,88,einwohner,50,50,person,,1,Anderwert,1,,,M,,,,Bureaudienerin,,,1,,Brunngr,8,,,"qwen3.8-27b, Bild 2x",high,,"— M., Bureaudienerin, Brunngr. 8",Bern,
@@ -4251,7 +4251,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1886-einwohner-143-067,1886,143,einwohner,67,67,person,,0,Lampert,,,,Fid,,,,Maurer,,,1,,Reichenbstr,32,,L.,"qwen3.8-27b, Bild 2x",high,,"Lampert, Fid., Maurer, Reichenbstr. 32",Bern,
 1886-einwohner-143-068,1886,143,einwohner,68,68,person,,0,Landolt,,,,,,,,Schwestern,,,1,,Marktg,30,,L.,"qwen3.8-27b, Bild 2x",high,,"Landolt, Schwestern, Marktg. 30",Bern,
 1886-einwohner-143-069,1886,143,einwohner,69,69,firma,,0,Lang,,,,Albert,,,,Direktor der Volksbank-Filiale,,,1,,Neueng,18,,L.,"qwen3.8-27b, Bild 2x",high,,"Lang, Albert, Direktor der Volksbank-Filiale, Neueng. 18",Bern,korr_strasse
-1886-einwohner-143-070,1886,143,einwohner,70,70,person,,1,Lang,1,,,G,,,,Kammacher,,,1,,Postg,27,,L.,"qwen3.8-27b, Bild 2x",high,,"— G., Kammacher, Postg. 27",Bern,
+1886-einwohner-143-070,1886,143,einwohner,70,70,person,,1,Lang,1,,,G,,,,Kammmacher,,,1,,Postg,27,,L.,"qwen3.8-27b, Bild 2x",high,,"— G., Kammmacher, Postg. 27",Bern,korr_wort_bild
 1886-einwohner-144-001,1886,144,einwohner,1,1,person,,0,Lang,,,,Jos,,,,Schriftsetzer,,,1,,"Längg., Genossenweg",10,,,"qwen3.8-27b, Bild 2x",high,,"Lang, Jos., Schriftsetzer, Längg., Genossenweg 10",Bern,
 1886-einwohner-144-002,1886,144,einwohner,2,2,person,,1,Lang,1,Breitfeld,,,,Frau,,,,,1,,Waisenhauspl,4,,,"qwen3.8-27b, Bild 2x",high,,"— -Breitfeld, Frau, Waisenhauspl. 4",Bern,
 1886-einwohner-144-003,1886,144,einwohner,3,3,person,,1,Lang,1,Wilderer,,Arn,,,,Literat,,,1,,Sandrainstr,76,,,"qwen3.8-27b, Bild 2x",high,,"— -Wilderer, Arn., Literat, Sandrainstr. 76",Bern,

@@ -6417,7 +6417,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1896s-einwohner-107-046,1896s,107,einwohner,46,46,person,,1,Lang,1,,,Ed,Dr. phil.,,,Chemiker d. eidg. Alkoholverwltg.,,,1,,Hirschengraben,9,,L.,"qwen3.8-27b, Bild 2x",high,,"— Ed., Dr. phil., Chemiker d. eidg. Alkoholverwltg., Hirschengraben 9",Bern,
 1896s-einwohner-107-047,1896s,107,einwohner,47,47,person,,1,Lang,1,,,Em. Heinr,,,,Schlosser,,,1,,"Länggasse, Seidenweg",27,,L.,"qwen3.8-27b, Bild 2x",high,,"— Em. Heinr., Schlosser, Länggasse, Seidenweg 27",Bern,
 1896s-einwohner-107-048,1896s,107,einwohner,48,48,person,,1,Lang,1,,,Fr. Jos,,,,gew. Wirt,,,1,,Schänzlistr,19,,L.,"qwen3.8-27b, Bild 2x",high,,"— Fr. Jos., gew. Wirt, Schänzlistr. 19",Bern,
-1896s-einwohner-107-049,1896s,107,einwohner,49,49,person,,1,Lang,1,,,G,,,,Kammacher,,,1,,Postg,27,,L.,"qwen3.8-27b, Bild 2x",high,,"— G., Kammacher, Postg. 27",Bern,
+1896s-einwohner-107-049,1896s,107,einwohner,49,49,person,,1,Lang,1,,,G,,,,Kammmacher,,,1,,Postg,27,,L.,"qwen3.8-27b, Bild 2x",high,,"— G., Kammmacher, Postg. 27",Bern,korr_wort_bild
 1896s-einwohner-107-050,1896s,107,einwohner,50,50,person,,1,Lang,1,,,H,,,,Büchsenm.,,,1,,"Breitenr., Zaunw",20,,L.,"qwen3.8-27b, Bild 2x",high,,"— H., Büchsenm., Breitenr., Zaunw. 20",Bern,
 1896s-einwohner-107-051,1896s,107,einwohner,51,51,person,,1,Lang,1,,,Jakob,,,,Pflästerermeister,,,1,,"Längg., Magazinweg",8,,L.,"qwen3.8-27b, Bild 2x",high,,"— Jakob, Pflästerermeister, Längg., Magazinweg 8",Bern,
 1896s-einwohner-107-052,1896s,107,einwohner,52,52,person,,1,Lang,1,,,J,,,,Schrifts.,,,1,,"Längg., Genossenw",10,,L.,"qwen3.8-27b, Bild 2x",high,,"— J., Schrifts., Längg., Genossenw. 10",Bern,

@@ -158,7 +158,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-einwohner-082-013,1881,82,einwohner,13,13,person,,0,Anatomiegebäude,,,,,,,,,,,1,,Anatomiegässchen u. Waisenhausstr,,,,"qwen3.8-27b, Bild 2x",medium,,"Anatomiegebäude, Anatomiegässchen u. Waisenhausstr.",Bern,street_rare
 1881-einwohner-082-014,1881,82,einwohner,14,14,person,,0,Anderau,,,,Joh. Bernh,,,,Bäckermeister,,,1,,Matte,26/27,,,"qwen3.8-27b, Bild 2x",high,,"Anderau, Joh. Bernh., Bäckermeister, Matte 26/27",Bern,
 1881-einwohner-082-015,1881,82,einwohner,15,15,person,,0,Anderes,,,,Gottl,,,,Schreiner,,,1,,Längg,184 f,,,"qwen3.8-27b, Bild 2x",high,,"Anderes, Gottl., Schreiner, Längg. 184 f",Bern,
-1881-einwohner-082-016,1881,82,einwohner,16,16,person,,0,Anderfuhren,,,,M,,,,Kammacher,,,1,,Matte,115,,,"qwen3.8-27b, Bild 2x",high,,"Anderfuhren, M., Kammacher, Matte 115",Bern,
+1881-einwohner-082-016,1881,82,einwohner,16,16,person,,0,Anderfuhren,,,,M,,,,Kammmacher,,,1,,Matte,115,,,"qwen3.8-27b, Bild 2x",high,,"Anderfuhren, M., Kammmacher, Matte 115",Bern,korr_wort_bild
 1881-einwohner-082-017,1881,82,einwohner,17,17,person,,0,Anderwert,,,,J,,,,Schneider,,,1,,Spitalg,168,,,"qwen3.8-27b, Bild 2x",high,,"Anderwert, J., Schneider, Spitalg. 168",Bern,
 1881-einwohner-082-018,1881,82,einwohner,18,18,person,,1,Anderwert,1,,,Sterchi,,Frau Wittwe,,,,,1,,Waisenhausplatz,249,,,"qwen3.8-27b, Bild 2x",high,,"— Sterchi, Frau Wittwe, Waisenhausplatz 249",Bern,
 1881-einwohner-082-019,1881,82,einwohner,19,19,person,,1,Anderwert,1,,,Gust. Ad,,,,Ladendiener,,,1,,Gerechtigkeitsgasse,68,,,"qwen3.8-27b, Bild 2x",high,,"— Gust. Ad., Ladendiener, Gerechtigkeitsgasse 68",Bern,
@@ -4534,7 +4534,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-einwohner-135-011,1881,135,einwohner,11,11,firma,,0,Lang,,,,Albert,,,,Direktor der Volksbank-Filiale,,,1,,Neuengasse,91/92,,,"qwen3.8-27b, Bild 2x",high,,"Lang, Albert, Direktor der Volksbank-Filiale, Neuengasse 91/92",Bern,korr_strasse
 1881-einwohner-135-012,1881,135,einwohner,12,12,person,,1,Lang,1,Wildermuth,,Arnold,,,,Buchdrucker,,,1,,Breitenrain,125 g,,,"qwen3.8-27b, Bild 2x",high,,"— Wildermuth, Arnold, Buchdrucker, Breitenrain 125 g",Bern,
 1881-einwohner-135-013,1881,135,einwohner,13,13,firma,,1,Lang & Comp,1,,,,,,,Buchdruckerei und Verlag der „Bernerpost“,,,1,,Waisenhausstr,258 b,,,"qwen3.8-27b, Bild 2x",high,,"— & Comp., Buchdruckerei und Verlag der „Bernerpost“, Waisenhausstr. 258 b",Bern,firma_fortsetzung
-1881-einwohner-135-014,1881,135,einwohner,14,14,person,,1,Lang,1,,,D,,,,Kammacher,,,1,,Postg,59 a,,,"qwen3.8-27b, Bild 2x",high,,"— D., Kammacher, Postg. 59 a",Bern,
+1881-einwohner-135-014,1881,135,einwohner,14,14,person,,1,Lang,1,,,D,,,,Kammmacher,,,1,,Postg,59 a,,,"qwen3.8-27b, Bild 2x",high,,"— D., Kammmacher, Postg. 59 a",Bern,korr_wort_bild
 1881-einwohner-135-015,1881,135,einwohner,15,15,person,,1,Lang,1,Breitfeld,,,,Frau,,,,,1,,Waisenhausstrasse,255 d,,,"qwen3.8-27b, Bild 2x",high,,"— Breitfeld, Frau, Waisenhausstrasse 255 d",Bern,korr_zivilstand
 1881-einwohner-135-016,1881,135,einwohner,16,16,person,,0,Läng,,,,Joh,,,,Zugführer der J.-B.-L.-B.,,,1,,Lorr,45,,,"qwen3.8-27b, Bild 2x",high,,"Läng, Joh., Zugführer der J.-B.-L.-B., Lorr. 45",Bern,
 1881-einwohner-135-017,1881,135,einwohner,17,17,person,,0,Lange,,,,Heinr,,,,Sattler,,,1,,Zeughausg,9,,,"qwen3.8-27b, Bild 2x",high,,"Lange, Heinr., Sattler, Zeughausg. 9",Bern,

@@ -1723,7 +1723,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1895-berufe-343-052,1895,343,berufe,52,52,person,,0,Köhler,,,,Konrad,,,,Kalligraphen,,,1,,"Matte, Badgasse",43,,Kalligraphen.,"qwen3.8-27b, Bild 2x",high,,"Köhler, Konrad, Matte, Badgasse 43",Bern,
 1895-berufe-343-053,1895,343,berufe,53,53,person,,0,Leu,,,,A,,,,Buchhalter,,,1,,Münstergässchen,2,,Kalligraphen.,"qwen3.8-27b, Bild 2x",medium,,"Leu, A., Buchhalter, Münstergässchen 2",Bern,street_rare;korr_leerzeichen
 1895-berufe-343-054,1895,343,berufe,54,54,person,,0,Müller,,,,Karl Aug,,,,Kalligraphen,,,1,,"Breitenr., Jägerw",10,,Kalligraphen.,"qwen3.8-27b, Bild 2x",high,,"Müller, Karl Aug., Breitenr., Jägerw. 10",Bern,
-1895-berufe-343-056,1895,343,berufe,56,56,person,,0,Lang,,,,G,,,,Kammacher,,,1,,Postgasse,27,,Kammacher.,"qwen3.8-27b, Bild 2x",high,,"Lang, G., Postgasse 27",Bern,
+1895-berufe-343-056,1895,343,berufe,56,56,person,,0,Lang,,,,G,,,,Kammmacher,,,1,,Postgasse,27,,Kammmacher.,"qwen3.8-27b, Bild 2x",high,,"Lang, G., Postgasse 27",Bern,korr_rubrik;korr_wort_bild
 1895-berufe-343-057,1895,343,berufe,57,57,person,,0,Czurda,,,,Paul,,,,Kapellmeister,,,1,,Münzrain,1,,Kapellmeister.,"qwen3.8-27b, Bild 2x",high,,"Czurda, Paul, Münzrain 1",Bern,
 1895-berufe-343-058,1895,343,berufe,58,58,person,,0,Junk,,,,Jean,,,,Kapellmeister,,,1,,"Längg., Zähringerstr",53,,Kapellmeister.,"qwen3.8-27b, Bild 2x",high,,"Junk, Jean, Längg., Zähringerstr. 53",Bern,
 1895-berufe-343-059,1895,343,berufe,59,59,person,,0,Läubli,,,,Dl,,,,Kapellmeister,,,1,,Kornhausplatz,7,,Kapellmeister.,"qwen3.8-27b, Bild 2x",high,,"Läubli, Dl., Kornhausplatz 7",Bern,

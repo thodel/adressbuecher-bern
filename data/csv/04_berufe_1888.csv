@@ -1717,8 +1717,8 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1888-berufe-279-031,1888,279,berufe,31,31,person,,0,Köhler,,,,Konrad,,,,,,,1,,Kesslergasse,48,,Kalligraphen.,"qwen3.8-27b, Bild 2x",high,,"Köhler, Konrad, Kesslergasse 48",Bern,
 1888-berufe-279-032,1888,279,berufe,32,32,person,,0,Leu,,,,A,,,,Buchhalter,,,1,,Münstergässchen,2,,Kalligraphen.,"qwen3.8-27b, Bild 2x",medium,,"Leu, A., Buchhalter, Münstergässchen 2",Bern,street_rare
 1888-berufe-279-033,1888,279,berufe,33,33,person,,0,Tissot,,Zehnder,,E,,,,,,,1,,Speicherg,31,,Kalligraphen.,"qwen3.8-27b, Bild 2x",medium,,"Tissot-Zehnder, E., Speicherg. 31",Bern,surname_split
-1888-berufe-279-035,1888,279,berufe,35,35,person,,0,Anderfuhren,,,,M,,,,,,,1,,Gerberg,34,,Kammacher.,"qwen3.8-27b, Bild 2x",high,,"Anderfuhren, M., Matte, Gerberg. 34",Bern,
-1888-berufe-279-036,1888,279,berufe,36,36,person,,0,Lang,,,,G,,,,,,,1,,Postgasse,27,,Kammacher.,"qwen3.8-27b, Bild 2x",high,,"Lang, G., Postgasse 27",Bern,
+1888-berufe-279-035,1888,279,berufe,35,35,person,,0,Anderfuhren,,,,M,,,,,,,1,,Gerberg,34,,Kammmacher.,"qwen3.8-27b, Bild 2x",high,,"Anderfuhren, M., Matte, Gerberg. 34",Bern,korr_rubrik
+1888-berufe-279-036,1888,279,berufe,36,36,person,,0,Lang,,,,G,,,,,,,1,,Postgasse,27,,Kammmacher.,"qwen3.8-27b, Bild 2x",high,,"Lang, G., Postgasse 27",Bern,korr_rubrik
 1888-berufe-279-037,1888,279,berufe,37,37,person,,0,Koch,,,,Aug,,,,,,,1,,Münzrain,1,,Kapellmeister.,"qwen3.8-27b, Bild 2x",high,,"Koch, Aug., Münzrain 1",Bern,
 1888-berufe-279-038,1888,279,berufe,38,38,person,,0,Läubli,,,,Dl,,,,,,,1,,Kornhausplatz,7,,Kapellmeister.,"qwen3.8-27b, Bild 2x",high,,"Läubli, Dl., Kornhausplatz 7",Bern,
 1888-berufe-279-039,1888,279,berufe,39,39,person,,0,Mawick,,,,Franz,,,,,,,1,,Schauplatzgasse,30,,Kapellmeister.,"qwen3.8-27b, Bild 2x",high,,"Mawick, Franz, Schauplatzgasse 30",Bern,

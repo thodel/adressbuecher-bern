@@ -1338,8 +1338,8 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1881-berufe-213-034,1881,213,berufe,34,34,person,,0,Walker,,,,F,,,,Kaminfeger,,,1,,Weissenbühl,53 a,,Kaminfeger.,"qwen3.8-27b, Bild 2x",high,,"Walker, F., Weissenbühl 53 a",Bern,
 1881-berufe-213-035,1881,213,berufe,35,35,person,,0,Wenger,,,,Louis,,,,Kaminfeger,,,1,,Längg,381 e,,Kaminfeger.,"qwen3.8-27b, Bild 2x",high,,"Wenger, Louis, Längg. 381 e",Bern,
 1881-berufe-213-036,1881,213,berufe,36,36,person,,0,Zimmermann,,,,Friedr,,,,Kaminfeger,,,1,,Gerechtigkg,68,,Kaminfeger.,"qwen3.8-27b, Bild 2x",high,,"Zimmermann, Friedr., Gerechtigkg. 68",Bern,
-1881-berufe-213-037,1881,213,berufe,37,37,person,,0,Anderfuhren,,,,,,,,Kammacher,,,1,,Matte,115,,Kammacher.,"qwen3.8-27b, Bild 2x",high,,"Anderfuhren, Matte 115",Bern,
-1881-berufe-213-038,1881,213,berufe,38,38,person,,0,Lang,,,,D,,,,Kammacher,,,1,,Postgasse,59 a,,Kammacher.,"qwen3.8-27b, Bild 2x",high,,"Lang, D., Postgasse 59 a",Bern,
+1881-berufe-213-037,1881,213,berufe,37,37,person,,0,Anderfuhren,,,,,,,,Kammmacher,,,1,,Matte,115,,Kammmacher.,"qwen3.8-27b, Bild 2x",high,,"Anderfuhren, Matte 115",Bern,korr_rubrik;korr_wort_bild
+1881-berufe-213-038,1881,213,berufe,38,38,person,,0,Lang,,,,D,,,,Kammmacher,,,1,,Postgasse,59 a,,Kammmacher.,"qwen3.8-27b, Bild 2x",high,,"Lang, D., Postgasse 59 a",Bern,korr_rubrik;korr_wort_bild
 1881-berufe-213-039,1881,213,berufe,39,39,person,,0,Frisch,,,,H,,,,Kappenmacher,,,1,,Neuengasse,115,,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"Frisch, H., Neuengasse 115",Bern,korr_leerzeichen
 1881-berufe-213-040,1881,213,berufe,40,40,person,,0,Gasser,,,,Johann,,,,Kappenmacher,,,1,,Länggasse,208 t,,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"Gasser, Johann, Länggasse 208 t und Nägeligasse 165",Bern,
 1881-berufe-213-041,1881,213,berufe,41,41,person,,0,Gerber,,,,S,,,,Kappenmacher,,,1,,Spitalgasse,150,,Kappenmacher.,"qwen3.8-27b, Bild 2x",high,,"Gerber, S., Spitalgasse 150",Bern,

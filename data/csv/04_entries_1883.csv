@@ -134,7 +134,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-085-003,1883,85,einwohner,3,3,person,,0,Anatomiegebäude,,,,,,,,,,,1,,Anatomiegässchen u. Waisenhausstr,,,,"qwen3.8-27b, Bild 2x",medium,,"Anatomiegebäude, Anatomiegässchen u. Waisenhausstr.",Bern,street_rare
 1883-einwohner-085-004,1883,85,einwohner,4,4,person,,0,Anderegg,,,,Alb,,,,,,,1,,Gerechtigkeitg,75,,,"qwen3.8-27b, Bild 2x",high,,"Anderegg, Alb., Gerechtigkeitg. 75",Bern,
 1883-einwohner-085-005,1883,85,einwohner,5,5,person,,0,Anderes,,,,,,Wittwe,,,,,1,,Spitalg,37,,,"qwen3.8-27b, Bild 2x",high,,"Anderes, Wittwe, Spitalg. 37",Bern,
-1883-einwohner-085-006,1883,85,einwohner,6,6,person,,0,Anderfuhrer,,,,M,,,,Kammacher,,,1,,Gerberg,13,,,"qwen3.8-27b, Bild 2x",high,,"Anderfuhrer, M., Kammacher, Matte, Gerberg. 13",Bern,
+1883-einwohner-085-006,1883,85,einwohner,6,6,person,,0,Anderfuhrer,,,,M,,,,Kammmacher,,,1,,Gerberg,13,,,"qwen3.8-27b, Bild 2x",high,,"Anderfuhrer, M., Kammmacher, Matte, Gerberg. 13",Bern,korr_wort_bild
 1883-einwohner-085-007,1883,85,einwohner,7,7,person,,0,Anderwert,,,,J,,,,Schneider,,,1,,Spitalg,39,,,"qwen3.8-27b, Bild 2x",high,,"Anderwert, J., Schneider, Spitalg. 39",Bern,
 1883-einwohner-085-008,1883,85,einwohner,8,8,person,,1,Anderwert,1,,,Gust. Ad,,,,Ladendiener,,,1,,Gerechtigkeitsgasse,10,,,"qwen3.8-27b, Bild 2x",high,,"— Gust. Ad., Ladendiener, Gerechtigkeitsgasse 10",Bern,korr_strasse
 1883-einwohner-085-009,1883,85,einwohner,9,9,person,,0,Andreae,,,,Ph,,,,Apothek.,,,1,,Waisenhauspl,21,,,"qwen3.8-27b, Bild 2x",high,,"Andreae, Ph., Apothek., Waisenhauspl. 21",Bern,
@@ -4066,7 +4066,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1883-einwohner-137-005,1883,137,einwohner,5,5,person,,0,Landolt,,,,,,,,Schwestern,,,1,,Kramg,53,,,"qwen3.8-27b, Bild 2x",high,,"Landolt, Schwestern, Kramg. 53",Bern,
 1883-einwohner-137-006,1883,137,einwohner,6,6,firma,,0,Lang,,,,Albert,,,,Direktor der Volksbank-Filiale,,,1,,Neueng,18,,,"qwen3.8-27b, Bild 2x",high,,"Lang, Albert, Direktor der Volksbank-Filiale, Neueng. 18",Bern,korr_strasse
 1883-einwohner-137-007,1883,137,einwohner,7,7,person,,1,Lang,1,Wilderuth,,Arn,,,,,,,1,,Sandrainstr,76,,,"qwen3.8-27b, Bild 2x",high,,"— -Wilderuth, Arn., Sandrainstr. 76",Bern,
-1883-einwohner-137-008,1883,137,einwohner,8,8,person,,1,Lang,1,,,G,,,,Kammacher,,,1,,Postg,27,,,"qwen3.8-27b, Bild 2x",high,,"— G., Kammacher, Postg. 27",Bern,
+1883-einwohner-137-008,1883,137,einwohner,8,8,person,,1,Lang,1,,,G,,,,Kammmacher,,,1,,Postg,27,,,"qwen3.8-27b, Bild 2x",high,,"— G., Kammmacher, Postg. 27",Bern,korr_wort_bild
 1883-einwohner-137-009,1883,137,einwohner,9,9,person,,1,Lang,1,,,K,,,,Schneidermeister,,,1,,Aarbergerg,46,,,"qwen3.8-27b, Bild 2x",high,,"— K., Schneidermeister, Aarbergerg. 46",Bern,korr_strasse
 1883-einwohner-137-010,1883,137,einwohner,10,10,person,,1,Lang,1,Breitfeld,,,,Frau,,,,,1,,,,,,"qwen3.8-27b, Bild 2x",high,,"— -Breitfeld, Frau,",Bern,
 1883-einwohner-137-011,1883,137,einwohner,11,11,person,,0,Lange,,,,Heinr,,,,Sattler,,,1,,Zeughausg,9,,,"qwen3.8-27b, Bild 2x",high,,"Lange, Heinr., Sattler, Zeughausg. 9",Bern,
